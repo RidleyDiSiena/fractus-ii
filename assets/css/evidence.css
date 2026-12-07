@@ -1,0 +1,5 @@
+
+.evidence { max-width: 78ch; margin: 2rem auto; padding: 0 1.25rem 3rem; }
+.evidence nav { margin-bottom: 2rem; }
+.evidence table, .evidence pre { display: block; overflow: auto; }
+.evidence img { max-width: 100%; height: auto; }

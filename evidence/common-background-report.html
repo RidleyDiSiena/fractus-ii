@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common-background experiments 11–12 · 25 November 2026 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="common-background-experiments-1112--25-november-2026">Common-background experiments 11–12 · 25 November 2026</h1>
+<p>This continues the <a href="../availability.html#research-archive">first ten experiments</a>. The mass fits there leave relative up/down orientation open. These two tests ask whether a common background locks weak amplitudes to the W pole and whether the proposed internal-parity lift supplies the needed chiral light spectrum.</p>
+<h2 id="11--the-w-pole-and-full-exchange-on-one-kink">11 · The W pole and full exchange on one kink</h2>
+<p>Use dimensionless inverse wall width one and fix the kink at <code>phi=tanh(x)</code>. A scalar profile <code>h=sech(x)</code> solves the static Higgs equation on this imposed background with potential <code>V=(2 phi²-1)h²/2 + lambda[h²-(1-phi²)]²/4</code> for positive lambda. The quartic derivative vanishes on the solution. Treat the neutral kink as fixed. This construction does not solve its backreaction or establish stability of a coupled wall. Choose the gauge kinetic weight <code>K=(1-phi²)^p</code> with three fixed powers. The charged-vector equation is <code>-(K f')'+a h² f=m² K f</code>, where <code>a=m_input² integral(K)/integral(h²)</code>. Thus the unbroken constant mode has the same first-order mass shift across the three choices. <strong>The kink and its Higgs profile leave the gauge-power choice free.</strong> Higgs-dependent kinetic localization is also an existing model-building mechanism. <a href="https://doi.org/10.1093/ptep/PTY083">Arai et al., PTEP 083B04</a>.</p>
+<p>At <code>p=1</code>, the mass density is proportional to the kinetic weight. The constant vector is then the exact lowest massive eigenfunction, and its coupling to every normalized source is identical. The other eigenmodes still contribute to zero-momentum exchange. Use fixed normalized Gaussian current densities centered at 0, 1 and 2 with density exponent <code>-((x-center)/0.55)²</code>. These are probe currents. Their centers and shapes were chosen for the diagnostic and were neither inferred from masses nor fitted to decays.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Kinetic power at input mass 0.10</th>
+<th style="text-align: right;">Pole coupling τ/e</th>
+<th style="text-align: right;">Pole-only normalized τe/μe rate</th>
+<th style="text-align: right;">Full normalized τe/μe rate</th>
+<th style="text-align: right;">Full normalized τμ/τe rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.009254</td>
+<td style="text-align: right;">1.013317</td>
+<td style="text-align: right;">0.992712</td>
+<td style="text-align: right;">1.057696</td>
+</tr>
+<tr>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.000000</td>
+<td style="text-align: right;">1.000000</td>
+<td style="text-align: right;">0.989717</td>
+<td style="text-align: right;">1.051822</td>
+</tr>
+<tr>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">0.991387</td>
+<td style="text-align: right;">0.985748</td>
+<td style="text-align: right;">0.979049</td>
+<td style="text-align: right;">1.062957</td>
+</tr>
+</tbody>
+</table>
+<p>The rate ratios are squared tree-level exchange ratios with kinematic factors divided out. At power 0.5 the full τe/μe correction even reverses the sign inferred from the light pole alone. The constant-pole case is a counterexample to inferring low-energy universality from exact pole universality. The table is a model diagnostic with no precision corrections, fitted weak scale or comparison to decay data.</p>
+<p>The initial box comparison at half-widths 9 and 12 missed the requested 1e-5 rate tolerance (about 3.7e-5 in the widest-kinetic, highest-mass case). The final half-widths 15 and 18 and step sizes 0.02 and 0.01 pass the box and spacing checks. At all three masses the implementation verifies the exact constant pole when <code>p=1</code>. Run <code>python3 common-wall.py</code> with NumPy and SciPy. <a href="../availability.html#research-archive">Data</a>.</p>
+<h2 id="12--internal-parity-replicas-on-an-infinite-kink">12 · Internal-parity replicas on an infinite kink</h2>
+<p>The <a href="charged-current-holdouts.html#what-the-bulk-parity-can-protect">minimal parity audit</a> proposed two same-representation bulk copies. Let the internal parity exchange them with <code>P=sigma_x</code>, flip the scalar, and take the bulk mass to be <code>M(x)=tanh(x) sigma_z+b sigma_x</code>. The off-diagonal term is parity even and allowed without using any Yukawa fit. The parity maps the selected kink to the opposite kink.</p>
+<p>At either infinity the two mass eigenvalues are ±sqrt(1+b²), giving the same signature at both ends. Hence there is no net index from the replica pair on the full line. More generally, for an internal parity satisfying <code>M(-S)=P M(S) P†</code> and opposite related asymptotic vacua, the end signatures agree whenever the mass matrices are gapped. This index conclusion is independent of the interpolation. A finite boundary, an orbifold projection or other background fields changing the end data require their own mode and symmetry audit.</p>
+<p>For this particular kink the first-order operators produce the two squared partner potentials <code>1+b²-2 sech²(x)</code> and <code>1+b²</code>, with the potentials exchanged for the opposite four-dimensional chirality. The first has one localized sech mode with exact squared mass <code>b²</code>. Thus each chirality gets one mode. At b=0 there are two opposite massless chiralities in the same gauge representation. At b≠0 they form one massive vectorlike pair below the continuum threshold. The replica cure preserves the Lagrangian symmetry but fails the isolated chiral-mode criterion in this realization.</p>
+<p>Run <code>python3 parity-replicas.py</code> with NumPy and SciPy. The finite Dirichlet calculations corroborate the analytic spectrum, with squared-mass error below 4e-6 on the fine grid. The tiny negative estimate at b=0 is finite-difference error. The first coarse-to-fine bound of 1.1e-5 missed the measured difference of about 1.17e-5. The final check uses 1.3e-5 for that comparison and keeps the separate 5e-6 analytic-match check. <a href="../availability.html#research-archive">Data</a>.</p>
+<h2 id="continuation">Continuation</h2>
+<p>Next, test a restricted interaction texture on the same left kinetic operator. Compare diagonal and fixed noncommuting real spurions using only charged masses for branch selection. Control the orientation directly by recording both the relative commutators and held-out CKM angles, rather than using the W pole to select a candidate. The remaining gauge action, Higgs backreaction, and chiral projection requirements stay open.</p>
+
+</main>
+</html>

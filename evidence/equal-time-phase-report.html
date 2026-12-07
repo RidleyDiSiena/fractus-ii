@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equal elapsed time and different spin phase · Experiment 51 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="equal-elapsed-time-and-different-spin-phase--experiment-51">Equal elapsed time and different spin phase · Experiment 51</h1>
+<p>The <a href="../availability.html#research-archive">phase queue</a> asks whether an interferometric phase can be read as duration alone. Use H=−n(t)·σ/2 with ħ=1 and fixed polar angle. The field sweeps one turn at constant speed. The 30° and 60° paths have identical durations and instantaneous eigenvalues ±1/2, hence the same adiabatic dynamical phase T/2. Their solid angles differ. The adiabatic geometric phases are −π(1−cos θ), modulo 2π. <a href="https://doi.org/10.1098/rspa.1984.0023">Berry’s original calculation</a>.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Polar angle</th>
+<th style="text-align: right;">Solid-angle prediction</th>
+<th style="text-align: right;">4,096-link phase</th>
+<th style="text-align: right;">Exact phase after subtracting T/2 at T=2500</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">30°</td>
+<td style="text-align: right;">−0.420894</td>
+<td style="text-align: right;">−0.420893</td>
+<td style="text-align: right;">−0.419908</td>
+</tr>
+<tr>
+<td style="text-align: right;">60°</td>
+<td style="text-align: right;">−1.570796</td>
+<td style="text-align: right;">−1.570796</td>
+<td style="text-align: right;">−1.567840</td>
+</tr>
+</tbody>
+</table>
+<p>The geometric calculation multiplies normalized overlaps of consecutive eigenstates, including the final closing overlap. The finite-speed comparison uses exact evolution in the rotating frame and the spinor sign for one full rotation. Both final ground-state return probabilities exceed 0.99999. The finite-speed remainder approaches the geometric value. At T=20 it differs by 0.095 rad and 0.329 rad, so simply subtracting the adiabatic dynamical phase at finite speed yields a measurable residual correction in this model.</p>
+<p>The relative geometric phase is about −1.150 rad for equal times. Thus an interferometer can give different phases for equal elapsed times, even with the same energy gap. A proposed clock based on this readout needs an independent phase calibration or a reason the geometric term vanishes. The construction uses prescribed fields and supplies no new time evolution law.</p>
+<p>Run <code>python3 equal-time-phase.py</code> with NumPy and SciPy. <a href="../availability.html#research-archive">Data</a>.</p>
+<p>Next run the queued reversible-counter comparison with blank versus typical memory. The distinct question is whether the same reversible law yields a usable record without a special initial memory state.</p>
+
+</main>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vortex winding, chiral count and energy · Experiments 35–38 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="vortex-winding-chiral-count-and-energy--experiments-3538">Vortex winding, chiral count and energy · Experiments 35–38</h1>
+<p>This addresses the <a href="../availability.html#research-archive">selected-defect research track</a>. The same dimensionless, one-scalar Abelian Higgs model is used for winding 1 through 4. Write the scalar magnitude as f(r), and the gauge field as n a(r) dθ. The energy per 2π is the radial integral of r times</p>
+<p><code>f'² + n²(1−a)²f²/r² + n²a'²/r² + β(1−f²)²/4</code>.</p>
+<p>The units put critical coupling at β=1. Both profiles vanish at the origin and approach one at large radius. The Bogomolny equations are <code>f'=n(1−a)f/r</code> and <code>n a'/r=(1−f²)/2</code>. <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.251601">Critical vortex equations</a> · <a href="https://arxiv.org/abs/hep-th/9402075">Near-critical expansion</a>.</p>
+<h2 id="35--reproduce-critical-energies">35 · Reproduce critical energies</h2>
+<p>Solve for the regular part of log(f²) after subtracting 2n log(r). The integrated energy per 2π agrees with n to within 2e-6 for each winding. The result agrees with the critical-coupling topological bound. At fixed total winding n, separated unit vortices have the same critical energy as the coincident solution. The critical result gives no energy preference for merging three.</p>
+<h2 id="36--count-chiral-zero-modes-independently-of-energy">36 · Count chiral zero modes independently of energy</h2>
+<p>Use the Jackiw–Rossi coupling with scalar charge twice the fermion charge and Yukawa magnitude fixed to one in wall units. For positive n, pair the angular components j and n−1−j. Integrate the decaying radial pair backwards from its modified Bessel asymptotic behavior. Factoring out the known origin powers resolves the small radial components. Direct integration without this rescaling initially failed the origin-power check. In the implemented basis each distinct pair contributes two real modes and a self-pair contributes one. The negative-chirality absence uses the published vanishing result for this model. The numerical integration checks the regular positive-sector profiles. <a href="https://osiris.df.unipi.it/~rossi/NuclPhys190_1.pdf">Jackiw and Rossi</a> · <a href="https://arxiv.org/html/2303.03425">Radial equations and chirality</a>.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Winding</th>
+<th style="text-align: right;">Positive real modes</th>
+<th style="text-align: right;">Negative real modes</th>
+<th style="text-align: right;">Opposite-chirality zero-mode pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>The count is conditional on the winding. It counts real zero modes of the transverse equations, with no four-dimensional Standard Model charge assignment. A family claim needs the full higher-dimensional fermion representations, an embedding or replacement of this charge-conjugating coupling for each multiplet, and an anomaly check including any inflow. These are unspecified. The calculation also leaves possible nonzero localized modes uncounted.</p>
+<h2 id="37--test-binding-near-critical-coupling-at-fixed-winding">37 · Test binding near critical coupling at fixed winding</h2>
+<p>The first-order derivative of the energy per 2π with respect to β is <code>Iₙ = ∫ r(1−f²)² dr / 4</code> on the critical profile. In the infinite-separation limit the corresponding slope of n unit vortices is n I₁.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Winding</th>
+<th style="text-align: right;">Iₙ</th>
+<th style="text-align: right;">Coincident minus separated slope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.207677</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.542540</td>
+<td style="text-align: right;">0.127187</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.916020</td>
+<td style="text-align: right;">0.292990</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1.309772</td>
+<td style="text-align: right;">0.479066</td>
+</tr>
+</tbody>
+</table>
+<p>For β just below one the coincident triple lies below three infinitely separated units to first order, but the tested double and quadruple also favor coincidence over their own separated controls. Just above one all three differences reverse sign. This perturbation supplies no energetic distinction making three exceptional. It compares specified endpoints at equal total flux. It does not compare arbitrary separations or establish a global minimizer away from critical coupling. Selecting a total winding would also require a flux constraint, preparation rule, or flux-changing dynamics.</p>
+<h2 id="38--hold-out-an-angularly-symmetric-scalar-response">38 · Hold out an angularly symmetric scalar response</h2>
+<p>At winding three, take the radial probe 1−f². Angular integration makes its real quadratic overlap diagonal and gives identical entries for the two orthogonal real combinations of the (0,2) pair. The normalized diagonal overlaps are <strong>0.796968, 0.796968, 0.713500</strong>, with the last value from the self-pair (1,1). The mean radii are 2.002751 for the pair and 2.402424 for the self-pair. This supplies a repeated response eigenvalue even though the defect has three distinct real modes. The probe is an overlap diagnostic. A physical mass hierarchy or mixing comparison needs a specified four-dimensional interaction and a mechanism to split or couple the pair.</p>
+<p>Run <code>python3 vortex-benchmark.py</code> with NumPy and SciPy. Tests change the outer radius from 16 to 22, halve the inner cutoff, and tighten the nonlinear tolerance. Energy slopes agree within 2e-6, and the mean mode radii and scalar overlaps within 2e-5. <a href="../availability.html#research-archive">Numerical results</a>.</p>
+<p>Next compare a weak angular perturbation with the symmetric scalar probe. The allowed harmonics are fixed by the angular components, so a perturbation can have a first-order effect on the pair, on the pair-to-singlet mixing, or neither. The relative strength and orientation would still need an independent physical derivation.</p>
+
+</main>
+</html>

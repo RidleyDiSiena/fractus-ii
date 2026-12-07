@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · Matched mass slice</title>
+<style>
+:root {color-scheme:dark;background:#000;color:#eff5ff;font:16px/1.55 system-ui,sans-serif}
+body {max-width:1100px;margin:auto;padding:24px 20px 55px}
+h1 {font-size:clamp(2rem,4vw,3.1rem);line-height:1.12}
+p {color:#c7d7ec;max-width:92ch} a {color:#a7cbff}
+img {width:100%;height:auto;border:1px solid #31425b;border-radius:5px}
+.table {overflow:auto} table {border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+td,th {padding:6px 14px 6px 0;border-bottom:1px solid #25364d}
+</style>
+<body>
+<a href="../../../../../../availability.html#julia-archive">← Compare generation sweeps</a>
+<h1>What changes when only mass varies?</h1>
+<p>At the matched imaginary coordinate, charm, tau, and bottom occupy the same tracked period-31 window. Their multiplier magnitudes show distinct rates of local contraction per 31-step circuit. Top has an attracting fixed point at its assigned real coordinate. The critical orbits of the other five particles escape. Escape time does not increase monotonically with mass in this cut.</p>
+<p>Orange means the critical orbit escaped. Green means it approached period 31. Blue means it approached a fixed point.</p>
+<a href="mass-slice.webp" target="_blank" rel="noopener"><img src="mass-slice.webp" alt="A common-imaginary slice and five controls showing how the period-31 mass window changes."></a>
+<h2>All particles at Im(c) = 0.10108</h2>
+<div class="table"><table><thead><tr><th>Particle</th><th>Mass (MeV)</th><th>Re(c)</th><th>Critical escape step</th><th>Period</th><th>Multiplier</th></tr></thead><tbody><tr><td>electron</td><td>0.511</td><td>-0.7505248424</td><td>31</td><td>·</td><td>·</td></tr><tr><td>up</td><td>2.16</td><td>-0.7493979832</td><td>34</td><td>·</td><td>·</td></tr><tr><td>down</td><td>4.70</td><td>-0.7487902239</td><td>363</td><td>·</td><td>·</td></tr><tr><td>strange</td><td>93.5</td><td>-0.7464525391</td><td>699</td><td>·</td><td>·</td></tr><tr><td>muon</td><td>105.66</td><td>-0.7463569609</td><td>378</td><td>·</td><td>·</td></tr><tr><td>charm</td><td>1270</td><td>-0.7444131533</td><td>At cap</td><td>31</td><td>0.933445032</td></tr><tr><td>tau</td><td>1776.9</td><td>-0.7441506066</td><td>At cap</td><td>31</td><td>0.699580197</td></tr><tr><td>bottom</td><td>4180</td><td>-0.7434818827</td><td>At cap</td><td>31</td><td>0.109091577</td></tr><tr><td>top</td><td>172690</td><td>-0.7405729191</td><td>At cap</td><td>1</td><td>0.998299029</td></tr></tbody></table></div>
+<p>Each multiplier describes local contraction over one full return. For charm, tau, and bottom, that means 31 steps. Top’s return takes one step.</p>
+<h2>How the mapped window shifts</h2>
+<div class="table"><table><thead><tr><th>Im(c)</th><th>Period-31 start (GeV)</th><th>Period-31 end (GeV)</th><th>Fixed-point boundary (GeV)</th></tr></thead><tbody><tr><td>0.10000</td><td>3.612</td><td>6.069</td><td>15.533</td></tr><tr><td>0.10080</td><td>1.210</td><td>18.024</td><td>18.155</td></tr><tr><td>0.10108</td><td>1.154</td><td>18.851</td><td>19.179</td></tr><tr><td>0.10130</td><td>1.186</td><td>18.308</td><td>20.027</td></tr><tr><td>0.10200</td><td>2.151</td><td>10.008</td><td>22.995</td></tr></tbody></table></div>
+<p>Equivalent input masses are the inverse of the atlas's log-mass coordinate. The interval edges move when the imaginary coordinate changes. They characterize this visual mapping and its orbit dynamics. Each critical run starts at zero. The sampled window is one tracked branch at each listed slice.</p>
+</body></html>

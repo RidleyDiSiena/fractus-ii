@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Majorana floor after lifting the null mode · Experiments 21–22 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="majorana-floor-after-lifting-the-null-mode--experiments-2122">Majorana floor after lifting the null mode · Experiments 21–22</h1>
+<p>Use the smaller normal-ordering root of the swapped rank-two alignment from <a href="../availability.html#research-archive">checkpoint 20</a>. Both rank-two vectors are orthogonal to the real unit vector n = (−2, 1, −1)/sqrt(6), up to its overall sign. Add the independent symmetric term <code>m_1 exp(i psi) n n^T</code>. It leaves the massive eigenvectors unchanged at fixed coefficients and changes the effective Majorana mass by an electron-flavor contribution of magnitude <code>(2/3)m_1</code>. At each trial mass, recalibrate the two rank-two coefficients to the two fixed measured splittings. That recalibration changes the massive eigenvectors. The relative phase of the third term is free and has no effect on the splittings or angles.</p>
+<p><strong>21 · Cancellation test.</strong> The effective mass drops from 2.713 meV at rank two to zero at a lightest mass of <strong>4.7522 meV</strong> with the relative phase chosen for opposition. This is a constructive cancellation at fixed splittings. It predicts mixing angles (solar, atmospheric, reactor) of (33.922°, 42.362°, 10.271°). The reactor angle misses the 8.62° normal-ordering input by about 15 upper marginal errors. The first root bracket used 10 meV, where the fixed rank-two submatrix cannot fit the altered nonzero mass ratio. The final bracket is 4–5 meV, with separate no-root checks at 8 and 10 meV. <a href="../availability.html#research-archive">Data</a>.</p>
+<p><strong>22 · Held-out angle check.</strong> Require all three angles to lie within three asymmetric marginal errors of the same frozen normal-ordering inputs. A grid from 0 to 8 meV with 801 and 4,001 points checks the connected small-root branch and skips lightest masses with no solutions. The limiting sampled constraint is the upper reactor angle. Its numerically solved boundary is 8.95° at <strong>1.9509 meV</strong>, where the minimum over the third phase is <strong>1.4887 meV</strong>. The fine grid gives 1.4892 meV. This is a numerical bound in the chosen branch and stated angle window. It does not use a correlated likelihood and supplies no universal floor under changes to the alignment or other operators. The cancellation at matched splittings alone does not pass the independent angle test. <a href="../availability.html#research-archive">Data</a>.</p>
+<p>Run <code>python3 null-projector.py</code> and <code>python3 null-projector-angle-cut.py</code> with NumPy and SciPy. The first script verifies the splittings and the eigenvectors directly on the lifted matrix. The second verifies grid agreement and compares against the interpolated boundary.</p>
+<p>Next test a sharply specified alternative flavor model or a predeclared misalignment of the third vector. A symmetry that forbids the extra operator would protect the rank-two result, while an operator with independent direction can also change the reactor projection and requires a new holdout.</p>
+
+</main>
+</html>

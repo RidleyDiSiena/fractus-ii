@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "pdg": ["Particle Data Group, 2026 meson summary tables", "https://pdg.lbl.gov/2026/tables/rpp2026-sum-mesons.pdf"],
+    "jamal": ["Jamal et al., Phys. Rev. C 113, 034915 (2026), Table 1", "https://arxiv.org/html/2509.14970v2"],
+    "digal": ["Digal, Petreczky and Satz, Phys. Rev. D 64, 094015 (2001), Table 3", "https://arxiv.org/pdf/hep-ph/0106017"],
+    "kim17": ["Kim, Petreczky and Rothkopf, Nucl. Phys. A 967, 605 (2017)", "https://arxiv.org/abs/1704.05221"],
+    "kim15": ["Kim, Petreczky and Rothkopf, lattice NRQCD conference report (2014)", "https://arxiv.org/abs/1411.3137"],
+    "kim18": ["Kim, Petreczky and Rothkopf, JHEP 11, 088 (2018)", "https://arxiv.org/abs/1808.08781"],
+    "mem": ["Aarts et al., JHEP 07, 097 (2014), Table 1 and §4", "https://arxiv.org/html/1402.6210"],
+    "ding": ["Ding et al., JHEP 05, 149 (2025)", "https://arxiv.org/abs/2501.11257"],
+    "fast": ["Aarts et al., Phys. Rev. D 105, 034504 (2022), Table 4", "https://arxiv.org/html/2007.04188"],
+    "vortex": ["Mickley et al., Phys. Rev. D 111, 034508 (2025), Eqs. 28–29", "https://arxiv.org/html/2411.19446v2"],
+    "entropy": ["Bazavov et al., Phys. Rev. D 93, 114502 (2016), §III", "https://arxiv.org/html/1603.06637"],
+    "hot": ["Bazavov et al., Phys. Lett. B 795, 15 (2019)", "https://arxiv.org/abs/1812.08235"],
+    "mono": ["Cardinali, D’Elia and Pasqui, Phys. Rev. D 104, 054504 (2021)", "https://arxiv.org/abs/2107.02745"],
+    "chiral": ["Ding et al., Phys. Rev. Lett. 123, 062002 (2019)", "https://arxiv.org/abs/1903.04801"],
+    "poly": ["Hanada and Watanabe, PTEP 2024, 043B02, §5", "https://arxiv.org/html/2310.07533"],
+    "burger": ["Burger et al., Phys. Rev. D 98, 094501 (2018), Table II", "https://arxiv.org/pdf/1805.06001"],
+    "aoki": ["Aoki et al., Phys. Lett. B 643, 46–54 (2006), Eqs. 11–13", "https://arxiv.org/pdf/hep-lat/0609068"],
+    "volume": ["Borsányi et al., Phys. Rev. D 111, 014506 (2025)", "https://doi.org/10.1103/PhysRevD.111.014506"]
+  },
+  "open_pair": {"c": [1864.84, 1869.66], "b": [5279.41, 5279.72]},
+  "states": {
+    "psi2": ["ψ(2S)", "c", 3686.097],
+    "chic": ["χc₁(1P)", "c", 3510.67],
+    "jpsi": ["J/ψ", "c", 3096.900],
+    "chi2b": ["χb₁(2P)", "b", 10255.46],
+    "chi1b": ["χb₁(1P)", "b", 9892.78],
+    "ups3": ["Υ(3S)", "b", 10355.1],
+    "ups2": ["Υ(2S)", "b", 10023.4],
+    "ups1": ["Υ(1S)", "b", 9460.40],
+    "etab": ["ηb(1S)", "b", 9398.7]
+  },
+  "model": [
+    ["psi2", "jamal", "Two criteria", [1.00], "upper"],
+    ["ups2", "jamal", "Two criteria", [1.10, 1.29], "interval"],
+    ["jpsi", "jamal", "Two criteria", [1.13, 1.30], "interval"],
+    ["ups1", "jamal", "Two criteria", [1.38, 1.99], "interval"],
+    ["psi2", "digal", "Hadronic channel", [0.10, 0.20], "interval"],
+    ["chic", "digal", "Hadronic channel", [0.74], "estimate"],
+    ["ups3", "digal", "Hadronic channel", [0.75], "estimate"],
+    ["chi2b", "digal", "Hadronic channel", [0.83], "estimate"],
+    ["ups2", "digal", "Color screening", [1.10], "estimate"],
+    ["jpsi", "digal", "Color screening", [1.10], "estimate"],
+    ["chi1b", "digal", "Color screening", [1.13], "estimate"],
+    ["ups1", "digal", "Color screening", [2.31], "estimate"]
+  ],
+  "lattice": [
+    ["chic", "kim17", "Possible disappearance", [190], "upper"],
+    ["jpsi", "kim17", "Possible remnant", [245], "remnant"],
+    ["chi1b", "kim17", "Signal disappearance", [270], "estimate"],
+    ["ups1", "kim17", "Possible remnant", [400], "remnant"],
+    ["chi1b", "kim15", "Survival to hottest sample", [249], "lower"],
+    ["ups1", "kim15", "Survival to hottest sample", [249], "lower"],
+    ["chi1b", "mem", "Samples bracketing crossover", [176, 201], "interval"],
+    ["ups1", "mem", "Survival to hottest sample", [352], "lower"],
+    ["etab", "mem", "Survival to hottest sample", [352], "lower"]
+  ],
+  "burger_table_ii": [
+    ["D210", 0.065, 213, [158,1,4], [165,3,1], [161,2,8], [176,8,8], null],
+    ["A260", 0.094, 261, [157,8,14], [172,2,1], [186,3,8], [188,6,1], [204,16,1]],
+    ["B260", 0.082, 256, [161,13,2], [177,2,1], [181,1,9], [192,9,2], [196,13,1]],
+    ["A370", 0.094, 364, [185,5,3], [191,2,0], [202,1,10], [202,1,8], [192,12,15]],
+    ["B370", 0.082, 372, [189,2,1], [194,2,0], [196,1,8], [201,6,0], [181,12,6]],
+    ["D370", 0.065, 369, [185,1,3], [180,5,1], [188,2,9], [193,13,2], [196,65,20]],
+    ["A470", 0.094, 466, [200,4,6], [193,5,2], [204,5,10], [205,4,2], [184,15,10]],
+    ["B470", 0.082, 465, [203,2,2], [202,7,1], [204,2,10], [212,6,1], [193,17,14]]
+  ],
+  "fastsum_gen2l_thresholds": {
+    "chiral": [167,3,3],
+    "vortex_low": [164.2,1.4,1.4],
+    "vortex_high": [321.1,5.69,5.69],
+    "old_temporal_inverse_mev": [5997,34],
+    "updated_spatial_fm": [0.11208,0.00031],
+    "anisotropy": [3.453,0.006],
+    "last_volume_independent_extent_mev": 304,
+    "first_volume_dependent_extent_mev": 380
+  },
+  "thermal": [
+    {"name":"Physical point · Polyakov loop (2006 analysis)", "mpi":[135,0], "chiral":[151,4.24,4.24], "other":[176,5,5], "kind":"polyakov", "matching":"Physical-mass continuum chiral susceptibility and renormalized Polyakov loop. Historical scale and prescription.", "refs":["aoki"]},
+    {"name":"Physical point · static entropy", "mpi":[135,0], "chiral":[156.5,1.5,1.5], "other":[153,5,6.5], "kind":"entropy", "matching":"Different analyses at the physical mass point", "refs":["entropy","hot"]},
+    {"name":"FASTSUM Gen2L · static entropy", "mpi":[236,2], "chiral":[164,2,2], "other":[144,8,8], "kind":"entropy", "matching":"Same ensemble family and scale convention", "refs":["fast"]},
+    {"name":"FASTSUM Gen2 · static entropy", "mpi":[384,4], "chiral":[181,2,2], "other":[168,5,5], "kind":"entropy", "matching":"Same ensemble family and scale convention", "refs":["fast"]},
+    {"name":"FASTSUM Gen2L · Polyakov loop", "mpi":[236,2], "chiral":[164,2,2], "other":[183,3,6], "kind":"polyakov", "matching":"Scheme A inflection. Quoted loop error is statistical.", "refs":["fast"]},
+    {"name":"FASTSUM Gen2 · Polyakov loop", "mpi":[384,4], "chiral":[181,2,2], "other":[183,8,5], "kind":"polyakov", "matching":"Scheme A inflection. Quoted loop error is statistical.", "refs":["fast"]},
+    {"name":"FASTSUM Gen2L · vortex geometry", "mpi":[239,1], "chiral":[167,3,3], "other":[321.1,5.69,5.69], "kind":"vortex", "matching":"Same ensemble family. Chiral condensate reference. Numerator errors 1.0 and 5.6 MeV combined.", "refs":["vortex"]},
+    {"name":"Physical point · monopole wrapping", "mpi":[135,0], "chiral":[156.5,1.5,1.5], "other":[275,null,null], "kind":"monopole", "matching":"Different analyses and observable. Approximate numerator without quoted fit error.", "refs":["mono","hot"]}
+  ]
+}

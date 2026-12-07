@@ -1,0 +1,46 @@
+Channel ID,Parent,Daughters,Fraction,Denominator,Reference status,Source row
+t-wb,t,W⁺ + b,0.998,t,ckm-top,t-wb
+h-bb,H,b + b̄,0.58,H,predicted,h-bb
+h-ww,H,W⁻ + W⁺* or W⁻* + W⁺,0.21,H,predicted,h-ww
+h-zz,H,Z + Z*,0.026,H,predicted,h-zz
+wm-e,W⁻,e⁻ + ν̄ₑ,0.107,Wm,measured,wm-e
+wm-mu,W⁻,μ⁻ + ν̄μ,0.106,Wm,measured,wm-mu
+wm-tau,W⁻,τ⁻ + ν̄τ,0.114,Wm,measured,wm-tau
+wm-had,W⁻,hadrons,0.674,Wm,measured universality fit,wm-had
+wm-du,W⁻,d + ū,0.320,Wm,ckm-w,wm-du
+wm-sc,W⁻,s + c̄,0.319,Wm,ckm-w,wm-sc
+wm-su,W⁻,s + ū,0.017,Wm,ckm-w,wm-su
+wm-dc,W⁻,d + c̄,0.017,Wm,ckm-w,wm-dc
+wm-bc,W⁻,b + c̄,0.0006,Wm,ckm-w,wm-bc
+wm-bu,W⁻,b + ū,0.000005,Wm,ckm-w,wm-bu
+z-inv,Z,three neutrino flavours,0.200,Z,measured,z-inv
+z-ve,Z,νₑ + ν̄ₑ,0.06666666666666666666666666667,Z,derived equal-flavour approximation,z-ve
+z-vmu,Z,νμ + ν̄μ,0.06666666666666666666666666667,Z,derived equal-flavour approximation,z-vmu
+z-vtau,Z,ντ + ν̄τ,0.06666666666666666666666666667,Z,derived equal-flavour approximation,z-vtau
+z-e,Z,e⁻ + e⁺,0.0337,Z,measured universality fit,z-e
+z-mu,Z,μ⁻ + μ⁺,0.0337,Z,measured universality fit,z-mu
+z-tau,Z,τ⁻ + τ⁺,0.0337,Z,measured universality fit,z-tau
+z-qq,Z,inclusive open quark flavours,0.699,Z,measured,z-qq
+taum-e,τ⁻,ντ + e⁻ + ν̄ₑ,0.178,taum,measured,taum-e
+taum-mu,τ⁻,ντ + μ⁻ + ν̄μ,0.174,taum,measured,taum-mu
+taum-had,τ⁻,ντ + hadrons,0.648,taum,derived complement,taum-had
+taum-pipi,τ⁻,ντ + π⁻ + π⁰,0.255,taum,measured,taum-pipi
+taum-pi,τ⁻,ντ + π⁻,0.108,taum,measured,taum-pi
+mum-e,μ⁻,e⁻ + ν̄ₑ + νμ,1.0,mum,rounded inclusive ordinary muon decay,mum-e
+tbar-wb,t̄,W⁻ + b̄,0.998,tbar,ckm-top,t-wb
+wp-e,W⁺,e⁺ + νₑ,0.107,Wp,measured,wm-e
+wp-mu,W⁺,μ⁺ + νμ,0.106,Wp,measured,wm-mu
+wp-tau,W⁺,τ⁺ + ντ,0.114,Wp,measured,wm-tau
+wp-had,W⁺,hadrons,0.674,Wp,measured universality fit,wm-had
+wp-du,W⁺,d̄ + u,0.320,Wp,ckm-w,wm-du
+wp-sc,W⁺,s̄ + c,0.319,Wp,ckm-w,wm-sc
+wp-su,W⁺,s̄ + u,0.017,Wp,ckm-w,wm-su
+wp-dc,W⁺,d̄ + c,0.017,Wp,ckm-w,wm-dc
+wp-bc,W⁺,b̄ + c,0.0006,Wp,ckm-w,wm-bc
+wp-bu,W⁺,b̄ + u,0.000005,Wp,ckm-w,wm-bu
+taup-e,τ⁺,ν̄τ + e⁺ + νₑ,0.178,taup,measured,taum-e
+taup-mu,τ⁺,ν̄τ + μ⁺ + νμ,0.174,taup,measured,taum-mu
+taup-had,τ⁺,ν̄τ + hadrons,0.648,taup,derived complement,taum-had
+taup-pipi,τ⁺,ν̄τ + π⁺ + π⁰,0.255,taup,measured,taum-pipi
+taup-pi,τ⁺,ν̄τ + π⁺,0.108,taup,measured,taum-pi
+mup-e,μ⁺,e⁺ + νₑ + ν̄μ,1.0,mup,rounded inclusive ordinary muon decay,mum-e

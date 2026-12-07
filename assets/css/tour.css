@@ -1,0 +1,121 @@
+.guided-tour {
+  max-width: 800px;
+}
+
+.tour-jumps,
+.tour-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .55rem 1.15rem;
+  font-size: .94em;
+}
+
+.tour-jumps a {
+  padding: .3rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--bg-2);
+}
+
+.tour-stop {
+  --tour-accent: var(--cyan);
+  margin-block: 2.5rem;
+  padding-block-start: 1.3rem;
+  border-block-start: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+
+.mirror-stop { --tour-accent: var(--yellow); }
+.julia-stop { --tour-accent: var(--purple); }
+.basin-stop { --tour-accent: var(--green); }
+
+.tour-stop h2:first-child {
+  margin: 0;
+  color: var(--tour-accent);
+  text-shadow: none;
+}
+
+.tour-stop figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.tour-stop img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  background: #0b101e;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+}
+
+.tour-stop figcaption {
+  margin-top: .4rem;
+  color: var(--muted);
+  font-size: .9em;
+  line-height: 1.45;
+}
+
+.tour-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.tour-links .tour-action {
+  padding: .35rem .75rem;
+  border-radius: .35rem;
+  color: var(--bg);
+  background: var(--tour-accent);
+  font-weight: 700;
+}
+
+.tour-action:hover,
+.tour-action:focus-visible { filter: brightness(1.12); }
+
+.tour-image-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .85rem;
+  margin-bottom: .8rem;
+  padding: .35rem .8rem .35rem .35rem;
+  border: 1px solid var(--cyan);
+  border-radius: .5rem;
+  background: var(--bg-2);
+  font-weight: 700;
+}
+
+.tour-stop .tour-image-link img { width: 8rem; max-width: 38vw; }
+.tour-image-link:hover, .tour-image-link:focus-visible { border-color: var(--pink); }
+
+.tour-chart {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--bg-2);
+}
+
+.tour-chart figcaption { margin: 0 0 .75rem; color: var(--text); }
+.tour-chart h3 { color: var(--text); font-size: .96em; margin: 0; }
+.tour-chart p { color: var(--muted); font-size: .83em; margin-bottom: 0; }
+.tour-chart dl { margin: .4rem 0 0; }
+.tour-chart dl div {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(1.5rem, 1fr) 3.2rem;
+  gap: .4rem;
+  align-items: center;
+  font-size: .83em;
+}
+
+.tour-chart dd { display: contents; font-variant-numeric: tabular-nums; }
+.tour-chart .bar-track { background: var(--line); border-radius: .15rem; }
+.tour-chart .bar-fill { display: block; height: .55rem; border-radius: inherit; background: var(--green); }
+.tour-chart .shifted .bar-fill { background: var(--yellow); }
+.tour-chart .bar-value { text-align: right; }
+.tour-end { padding-top: 1rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 570px) {
+  .tour-pair { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,92 @@
+.fractal-lab { margin: 1.3rem 0 2rem; }
+.fractal-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  align-items: end;
+  padding: .9rem 1rem;
+  border: 1px solid #43546f;
+  border-radius: .7rem;
+  color: #e8eef8;
+  background: #142136;
+  font: .85rem system-ui, sans-serif;
+}
+.fractal-tools label { display: grid; gap: .26rem; font-weight: 600; }
+.fractal-tools input { accent-color: #71d8ec; width: 8.5rem; }
+.fractal-tools select, .fractal-tools button {
+  min-height: 2rem;
+  border: 1px solid #586f91;
+  border-radius: .3rem;
+  padding: .18rem .45rem;
+  color: #eef6ff;
+  background: #1c2d46;
+  font: inherit;
+}
+.fractal-tools button, .fractal-tools select { cursor: pointer; }
+.fractal-readout { min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.fractal-cards { display: grid; gap: .8rem; }
+.fractal-cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fractal-cards figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #43546f;
+  border-radius: .7rem;
+  background: #0d1728;
+  color: #e9f1ff;
+}
+.fractal-cards h2 {
+  margin: 0;
+  padding: .65rem .8rem 0;
+  color: #eef6ff;
+  font: 600 .95rem system-ui, sans-serif;
+}
+.fractal-cards canvas { display: block; width: 100%; height: auto; cursor: grab; touch-action: none; }
+.fractal-cards canvas:active { cursor: grabbing; }
+.fractal-cards canvas:focus-visible { outline: 2px solid #70d9ec; outline-offset: -3px; }
+.fractal-cards figcaption {
+  padding: .65rem .85rem;
+  border-top: 1px solid #34465e;
+  font: .83rem/1.55 system-ui, sans-serif;
+}
+.fractal-cards figcaption span, .fractal-legend span { display: inline-block; margin-right: .7rem; }
+.fractal-cards figcaption span span { margin-right: .65rem; }
+.basin-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: .75rem;
+  margin: 0 0 1rem;
+}
+.basin-charts canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #43546f;
+  border-radius: .5rem;
+  background: #0d1728;
+}
+.key-charm { --swatch: #67d1eb; }
+.key-tau { --swatch: #f393c0; }
+.key-bottom { --swatch: #f4b961; }
+.key-top { --swatch: #c5bbfa; }
+.fractal-cards i, [class^="key-"]::before {
+  content: "";
+  display: inline-block;
+  margin-right: .34em;
+  width: .65em;
+  height: .65em;
+  border-radius: 50%;
+  background: var(--swatch);
+  border: 1px solid #78849c;
+}
+.key-cycle { --swatch: #f9c477; }
+.key-path, .key-tau { --swatch: #72d9fa; }
+.key-charm { --swatch: #b49afe; }
+.key-cap { --swatch: #fff1c7; }
+.key-gradient { --swatch: linear-gradient(120deg, #2676d8, #5ae0c0, #f2b640); }
+.key-blue { --swatch: #3535ff; }
+.key-green { --swatch: #35ff35; }
+.key-red { --swatch: #ff3535; }
+.key-escaped { --swatch: #92553c; }
+.key-unresolved { --swatch: #738198; }
+.fractal-ramp { display: inline-block; width: 4.5rem; height: .65em; margin-right: .42em; border-radius: .25rem; }
+@media (max-width: 690px) { .fractal-cards.two { grid-template-columns: 1fr; } }

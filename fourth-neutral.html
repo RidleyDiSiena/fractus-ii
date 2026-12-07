@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · The fourth neutral mode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/fourth-neutral.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="viz-header">
+  <h1>The fourth neutral mode</h1>
+  <p>This graphic tests whether a fourth neutral mode could be hard to spot by the way it oscillates. The model gives the mode no decay lifetime. To tell whether a short-lived fourth mode would cause an excess or a deficit, we would need to know how fast it decays, what it decays into, and which of those products the detector counts.</p>
+  <p>In this model, a neutral state travels as a mixture of waves. The bars show the chance that the detector sees the same kind of state that was sent. Each panel uses a different contact width, which changes how strongly the source and detector couple to each wave.</p>
+  <p><a href="index.html#fourth-neutral-mode">Return to Three generations, three depths</a> · <a href="index.html#appendix-d-32">Appendix D.32</a></p>
+</header>
+
+<section class="viz-section" aria-labelledby="neutral-comparison">
+  <h2 id="neutral-comparison">Coherent vacuum survival in the two-pin loop</h2>
+  <div class="viz-controls">
+    <label>Distance / energy
+      <select id="neutral-ratio">
+        <option value="0">≈ 247 km/GeV · half the benchmark</option>
+        <option value="1" selected>≈ 494 km/GeV · benchmark</option>
+        <option value="2">≈ 987 km/GeV · twice the benchmark</option>
+      </select>
+    </label>
+  </div>
+  <p>The bars share a 0–100% survival scale. At the benchmark, waves 1 and 3 first get half a cycle out of step.</p>
+  <div class="viz-pair probability-pair" id="neutral-probabilities" aria-live="polite"></div>
+  <p>Compare the teal and gold bars to see what the fourth wave’s changing phase does by itself. The gold bar makes the fourth wave stay in step with the third while keeping each wave’s share of the mixture fixed. The purple bar answers a different question. It keeps only the first three waves and rescales their shares to add up to 100%.</p>
+  <p><strong>What the benchmark shows.</strong> At about 494 km/GeV, giving the fourth wave its own phase changes electron survival by less than one percentage point for both widths. It lowers third-family survival by about 9–13 points. The much larger electron difference between the full calculation and the three-wave control therefore cannot be explained by the fourth wave’s phase alone. The size and direction of the phase effect can change with distance divided by energy. These are results for the loop model.</p>
+</section>
+
+<section class="viz-section">
+  <h2>How the calculation was made</h2>
+  <p>The source and detector use the same normalized contact for each current. The two examples have half-widths π/6 and π/3 and share the calibrated displacement of 0.2322 radians. The full calculation uses harmonic cutoff 128. Omitted squared overlap is below 0.0000024 in each current. The calculation assumes monochromatic vacuum propagation. Comparing with measured event rates would require physical currents, matter effects where relevant, energy and baseline averaging, and detector response.</p>
+  <p><a href="evidence/seam-contact-results.html#what-the-fourth-mode-does-during-flight">Archived results and convergence</a> · <a href="evidence/seam_loop_propagation.py">Reproduction script</a></p>
+</section>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

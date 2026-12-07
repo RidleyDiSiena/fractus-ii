@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confinement and Mass Thresholds | Fractus QCD Atlas</title>
+<link rel="stylesheet" href="guide.css">
+<script defer src="guide-data.js"></script>
+<script defer src="guide.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../qcd/review.html#confinement-study">← Fractus QCD Atlas</a>
+    <a class="back" href="../atlas.html#confinement">Fractus-II Atlas</a>
+    <h1>Confinement and<br>mass thresholds</h1>
+    <p>How quark masses change QCD’s thermal transition, and how long heavy bound states survive as the medium heats up.</p>
+    <nav aria-label="Guide panels">
+      <a href="#columbia">Columbia plot</a><a href="#thresholds">Thermal scales</a><a href="#ladder">Melting ladder</a><a href="#geometry">Vortices</a><a href="#glueballs">Glueballs</a><a href="#proton">Proton mass</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="columbia">
+    <h2>The Columbia plot</h2>
+    <p><a href="../index.html#thermal-comparison-insert">Read the confinement and Higgs passage</a></p>
+    <p>At zero baryon chemical potential, changing the masses of the sea quarks can change the kind of thermal transition. Positions and boundaries on this map are schematic.</p>
+    <div class="legend" aria-label="Quark mass colour key">
+      <span class="key physical">Physical</span><span class="key heavy">Heavier than physical</span><span class="key glue">Pure glue</span><span class="key chiral">Chiral limit</span><span class="key mixed">Mixed ensembles</span>
+    </div>
+    <figure><div class="chart-scroll" tabindex="0" role="region" aria-label="Columbia plot"><div id="columbia-plot"></div></div><figcaption>Finite masses increase toward the pure-glue corner. The hatched corner marks unresolved behaviour as all three masses approach zero.</figcaption></figure>
+    <div class="evidence"></div>
+  </section>
+  <section id="thresholds">
+    <h2>Thermal scales on one axis</h2>
+    <p>Pure SU(3) has one first-order transition. With dynamical quarks, the chiral crossover and later signals come from different observables. Only the two FASTSUM endpoints use the same ensemble family.</p>
+    <figure><div class="chart-scroll thermal" tabindex="0" role="region" aria-label="Thermal thresholds"><div id="thresholds-plot"></div></div>
+      <figcaption>“Undressed but confined” is shorthand for the FASTSUM interpretation of the shaded interval. It refers to weakened chiral dressing and continued vortex percolation. The current quark masses still enter QCD in this interval.</figcaption></figure>
+    <div class="evidence"></div>
+  </section>
+  <section id="ladder">
+    <h2>The quarkonium melting ladder</h2>
+    <p>Read from loosely bound P waves to tightly bound bottomonium ground states. The vertical guides carry the same selected thresholds and temperature positions as the preceding panel.</p>
+    <div class="legend" aria-label="Spectral and model method key">
+      <span>● Bayesian reconstruction</span><span>▲ Maximum entropy</span><span>■ Screened potential</span><span>◆ Neural-network-informed potential</span><span>✚ Extended operators</span>
+    </div>
+    <figure><div class="chart-scroll thermal" tabindex="0" role="region" aria-label="Quarkonium estimates in MeV"><div id="ladder-plot"></div></div>
+      <figcaption>Arrows mark the direction of an upper or lower bound. A possible remnant means a spectral feature in that analysis. The 133–250 MeV bar shows study coverage.</figcaption></figure>
+    <figure><div class="chart-scroll" tabindex="0" role="region" aria-label="Quarkonium estimates relative to each study's crossover"><div id="ratios-plot"></div></div>
+      <figcaption>The dimensionless view uses each paper’s own T<sub>c</sub>. Digal’s ratios appear here because Table 3 supplies no MeV conversion. The maximum-entropy study’s highest sampled temperature is 352 MeV, or 1.90 T<sub>c</sub>.</figcaption></figure>
+    <div class="evidence"></div>
+  </section>
+  <aside id="notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Where the results disagree</h2>
+    <ul>
+      <li>The ≈275 MeV monopole result and the 321 ± 6 MeV vortex result use different projections and sea masses. The ≈200–500 MeV band spans proposals for different observables. These studies leave the existence and location of a second physical-point transition open. <a href="https://arxiv.org/abs/2107.02745">Cardinali et al.</a> · <a href="https://arxiv.org/abs/2411.19446">Mickley et al.</a></li>
+      <li>Maximum-entropy spectra lose the bottomonium P-wave peak near their ensemble crossover. Bayesian spectra in a different ensemble retain a χ<sub>b1</sub> peak to 249 MeV. The sea masses, correlator data and reconstruction all differ. <a href="https://arxiv.org/abs/1402.6210">Aarts et al.</a> · <a href="https://arxiv.org/abs/1411.3137">Kim et al.</a></li>
+      <li>Υ(1S) potential estimates depend on the screening and width criteria. Lattice spectra may retain a remnant after substantial broadening. Weaker states generally change earlier within a given analysis. <a href="https://arxiv.org/abs/hep-ph/0106017">Digal et al.</a> · <a href="https://arxiv.org/abs/2509.14970">Jamal et al.</a> · <a href="https://arxiv.org/abs/1704.05221">Kim et al.</a></li>
+    </ul>
+  </aside>
+  <section id="geometry">
+    <h2>Vortex geometry across the pure-glue transition</h2>
+    <p>Compare spatial and temporal slices immediately before and after the first-order transition. A spatially percolating cluster was present at 0.91 T<sub>c</sub> and absent at 1.22 T<sub>c</sub>.</p>
+    <div id="geometry-plot" class="bars"></div>
+    <div class="evidence"></div>
+  </section>
+  <section id="glueballs">
+    <h2>The mass of glue</h2>
+    <p><a href="../index.html#atlas-glueballs">Read the glueball example</a></p>
+    <p>Pure-gauge simulations have a massive spectrum without dynamical quarks. BESIII measured a resonance with the quantum numbers expected for a pseudoscalar glueball.</p>
+    <figure><div class="chart-scroll" tabindex="0" role="region" aria-label="Glueball masses"><div id="glueballs-plot"></div></div>
+    <figcaption>Thick bars indicate literature ranges. Thin error bars combine the quoted components in quadrature for display. The table preserves the original error components.</figcaption></figure>
+    <div class="evidence"></div>
+  </section>
+  <section id="proton">
+    <h2>What contributes to proton mass?</h2>
+    <p>One lattice mass sum rule assigns about 9% to the explicit light and strange quark mass terms. The other terms come from quark and gluon energy and the trace anomaly, in this decomposition.</p>
+    <div id="proton-plot" class="bars"></div>
+    <p>The 2026 PDG lists running up and down masses of 2.16 ± 0.07 and 4.70 ± 0.07 MeV at 2 GeV in the MS̄ scheme (90% CL). Proton matrix elements account for how the quark mass terms contribute inside the proton. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-light-quarks.pdf">PDG light-quark listings</a></p>
+    <div class="evidence"></div>
+  </section>
+</main>
+<footer class="wrap"><a href="../qcd/review.html#confinement-study">← Fractus QCD Atlas</a><a href="thermal-comparison.html">Binding and thermal scales</a></footer>
+</body>
+</html>

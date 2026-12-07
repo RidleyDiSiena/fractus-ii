@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · The period-31 corridor in 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/fractal-3d.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/fractal-3d/julia-corridor-data.js"></script>
+    <script defer src="assets/fractal-3d.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="title">
+  <h1>The period-31 corridor in 3D</h1>
+  <p>Follow sampled Julia fields from the bottom parameter through tau to charm. The third axis is position along the parameter path, expressed by decreasing Re(c).</p>
+</header>
+<section class="fractal-lab" data-view="corridor">
+  <div class="fractal-tools">
+    <label>Archived route <select data-control="branch"><option value="combined">Bottom through tau to charm</option><option value="tau">Bottom → tau branch</option><option value="charm">Bottom → charm branch</option></select></label>
+    <label>Stack position <input data-control="cut" type="range" min="0" value="4"></label>
+    <button type="button" data-face>Face selected cut</button>
+    <button type="button" data-reset>Reset camera</button>
+  </div>
+  <p class="fractal-readout" data-cut></p>
+  <div class="fractal-cards"><figure>
+    <canvas width="800" height="548" tabindex="0" aria-label="Rotatable stack of planar Julia fields. Use arrow keys to rotate." data-canvas></canvas>
+    <figcaption><span class="key-tau">Cyan frames · bottom to tau</span> <span class="key-charm">Violet frames · bottom to charm</span> <span class="key-cap">Cream · finite-budget survival at 4,096 steps</span></figcaption>
+  </figure></div>
+  <p data-stack-detail></p>
+  <p>Both archived continuations start at bottom and follow an attracting 31-cycle. The combined view shows samples from the tau branch through its endpoint, then samples of the charm branch at smaller Re(c). Each plane represents a separately computed field. The two 401-sample continuations used slightly different increments in Im(c). Face the selected cut to isolate its planar field.</p>
+  <p><a href="julia-images.html#period-31-corridor">Compare the archived 2D renders</a> · <a href="assets/julia/controls/bottom-sweep/generations/notes.html">Continuation record</a> · <a href="julia.html#fractal-cutaways">Back to Julia sets and rotations</a></p>
+</section>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

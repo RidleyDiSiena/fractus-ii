@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · The double cone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/visual-round.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="viz-header">
+  <p><a href="atlas.html">Atlas</a> / The first lean</p>
+  <h1>The double cone</h1>
+  <p>Follow the same three light strands through two proposed readings of the fold. In −++ one strand crosses the gold hinge. In +++ all three turn at the silver seam.</p>
+</header>
+
+<section aria-labelledby="geometry-title">
+  <h2 id="geometry-title">Two routes to the heavy sector</h2>
+  <form id="cone-controls" class="viz-controls">
+    <label>Projection <select id="cone-projection"><option value="oblique">Oblique</option><option value="front">Front</option><option value="axial">Along the cone axis</option></select></label>
+    <label>Rotate both cones <input id="cone-angle" type="range" min="-180" max="180" value="18"><output id="cone-angle-value">18°</output></label>
+    <label>Ribbon color <select id="cone-pigment"><option value="phase">Drawn phase</option><option value="strand">Light mass labels</option></select></label>
+    <label>Surface gradient <select id="cone-gradient"><option value="spectral">Spectral</option><option value="uniform">Uniform</option></select></label>
+    <button type="reset">Reset view</button>
+  </form>
+  <figure class="viz-pair">
+    <div><h3>Top fold · −++</h3><canvas class="round-canvas" width="640" height="600" data-cone="fold" role="img" aria-label="Double cone with a gold hinge, a silver seam and one ribbon through the hinge."></canvas></div>
+    <div><h3>Direct mirror · +++</h3><canvas class="round-canvas" width="640" height="600" data-cone="direct" role="img" aria-label="Double cone with all three ribbons turning at the silver seam."></canvas></div>
+    <figcaption>Gold band: electroweak hinge (W, Z, Higgs, top). Silver sheet: left seam. Hollow markers: hypothetical heavy partners. Faint dashed paths: pure fold (−−−), below the mass floor in this benchmark. The cone dimensions, ribbon twists and color gradients follow drawing rules. This drawing represents the working interpretation of the pairings. The aligned calculation supplies sorted masses and does not assign a unique light eigenstate to each heavy state.</figcaption>
+  </figure>
+</section>
+
+<section class="viz-section" aria-labelledby="spectra-title">
+  <h2 id="spectra-title">Eight solutions on one mass scale</h2>
+  <p>The light inputs are 1.00, 8.66 and 50.01 meV. The plot uses GeV for the heavy masses. Circles, squares and diamonds mark the three ordered heavy masses, from lightest to heaviest.</p>
+  <label>Right scale <select id="cone-scale"><option value="low">10¹³ GeV</option><option value="high" selected>10¹⁴ GeV</option></select></label>
+  <figure>
+    <div class="viz-scroll" tabindex="0" role="region" aria-label="Heavy mass chart">
+      <canvas class="round-canvas" id="cone-spectra" width="1000" height="480" role="img" aria-label="Logarithmic comparison of three sorted heavy masses for each of the eight solutions. Displayed values are in the table below."></canvas>
+    </div>
+    <figcaption>The dashed line is the illustrative thermal mass floor. Four rows pass this floor. The cited stability analysis further favors −++ and +++ in the fold range under its assumptions. The archived mass calculation does not compute the matter yield or select between those two rows.</figcaption>
+  </figure>
+  <details><summary>Heavy masses and selection results</summary>
+    <table class="viz-table"><thead><tr><th scope="col">Branch</th><th scope="col">Lightest (GeV)</th><th scope="col">Middle (GeV)</th><th scope="col">Heaviest (GeV)</th><th scope="col">Mass floor</th></tr></thead><tbody id="cone-values"></tbody></table>
+  </details>
+</section>
+
+<section class="viz-section" aria-labelledby="mixing-title">
+  <h2 id="mixing-title">Light-sector mixing</h2>
+  <p>Read the same light input by mass state or by flavor. Every strip spans 0–100% and uses the benchmark angles θ₁₂ = 33.4°, θ₂₃ = 49.0° and θ₁₃ = 8.6° with zero CP phases. The mixing is common to both cone readings.</p>
+  <label>Read mixing by <select id="cone-mixing"><option value="mass">Light mass state</option><option value="flavor">Flavor</option></select></label>
+  <div id="mixing-bars"></div>
+  <details><summary>Model assumptions and sources</summary>
+    <p>The benchmark uses normal ordering, an assumed 1 meV lightest mass, fixed β = 1 and illustrative up-like Dirac inputs (0.0005, 0.25, 80 GeV). With shared triplet coupling and real symmetric aligned inputs, the two-term equation yields two roots per mode. The sign refers to the direct (+) or fold (−) root in the archive’s pure-fold-direction ordering.</p>
+    <p><a href="evidence/two-term-fold.html">Two-term fold derivation</a> · <a href="evidence/leptogenesis-chooser.html">Archived spectra and criteria</a> · <a href="https://arxiv.org/abs/hep-ph/0612194">Akhmedov et al., stability and leptogenesis</a></p>
+  </details>
+</section>
+<p class="viz-return"><a href="index.html#two-term-fold-insert">Return to The first lean</a> · <a href="index.html#mirror-branch-evidence">Read Appendix J</a></p>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory preparation in a reversible counter · Experiment 52 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="memory-preparation-in-a-reversible-counter--experiment-52">Memory preparation in a reversible counter · Experiment 52</h1>
+<p>Let K be an unknown uniform number of ticks modulo N and let M₀ be an independent register input. One tick applies the permutation M → M+1 modulo N, with inverse M → M−1. Compare identically evolved registers with a known blank initial value, an independent uniform value, and a biased initialization that is zero with probability 0.75. There is no irreversible reset or thermodynamic model in the update rule.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Preparation at N=8</th>
+<th style="text-align: right;">Initial entropy</th>
+<th style="text-align: right;">Mutual information of final register and ticks</th>
+<th style="text-align: right;">Best tick decoding success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">0 bits</td>
+<td style="text-align: right;">3 bits</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td>Uniform</td>
+<td style="text-align: right;">3 bits</td>
+<td style="text-align: right;">0 bits</td>
+<td style="text-align: right;">12.5%</td>
+</tr>
+<tr>
+<td>Biased</td>
+<td style="text-align: right;">1.513 bits</td>
+<td style="text-align: right;">1.487 bits</td>
+<td style="text-align: right;">75%</td>
+</tr>
+</tbody>
+</table>
+<p>For an unknown uniform K the final register M = M₀+K is uniform in every case. Conditional on K, its entropy is that of M₀. The exact mutual information is therefore log₂ N − H(M₀), and the optimal decision succeeds with probability maxₘ P(M₀=m). Retaining a separate readable copy of M₀ allows exact subtraction and thus exact recovery modulo N even for uniform initial memory. Reversibility holds in every preparation. The usable record depends on a known or accessible reference. The experiment cannot establish an arrow of time or recover a tick count beyond the counter period.</p>
+<p>Exact enumeration checks each inverse and the result for N=8,16,64. Run <code>python3 reversible-counter.py</code> with NumPy. <a href="../availability.html#research-archive">Data</a>.</p>
+
+</main>
+</html>

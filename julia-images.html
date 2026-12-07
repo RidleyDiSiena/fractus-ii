@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · Comparing Julia fields</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/julia-images.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="viz-header">
+  <h1>Comparing Julia fields</h1>
+  <p>The Fractus mass-only calculation first found an attracting 31-step cycle at the bottom-quark coordinate. We looked near the coordinates for charm and tau to see whether the same cycle occurred there, then shifted one coordinate to see how easily the shared behavior could change.</p>
+  <p>Each pixel starts an orbit of <code>z → z² + c</code> at a position in the complex plane. The colors show how long that orbit takes to escape. Select any image to open it at full resolution.</p>
+  <p><a href="julia-slice.html#slice-comparison">Period-31 mass windows</a> · <a href="julia.html#controls">Julia sets and rotations</a> · <a href="index.html#julia-generations-insert">Three generations, three depths</a></p>
+</header>
+
+<section class="viz-section" aria-labelledby="slice-images">
+  <h2 id="slice-images">Matched and shifted slices</h2>
+  <p><a href="tour.html#julia-turns">Return to the Guided Tour</a></p>
+  <p>Read down each column. The part of <code>c</code> assigned by the mass stays fixed. The imaginary part moves from 0.10108 to 0.10000. In the first row, all three coordinates lie in the tracked period-31 window. After the shift, the window narrows and contains bottom alone among the three. <a href="julia-slice.html#slice-comparison">Compare the windows on the mass axis</a></p>
+  <div class="viz-controls">
+    <label for="julia-slice-palette">Slice colors
+      <select id="julia-slice-palette" aria-describedby="slice-palette-keys">
+        <option value="gradient" selected>Shared gradient</option>
+        <option value="particle">Original particle colors</option>
+        <option value="repeating">Repeating gradient</option>
+      </select>
+    </label>
+  </div>
+  <div id="slice-palette-keys" class="julia-palette-keys" aria-live="polite">
+    <p data-palette-key="gradient"><span class="julia-color-ramp" aria-hidden="true"></span> Fast escapes are dark blue. Later escapes pass through brighter blue and teal to gold. <span class="julia-cap-swatch" aria-hidden="true"></span> Pale cream marks starts still inside at 4,096 steps.</p>
+    <p data-palette-key="particle" hidden>Green is charm, violet is tau, and pink is bottom. Within each field, brighter points take longer to escape.</p>
+    <p data-palette-key="repeating" hidden><span class="julia-color-ramp julia-repeating-ramp" aria-hidden="true"></span> The colors repeat with increasing brightness as escape time grows. <span class="julia-cap-swatch" aria-hidden="true"></span> Pale cream marks starts still inside at 4,096 steps.</p>
+  </div>
+  <section class="julia-row"><h3>Im(c) = 0.10108</h3><div class="julia-grid"><figure class="julia-image"><h4 style="--julia-accent: #00FA55">Charm</h4><a href="assets/julia-images/slice-010108-charm-gradient.webp"><img src="assets/julia-images/slice-010108-charm-gradient.webp" width="1024" height="576" alt="Charm Julia field on the 0.10108 slice" data-slice-stem="assets/julia-images/slice-010108-charm"></a><figcaption>Re(c) = -0.7444131533<br>15.84% at the cap</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #952CFF">Tau</h4><a href="assets/julia-images/slice-010108-tau-gradient.webp"><img src="assets/julia-images/slice-010108-tau-gradient.webp" width="1024" height="576" alt="Tau Julia field on the 0.10108 slice" data-slice-stem="assets/julia-images/slice-010108-tau"></a><figcaption>Re(c) = -0.7441506066<br>18.67% at the cap</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #F21487">Bottom</h4><a href="assets/julia-images/slice-010108-bottom-gradient.webp"><img src="assets/julia-images/slice-010108-bottom-gradient.webp" width="1024" height="576" alt="Bottom Julia field on the 0.10108 slice" data-slice-stem="assets/julia-images/slice-010108-bottom"></a><figcaption>Re(c) = -0.7434818827<br>23.21% at the cap</figcaption></figure></div></section><section class="julia-row"><h3>Im(c) = 0.10000</h3><div class="julia-grid"><figure class="julia-image"><h4 style="--julia-accent: #00FA55">Charm</h4><a href="assets/julia-images/slice-010000-charm-gradient.webp"><img src="assets/julia-images/slice-010000-charm-gradient.webp" width="1024" height="576" alt="Charm Julia field on the 0.10000 slice" data-slice-stem="assets/julia-images/slice-010000-charm"></a><figcaption>Re(c) = -0.7444131533<br>0.01% at the cap</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #952CFF">Tau</h4><a href="assets/julia-images/slice-010000-tau-gradient.webp"><img src="assets/julia-images/slice-010000-tau-gradient.webp" width="1024" height="576" alt="Tau Julia field on the 0.10000 slice" data-slice-stem="assets/julia-images/slice-010000-tau"></a><figcaption>Re(c) = -0.7441506066<br>0.14% at the cap</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #F21487">Bottom</h4><a href="assets/julia-images/slice-010000-bottom-gradient.webp"><img src="assets/julia-images/slice-010000-bottom-gradient.webp" width="1024" height="576" alt="Bottom Julia field on the 0.10000 slice" data-slice-stem="assets/julia-images/slice-010000-bottom"></a><figcaption>Re(c) = -0.7434818827<br>16.67% at the cap</figcaption></figure></div></section>
+  <p>Look inside the charm and tau lobes. Their outlines stay recognizable while most of the pale cream disappears. The cream marks starts that stayed inside the escape radius for all 4,096 steps. Bottom keeps more of it after the shift.</p>
+  <p>A period-31 orbit visits 31 distinct points before returning to the first. Nearby orbits approach those points when the cycle is attracting. The mass-window chart follows the cycle itself. The images show where orbits linger across the starting grid during a finite run.</p>
+  <p>The comparison gives a sensitivity test of the chosen mapping. The fields can look much alike even when they lose a shared attracting cycle. Here the images are a visual aid for that distinction. A physical interpretation of period 31 would need an independent reason for the mapping and a prediction that could be tested.</p>
+  <p class="julia-methods">All six fields use a 1,024 × 576 grid, Re(z₀) from −1.68 to 1.68, Im(z₀) from −0.945 to 0.945 and escape radius 2. Every palette uses the same logarithmic tone scale for smooth escape time and the same 4,096-step cap.</p>
+</section>
+
+<section class="viz-section" aria-labelledby="same-lobe">
+  <h2 id="same-lobe">The same lobe across three generations</h2>
+  <p>Each panel combines the three signed atlas fields for one generation. We keep the starting coordinates fixed to see how much of the filament pattern recurs across generations. Look for curls that remain in place while their color and surrounding texture change. The second row magnifies the inner curls.</p>
+  <section class="julia-row"><h3>Whole lobe</h3><p>Center (-0.520, -0.055) · Real-axis span 0.144</p><div class="julia-grid"><figure class="julia-image"><h4>Generation 1</h4><a href="assets/julia-images/lobe-whole-generation-1.webp"><img src="assets/julia-images/lobe-whole-generation-1.webp" width="880" height="605" alt="Whole lobe, generation 1 Julia overlay"></a><figcaption>Electron · up · down<br><span style="color:#00B5FF">Electric sky</span> · <span style="color:#82FF0E">Acid lime</span> · <span style="color:#FF5710">Neon vermilion</span></figcaption></figure><figure class="julia-image"><h4>Generation 2</h4><a href="assets/julia-images/lobe-whole-generation-2.webp"><img src="assets/julia-images/lobe-whole-generation-2.webp" width="880" height="605" alt="Whole lobe, generation 2 Julia overlay"></a><figcaption>Muon · charm · strange<br><span style="color:#244DFF">Laser blue</span> · <span style="color:#00FA55">Neon green</span> · <span style="color:#FF0D35">Signal red</span></figcaption></figure><figure class="julia-image"><h4>Generation 3</h4><a href="assets/julia-images/lobe-whole-generation-3.webp"><img src="assets/julia-images/lobe-whole-generation-3.webp" width="880" height="605" alt="Whole lobe, generation 3 Julia overlay"></a><figcaption>Tau · top · bottom<br><span style="color:#952CFF">Ultraviolet</span> · <span style="color:#00CEAA">Laser jade</span> · <span style="color:#F21487">Hot fuchsia</span></figcaption></figure></div></section><section class="julia-row"><h3>Inner curls</h3><p>Center (-0.493, -0.086) · Real-axis span 0.062</p><div class="julia-grid"><figure class="julia-image"><h4>Generation 1</h4><a href="assets/julia-images/lobe-curls-generation-1.webp"><img src="assets/julia-images/lobe-curls-generation-1.webp" width="880" height="605" alt="Inner curls, generation 1 Julia overlay"></a><figcaption>Electron · up · down<br><span style="color:#00B5FF">Electric sky</span> · <span style="color:#82FF0E">Acid lime</span> · <span style="color:#FF5710">Neon vermilion</span></figcaption></figure><figure class="julia-image"><h4>Generation 2</h4><a href="assets/julia-images/lobe-curls-generation-2.webp"><img src="assets/julia-images/lobe-curls-generation-2.webp" width="880" height="605" alt="Inner curls, generation 2 Julia overlay"></a><figcaption>Muon · charm · strange<br><span style="color:#244DFF">Laser blue</span> · <span style="color:#00FA55">Neon green</span> · <span style="color:#FF0D35">Signal red</span></figcaption></figure><figure class="julia-image"><h4>Generation 3</h4><a href="assets/julia-images/lobe-curls-generation-3.webp"><img src="assets/julia-images/lobe-curls-generation-3.webp" width="880" height="605" alt="Inner curls, generation 3 Julia overlay"></a><figcaption>Tau · top · bottom<br><span style="color:#952CFF">Ultraviolet</span> · <span style="color:#00CEAA">Laser jade</span> · <span style="color:#F21487">Hot fuchsia</span></figcaption></figure></div></section>
+  <p class="julia-methods">The archived fields were sampled directly at 880 × 605 in each window with a 4,096-step cap. Every panel uses the same fixed neon brightness curve before the three family colors are blended. <a href="availability.html#julia-archive">Explore the original lobe viewer</a></p>
+</section>
+
+<section class="viz-section" aria-labelledby="period-31-corridor">
+  <h2 id="period-31-corridor">Through the period-31 corridor</h2>
+  <p>Read the five frames from bottom through tau to charm. The saved samples let us see how the bright interiors change while the tracked cycle still attracts. The viewport and escape-time scale match the complete slice fields above. All five frames use teal.</p>
+  <div class="julia-grid julia-corridor"><figure class="julia-image"><h4 style="--julia-accent: #50d6c8">Bottom</h4><a href="assets/julia-images/corridor-1.webp"><img src="assets/julia-images/corridor-1.webp" width="1024" height="576" alt="Julia field at the archived bottom sample"></a><figcaption>c = -0.74348188 + 0.10108000i<br>Return multiplier 0.1091</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #50d6c8">Toward tau</h4><a href="assets/julia-images/corridor-2.webp"><img src="assets/julia-images/corridor-2.webp" width="1024" height="576" alt="Julia field at the archived toward tau sample"></a><figcaption>c = -0.74381624 + 0.10108100i<br>Return multiplier 0.4010</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #50d6c8">Tau</h4><a href="assets/julia-images/corridor-3.webp"><img src="assets/julia-images/corridor-3.webp" width="1024" height="576" alt="Julia field at the archived tau sample"></a><figcaption>c = -0.74415061 + 0.10108200i<br>Return multiplier 0.6997</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #50d6c8">Toward charm</h4><a href="assets/julia-images/corridor-4.webp"><img src="assets/julia-images/corridor-4.webp" width="1024" height="576" alt="Julia field at the archived toward charm sample"></a><figcaption>c = -0.74423854 + 0.10108162i<br>Return multiplier 0.7780</figcaption></figure><figure class="julia-image"><h4 style="--julia-accent: #50d6c8">Charm</h4><a href="assets/julia-images/corridor-5.webp"><img src="assets/julia-images/corridor-5.webp" width="1024" height="576" alt="Julia field at the archived charm sample"></a><figcaption>c = -0.74441315 + 0.10108200i<br>Return multiplier 0.9335</figcaption></figure></div>
+  <p class="julia-methods">The first three frames come from the archived bottom-to-tau continuation. The last two come from the separately sampled bottom-to-charm continuation. At all 401 samples on each path, the tracked orbit’s 31-step multiplier magnitude stayed below one. The multiplier describes local contraction at the cycle. Image brightness measures escape time over the plotted grid. <a href="assets/julia/controls/bottom-sweep/generations/notes.html">Continuation methods</a> · <a href="assets/julia/controls/bottom-sweep/generations/branch-continuation.csv">Archived samples</a></p>
+</section>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

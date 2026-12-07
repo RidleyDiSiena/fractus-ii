@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can the charged wall locate the electron weak current? · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="can-the-charged-wall-locate-the-electron-weak-current">Can the charged wall locate the electron weak current?</h1>
+<p>5 December 2026. The archived models leave the electron overlap with neutrino mode 3 undetermined. The first free input is the registration of the charged wall with the neutral loop at the weak vertex. The neutral spectrum fixes the odd mode and its nodes. The wall fixes profiles in its own depth coordinate.</p>
+<h2 id="input-audit">Input audit</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Input</th>
+<th>What the archives fix</th>
+<th>Status for the combined calculation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Charged profiles and measure</td>
+<td>The frozen coupled wall uses dimensionless depth (z) on the line, truncated to ([-24,24]) in the fine run with asymptotic vacua imposed at the endpoints. Its three left and right envelopes have angular labels (n=-1,0,1) assigned to (e,,). Their depth norms use (dz). The wall convention sets ((0)=0).</td>
+<td>Solved on a previously calibrated wall. The labels are Fourier indices of the charged cylinder and supply no positions on the neutral cover. <a href="../availability.html#research-archive">Wall solver</a> · <a href="../availability.html#research-archive">Chiral profiles</a></td>
+</tr>
+<tr>
+<td>Neutral modes and measure</td>
+<td>The full cover is periodic, (xR/(2Z)), with scalar inner product in (dx). Attractive pins at (0,) give levels ((-k_1<sup>2,-k_2</sup>2,1)) in loop units and (_3(x)=x/).</td>
+<td>The pin strengths were calibrated to the gap ratio and centered point-probe solar weight. The even, even, odd ordering follows from that operator. The solar calibration probes a chosen reference point on the loop. <a href="../availability.html#research-archive">Two-pin construction</a></td>
+</tr>
+<tr>
+<td>Weak interaction and normalization</td>
+<td>The wall solves a W profile (f_W(z)) on the depth coordinate with kinetic weight (K_W(z)). The diagonal wall source in that basis is the normalized left density (L_n(z)^2). The contact calculation uses this density divided by () in the canonical W Green function. The W pole and muon lifetime set the wall’s weak normalization.</td>
+<td>The vertex to a two-pin neutrino needs the left charged <em>amplitude</em> and a rule for evaluating the neutral field at the same interaction. The diagonal density amounts to a same-profile assumption for the two fermion legs in the wall control. The older uniform loop interaction was a separate assumption. <a href="../availability.html#research-archive">Wall implementation</a> · <a href="seam-contact-results.html">Loop currents</a></td>
+</tr>
+<tr>
+<td>Coordinate map and common reflection</td>
+<td>The loop reflection (R:x-x) fixes both pins individually. The wall contains a shifted singlet band and chiral localization. The archived minimal internal parity fails for its diagonal bulk terms, and a spatial reflection with field transformations would require its own symmetry and boundary checks.</td>
+<td>Free. No vertex identifies the wall reference point, orientation, depth scale or angular label with a point or a sheet on the cover. The archives give no action of (R) on the combined current. <a href="charged-current-holdouts.html#what-the-bulk-parity-can-protect">Wall parity audit</a></td>
+</tr>
+</tbody>
+</table>
+<p>The wall envelopes have the form (L_n=N_{Ln}), with (F’=), (G’=S), and the opposite singlet sign for (R_n). The charged mass overlaps depend on (L_n R_n) and a Yukawa weight. Swapping the singlet signs exchanges the left and right profiles and preserves the mass product while changing the weak density. The archived (SH,S^2H) mixture orders the charged states using two endpoint calibrations and yields a 108.70 MeV muon holdout. The loop orders the neutral states independently. Neither calculation supplies dynamics that preserve both orderings when the sectors are coupled. The archived wall weak control still gives (()/(e)=0.99093) after corrections, against the catalog center 0.97311. I reproduced the wall result with the saved script. <a href="higgs-yukawa-results.html">Charged mass calculation</a> · <a href="charged-current-holdouts.html">Weak holdout</a></p>
+<p>One way to write the missing vertex, after reducing any charged angular dependence, is</p>
+<p>[ J_(x)=dz,K(x,z) f_W(z)L_(z), A_{n}=_{-}<sup>{}dx,_n</sup>*(x)J_(x). ]</p>
+<p>Here (K) would include the common measure factors, sheet and angular selection, and the weak coupling prescribed by the joint model. A local map would give a term proportional to (<em>{2}(x-F</em>(z))), for example with (F_(z)=+z). This example specifies a map from the wall line to the circle. Its periodic delta transfers the depth integration to (dx), summing over preimages with the Jacobian (1/||) for (). The archive supplies neither () nor () nor a reason to use a local map. The Higgs-calibrated wall width gives a length scale for (z), while the fitted neutral mass-squared scale specifies the spectrum. A physical matching condition is needed to convert the wall offset into an angle relative to either pin.</p>
+<h2 id="hold-the-neutral-spectrum-fixed-and-translate-one-current">Hold the neutral spectrum fixed and translate one current</h2>
+<p>Only the reflection-odd part (J_e^-=(J_e(x)-J_e(-x))/2) contributes to (A_{e3}). As a controlled example use the archived cosine contact shape and fix its half-width at (w=/6). Let (J_(x)=(at)/w) for (tw) and zero elsewhere, with (a=/(2w)) and (t=x-) wrapped to ((-,]). This is a unit-norm loop probe. Translate the probe relative to the fixed pins, with the charged-wall calculation also held fixed. The integration of ((t+)(at)) cancels the term odd in (t) and gives</p>
+<p>[ A_{e3}()= =. ]</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Probe center ()</th>
+<th style="text-align: right;">(A_{e3}) in the sine convention</th>
+<th style="text-align: right;">(A_{e3}^2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">(0)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">(+/12)</td>
+<td style="text-align: right;">0.131073</td>
+<td style="text-align: right;">0.017180</td>
+</tr>
+<tr>
+<td style="text-align: right;">(-/12)</td>
+<td style="text-align: right;">−0.131073</td>
+<td style="text-align: right;">0.017180</td>
+</tr>
+</tbody>
+</table>
+<p>The centered probe is even. Translating it creates an odd component and changes the full-current strength in mode 3 even at fixed width and normalization. Direct quadrature of ((at)(t+)/) and (^2(at)/w) on ([-w,w]) confirms the amplitudes and unit norm to (10^{-12}). The offsets illustrate the dependence and use no reactor input. The three-mode interpretation remains unestablished. In the earlier uniform-W, orthogonal three-translate model the minimum mean tower strength was 13.38%, a bound with those specific assumptions. <a href="seam-contact-results.html">Archived contact and tower test</a> · <a href="../availability.html#research-archive">Reproduction script for the wall control</a></p>
+<p><strong>Verdict.</strong> The smallest missing input for this overlap is the reflection-odd projection of the electron weak transition current on the shared loop. A common weak vertex with a geometrically fixed matching condition could determine it. An exact common reflection that makes the electron source even would fix it to zero. A nonzero result requires a mechanism that gives the source an odd projection with independently fixed strength. The calculated dependence is an overlap of a test current, so this goal ends before a three-family mixing or reactor comparison. Draft 2.5 tasks 16 and 29 remain open. <a href="../availability.html#research-archive">Manuscript</a> · <a href="../availability.html#research-archive">Research backlog</a></p>
+
+</main>
+</html>

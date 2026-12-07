@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · Julia sets and rotations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="title">
+  <h1>Julia sets and rotations</h1>
+  <p>Explore the same iteration across particle families, cut through a quaternion volume, and compare what changes when the mapping changes.</p>
+</header>
+
+<aside aria-labelledby="use-of-julia-sets" style="margin-block: 1.5rem 2rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--muted); font-size: 0.9em;">
+  <h2 id="use-of-julia-sets" style="font-family: inherit; font-size: 1em; margin-block: 0 0.75rem; text-transform: none;">On the use of Julia sets and complex-plane imagery</h2>
+  <p>In this work I use Julia sets, and complex-plane imagery generally, as a way to interpret and visualize ideas. They are a tool for seeing, not a picture of what is really there.</p>
+  <p>The choice isn't arbitrary. Quantum phases live in the complex plane, so color can stand for phase and brightness or density can stand for size. That lets one image hold several things at once: how states blend, how their phases differ, and how they fold together. Most of that can't be pictured in ordinary three-dimensional space.</p>
+  <p>These images are not a mechanism. I'm not claiming that particles, masses or mixing patterns come from iterating a map. A figure that looks right is not evidence that it is right. When I use such imagery, it should be read as an aid to thinking, labeled as a lens.</p>
+  <p>That status would change only if a specific iteration rule could be derived and shown to predict measured quantities, such as the neutrino mixing angles or the mass ratios. Until then, the imagery stays a visual aid and nothing more.</p>
+  <p>I remain open to the possibility that nature contains real iterative structure that resembles these sets. If that turns up, it would be a coincidence worth noting. It would still need its own derivation and its own evidence, independent of how well the pictures fit.</p>
+</aside>
+
+<h2 id="atlas">Julia atlas</h2>
+<p>The atlas iterates <code>z → z² + c</code> for a grid of starting points. A chosen rule uses particle mass and electric charge to place <code>c</code>. Brightness encodes how long an orbit stays within the escape radius. Compare the three generations on the same grid, then switch to the combined view to see where their fields overlap.</p>
+<figure class="fractus-figure">
+  <a href="availability.html#julia-archive"><img src="assets/julia/signed-intensity.webp" width="4096" height="2304" style="display: block; max-width: 100%; height: auto;" alt="Overlaid blue, green and red Julia escape fields with branching filaments around a shared center"></a>
+  <figcaption>First-generation electron, up and down fields. Each hue identifies one field.</figcaption>
+</figure>
+<p><a href="availability.html#julia-archive">Open the Julia atlas</a> · <a href="availability.html#julia-archive">Compare all three generations</a> · <a href="index.html#julia-generations-insert">Read Three generations, three depths</a></p>
+
+<h2 id="quaternion">Quaternion cutaways</h2>
+<p>The lab iterates <code>q → q² + c</code> on a sampled three-dimensional slice of quaternion space. The fourth coordinate of the starting point is fixed at zero. Select an axis, move the cut, pick a voxel and follow its orbit. On the central complex plane, the sampled escape counts agree with the separate two-dimensional calculation.</p>
+<p id="rotation">Drag the volume to rotate the camera. The computed samples stay fixed. The sign change of a spinor under a full turn comes from the transformation of the state itself.</p>
+<p><a href="availability.html#julia-archive">Open the quaternion lab</a> · <a href="availability.html#julia-archive">Explore the Julia experiments</a> · <a href="index.html#julia-turnings-insert">Read Overturn, and the other turnings</a> · <a href="index.html#julia-spin-insert">Read The truth of spin</a></p>
+
+<h2 id="controls">What the controls show</h2>
+<p>For the top quark, the log-mass term alone reproduces the full assigned Julia field and its attracting fixed point. The charge-magnitude offset is zero for top under this rule. All nine particles in the comparison share spin ½, and the mapping supplies no QCD color variable. The controls show which features follow from the chosen inputs. A quantitative claim about particle structure would need a physical rule that makes an independent prediction.</p>
+<p><a href="availability.html#julia-archive">Compare the mapping controls</a> · <a href="julia-slice.html">Compare two imaginary slices</a> · <a href="julia-images.html">Compare Julia fields</a></p>
+
+<section aria-labelledby="fractal-cutaways">
+  <h2 id="fractal-cutaways">3D fractal views</h2>
+  <ul>
+    <li><a href="mandelbox.html">Mandelbox fold layers</a> · Identify the fold that takes an orbit nearest a point trap.</li>
+    <li><a href="julia-orbit.html">A 31-step orbit in a quaternion cutaway</a> · Compare a cycle with top’s fixed point.</li>
+    <li><a href="julia-cutaways.html">Matched and shifted quaternion cutaways</a> · Move the same cut through both volumes.</li>
+    <li><a href="julia-corridor.html">The period-31 corridor in 3D</a> · Follow planar fields along the archived parameter path.</li>
+    <li><a href="julia-signed.html">Signed and aligned quaternion cutaways</a> · Compare three-field overlap with and without charge-sign reflection.</li>
+    <li><a href="julia-basin-volume.html">The period-31 basin volume</a> · Inspect cycle phase and <a href="julia-basin-volume.html#basin-robustness">compare capture and settling by distance from the plane</a>.</li>
+  </ul>
+</section>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

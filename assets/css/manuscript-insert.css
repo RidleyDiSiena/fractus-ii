@@ -1,0 +1,63 @@
+.draft-insert {
+  --mode: var(--cyan);
+  --contact: var(--orange);
+  --contact-fill: #ffaa5538;
+  --axis: #80719b;
+  margin: 1.6em 0;
+  padding-left: clamp(12px, 2vw, 20px);
+  border-left: 2px solid var(--line);
+}
+.draft-indicator {
+  color: var(--muted);
+  font: 600 0.72rem/1.4 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.draft-insert h4 {
+  margin: 0.35em 0 0.7em;
+  color: var(--orange);
+  font-size: 21px;
+}
+.draft-insert[id], .draft-insert [id], li[id^="appendix-"], #generation-selection-evidence { scroll-margin-top: 26px; }
+.toc a.draft-toc { padding-left: 20px; font-size: 13px; }
+.draft-figure {
+  margin: 1.25em 0;
+  padding: clamp(12px, 3vw, 18px);
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.draft-insert .draft-figure h4 {
+  margin: 0 0 8px;
+  font: 700 1rem/1.4 var(--body);
+  color: var(--text);
+  letter-spacing: normal;
+  text-transform: none;
+}
+.draft-figure canvas { display: block; width: 100%; height: auto; }
+.draft-figure .axis, .draft-figure .figure-key {
+  display: flex;
+  gap: 4px 16px;
+  color: var(--muted);
+  font: 0.78rem/1.4 var(--mono);
+}
+.draft-figure .axis { justify-content: space-between; margin-bottom: 12px; }
+.draft-figure .figure-key { flex-wrap: wrap; margin: 0 0 6px; }
+.draft-figure .figure-key span::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 3px;
+  vertical-align: middle;
+  margin-right: 6px;
+  background: var(--mode);
+}
+.draft-figure .figure-key span + span::before { background: var(--contact); }
+.draft-figure .probe { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 14px; font-size: 0.87rem; }
+.draft-figure input { flex: 0 0 100%; min-width: 0; margin: 5px 0 10px; accent-color: var(--contact); }
+.draft-figure figcaption { border-top: 1px solid var(--line); padding-top: 9px; color: var(--muted); font-size: 0.85rem; }
+.draft-evidence { border-top: 1px solid var(--line); padding: 9px 0; font-size: 0.95rem; }
+.draft-evidence summary { cursor: pointer; color: var(--cyan); }
+.draft-evidence dt { color: var(--text); font-weight: 700; }
+.draft-evidence dd { color: var(--muted); margin: 2px 0 12px; }
+.draft-crossref { color: var(--muted); }

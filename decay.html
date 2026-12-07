@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · Weak decays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="title">
+  <h1>Weak interactions and decay</h1>
+  <p>Follow a real W into its decay channels, then trace how virtual W exchange appears in tau decay and in ordinary matter.</p>
+  <p><a href="index.html#atlas-w-decay">Return to the W boundary passage</a> · <a href="atlas.html#decay">Return to the Atlas</a></p>
+</header>
+
+<h2 id="schematic">The W decay schematic</h2>
+  <p><a href="tour.html#tau-decay">Return to the Guided Tour</a></p>
+<figure class="fractus-figure">
+  <a href="assets/decay/schematic.svg"><img src="assets/decay/schematic.svg" alt="Mirrored W-minus and W-plus decay trees, with channel diamonds and a logarithmic mass axis"></a>
+  <figcaption>Start at W⁻ on the left or W⁺ on the right and follow a channel diamond to its daughters. The key identifies the parent for each quoted fraction. The W → τν share is a fraction of W decays. The electron, muon and inclusive hadronic shares below it are fractions of tau decays. The mirror shows charge-conjugate routes. The plotted height uses a logarithmic mass axis.</figcaption>
+</figure>
+<p><a href="assets/decay/channels.html">Read the branching-fraction key</a> · <a href="assets/decay/channels.csv">Download the archived channel table</a> · <a href="#cutaway">Follow the tau fork</a></p>
+
+<h2 id="cutaway">The tau fork in 2D and 3D</h2>
+  <p><a href="tour.html#tau-decay">Return to the Guided Tour</a></p>
+<figure class="fractus-figure">
+  <a href="assets/tau-inset.png"><img src="assets/tau-inset.png" alt="Mirrored tau decay forks with separate hadronic, muonic and electronic routes"></a>
+  <figcaption>The figure uses the archived rounded shares of 64.8% hadronic, 17.4% muonic and 17.8% electronic. The selected hadronic examples in the key contribute to the inclusive hadronic branch.</figcaption>
+</figure>
+<figure class="fractus-figure">
+  <a href="assets/decay/cutaway.png"><img src="assets/decay/cutaway.png" loading="lazy" alt="The mirrored tau forks lifted into an opened glass shell, with companion neutrinos shown as wisps"></a>
+  <figcaption>The cutaway lifts the same three branches off the page. The routes, curl and placement are choices in the Fractus visualization. The underlying charged-current process proceeds through virtual W exchange.</figcaption>
+</figure>
+<p><a href="assets/decay/channels.html#taum-e">Check the tau channels</a> · <a href="index.html#atlas-w-decay">Return to the tau inset in the manuscript</a></p>
+
+<h2 id="weak">The weak bridge in ordinary matter</h2>
+  <p><a href="tour.html#tau-decay">Return to the Guided Tour</a></p>
+<p>Choose a process to compare its nuclear description with the quark and lepton vertices. W* denotes the virtual exchange. Crossing relates some of these vertices to channels in the on-shell W schematic. The nuclear rates depend on the available energy and the nuclear transition.</p>
+<details id="neutron-beta"><summary>Free neutron β⁻</summary><p><strong>Nuclear level.</strong> n → p + e⁻ + ν̄ₑ</p><p><strong>Quark and lepton vertices.</strong> d → u + W⁻*<br>W⁻* → e⁻ + ν̄ₑ</p><p><strong>Available energy.</strong> About 0.7823 MeV. Mean life 878.4 ± 0.5 s for the free neutron. Surrounding nuclear masses determine availability in a nucleus.</p><p><strong>Crossed on-shell references.</strong> <a href="assets/decay/channels.html#wm-e">wm-e</a> · <a href="assets/decay/channels.html#wm-du">wm-du</a> · <a href="https://pdg.lbl.gov/2025/AtomicNuclearProperties/neutron.html">PDG 2025 · Neutron properties</a></p></details>
+<details id="beryllium-capture"><summary>⁷Be electron capture</summary><p><strong>Nuclear level.</strong> ⁷Be + e⁻ → ⁷Li + νₑ</p><p><strong>Quark and lepton vertices.</strong> u → d + W⁺*<br>e⁻ + W⁺* → νₑ</p><p><strong>Available energy.</strong> About 0.8618 MeV. Neutral-atom ground-state mass difference. Recoil and electron binding affect the neutrino energy. Evaluated half-life 53.22 d.</p><p><strong>Crossed on-shell references.</strong> <a href="assets/decay/channels.html#wp-e">wp-e</a> · <a href="assets/decay/channels.html#wp-du">wp-du</a> · <a href="https://www.nndc.bnl.gov/ensnds/7/Li/ec_decay.pdf">ENSDF · ⁷Be electron capture, August 2001 evaluation</a></p></details>
+<details id="fluorine-beta"><summary>¹⁸F β⁺</summary><p><strong>Nuclear level.</strong> ¹⁸F → ¹⁸O + e⁺ + νₑ</p><p><strong>Quark and lepton vertices.</strong> u → d + W⁺*<br>W⁺* → e⁺ + νₑ</p><p><strong>Available energy.</strong> About 0.6335 MeV. Ground-state positron kinetic endpoint before recoil, from atomic mass difference minus 2mₑc². Evaluated half-life 109.77 min. Electron capture also occurs.</p><p><strong>Crossed on-shell references.</strong> <a href="assets/decay/channels.html#wp-e">wp-e</a> · <a href="assets/decay/channels.html#wp-du">wp-du</a> · <a href="https://www.nndc.bnl.gov/ensnds/18/O/ec_decay.pdf">ENSDF · ¹⁸F positron emission, October 1994 evaluation</a></p></details>
+<p><a href="#schematic">Return to the W schematic</a> · <a href="index.html#atlas-w-decay">Return to the W boundary passage</a> · <a href="qcd/review.html#weak">Open the interactive QCD Atlas</a></p>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

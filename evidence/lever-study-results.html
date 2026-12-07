@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus 3 · What moved the flavor predictions? · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="fractus-3--what-moved-the-flavor-predictions">Fractus 3 · What moved the flavor predictions?</h1>
+<p><strong>23 November 2026.</strong> The finite-band cylinder study found that <strong>narrower interaction bands and opposite chiral offsets can work together to lift the muon mass while preserving the electron-to-tau calibration</strong>. The closest grid point has a continuum starting at zero in an extra angular channel. Other points approach the muon mass with a positive continuum threshold, including branches with both zero and nonzero chiral separation. This gives us a mechanism to test and a way to distinguish it from a flexible fit.</p>
+<figure>
+<img  alt="Four-panel comparison of lepton mass predictions, continuum thresholds and CKM benchmarks" />
+<figcaption aria-hidden="true">Four-panel comparison of lepton mass predictions, continuum thresholds and CKM benchmarks</figcaption>
+</figure>
+<p><a href="../availability.html#research-archive">Open comparison graphic</a> · <a href="../availability.html#research-archive">Full scan data</a> · <a href="../availability.html#research-archive">Protocol committed before the scan</a></p>
+<h2 id="what-ran">What ran</h2>
+<p>The grid specified 240 combinations, including 24 asymmetric-offset controls. The exact localization window omitted 72 combinations that lost a required mode or added a normalizable one. Of the 168 evaluated, <strong>121</strong> matched the electron and tau within the numerical calibration tolerance, <strong>40</strong> could never match their ratio for the selected band, and <strong>7</strong> required a band centre outside the search interval of ±30 wall widths. Some calibrated rows give an inverted muon/tau assignment. The corresponding tau decay channel is closed and has an empty rate field.</p>
+<p>The Yukawa weight <code>H=sech^p(x−X)</code> is the nodeless ground-state amplitude of the positive operator <code>A†A</code>, with <code>A=∂x+p*tanh(x−X)</code> and potential <code>p²−p(p+1)sech²(x−X)</code>. Its tail exponent is <code>p</code> and its local amplitude width is <code>1/sqrt(p)</code> in wall units. This solves the shape for a specified coupling and centre. A scalar trap coupled only to the centred wall would leave reflection intact and give equal outer masses in the symmetric branch. The shifted trap in the scan is an effective input. A complete model needs a second background or boundary condition to displace it and a coupling that sets <code>p</code>.</p>
+<p>The endpoint scan uses an exact ceiling when both exponential moments converge. For effective angular tilt <code>u_n=n−(h_L+h_R)/2</code> and half-summed log normalization <code>N_n</code>, its log is the difference of <code>log Z(u_n+p/(2t))−N_n</code> between tau and electron. Monotone likelihood ratios make the limit as <code>X → +∞</code> the supremum. If the numerator moment diverges, there is no finite ceiling from this bound. Numerical endpoint fits use adaptive quadrature and condition on the stated centre window.</p>
+<h2 id="chirality-changed-the-middle-mass-in-a-specific-way">Chirality changed the middle mass in a specific way</h2>
+<p>With equal trapping strengths and opposite offsets <code>h_L=+h, h_R=−h</code>, the two chiral exponents add to <code>2tnx</code>, independent of <code>h</code>. The unnormalized matched depth products are therefore unchanged. The two outer normalization factors are equal by reflection. Consequently the <strong>endpoint ratio and the fitted band position are exactly independent of the offset</strong> at fixed wall and band shape. The muon mass relative to the geometric mean of the endpoints changes by the ratio of the thin-band normalization ceilings, which is independent of the band shape. All calibrated symmetric cases passed these checks numerically.</p>
+<p>For <code>w/R=1.5</code> and trapping strength 1.5:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Band exponent</th>
+<th style="text-align: right;">Zero offset</th>
+<th style="text-align: right;">Opposite offsets ±0.25</th>
+<th style="text-align: right;">Opposite offsets ±0.45</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3.37 MeV</td>
+<td style="text-align: right;">3.88 MeV</td>
+<td style="text-align: right;">7.67 MeV</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">64.79 MeV</td>
+<td style="text-align: right;">74.59 MeV</td>
+<td style="text-align: right;">147.45 MeV</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">94.67 MeV</td>
+<td style="text-align: right;">108.98 MeV</td>
+<td style="text-align: right;">215.42 MeV</td>
+</tr>
+<tr>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">110.35 MeV</td>
+<td style="text-align: right;">127.04 MeV</td>
+<td style="text-align: right;">251.10 MeV</td>
+</tr>
+<tr>
+<td style="text-align: right;">Lowest continuum threshold × wall width</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">0.375</td>
+<td style="text-align: right;">0.075</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Width has to do much of the work first.</strong> Increasing the offset alone leaves the broad band far short. Narrowing it turns a moderate offset into a useful correction. A large offset can then overshoot the muon by more than a factor of two while weakening localization.</p>
+<p><strong>The chiral displacement pattern differs from the earlier Gaussian mechanism.</strong> The symmetric offsets split the two outer families by the same distance and the middle family by less. In the ±0.25 case the three signed left-to-right peak separations are about 0.650, 0.336 and 0.650 wall widths. The adjacent increments have opposite signs. The asymmetric one-sided offset gives about 0.394, 0.168 and 0.255. It breaks equality between the outer separations and still gives opposite-signed increments. No tested offset supplies the constant signed increment implied by the Gaussian ansatz. The mass effect here comes from the normalization of states with different tail lengths.</p>
+<h2 id="the-closest-points-and-what-they-identify">The closest points and what they identify</h2>
+<ul>
+<li><strong>Closest in the predeclared grid.</strong> <code>w/R=2, b=1.75, h=0.25, p=32</code> gives <strong>105.81 MeV</strong>. Its retained-mode threshold is positive, but the first extra label is exactly at its normalizability boundary. Its continuum reaches zero. Reducing the trapping strength to 1.70 restores a threshold of 0.10 in wall units and raises the muon to <strong>113.29 MeV</strong> with the other shape inputs fixed and endpoints recalibrated.</li>
+<li><strong>Moderate chiral point with a positive threshold.</strong> <code>w/R=b=1.5, h=0.25, p=16</code> gives <strong>108.98 MeV</strong>, a threshold of <strong>0.375</strong> in wall units, and a leading tau width ratio of <strong>0.97086</strong>. The width ratio follows from the mass at universal coupling. Agreement on both is effectively one mass requirement. The absolute wall scale, additional discrete bound states, higher-dimensional gauge consistency and backreaction still need checks.</li>
+<li><strong>Width and chirality can trade.</strong> At <code>w/R=b=1.5</code>, inverting for the muon gives <code>p=24.732</code> with zero offset, <code>14.623</code> with opposite ±0.25 offsets, and <code>18.006</code> with a one-sided offset. These are target couplings, obtained using all three masses. The moderate symmetric offset permits a roughly <strong>30% wider band</strong> in local curvature width while halving the continuum threshold. Near the moderate-offset inverse point, a 1% increase in <code>p</code>, with endpoints recalibrated, increases the muon mass by about 0.36%.</li>
+</ul>
+<p>The old results now show a pattern. The radial vortex and broad-band examples lacked leverage on the middle overlap. The unit-spacing Gaussian forced the endpoints into widely separated tails and needed a nonperturbative unsuppressed mass scale. The narrow-band cylinder can recover realistic overlap ratios with a much smaller common scale. The examples that land close to the masses have enough adjustable geometry to do so in several ways. An independent measurement or field equation for one of those parameters is the missing discriminator.</p>
+<h2 id="geometry-mixing-and-currents">Geometry, mixing and currents</h2>
+<ul>
+<li><strong>Radius.</strong> A bare cylindrical wall has an energy proportional to radius. A fixed angular winding of a separate field with a frozen radial profile can contribute inversely with radius. The reduced energy <code>T R+C/R</code> gives <code>R=sqrt(C/T)</code> with positive radial curvature. The equal-coefficient illustrative case gives <code>w/R=1</code> in the chosen units. Comparing this branch to others requires deriving <code>C/T</code>, checking unwinding and shape fluctuations, and recomputing the spectrum after the fields respond.</li>
+<li><strong>Angular deformation.</strong> Circle quadrature confirms that order one directly connects adjacent labels and order two directly connects the outer pair. At the inverse moderate-offset point, keeping the endpoint calibration fixed and adding a 5% first harmonic produces left rotations of about <strong>0.00103</strong> and <strong>0.00412</strong> in the adjacent pairs. The direct outer matrix entry remains zero and the induced left outer rotation is about <strong>5.5×10⁻⁷</strong>. The second harmonic produces an outer rotation of about <strong>0.000124</strong>, with the central state decoupled. These are charged-sector rotations in the original angular basis. Neutrino mixing still requires the relative neutrino rotation.</li>
+<li><strong>Weak current.</strong> With a flat W amplitude the current is universal by normalization, independent of how strongly the right-handed modes split. A positive position-dependent gauge kinetic weight can localize a massless gauge mode and still give a constant gauge amplitude in the matter coupling. Its zero-mode equation is <code>∂x(k(x)∂x W)=0</code> with zero boundary flux. For sensitivity, the imposed trial amplitude <code>1+0.01*tanh(x)</code> gives <code>g_mu/g_e=1.00672</code> at the central wall benchmark, toward stronger muon coupling. Belle II reports <strong>0.9974 ± 0.0019</strong>. This trial shape is already large on that comparison scale. It is not a solution for the massive W and makes no electroweak fit. <a href="https://arxiv.org/abs/1802.06649">Arai et al. gauge localization</a> · <a href="https://arxiv.org/abs/2405.14625">Belle II</a></li>
+<li><strong>Across quarks and leptons.</strong> The quark displacement example showed that matching the magnitude of J while missing the mixing angles is inexpensive. The frozen shared-potential fit then overshot both small angles and J. The charged-lepton calculation shows a different degeneracy, with width and chirality doing partly interchangeable jobs. A shared model needs a rule for the <em>relative</em> left rotations or the interaction kernels. A successful charged-mass ladder by itself supplies neither. <a href="../availability.html#research-archive">Quark checkpoint</a> · <a href="../availability.html#research-archive">Shared-potential CKM run</a></li>
+</ul>
+<h2 id="related-models-and-the-next-distinguishing-calculation">Related models and the next distinguishing calculation</h2>
+<p>The closest comparator is Gauy and Bernardini’s asymmetric 5+1-dimensional braneworld. It treats the compact direction, asymmetric metric and matter/gauge profiles in one setup and shows how to investigate the origin of the overlap measure itself. Surujon’s coupled Higgs and localizer model is a direct control for solving the interaction band with backreaction. For compact geometries without the cylinder’s asymptotic thresholds, the spherical vortex seesaw supplies a comparator with a distinct spectrum and bulk Majorana propagation. For quark mixing, twisted split fermions let the bulk flavor basis vary with depth and provide a precedent for testing a genuinely noncommuting localization operator against the scalar-phase ansatz used here. These are prior mechanisms. The finite-band ceiling, normalization factorization and gap-versus-fit comparison are the additions in this study. <a href="https://arxiv.org/abs/2309.13674">Gauy and Bernardini</a> · <a href="https://arxiv.org/abs/hep-ph/0507036">Surujon</a> · <a href="https://arxiv.org/abs/1006.5196">Frère, Libanov and Ling</a> · <a href="https://arxiv.org/abs/hep-ph/0407260">Grossman et al.</a></p>
+<p><strong>The next test I would select is a two-field wall.</strong> Give the depth-setting kink and the Yukawa localizer a shared potential, then ask whether a stable solution actually puts the scalar band about <strong>1.65 wall widths</strong> off centre with curvature width about <strong>0.26 wall widths</strong>, while a sector coupling enforces an offset near ±0.25. These numbers come from the inverse diagnostic. Fix the coupling and boundary data independently of the muon before scoring the model. Keep the zero-offset solution as a comparator, and count the extra bound modes before interpreting a near fit.</p>
+<p>Run <code>python -B lever_study.py</code>, then <code>python -B lever_followup.py</code> and <code>python -B plot_lever_study.py</code>. The scan and follow-up require NumPy and SciPy. The drawing consumes the local CSV and uses the Python standard library.</p>
+
+</main>
+</html>

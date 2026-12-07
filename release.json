@@ -1,0 +1,14 @@
+{
+  "title": "Fractus-II: One Shape, Folded at Every Depth",
+  "author": "Ridley DiSiena",
+  "website_edition": "Version 8",
+  "prepared_date": "2026-12-06",
+  "license": "CC-BY-NC-4.0",
+  "reading_copy": "fractus-ii.md",
+  "illustrated_pdf": "fractus-ii.pdf",
+  "audio_edition": "Version 7",
+  "website_entry": "index.html",
+  "guided_tour": "tour.html",
+  "reading_sha256": "7ef0217313d18964351d683d0f6dcafc8f13f17bdcc37ff0c7c71c3403fbac32",
+  "illustrated_pdf_sha256": "acbcee323b720e89e60439a75eb4fceb2eac235859783e0b0296b31d6db30c98"
+}

@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standard Model particle decay catalog · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="standard-model-particle-decay-catalog">Standard Model particle decay catalog</h1>
+<p><strong>Research reference for Fractus 3 · 24 November 2026.</strong> The tables cover every elementary Standard Model particle species and give a selected set of composite particles for following real decay chains. The linked <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">2026 PDG Particle Listings</a> provide the exhaustive <em>published record</em> for individual parents, including hundreds of hadrons and resonances. There is no finite, experimentally populated table of every allowed exclusive final state. Soft radiation allows further resolved multiplicities as cuts change, some channels have never been measured, and several particles have no standalone decay branching fractions. The <a href="#using-the-complete-pdg-data-for-simulation">database appendix</a> shows how to extend this reference without assigning probabilities to unknown channels.</p>
+<h2 id="how-to-read-and-use-the-catalog">How to read and use the catalog</h2>
+<ul>
+<li><strong>BR</strong> means the fraction of decays of a specified parent into a channel, <code>Gamma(channel)/Gamma(total)</code>. <strong>Both</strong> the percentage and the dimensionless fraction appear as <code>percent ; fraction</code>. Thus <code>0.034% ; 3.4e-4</code> means 0.00034 per decay. Values are central values or explicit approximations. The sources give precision, correlations and definitions.</li>
+<li><strong>Fit / measured</strong> denotes a PDG evaluation or named experiment. <strong>SM estimate</strong> denotes a prediction. <strong>Subset</strong> overlaps another table entry. <strong>Upper limit</strong> and <strong>unmeasured</strong> supply no sampling probability. Use an explicit unresolved remainder when an exclusive table is incomplete. Do not turn an upper limit into a rate or renormalize away missing branches silently.</li>
+<li><code>anti-</code> means antiparticle, <code>gamma</code> means photon, <code>g</code> means gluon, <code>X</code> means other products, and <code>*</code> denotes an off-shell propagator unless part of a resonance name such as K*(892). <code>(gamma)</code> means radiation-inclusive at the source convention. Flavor labels on neutrinos name the weak production channel. For ordinary charge conjugation exchange all particles with their antiparticles. Use explicit charge-dependent values where CP asymmetry matters.</li>
+<li>First sample a parent decay category, then decay the daughters. Inclusive labels, partial resonance chains and their final states overlap. For example <code>tau- -&gt; rho- nu_tau -&gt; pi- pi0 nu_tau</code> and the full two-pion row must never be two independent draws. For broad or interfering resonances, use a decay amplitude or generator with spin correlations. In vacuum a freely propagating unstable parent has <code>P(decay before proper time t)=1-exp(-t/tau)</code>. A branching fraction alone says nothing about that waiting time.</li>
+</ul>
+<h2 id="elementary-inventory-and-simulation-treatment">Elementary inventory and simulation treatment</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Particle(s)</th>
+<th>PDG MC ID(s)</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Electron <code>e-</code>, positron <code>e+</code></td>
+<td>11, −11</td>
+<td>Stable as isolated Standard Model particles. Annihilation requires a collision or a bound pair.</td>
+</tr>
+<tr>
+<td>Muon <code>mu-</code>, antimuon <code>mu+</code></td>
+<td>13, −13</td>
+<td>Free weak decay. A negative muon captured in material has additional, target-dependent nuclear processes.</td>
+</tr>
+<tr>
+<td>Tau <code>tau-</code>, antitau <code>tau+</code></td>
+<td>15, −15</td>
+<td>Direct leptonic and hadronic weak decays, listed below.</td>
+</tr>
+<tr>
+<td>Electron, muon, tau neutrinos and their antiparticle labels</td>
+<td>12, 14, 16 and the negatives</td>
+<td>No observed vacuum decay. In oscillation simulations propagate a coherent state in the mass basis. The three weak flavor labels do not specify three independent decaying parents.</td>
+</tr>
+<tr>
+<td>Up <code>u</code>, down <code>d</code>, strange <code>s</code>, charm <code>c</code>, bottom <code>b</code> and antiquarks</td>
+<td>2, 1, 3, 4, 5 and the negatives</td>
+<td>Confined. Use fragmentation and hadron-specific decays. Partonic weak transitions are useful ingredients, with no measured free-particle BRs.</td>
+</tr>
+<tr>
+<td>Top <code>t</code>, antitop <code>anti-t</code></td>
+<td>6, −6</td>
+<td>Decays before ordinary hadronization. Top pole categories below.</td>
+</tr>
+<tr>
+<td>Photon <code>gamma</code></td>
+<td>22</td>
+<td>Stable in ordinary vacuum. Pair conversion in material and interactions with backgrounds require environmental rates.</td>
+</tr>
+<tr>
+<td>Gluon <code>g</code></td>
+<td>21</td>
+<td>Confined. A time-like virtual gluon may split in a parton shower. There is no universal free-gluon decay table.</td>
+</tr>
+<tr>
+<td>Charged weak bosons <code>W+</code>, <code>W-</code></td>
+<td>24, −24</td>
+<td>On-shell weak decay categories below. A virtual W is an amplitude contribution.</td>
+</tr>
+<tr>
+<td>Neutral weak boson <code>Z0</code></td>
+<td>23</td>
+<td>On-shell weak decay categories below.</td>
+</tr>
+<tr>
+<td>Higgs <code>H</code></td>
+<td>25</td>
+<td>Standard Model theory branching fractions depend on its mass and input parameters.</td>
+</tr>
+</tbody>
+</table>
+<p>The PDG lists a graviton and other searches separately. An established Standard Model graviton is outside this inventory. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG listings and reviews</a> · <a href="https://pdg.lbl.gov/2026/reviews/rpp2026-rev-monte-carlo-numbering.pdf">PDG particle numbering</a></p>
+<h2 id="charged-leptons">Charged leptons</h2>
+<h3 id="free-muon">Free muon</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Meaning and status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mu- -&gt; e- anti-nu_e nu_mu (gamma)</code></td>
+<td>≈100% ; ≈1</td>
+<td>Ordinary weak decay, with radiation handled inclusively. For <code>mu+</code> use <code>e+ nu_e anti-nu_mu</code>.</td>
+</tr>
+<tr>
+<td><code>mu- -&gt; e- anti-nu_e nu_mu gamma</code></td>
+<td>0.0000060% ; 6.0e-8</td>
+<td><strong>Subset</strong>, PDG’s hard endpoint selection with electron energy &gt;45 MeV and photon energy &gt;40 MeV. Lower cuts give very different rates.</td>
+</tr>
+<tr>
+<td><code>mu- -&gt; e- anti-nu_e nu_mu e+ e-</code></td>
+<td>0.0034% ; 3.4e-5</td>
+<td>Internal conversion adds an electron–positron pair. Refer to the listing for the measurement’s momentum selection.</td>
+</tr>
+</tbody>
+</table>
+<p>Mean lifetime approximately <strong>2.197 μs</strong>. For energy and angle sampling use the polarized Michel spectrum with the required radiative corrections. The electron spectrum is continuous because the neutrinos share its recoil. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-muon.pdf">PDG 2026 muon listing</a></p>
+<h3 id="tau">Tau</h3>
+<p>For a coarse simulation, use the inclusive partition <strong>17.85% electronic</strong>, <strong>17.37% muonic</strong>, and <strong>64.78% hadronic</strong>, where the hadronic value is the arithmetic complement. The exclusive and semi-inclusive examples below resolve pieces of that partition and <strong>do not</strong> form a second complete partition. The full mode list begins on PDF page 6 of the PDG listing. It also contains higher multiplicities, subresonances, correlated fits and searches.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel for <code>tau-</code></th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>e- anti-nu_e nu_tau</code></td>
+<td>17.85% ; 1.785e-1</td>
+<td>Electron with its antineutrino and a tau neutrino.</td>
+</tr>
+<tr>
+<td><code>mu- anti-nu_mu nu_tau</code></td>
+<td>17.37% ; 1.737e-1</td>
+<td>Muon with its antineutrino and a tau neutrino. The daughter muon decays separately.</td>
+</tr>
+<tr>
+<td><code>e- anti-nu_e nu_tau gamma</code></td>
+<td>1.83% ; 1.83e-2</td>
+<td>Radiative subset of the electronic mode, photon threshold 10 MeV in the tau rest frame.</td>
+</tr>
+<tr>
+<td><code>mu- anti-nu_mu nu_tau gamma</code></td>
+<td>0.367% ; 3.67e-3</td>
+<td>Radiative subset of the muonic mode, same photon threshold.</td>
+</tr>
+<tr>
+<td><code>e- anti-nu_e nu_tau e+ e-</code></td>
+<td>0.0028% ; 2.8e-5</td>
+<td>Weak leptonic decay with an extra electron–positron pair. Large relative uncertainty.</td>
+</tr>
+<tr>
+<td><code>pi- nu_tau</code></td>
+<td>10.82% ; 1.082e-1</td>
+<td>One charged pion and the tau neutrino.</td>
+</tr>
+<tr>
+<td><code>K- nu_tau</code></td>
+<td>0.697% ; 6.97e-3</td>
+<td>One charged kaon and the tau neutrino.</td>
+</tr>
+<tr>
+<td><code>pi- pi0 nu_tau</code></td>
+<td>25.49% ; 2.549e-1</td>
+<td>Charged and neutral pion, dominantly through the rho resonance.</td>
+</tr>
+<tr>
+<td><code>K- pi0 nu_tau</code></td>
+<td>0.433% ; 4.33e-3</td>
+<td>Charged kaon and neutral pion.</td>
+</tr>
+<tr>
+<td><code>pi- 2 pi0 nu_tau</code></td>
+<td>9.26% ; 9.26e-2</td>
+<td>Charged pion and two neutral pions, excluding PDG’s neutral-kaon contributions.</td>
+</tr>
+<tr>
+<td><code>K- 2 pi0 nu_tau</code></td>
+<td>0.065% ; 6.5e-4</td>
+<td>Charged kaon and two neutral pions, with the PDG neutral-kaon exclusion.</td>
+</tr>
+<tr>
+<td><code>pi- 3 pi0 nu_tau</code></td>
+<td>1.04% ; 1.04e-2</td>
+<td>Charged pion and three neutral pions, with the neutral-kaon exclusion.</td>
+</tr>
+<tr>
+<td><code>K- 3 pi0 nu_tau</code></td>
+<td>0.048% ; 4.8e-4</td>
+<td>Charged kaon and three neutral pions, with PDG neutral-kaon and eta exclusions.</td>
+</tr>
+<tr>
+<td><code>pi- anti-K0 nu_tau</code></td>
+<td>0.838% ; 8.38e-3</td>
+<td>Charged pion and an antikaon, including the corresponding neutral-kaon contributions as defined by PDG.</td>
+</tr>
+<tr>
+<td><code>K- K0 nu_tau</code></td>
+<td>0.1486% ; 1.486e-3</td>
+<td>Charged kaon and a neutral kaon.</td>
+</tr>
+<tr>
+<td><code>pi- anti-K0 pi0 nu_tau</code></td>
+<td>0.382% ; 3.82e-3</td>
+<td>Charged pion, neutral pion and antikaon.</td>
+</tr>
+<tr>
+<td><code>K- K0 pi0 nu_tau</code></td>
+<td>0.150% ; 1.50e-3</td>
+<td>Charged kaon, neutral kaon and neutral pion.</td>
+</tr>
+<tr>
+<td><code>pi- K0 anti-K0 nu_tau</code></td>
+<td>0.155% ; 1.55e-3</td>
+<td>Charged pion and a neutral kaon pair. Use the separate short/long categories when simulating measured final states.</td>
+</tr>
+<tr>
+<td><code>pi- pi+ pi- nu_tau</code></td>
+<td>9.31% ; 9.31e-2</td>
+<td>Three charged pions. The entry excluding neutral-kaon contributions is 9.02%.</td>
+</tr>
+<tr>
+<td><code>pi- pi+ pi- pi0 nu_tau</code></td>
+<td>4.62% ; 4.62e-2</td>
+<td>Three charged pions and one neutral pion. The entry excluding neutral-kaon contributions is 4.49%.</td>
+</tr>
+<tr>
+<td><code>K- pi+ pi- nu_tau</code></td>
+<td>0.345% ; 3.45e-3</td>
+<td>Kaon and two charged pions. PDG’s neutral-kaon-excluded category is 0.293%.</td>
+</tr>
+<tr>
+<td><code>pi- omega(782) nu_tau</code></td>
+<td>1.95% ; 1.95e-2</td>
+<td>Pion and omega. Overlaps channels that count the omega daughters.</td>
+</tr>
+<tr>
+<td><code>K- omega(782) nu_tau</code></td>
+<td>0.041% ; 4.1e-4</td>
+<td>Kaon and omega, also a resonance tag.</td>
+</tr>
+<tr>
+<td><code>K*(892)- nu_tau</code></td>
+<td>1.20% ; 1.20e-2</td>
+<td>Charged strange resonance, mostly represented in kaon–pion final states.</td>
+</tr>
+<tr>
+<td><code>X- (net strangeness -1) nu_tau</code></td>
+<td>2.92% ; 2.92e-2</td>
+<td>Inclusive strange hadrons, not additive to individual strange modes.</td>
+</tr>
+</tbody>
+</table>
+<p>Tau lifetime is about <strong>290 fs</strong>. Direct electronic tau decay bypasses the muon and uses a virtual W. For a decay model, a resonance label is useful for the shape and polarization of the daughters, not an extra branch on top of their measured final state. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-tau.pdf">PDG 2026 tau listing</a> · <a href="https://arxiv.org/abs/2405.14625">Belle II direct leptonic ratio</a></p>
+<h2 id="weak-gauge-bosons">Weak gauge bosons</h2>
+<h3 id="on-shell-w">On-shell W</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><code>W+</code> channel</th>
+<th>BR % ; fraction</th>
+<th>Meaning and status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>e+ nu_e</code></td>
+<td>10.71% ; 1.071e-1</td>
+<td>Positron and electron neutrino, PDG individual value.</td>
+</tr>
+<tr>
+<td><code>mu+ nu_mu</code></td>
+<td>10.63% ; 1.063e-1</td>
+<td>Positive muon and muon neutrino, PDG individual value.</td>
+</tr>
+<tr>
+<td><code>tau+ nu_tau</code></td>
+<td>11.38% ; 1.138e-1</td>
+<td>Positive tau and tau neutrino, PDG individual value.</td>
+</tr>
+<tr>
+<td><code>hadrons</code></td>
+<td>67.41% ; 6.741e-1</td>
+<td>PDG fit with lepton universality.</td>
+</tr>
+<tr>
+<td><code>c X</code></td>
+<td>33.0% ; 3.30e-1</td>
+<td>Inclusive charm-tagged subset of hadrons.</td>
+</tr>
+<tr>
+<td><code>c anti-s</code></td>
+<td>≈31% ; ≈3.1e-1</td>
+<td>PDG-listed subset with a large uncertainty of +13/−11 percentage points.</td>
+</tr>
+</tbody>
+</table>
+<p>The individual lepton values and universality-constrained hadronic value come from different fit assumptions. A coherent <em>coarse</em> baseline can instead use the PDG universality fit <strong>10.86% per lepton</strong>, plus <strong>67.41% hadrons</strong>, totaling 99.99% after rounding. For parton-level simulation the six allowed leading pairs are <code>u anti-d</code>, <code>u anti-s</code>, <code>u anti-b</code>, <code>c anti-d</code>, <code>c anti-s</code>, <code>c anti-b</code>; their conditional weights are approximately <code>abs(V_ij)^2 / sum_open abs(V)^2</code>, with mass and QCD corrections if required. The first and fifth dominate. Shower and hadronize them. For W− reverse charges and use antineutrinos. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-w-boson.pdf">PDG W listing</a> · <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-ckm-matrix.pdf">PDG CKM review</a></p>
+<p>For a coarse <strong>parton-level</strong> partition of the 67.41% hadronic branch, the approximate weights below use the unitary CKM central values and equal kinematic factors. They are fractions of <strong>all W decays</strong>, before showering and hadronization. <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-ckm-matrix.pdf">PDG CKM review</a></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>W+ -&gt; u anti-d</code></td>
+<td>≈32.00% ; ≈3.200e-1</td>
+<td>Up quark and down antiquark.</td>
+</tr>
+<tr>
+<td><code>W+ -&gt; u anti-s</code></td>
+<td>≈1.706% ; ≈1.706e-2</td>
+<td>Up quark and strange antiquark.</td>
+</tr>
+<tr>
+<td><code>W+ -&gt; u anti-b</code></td>
+<td>≈0.0004694% ; ≈4.694e-6</td>
+<td>Up quark and bottom antiquark.</td>
+</tr>
+<tr>
+<td><code>W+ -&gt; c anti-d</code></td>
+<td>≈1.704% ; ≈1.704e-2</td>
+<td>Charm quark and down antiquark.</td>
+</tr>
+<tr>
+<td><code>W+ -&gt; c anti-s</code></td>
+<td>≈31.94% ; ≈3.194e-1</td>
+<td>Charm quark and strange antiquark.</td>
+</tr>
+<tr>
+<td><code>W+ -&gt; c anti-b</code></td>
+<td>≈0.05898% ; ≈5.898e-4</td>
+<td>Charm quark and bottom antiquark.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="on-shell-z">On-shell Z</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><code>Z0</code> channel</th>
+<th>BR % ; fraction</th>
+<th>Meaning and status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>e+ e-</code></td>
+<td>3.3632% ; 3.3632e-2</td>
+<td>Electron–positron pair.</td>
+</tr>
+<tr>
+<td><code>mu+ mu-</code></td>
+<td>3.3662% ; 3.3662e-2</td>
+<td>Muon–antimuon pair.</td>
+</tr>
+<tr>
+<td><code>tau+ tau-</code></td>
+<td>3.3696% ; 3.3696e-2</td>
+<td>Tau–antitau pair.</td>
+</tr>
+<tr>
+<td><code>sum_i nu_i anti-nu_i</code></td>
+<td>20.000% ; 2.0000e-1</td>
+<td>Measured invisible width; in the SM it is due to three active neutrino species. A universal flavor generator can split it about 6.667% each.</td>
+</tr>
+<tr>
+<td><code>hadrons</code></td>
+<td>69.911% ; 6.9911e-1</td>
+<td>Hadronic inclusive category. The primary open pairs are <code>u anti-u</code>, <code>d anti-d</code>, <code>s anti-s</code>, <code>c anti-c</code>, <code>b anti-b</code>.</td>
+</tr>
+<tr>
+<td><code>c anti-c</code></td>
+<td>12.03% ; 1.203e-1</td>
+<td>Charm portion, already included in hadrons.</td>
+</tr>
+<tr>
+<td><code>b anti-b</code></td>
+<td>15.12% ; 1.512e-1</td>
+<td>Bottom portion, already included in hadrons.</td>
+</tr>
+<tr>
+<td><code>(u anti-u + c anti-c)/2</code></td>
+<td>11.6% ; 1.16e-1</td>
+<td>PDG average per up-type flavor in this category, rather than a measurement of the u channel alone.</td>
+</tr>
+<tr>
+<td><code>(d anti-d + s anti-s + b anti-b)/3</code></td>
+<td>15.6% ; 1.56e-1</td>
+<td>Analogous PDG average per down-type flavor.</td>
+</tr>
+<tr>
+<td><code>l+ l- l+ l-</code></td>
+<td>0.000455% ; 4.55e-6</td>
+<td>PDG’s four-charged-lepton category. Keep its lepton and kinematic definition from the listing.</td>
+</tr>
+<tr>
+<td><code>b anti-b b anti-b</code></td>
+<td>0.036% ; 3.6e-4</td>
+<td>Hadronic subset with two bottom pairs.</td>
+</tr>
+<tr>
+<td><code>J/psi X</code></td>
+<td>0.351% ; 3.51e-3</td>
+<td>Inclusive charmonium tag; contains several production and cascade contributions.</td>
+</tr>
+<tr>
+<td><code>psi(2S) X</code></td>
+<td>0.160% ; 1.60e-3</td>
+<td>Inclusive excited charmonium tag.</td>
+</tr>
+</tbody>
+</table>
+<p>For a single exclusive first draw use only the three charged-lepton rows, invisible and hadrons. The others are annotations or nested channels. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-z-boson.pdf">PDG Z listing</a></p>
+<h2 id="higgs">Higgs</h2>
+<p>The first nine rows are <strong>SM predictions</strong> at <code>m_H=125 GeV</code>, using the 2026 PDG review benchmark. The small channels below them use a separate calculation or scaling. They are approximate physics inputs, with experimental observations or constraints tabulated separately in the PDG listing. The benchmark total width is about <strong>4.1 MeV</strong>. <a href="https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf">PDG 2026 Higgs review, Table 11.2</a></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>H -&gt; b anti-b</code></td>
+<td>58.2% ; 5.82e-1</td>
+<td>Bottom pair, predominantly bottom-flavored jets.</td>
+</tr>
+<tr>
+<td><code>H -&gt; W+ W-*</code></td>
+<td>21.4% ; 2.14e-1</td>
+<td>Weak charged currents, with at least one W off shell. Sample the four-fermion final states with the appropriate propagators.</td>
+</tr>
+<tr>
+<td><code>H -&gt; g g</code></td>
+<td>8.18% ; 8.18e-2</td>
+<td>Two gluons at leading description, via a loop. Shower into strong-interaction jets.</td>
+</tr>
+<tr>
+<td><code>H -&gt; tau+ tau-</code></td>
+<td>6.27% ; 6.27e-2</td>
+<td>Tau pair. Their decays carry spin information.</td>
+</tr>
+<tr>
+<td><code>H -&gt; c anti-c</code></td>
+<td>2.89% ; 2.89e-2</td>
+<td>Charm pair.</td>
+</tr>
+<tr>
+<td><code>H -&gt; Z Z*</code></td>
+<td>2.62% ; 2.62e-2</td>
+<td>Neutral weak currents, with at least one Z off shell.</td>
+</tr>
+<tr>
+<td><code>H -&gt; gamma gamma</code></td>
+<td>0.227% ; 2.27e-3</td>
+<td>Two photons via a loop.</td>
+</tr>
+<tr>
+<td><code>H -&gt; Z gamma</code></td>
+<td>0.153% ; 1.53e-3</td>
+<td>Z and photon via a loop.</td>
+</tr>
+<tr>
+<td><code>H -&gt; mu+ mu-</code></td>
+<td>0.0218% ; 2.18e-4</td>
+<td>Muon pair.</td>
+</tr>
+<tr>
+<td><code>H -&gt; s anti-s</code></td>
+<td>0.02119% ; 2.119e-4</td>
+<td>Strange-Yukawa contribution at 125 GeV, separate from gluon-initiated strange jets.</td>
+</tr>
+<tr>
+<td><code>H -&gt; e+ e-</code></td>
+<td>≈0.00000051% ; ≈5.1e-9</td>
+<td>Electron Yukawa prediction estimated from the muon channel by multiplying by <code>(m_e/m_mu)^2</code>.</td>
+</tr>
+<tr>
+<td><code>H -&gt; d anti-d</code>, <code>H -&gt; u anti-u</code></td>
+<td>Very small; use a specified running-mass calculation</td>
+<td>Direct light-quark Yukawa contributions. A generic light jet is not equivalent to these partonic modes.</td>
+</tr>
+</tbody>
+</table>
+<p><code>H -&gt; t anti-t</code> and two real Ws or Zs are kinematically closed for this Higgs mass. For an off-shell Higgs sample, use the event’s invariant mass and a matrix element. Four-fermion final states can receive contributions from more than one diagram. Rare radiative and exclusive hadron modes need dedicated definitions, for example <code>H -&gt; l+ l- gamma</code> can contain a <code>Z gamma</code> contribution. <a href="https://cds.cern.ch/record/2939000/files/LHCHWG-2025-008.pdf">LHC Higgs Working Group strange-Yukawa calculation</a> · <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-higgs-boson.pdf">PDG Higgs listings</a></p>
+<h2 id="quarks-gluons-and-neutrinos">Quarks, gluons and neutrinos</h2>
+<h3 id="top-and-antitop">Top and antitop</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Top channel</th>
+<th>BR % ; fraction</th>
+<th>Meaning and status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>t -&gt; W+ b</code></td>
+<td>≈99.82% ; ≈9.982e-1</td>
+<td>Dominant weak decay to a real W and a bottom quark.</td>
+</tr>
+<tr>
+<td><code>t -&gt; W+ s</code></td>
+<td>≈0.170% ; ≈1.70e-3</td>
+<td>CKM-suppressed strange channel.</td>
+</tr>
+<tr>
+<td><code>t -&gt; W+ d</code></td>
+<td>≈0.0074% ; ≈7.4e-5</td>
+<td>More suppressed down channel.</td>
+</tr>
+</tbody>
+</table>
+<p>The three numbers are <strong>SM leading estimates</strong>, from <code>abs(V_tq)^2/sum_q abs(V_tq)^2</code> using the PDG unitary fit and neglecting small relative kinematic and radiative corrections. Do not treat them as independent direct measurements. The top’s W can decay hadronically or leptonically. For example, <code>t -&gt; b e+ nu_e</code> from W decay is a cascade, already included in the bW channel. Use charge conjugation for antitop. <a href="https://pdg.lbl.gov/2026/reviews/rpp2026-rev-top-quark.pdf">PDG top review</a> · <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-ckm-matrix.pdf">PDG CKM fit</a></p>
+<h3 id="confined-quarks-and-gluons">Confined quarks and gluons</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Context</th>
+<th>Notation and meaning</th>
+<th>Probability treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Light flavors <code>u,d,s</code></td>
+<td>The weak transition <code>d -&gt; u W-*</code> contributes to neutron beta decay in a bound state. <code>s -&gt; u W-*</code> contributes to strange-hadron decays. The u quark also participates in positron emission or electron capture when allowed by a specific nucleus.</td>
+<td>No isolated-quark BR. Nuclear and hadronic energy release and matrix elements determine rates.</td>
+</tr>
+<tr>
+<td>Charm <code>c</code></td>
+<td><code>c -&gt; s W+*</code>, <code>c -&gt; d W+*</code> produce semileptonic or nonleptonic charm-hadron channels.</td>
+<td>Use each D meson or charmed baryon’s data. Spectator and annihilation effects can differ.</td>
+</tr>
+<tr>
+<td>Bottom <code>b</code></td>
+<td><code>b -&gt; c W-*</code>, <code>b -&gt; u W-*</code>, and loop-induced transitions such as <code>b -&gt; s gamma</code> or <code>b -&gt; s l+ l-</code>.</td>
+<td>Use B or bottom-baryon rates and exclusive definitions, or a validated inclusive generator. Charge-conjugate parent content matters.</td>
+</tr>
+<tr>
+<td>Gluon or quark radiation</td>
+<td><code>g* -&gt; g g</code>, <code>g* -&gt; q anti-q</code>, <code>q* -&gt; q g</code>; QED radiation can also occur from charged partons.</td>
+<td>Shower probabilities depend on virtuality, available flavor thresholds, scale and shower scheme.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG particle and hadron listings</a> · <a href="https://arxiv.org/abs/2203.11601">PYTHIA 8.3 manual</a></p>
+<h3 id="light-neutrinos">Light neutrinos</h3>
+<p>A produced <code>nu_e</code>, <code>nu_mu</code> or <code>nu_tau) is represented by a superposition of</code>nu_1,nu_2,nu_3<code>. Propagate amplitudes using the mass ordering, energy, baseline, mixing and matter profile. Flavor conversion can occur with no particle loss. For a baseline that neglects decay, all three mass states survive as far as vacuum decay is concerned. Massive-neutrino extensions can permit</code>nu_i -&gt; nu_j gamma<code>for</code>m_i&gt;m_j`, with a very suppressed rate depending on masses and mixing. There is no measured branching table. The lightest state cannot decay to a still lighter active state. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG neutrino listings</a> · <a href="https://doi.org/10.1103/PhysRevD.25.766">Pal and Wolfenstein, radiative neutrino decay</a></p>
+<h2 id="composite-particles-for-decay-chain-simulations">Composite particles for decay-chain simulations</h2>
+<p>The particles here are states made from Standard Model constituents. A simulation that lets quarks and gluons hadronize needs them even though they are not elementary. The rows are selected reference channels, not complete decay cards. The full PDG meson and baryon listings cover additional light and strange resonances, charmonium, bottomonium, open charm and bottom mesons, hyperons, excited nucleons and heavy baryons, and tetraquark and pentaquark candidates. A reported product branching fraction or ratio with unknown denominator cannot be converted to an absolute branching fraction without additional data. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG mesons and baryons</a></p>
+<h3 id="pions-and-eta">Pions and eta</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pi+ -&gt; mu+ nu_mu (gamma)</code></td>
+<td>99.98770% ; 9.998770e-1</td>
+<td>Almost every charged pion makes a muon. Charge-conjugate for the negative pion.</td>
+</tr>
+<tr>
+<td><code>pi+ -&gt; e+ nu_e (gamma)</code></td>
+<td>0.01230% ; 1.230e-4</td>
+<td>Direct positron channel, helicity suppressed relative to the muon channel.</td>
+</tr>
+<tr>
+<td><code>pi+ -&gt; mu+ nu_mu gamma</code></td>
+<td>0.0200% ; 2.00e-4</td>
+<td>Cut-defined radiative subset of the muon branch.</td>
+</tr>
+<tr>
+<td><code>pi+ -&gt; e+ nu_e gamma</code></td>
+<td>0.0000739% ; 7.39e-7</td>
+<td>Cut-defined radiative subset of the electronic branch.</td>
+</tr>
+<tr>
+<td><code>pi+ -&gt; pi0 e+ nu_e</code></td>
+<td>0.000001036% ; 1.036e-8</td>
+<td>Pion beta decay.</td>
+</tr>
+<tr>
+<td><code>pi+ -&gt; e+ nu_e e+ e-</code></td>
+<td>0.00000032% ; 3.2e-9</td>
+<td>Charged pion decay with an extra electron–positron pair.</td>
+</tr>
+<tr>
+<td><code>pi0 -&gt; gamma gamma</code></td>
+<td>98.823% ; 9.8823e-1</td>
+<td>Two photons.</td>
+</tr>
+<tr>
+<td><code>pi0 -&gt; gamma e+ e-</code></td>
+<td>1.174% ; 1.174e-2</td>
+<td>Dalitz decay, one photon converts internally.</td>
+</tr>
+<tr>
+<td><code>pi0 -&gt; e+ e- e+ e-</code></td>
+<td>0.00334% ; 3.34e-5</td>
+<td>Two internally converted virtual photons.</td>
+</tr>
+<tr>
+<td><code>pi0 -&gt; e+ e-</code></td>
+<td>0.00000646% ; 6.46e-8</td>
+<td>Very rare electronic pair.</td>
+</tr>
+<tr>
+<td><code>pi0 -&gt; gamma positronium</code></td>
+<td>0.000000182% ; 1.82e-9</td>
+<td>Photon plus a bound electron–positron state.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; gamma gamma</code></td>
+<td>≈39.4% ; ≈3.94e-1</td>
+<td>Two photons.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; 3 pi0</code></td>
+<td>≈32.6% ; ≈3.26e-1</td>
+<td>Three neutral pions.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; pi+ pi- pi0</code></td>
+<td>23.02% ; 2.302e-1</td>
+<td>Three pions, two charged.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; pi+ pi- gamma</code></td>
+<td>4.28% ; 4.28e-2</td>
+<td>Charged pion pair with photon.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; e+ e- gamma</code></td>
+<td>0.696% ; 6.96e-3</td>
+<td>Dalitz pair with photon.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; mu+ mu- gamma</code></td>
+<td>0.0298% ; 2.98e-4</td>
+<td>Muon pair with photon.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; pi0 gamma gamma</code></td>
+<td>0.0255% ; 2.55e-4</td>
+<td>Neutral pion with two photons.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; pi+ pi- e+ e- (gamma)</code></td>
+<td>0.0276% ; 2.76e-4</td>
+<td>Pion pair and electronic pair.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; mu+ mu-</code></td>
+<td>0.00058% ; 5.8e-6</td>
+<td>Rare muon pair.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; e+ e- e+ e-</code></td>
+<td>0.00240% ; 2.40e-5</td>
+<td>Two electronic pairs.</td>
+</tr>
+<tr>
+<td><code>eta -&gt; mu+ mu- mu+ mu-</code></td>
+<td>0.00000050% ; 5.0e-9</td>
+<td>Very rare two-muon-pair mode.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-pi-plus-minus.pdf">PDG charged pion</a> · <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-pi-zero.pdf">Neutral pion</a> · <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-eta.pdf">Eta</a></p>
+<h3 id="kaons">Kaons</h3>
+<p>Define <code>K_e3(neutral)</code> as the sum of <code>pi- e+ nu_e</code> and <code>pi+ e- anti-nu_e</code>. Use the same definition with muons for <code>K_mu3(neutral)</code>. When producing a coherent <code>K0</code> or <code>anti-K0</code>, propagate neutral-kaon mixing and regeneration as required. The KS and KL rows below apply to the defined short- and long-lived states.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>K+ -&gt; mu+ nu_mu (gamma)</code></td>
+<td>63.56% ; 6.356e-1</td>
+<td>Dominant leptonic channel.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi+ pi0 (gamma)</code></td>
+<td>20.67% ; 2.067e-1</td>
+<td>Two pions.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi+ pi+ pi-</code></td>
+<td>5.583% ; 5.583e-2</td>
+<td>Three charged pions.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi0 e+ nu_e</code></td>
+<td>5.07% ; 5.07e-2</td>
+<td>Electronic semileptonic channel.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi0 mu+ nu_mu</code></td>
+<td>3.352% ; 3.352e-2</td>
+<td>Muonic semileptonic channel.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi+ pi0 pi0</code></td>
+<td>1.760% ; 1.760e-2</td>
+<td>Charged pion and two neutral pions.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi+ pi- e+ nu_e</code></td>
+<td>0.004247% ; 4.247e-5</td>
+<td>Two pions and electronic weak pair.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi0 pi0 e+ nu_e</code></td>
+<td>0.00255% ; 2.55e-5</td>
+<td>Two neutral pions and electronic weak pair.</td>
+</tr>
+<tr>
+<td><code>K+ -&gt; pi+ nu anti-nu</code></td>
+<td>0.0000000096% ; 9.6e-11</td>
+<td>Observed rare neutral-current channel. Number is the preliminary 2016–2024 NA62 combination, not a speculative mode.</td>
+</tr>
+<tr>
+<td><code>K_S -&gt; pi+ pi-</code></td>
+<td>69.20% ; 6.920e-1</td>
+<td>Dominant short-kaon mode.</td>
+</tr>
+<tr>
+<td><code>K_S -&gt; pi0 pi0</code></td>
+<td>30.69% ; 3.069e-1</td>
+<td>Two neutral pions.</td>
+</tr>
+<tr>
+<td><code>K_S -&gt; K_e3(neutral)</code></td>
+<td>0.0714% ; 7.14e-4</td>
+<td>Electronic semileptonic mode, summed over charges.</td>
+</tr>
+<tr>
+<td><code>K_S -&gt; K_mu3(neutral)</code></td>
+<td>0.0456% ; 4.56e-4</td>
+<td>PDG tabulation derives this from an electronic-mode relation, so retain its model convention.</td>
+</tr>
+<tr>
+<td><code>K_S -&gt; gamma gamma</code></td>
+<td>0.000263% ; 2.63e-6</td>
+<td>Two photons.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; K_e3(neutral)</code></td>
+<td>40.55% ; 4.055e-1</td>
+<td>Electronic semileptonic modes.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; K_mu3(neutral)</code></td>
+<td>27.04% ; 2.704e-1</td>
+<td>Muonic semileptonic modes.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; 3 pi0</code></td>
+<td>19.52% ; 1.952e-1</td>
+<td>Three neutral pions.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; pi+ pi- pi0</code></td>
+<td>12.54% ; 1.254e-1</td>
+<td>Three pions.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; pi+ pi- (gamma)</code></td>
+<td>0.1967% ; 1.967e-3</td>
+<td>CP-violating two-pion mode, with the listing’s radiation convention.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; pi0 pi0</code></td>
+<td>0.0864% ; 8.64e-4</td>
+<td>CP-violating two-neutral-pion mode.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; gamma gamma</code></td>
+<td>0.0547% ; 5.47e-4</td>
+<td>Two photons.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; pi0 gamma gamma</code></td>
+<td>0.0001273% ; 1.273e-6</td>
+<td>Neutral pion with two photons.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; e+ e- gamma</code></td>
+<td>0.00094% ; 9.4e-6</td>
+<td>Electron pair and photon.</td>
+</tr>
+<tr>
+<td><code>K_L -&gt; mu+ mu- gamma</code></td>
+<td>0.0000359% ; 3.59e-7</td>
+<td>Muon pair and photon.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://pdg.lbl.gov/encoder_listings/s010.pdf">PDG charged kaon</a> · <a href="https://pdg.lbl.gov/encoder_listings/s012.pdf">Short kaon</a> · <a href="https://pdg.lbl.gov/encoder_listings/s013.pdf">Long kaon</a> · <a href="https://arxiv.org/abs/2604.12649">NA62 2026 preliminary rare-kaon result</a></p>
+<h3 id="nucleons-lambda-and-heavy-hadron-examples">Nucleons, lambda and heavy-hadron examples</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>BR % ; fraction</th>
+<th>Plain English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>n -&gt; p e- anti-nu_e (gamma)</code></td>
+<td>≈100% ; ≈1</td>
+<td>Free neutron beta decay, radiation-inclusive continuum benchmark. Its Q value is about 0.782 MeV and its mean lifetime is roughly 880 s. Bound neutrons require a nuclear calculation.</td>
+</tr>
+<tr>
+<td><code>n -&gt; p e- anti-nu_e gamma</code></td>
+<td>0.335% ; 3.35e-3</td>
+<td>RDK II subset with a photon of about 14–782 keV. RDK II measured a separate 0.582% in its roughly 0.4–14 keV interval.</td>
+</tr>
+<tr>
+<td><code>n -&gt; H_atom anti-nu_e</code></td>
+<td>≈0.0004% ; ≈4e-6, theory scale</td>
+<td>Bound beta channel, in which the electron is born bound to the proton. <code>H_atom</code> here denotes hydrogen.</td>
+</tr>
+<tr>
+<td><code>p</code></td>
+<td>No established decay</td>
+<td>Treat the proton as stable in vacuum SM simulations. Nuclear transitions of a bound proton are separate processes.</td>
+</tr>
+<tr>
+<td><code>Lambda0 -&gt; p pi-</code></td>
+<td>64.1% ; 6.41e-1</td>
+<td>Proton and negative pion.</td>
+</tr>
+<tr>
+<td><code>Lambda0 -&gt; n pi0</code></td>
+<td>35.9% ; 3.59e-1</td>
+<td>Neutron and neutral pion. The two leading lambda entries are rounded fit values.</td>
+</tr>
+<tr>
+<td><code>Lambda0 -&gt; n gamma</code></td>
+<td>0.083% ; 8.3e-4</td>
+<td>Rare radiative hyperon mode.</td>
+</tr>
+<tr>
+<td><code>Lambda0 -&gt; p e- anti-nu_e</code></td>
+<td>0.0834% ; 8.34e-4</td>
+<td>Electronic semileptonic hyperon decay.</td>
+</tr>
+<tr>
+<td><code>Lambda0 -&gt; p mu- anti-nu_mu</code></td>
+<td>0.0151% ; 1.51e-4</td>
+<td>Muonic semileptonic hyperon decay.</td>
+</tr>
+<tr>
+<td><code>D0 -&gt; K- e+ nu_e</code></td>
+<td>3.548% ; 3.548e-2</td>
+<td>Electronic charm decay, BESIII measurement.</td>
+</tr>
+<tr>
+<td><code>D0 -&gt; K- mu+ nu_mu</code></td>
+<td>3.445% ; 3.445e-2</td>
+<td>Muonic charm decay, BESIII measurement.</td>
+</tr>
+<tr>
+<td><code>D+ -&gt; anti-K0 e+ nu_e</code></td>
+<td>8.928% ; 8.928e-2</td>
+<td>Electronic charm decay, BESIII measurement.</td>
+</tr>
+<tr>
+<td><code>D+ -&gt; anti-K0 mu+ nu_mu</code></td>
+<td>8.770% ; 8.770e-2</td>
+<td>Muonic charm decay, BESIII measurement.</td>
+</tr>
+<tr>
+<td><code>D+ -&gt; K- pi+ pi+</code></td>
+<td>9.38% ; 9.38e-2</td>
+<td>Hadronic charm example, PDG 2025 benchmark.</td>
+</tr>
+<tr>
+<td><code>B+ -&gt; J/psi K+</code></td>
+<td>≈0.102% ; ≈1.02e-3</td>
+<td>Charged B produces charmonium and a kaon. The charmonium decays separately.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://arxiv.org/abs/1603.00243">RDK II free neutron</a> · <a href="https://ccwww.kek.jp/pdg/2025/listings/rpp2025-list-n.pdf">PDG neutron listing</a> · <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-lambda.pdf">PDG 2026 lambda</a> · <a href="https://doi.org/10.1103/3fnf-x8k8">BESIII charm results</a> · <a href="https://pdg.lbl.gov/2025/tables/rpp2025-sum-mesons.pdf">PDG charm and bottom meson summaries</a></p>
+<p>For a complete chain, use the specific parent entries for K*, rho, omega, phi, eta prime, D, Ds, B, Bs, Bc, J/psi and higher quarkonia, as well as Sigma, Xi, Omega and heavy baryons. Their modes are accessible through the <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG parent index</a> and SQLite edition below. For applications such as B⁰ mixing or correlated decays, use a decay generator that can implement time evolution and the selected amplitude model. Hadronization fractions, conditional resonance yields and detector appearance rates are separate quantities.</p>
+<h2 id="rare-searches-and-speculative-processes">Rare searches and speculative processes</h2>
+<h3 id="rare-sm-channels-and-symmetry-tests">Rare SM channels and symmetry tests</h3>
+<p>These examples supply <strong>limits, theory context or definitions</strong>. A rate measured for one category is not a default rate for related searches.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Result or treatment</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>t -&gt; c gamma</code>, <code>t -&gt; c g</code>, <code>t -&gt; c Z</code>, <code>t -&gt; c H</code> and corresponding u channels</td>
+<td>No observed branching fraction to sample; SM loop amplitudes are highly suppressed</td>
+<td>A rare SM process can also probe new interactions. Specify a model and order for any simulated rate. <a href="https://arxiv.org/abs/hep-ph/0210360">SM rare-top calculation</a> · <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-t-quark.pdf">PDG top listing</a></td>
+</tr>
+<tr>
+<td><code>W+ -&gt; pi+ gamma</code>, <code>rho+ gamma</code>, <code>K+ gamma</code>, <code>D_s+ gamma</code></td>
+<td>95% CL BR limits respectively <code>&lt;1.9e-6</code>, <code>&lt;5.2e-6</code>, <code>&lt;1.7e-6</code>, <code>&lt;6e-4</code></td>
+<td>Allowed rare exclusive meson–photon final states; do not sample at the limits. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-w-boson.pdf">PDG W listing</a></td>
+</tr>
+<tr>
+<td><code>Z -&gt; pi0 gamma</code>, <code>eta gamma</code>, <code>rho0 gamma</code>, <code>omega gamma</code>, <code>eta'(958) gamma</code>, <code>phi gamma</code></td>
+<td>95% CL BR limits respectively <code>&lt;2.01e-5</code>, <code>&lt;5.1e-5</code>, <code>&lt;4.0e-6</code>, <code>&lt;3.9e-6</code>, <code>&lt;4.2e-5</code>, <code>&lt;7e-7</code></td>
+<td>Exclusive meson–photon searches. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-z-boson.pdf">PDG Z listing</a></td>
+</tr>
+<tr>
+<td><code>Z -&gt; gamma gamma</code></td>
+<td>Search limit <code>BR&lt;1.46e-5</code> at 95% CL</td>
+<td>An on-shell spin-one Z cannot decay into two identical real photons under the standard Landau–Yang assumptions. The limit is a symmetry test. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-z-boson.pdf">PDG Z listing</a></td>
+</tr>
+<tr>
+<td><code>Z -&gt; gamma gamma gamma</code></td>
+<td><code>BR&lt;2.2e-6</code> at 95% CL</td>
+<td>Rare allowed three-photon search. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-z-boson.pdf">PDG Z listing</a></td>
+</tr>
+<tr>
+<td><code>mu+ -&gt; e+ gamma</code></td>
+<td><code>BR&lt;1.5e-13</code> at 90% CL, or <code>&lt;1.5e-11%</code></td>
+<td>Charged lepton flavor violation without neutrinos, distinct from ordinary radiative muon decay. Tiny active-neutrino mass effects are far below this benchmark. <a href="https://arxiv.org/abs/2504.15711">MEG II</a></td>
+</tr>
+<tr>
+<td><code>mu- -&gt; e- e+ e-</code>, <code>mu- -&gt; e- gamma gamma</code></td>
+<td><code>BR&lt;1.0e-12</code>, <code>&lt;7.2e-11</code> at 90% CL</td>
+<td>Searches without ordinary neutrino daughters. <a href="https://pdg.lbl.gov/2026/listings/rpp2026-list-muon.pdf">PDG muon listing</a></td>
+</tr>
+<tr>
+<td><code>tau -&gt; l gamma</code>, <code>tau -&gt; l l l</code>, <code>Z -&gt; e mu</code>, <code>H -&gt; mu tau</code></td>
+<td>No established signal; individual limits differ by mode</td>
+<td>Charged lepton flavor violation searches. See each parent listing and charge convention. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG particle listings</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="speculative-or-unobserved-new-physics-hypotheses">Speculative or unobserved new-physics hypotheses</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Result or treatment</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>p -&gt; e+ pi0</code>, <code>p -&gt; mu+ pi0</code>, <code>p -&gt; K+ anti-nu</code></td>
+<td>Examples of lower limits on <strong>partial lifetimes</strong>, <code>2.4e34</code>, <code>1.6e34</code>, <code>5.9e33</code> years, respectively, at 90% CL in the cited searches</td>
+<td>Baryon-number violation in extensions. A lifetime lower bound is not a branching fraction. The K search does not resolve neutrino versus antineutrino experimentally. <a href="https://arxiv.org/abs/2010.16098">Super-Kamiokande pion modes</a> · <a href="https://arxiv.org/abs/1408.1195">Kaon mode</a></td>
+</tr>
+<tr>
+<td><code>H -&gt; invisible BSM</code>, <code>H -&gt; X X</code>, <code>nu_i -&gt; nu_j + light boson</code>, <code>n -&gt; dark final state</code></td>
+<td>Model-dependent; use bounds or an explicit scenario</td>
+<td>Non-SM or exotic channels. Separate an invisible search from known SM neutrinos, and specify new masses, couplings and lifetime assumptions before sampling. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG searches and parent records</a></td>
+</tr>
+</tbody>
+</table>
+<p>Neutrinoless double-beta decay is a <strong>nuclear</strong> transition, <code>(A,Z) -&gt; (A,Z+2) + e- + e-</code>, with isotope-specific half-life limits. It is distinct from ordinary two-neutrino double beta decay. No free-neutrino branching fraction can be read from such a search. <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG double-beta entries</a></p>
+<h2 id="using-the-complete-pdg-data-for-simulation">Using the complete PDG data for simulation</h2>
+<p>Use the <a href="https://pdg.lbl.gov/2026/api/index.html">official 2026 SQLite download</a> for bulk reference, or click the parent in <a href="https://pdg.lbl.gov/2026/listings/particle_properties.html">PDG Particle Listings</a> for a review with all footnotes. This Markdown does not carry a local copy of the database. The schema example below follows PDG’s documented join and covers top-level <strong>exclusive summary entries</strong> with numerical data. Change or remove the <code>data_type</code> filter to inspect other classes. Export a reviewed partition for each simulated parent. The bulk data also carry overlapping classes, and the database’s detailed listings and literature measurements may have entries without a summary value.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sql"><code class="sourceCode sql"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> <span class="kw">id</span>.parent_pdgid <span class="kw">AS</span> parent_id,</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>       <span class="kw">id</span>.pdgid <span class="kw">AS</span> mode_id,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>       <span class="kw">id</span>.description <span class="kw">AS</span> mode_description,</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>       d.<span class="fu">value</span> <span class="kw">AS</span> branching_fraction,</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>       d.limit_type,</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>       d.value_type,</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>       d.display_value_text</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> pdgid <span class="kw">AS</span> <span class="kw">id</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="kw">JOIN</span> pdgdata <span class="kw">AS</span> d <span class="kw">ON</span> d.pdgid_id <span class="op">=</span> <span class="kw">id</span>.<span class="kw">id</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> d.edition <span class="op">=</span> <span class="st">&#39;2026&#39;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> <span class="kw">id</span>.data_type <span class="op">=</span> <span class="st">&#39;BFX&#39;</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span> <span class="kw">id</span>.parent_pdgid, <span class="kw">id</span>.<span class="kw">sort</span>;</span></code></pre></div>
+<p>For structured daughters, use the <code>pdgdecay</code> records or the Python API’s decay products. Preserve the edition, mode ID, particle/conjugation labels, cuts, source and whether the number is a fit, limit or estimate. For validation, check electric charge conservation, thresholds and category overlap, then compare the chosen exclusive total with unity within documented rounding or the explicit remainder. A useful simulation record has fields <code>parent_pdg_id</code>, <code>daughters</code>, <code>br_fraction</code>, <code>status</code>, <code>condition</code>, <code>source</code>, and <code>model_version</code>. This catalog’s data come from the sources linked in each section, centered on the 2026 Review of Particle Physics. <a href="https://pdgapi.lbl.gov/doc/schema.html">PDG database schema and license</a> · <a href="https://pdgapi.lbl.gov/doc/pythonapi.html">PDG Python API</a></p>
+
+</main>
+</html>

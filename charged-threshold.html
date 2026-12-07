@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · The fourth charged state at the W threshold</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/charged-threshold.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="viz-header">
+  <p><a href="atlas.html">Atlas</a> / Three generations, three depths</p>
+  <h1>The fourth charged state at the W threshold</h1>
+  <p>Compare the opening of the Wν decay channel with two possibilities for the charged amplitude. Both have the same threshold. One starts with a charged mode and the other has only a continuum near the opening.</p>
+</header>
+
+<section aria-labelledby="threshold-title">
+  <h2 id="threshold-title">The Wν partial width</h2>
+  <form id="charged-controls" class="viz-controls">
+    <label>Illustrative mass (GeV) <input id="charged-mass" type="range" min="80.4" max="125" step="0.1" value="105"><output id="charged-mass-value">105.0</output></label>
+    <label>Relative weak coupling |U| <input id="charged-coupling" type="range" min="0.02" max="1" step="0.01" value="1"><output id="charged-coupling-value">1.00</output></label>
+    <button type="reset">Reset benchmark</button>
+  </form>
+  <figure>
+    <div class="viz-scroll" tabindex="0" role="region" aria-label="Partial width chart">
+      <canvas class="round-canvas" data-width-plot width="1000" height="390" role="img" aria-label="W neutrino partial width versus parent mass, with the W threshold and the selected benchmark marked."></canvas>
+    </div>
+    <figcaption>The solid turquoise curve shows the selected coupling. The dashed gray curve shows unit coupling. The stable-W, massless-neutrino benchmark opens at 80.3625 GeV. The curve starts quadratically and scales with |U|². Close to the physical threshold, a rate for the actual fermion final states needs the finite W width.</figcaption>
+  </figure>
+  <dl class="viz-readout">
+    <dt>Wν partial width at the selected mass</dt><dd id="charged-width"></dd>
+    <dt>Leading pole position if the mode already exists (GeV)</dt><dd id="charged-position"></dd>
+    <dt>Relative squared weak vertex</dt><dd id="charged-vertex"></dd>
+    <dt>Production strength</dt><dd>Requires a production current and an observable. The partial width alone leaves it undetermined.</dd>
+  </dl>
+</section>
+<section class="viz-section" aria-labelledby="amplitude-title">
+  <h2 id="amplitude-title">Same branch point, two amplitudes</h2>
+  <p><a href="tour.html#basin-test">Return to the Guided Tour</a></p>
+  <figure>
+    <div class="viz-scroll" tabindex="0" role="region" aria-label="Complex energy comparison">
+      <canvas class="round-canvas" data-pole-plot width="1000" height="335" role="img" aria-label="Two complex energy diagrams with a W neutrino cut in both panels and a charged pole only in the panel with a pre-existing mode."></canvas>
+    </div>
+    <figcaption>Both panels use the same real-energy range. The vertical separation is schematic. The violet marker is the continued pole, with leading displacement −iΓ/2 when Wν is the only width. The gold line is the Wν branch cut. The continuum example has a smooth background and an opening at threshold without a nearby pole.</figcaption>
+  </figure>
+  <details>
+    <summary>Calculation and assumptions</summary>
+    <p>Γ<sub>Wν</sub> = G<sub>F</sub>|U|²M³(1−x)²(1+2x)/(8π√2), with x = m<sub>W</sub>²/M² and G<sub>F</sub> = 1.1663787 × 10<sup>−5</sup> GeV<sup>−2</sup>. The dashed curve uses unit coupling. The solid curve uses the selected coupling. The 105 GeV mass comes from an endpoint extrapolation of the charged-lepton ladder. The pole position uses an on-shell mass convention and the leading weak-coupling term. The Wν residue scales as |U|² at this order. The Fractus fourth-return dynamics still need to supply the inverse propagator and transition current.</p>
+    <p><a href="evidence/fourth-charged-fold-results.html">Archived benchmark and FRA-161</a> · <a href="https://arxiv.org/pdf/1510.03456#page=7">Charged-singlet example, Eq. (2.18)</a></p>
+  </details>
+</section>
+<p class="viz-return"><a href="index.html#fourth-charged-state">Return to the fourth charged state passage</a> · <a href="index.html#appendix-c-3">Read the C.3 failure condition</a></p>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>

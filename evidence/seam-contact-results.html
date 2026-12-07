@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three charged currents on the two-pin seam · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="three-charged-currents-on-the-two-pin-seam">Three charged currents on the two-pin seam</h1>
+<p>5 December 2026 · Follow-up to the <a href="../availability.html#research-archive">geometry tests</a>. The loop parameters are frozen at the earlier fit to the solar weight and the gap ratio. The following are model calculations.</p>
+<h2 id="a-phase-independent-test-of-neighboring-depths">A phase-independent test of neighboring depths</h2>
+<p>Take normal ordering, the solar benchmark tan²θ₁₂ = m₁/m₂ and a vanishing electron–tau entry of the full Majorana matrix. Allow arbitrary Dirac and Majorana phases. The sharp bound is</p>
+<pre><code>sin²θ₁₃ ≤ tan²θ₂₃ × m₁m₂/(m₃² − m₁m₂).</code></pre>
+<p>To see this, write s = sin²θ₁₂, D = m₂ exp(iα) − m₁ and S = (1−s)m₁ + s m₂ exp(iα). Expanding the zero gives sin θ₁₃ ≤ tan θ₂₃ √[s(1−s)] |D|/(m₃−|S|) by the triangle inequality. Put h = |cos(α/2)|. The solar benchmark gives |S| = 2s m₂ h and |D|² = (m₁+m₂)² − 4m₁m₂ h². Differentiating the ratio gives its maximum at h = (m₁+m₂)/(2m₃). Substitution gives the displayed bound. The other two phases can align the terms at this maximum. The script constructs a saturating complex mass matrix and checks its zero.</p>
+<p>At the frozen atmospheric center the largest possible reactor angle is 7.03°. Conversely the Daya Bay center requires θ₂₃ ≥ 48.28° with the solar and splitting inputs central. The earlier 48.5° result imposed a real opposite-parity texture. At the eight corners of the archived marginal 3σ solar and splitting ranges, the lower bound ranges from 45.25° to 51.14° holding the reactor measurement central. This sensitivity is appreciable and is not a joint confidence limit. The bound applies to the full light-matrix zero. A zero in the elementary triplet alone can generate a nonzero effective end-to-end link. <a href="step-angle-check.html">NuFIT inputs</a> · <a href="https://arxiv.org/html/2406.01007">Daya Bay</a></p>
+<h2 id="can-three-copies-of-one-contact-select-just-three-modes">Can three copies of one contact select just three modes?</h2>
+<p>On the full circle of length 2π, assume a uniform weak interaction and three normalized orthogonal currents obtained by translating the same profile by 0, 2π/3 and 4π/3. Let P project onto the fitted two even bound modes and the odd sine mode. A complete three-mode description requires the mean squared projection into these modes to equal one.</p>
+<p>The translation splits Fourier harmonics into three classes by their integer index modulo 3. Orthogonality of the three translates forces the seed profile to have squared norm 1/3 in each class, by the three-point discrete Fourier transform. The span of its three translates contains exactly one direction in each class. Hence its total overlap with P is bounded by the sum of the three largest eigenvalues, one from each class, of P restricted to that class. Choosing the leading direction in each class attains the bound. This optimizes over profile shapes and displacements.</p>
+<p>For each normalized even bound mode with eigenvalue −k², the Fourier coefficient at n is 2[Aψ(0)+(−1)ⁿBψ(π)]/[√(2π)(n²+k²)], from the point-source wave equation. The odd sine occupies n = ±1. The three largest restricted eigenvalues are 0.706914, 0.945882 and 0.945882. Therefore <strong>at least 13.38% of the squared current overlap, averaged over the three families, lies above the third mode</strong>. With |n| ≤ 1000 the unused Fourier norm brackets the optimal fraction between 0.1337740777 and 0.1337740793 to the displayed outward rounding. This is a bound on coupling strength, not an event-rate deficit.</p>
+<p>The odd mode gives another check. Its three real translated amplitudes sum to zero because the three shifted first harmonics sum to zero pointwise. For a unit-normalized third column near the measured mixing pattern this requires tan θ₁₃ = |cos θ₂₃ − sin θ₂₃|. At the Daya Bay center the two atmospheric solutions are 39.02° and 50.98°. These apply to an attempted real three-state identification. In a tower model the experimental comparison requires propagation with the additional modes.</p>
+<h2 id="where-the-extra-strength-goes">Where the extra strength goes</h2>
+<p>The next even wave has wavenumber q satisfying πq + arctan(A/q) + arctan(B/q) = 2π. Its left boundary fixes the wave to be proportional to cos(qx) − (A/q)sin(qx) on the half circle. The first positive even root is q = 1.44711, below the second odd wavenumber 2. Scaling the spectrum to the atmospheric splitting gives <strong>Δm²₄₁ = 0.003201 eV²</strong>, compared with Δm²₃₁ = 0.002511 eV². The fourth state is close enough in mass that a large gap cannot justify discarding it.</p>
+<p>As examples use three disjoint contacts with profile cos(πt/2w)/√w for |t| ≤ w, zero outside, where t measures distance from each contact center. At the previously reactor-calibrated displacement of 0.2322 radians the following fractions follow by integrating against the normalized modes. The second and third family labels can be exchanged.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Half-width</th>
+<th>First three, electron / second / third</th>
+<th>Fourth alone, electron / second / third</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>π/6</td>
+<td>65.4% / 24.0% / 25.8%</td>
+<td>3.1% / 6.5% / 25.7%</td>
+</tr>
+<tr>
+<td>π/3</td>
+<td>88.4% / 53.8% / 47.3%</td>
+<td>0.6% / 9.5% / 36.6%</td>
+</tr>
+</tbody>
+</table>
+<p>The bounds and example weights do not assign experimental significance. A survival or appearance probability needs coherent propagation with the full mixing amplitudes, source and detector assumptions, and comparison to data.</p>
+<h2 id="can-a-scalar-potential-fix-the-displacement">Can a scalar potential fix the displacement?</h2>
+<p>Both fitted pins lie at reflection-fixed points. Unequal strengths preserve the reflection that sends x to −x. A nondegenerate even electron eigenfunction of a reflection-symmetric charged operator, sampled by an even weak profile, has zero overlap with the odd third state. A relative lean requires a physical source of reflection breaking.</p>
+<p>There is a stronger obstruction to exact three-mode closure. Suppose charged and neutral operators on the same connected circle share a scalar kinetic term and boundary conditions, have a continuous real potential difference V, and the weak current is the ordinary spatial overlap. If three orthonormal charged eigenfunctions all lie in the first three neutral modes, they span that space. Both operators then preserve it, so multiplication by V preserves it. The characteristic polynomial of this finite restriction gives p(V(x))ψ₁(x) = 0 for the positive neutral ground state. Consequently V takes values in a finite set. Continuity forces it to be constant. The nondegenerate low eigenfunctions then coincide and yield only trivial mixing. Changing a point-pin strength also changes the derivative jump of the nonvanishing ground mode, which precludes an exactly shared domain on this subspace. This argument concerns exact closure and a flat weak profile. It gives no numerical bound on approximate closure for arbitrary distinct currents.</p>
+<p>A substantive next model would specify an internal family degree of freedom or a weak-current profile derived from the charged sector and calculate its higher-mode couplings. Geometric localization has precedents. The two-pin spectrum and the bounds above depend on the stated Fractus toy geometry. <a href="https://arxiv.org/abs/2011.01237">Localized lepton models</a> · <a href="../availability.html#research-archive">Reproduction script</a></p>
+<h2 id="what-the-fourth-mode-does-during-flight">What the fourth mode does during flight</h2>
+<p>[Codex, 5 December] Propagate every resolved mode coherently in vacuum for the two finite contact widths above, with the earlier calibrated displacement fixed. A flavor survival probability is the squared magnitude of the sum of its mode weights times their propagation phases. At the distance-to-energy ratio where states 1 and 3 first accumulate a relative phase of π (about 494 km/GeV), the following calculations use the same normalized source and detector. The three-mode comparison conditions on the first three and normalizes their weights to sum to one. To isolate sensitivity to the fourth state’s distinct frequency, a separate control gives it the third state’s phase while retaining every weight and every other phase.</p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Contact half-width</th>
+<th style="text-align: right;">Electron survival, all modes</th>
+<th style="text-align: right;">Electron survival, conditional first three</th>
+<th style="text-align: right;">Electron survival, fourth phase set to third</th>
+<th style="text-align: right;">Third-family survival, all modes / fourth phase set to third</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>π/6</td>
+<td style="text-align: right;">22.74%</td>
+<td style="text-align: right;">91.68%</td>
+<td style="text-align: right;">21.86%</td>
+<td style="text-align: right;">18.18% / 30.82%</td>
+</tr>
+<tr>
+<td>π/3</td>
+<td style="text-align: right;">71.35%</td>
+<td style="text-align: right;">89.62%</td>
+<td style="text-align: right;">71.02%</td>
+<td style="text-align: right;">36.24% / 44.94%</td>
+</tr>
+</tbody>
+</table>
+<p>At this particular distance-to-energy ratio the distinct fourth frequency changes electron survival by less than one percentage point in either example, while its effect on the third family reaches 8.70 to 12.64 percentage points. The much larger difference from the conditional electron calculation includes redistribution of weights and interference throughout the tower. It cannot be assigned to mode four alone. Repeating at half and twice the ratio changes both the size and the sign of some effects. The tests use monochromatic waves and omit matter, detector response and averaging over energy and baseline. They describe the toy model, without fitting measured event spectra.</p>
+<p>The <a href="seam_loop_propagation.py">propagation script</a> uses the analytic even and odd wavefunctions, splits contact integrals at the pins, and compares harmonic cutoffs 64 and 128. All tabulated probabilities and control differences agreed within 0.0001 at the three sampled ratios. At cutoff 128 the omitted squared overlap is below 0.0000024 in every current.</p>
+
+</main>
+</html>

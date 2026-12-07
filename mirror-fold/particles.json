@@ -1,0 +1,904 @@
+{
+  "pivot_gev": 172.56,
+  "electroweak_vev_gev": 246,
+  "hinges": [
+    {
+      "id": "top-like",
+      "mass_gev": 172.56,
+      "assumption": "Each aligned pair uses the same top-like Dirac mass. With one Higgs doublet and v = 246 GeV, this corresponds to an illustrative neutrino Yukawa coupling of about 0.99."
+    },
+    {
+      "id": "larger-dirac",
+      "mass_gev": 500,
+      "assumption": "Use a larger common Dirac mass and the same light spectrum. With one Higgs doublet and v = 246 GeV, this would take a neutrino Yukawa coupling of about 2.9. This is a tree-level comparison."
+    }
+  ],
+  "origin": "../w-manifold/data/{layout,particles}.yaml",
+  "benchmark": {
+    "ordering": "normal",
+    "lightest_ev": 0.027,
+    "delta_m21_squared_ev2": 0.000074,
+    "delta_m31_squared_ev2": 0.0025,
+    "alignment": "Common diagonal Dirac input at the top-quark reference mass. Extra left-right masses are independent illustrative choices."
+  },
+  "references": {
+    "pdg": [
+      "Particle Data Group (2026)",
+      "https://pdg.lbl.gov/2026/listings/particle_properties.html"
+    ],
+    "oscillation": [
+      "PDG · Neutrino masses, mixing and oscillations (2025 update)",
+      "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf"
+    ],
+    "ew": [
+      "PDG · Top quark and the electroweak scale (2026)",
+      "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-top-quark.pdf"
+    ],
+    "minkowski": [
+      "Minkowski (1977)",
+      "https://doi.org/10.1016/0370-2693(77)90435-X"
+    ],
+    "yanagida": [
+      "Yanagida (1979 workshop, 1980 journal treatment)",
+      "https://doi.org/10.1143/PTP.64.3.1103"
+    ],
+    "grs": [
+      "Gell-Mann, Ramond and Slansky (1979)",
+      "https://arxiv.org/abs/1306.4669"
+    ],
+    "glashow": [
+      "Glashow (1979 lectures, 1980 proceedings)",
+      "https://inspirehep.net/literature/144466"
+    ],
+    "ms80": [
+      "Mohapatra and Senjanović (1980)",
+      "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.44.912"
+    ],
+    "ps": [
+      "Pati and Salam (1974)",
+      "https://doi.org/10.1103/PhysRevD.10.275"
+    ],
+    "mp": [
+      "Mohapatra and Pati (1975)",
+      "https://doi.org/10.1103/PhysRevD.11.2558"
+    ],
+    "sm": [
+      "Senjanović and Mohapatra (1975)",
+      "https://doi.org/10.1103/PhysRevD.12.1502"
+    ],
+    "mw": [
+      "Magg and Wetterich (1980)",
+      "https://doi.org/10.1016/0370-2693(80)90825-4"
+    ],
+    "sv": [
+      "Schechter and Valle (1980)",
+      "https://doi.org/10.1103/PhysRevD.22.2227"
+    ],
+    "lsw": [
+      "Lazarides, Shafi and Wetterich (1981)",
+      "https://doi.org/10.1016/0550-3213(81)90354-0"
+    ],
+    "ms81": [
+      "Mohapatra and Senjanović (1981)",
+      "https://doi.org/10.1103/PhysRevD.23.165"
+    ],
+    "scalar": [
+      "Maiezza, Senjanović and Vasquez · Left-right Higgs spectrum (2017)",
+      "https://arxiv.org/abs/1612.09146"
+    ],
+    "flavor": [
+      "Maiezza, Nemevšek and Nesti · Perturbativity and scalar mass scales (2016)",
+      "https://doi.org/10.1103/PhysRevD.94.035008"
+    ],
+    "fy": [
+      "Fukugita and Yanagida · Leptogenesis (1986)",
+      "https://inspirehep.net/literature/226949"
+    ],
+    "duality": [
+      "Akhmedov and Frigerio · Left-right seesaw duality (2006)",
+      "https://arxiv.org/abs/hep-ph/0509299"
+    ]
+  },
+  "groups": {
+    "standard": [
+      "Established physics",
+      [
+        "pdg",
+        "oscillation",
+        "ew"
+      ]
+    ],
+    "seesaw": [
+      "Type I seesaw",
+      [
+        "minkowski",
+        "yanagida",
+        "grs",
+        "glashow",
+        "ms80"
+      ]
+    ],
+    "gauge": [
+      "Left-right gauge symmetry",
+      [
+        "ps",
+        "mp",
+        "sm"
+      ]
+    ],
+    "triplet": [
+      "Left-right triplet and type II seesaw lineage",
+      [
+        "mw",
+        "sv",
+        "lsw",
+        "ms81"
+      ]
+    ],
+    "bidoublet": [
+      "Left-right scalar bidoublet",
+      [
+        "ps",
+        "mp",
+        "sm",
+        "ms81",
+        "scalar",
+        "flavor"
+      ]
+    ],
+    "context": [
+      "Leptogenesis and the two-term seesaw",
+      [
+        "fy",
+        "duality"
+      ]
+    ]
+  },
+  "gaps": {
+    "paired": [
+      "Model",
+      "Seesaw image",
+      "This pair reflects exactly in the aligned type I benchmark. The heavy state has yet to be observed."
+    ],
+    "chiral": [
+      "Geometric extrapolation",
+      "Mirror position",
+      "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    ],
+    "unseen": [
+      "Model",
+      "Unobserved seesaw partner",
+      "The aligned seesaw supplies the pair. In a left-right realization, symmetry breaking can make the right-handed Majorana state heavy. Its mass and detectability depend on the model."
+    ],
+    "unpaired": [
+      "Model",
+      "Unpaired by the mass fold",
+      "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    ],
+    "massless": [
+      "Established + Unknown",
+      "Zero mass lies off the log axis",
+      "The Standard Model has this massless gauge field. A finite reflected mass is undefined and this fold gives no separate partner."
+    ],
+    "hinge": [
+      "Established",
+      "Electroweak band",
+      "This state sits in the electroweak reference band, which gathers masses set by the electroweak vacuum value and their respective couplings."
+    ],
+    "open": [
+      "Unknown",
+      "Other states are open",
+      "Additional states and their possible masses depend on the theory. The marker leaves both open."
+    ]
+  },
+  "particles": [
+    {
+      "id": "t",
+      "label": "t",
+      "conjugate": "t̄",
+      "name": "Top quark",
+      "mass_gev": 172.56,
+      "lane": 0.7,
+      "kind": "quark",
+      "side": "hinge",
+      "gap": "chiral",
+      "color": "#cbd5e7",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "Direct reconstruction. The reference value also sets the example Dirac pivot.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "H",
+      "label": "h",
+      "conjugate": null,
+      "name": "Higgs boson",
+      "mass_gev": 125.2,
+      "lane": 0,
+      "kind": "scalar",
+      "side": "hinge",
+      "gap": "hinge",
+      "color": "#f0e5d1",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "The SM-like Higgs sits in the electroweak band. The triplet and bidoublet scalars have distinct field roles.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This state sits in the electroweak reference band, which gathers masses set by the electroweak vacuum value and their respective couplings."
+    },
+    {
+      "id": "Z",
+      "label": "Z",
+      "conjugate": null,
+      "name": "Z boson",
+      "mass_gev": 91.1876,
+      "lane": 0,
+      "kind": "gauge",
+      "side": "hinge",
+      "gap": "hinge",
+      "color": "#ef8bb6",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "Z′ is an extra neutral gauge boson in left-right theory.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This state sits in the electroweak reference band, which gathers masses set by the electroweak vacuum value and their respective couplings."
+    },
+    {
+      "id": "Wm",
+      "label": "W⁻",
+      "conjugate": "W⁺",
+      "name": "W boson",
+      "mass_gev": 80.3692,
+      "lane": -0.49,
+      "kind": "gauge",
+      "side": "hinge",
+      "gap": "hinge",
+      "color": "#8bb8ff",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "Wᵣ is a gauge analogue in left-right theory.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This state sits in the electroweak reference band, which gathers masses set by the electroweak vacuum value and their respective couplings."
+    },
+    {
+      "id": "b",
+      "label": "b",
+      "conjugate": "b̄",
+      "name": "Bottom quark",
+      "mass_gev": 4.183,
+      "lane": -0.76,
+      "kind": "quark",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#e8b273",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "MS-bar mass at its own scale.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "taum",
+      "label": "τ⁻",
+      "conjugate": "τ⁺",
+      "name": "Tau",
+      "mass_gev": 1.77693,
+      "lane": -0.39,
+      "kind": "lepton",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#c294fd",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "c",
+      "label": "c",
+      "conjugate": "c̄",
+      "name": "Charm quark",
+      "mass_gev": 1.273,
+      "lane": 0.68,
+      "kind": "quark",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#e8b273",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "MS-bar mass at its own scale.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "mum",
+      "label": "μ⁻",
+      "conjugate": "μ⁺",
+      "name": "Muon",
+      "mass_gev": 0.1056583755,
+      "lane": -0.32,
+      "kind": "lepton",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#69d6ad",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "s",
+      "label": "s",
+      "conjugate": "s̄",
+      "name": "Strange quark",
+      "mass_gev": 0.0935,
+      "lane": -0.62,
+      "kind": "quark",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#e8b273",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "MS-bar mass at 2 GeV.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "d",
+      "label": "d",
+      "conjugate": "d̄",
+      "name": "Down quark",
+      "mass_gev": 0.0047,
+      "lane": -0.72,
+      "kind": "quark",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#e8b273",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "MS-bar mass at 2 GeV.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "u",
+      "label": "u",
+      "conjugate": "ū",
+      "name": "Up quark",
+      "mass_gev": 0.00216,
+      "lane": 0.8,
+      "kind": "quark",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#e8b273",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "MS-bar mass at 2 GeV.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "em",
+      "label": "e⁻",
+      "conjugate": "e⁺",
+      "name": "Electron",
+      "mass_gev": 0.00051099895,
+      "lane": -0.28,
+      "kind": "lepton",
+      "side": "bottom",
+      "gap": "chiral",
+      "color": "#79d9db",
+      "status": "established",
+      "mass_basis": "W manifold PDG snapshot",
+      "group": "standard",
+      "note": "",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "Gold dashes trace where a lower charged fermion would land if reflected across the chosen hinge. The charged fermion already has left- and right-chiral components linked by its Dirac mass."
+    },
+    {
+      "id": "gamma",
+      "label": "γ",
+      "conjugate": null,
+      "name": "Photon",
+      "mass_gev": 0,
+      "lane": 0,
+      "kind": "gauge",
+      "side": "bottom",
+      "gap": "massless",
+      "color": "#e4efff",
+      "status": "established",
+      "mass_basis": "Standard Model massless gauge field",
+      "group": "standard",
+      "note": "Massless in the Standard Model.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "The Standard Model has this massless gauge field. A finite reflected mass is undefined and this fold gives no separate partner."
+    },
+    {
+      "id": "g",
+      "label": "g",
+      "conjugate": null,
+      "name": "Gluon",
+      "mass_gev": 0,
+      "lane": 0,
+      "kind": "gauge",
+      "side": "bottom",
+      "gap": "massless",
+      "color": "#e4efff",
+      "status": "established",
+      "mass_basis": "Standard Model massless gauge field",
+      "group": "standard",
+      "note": "Eight massless QCD gauge fields. Confinement precludes a free gluon mass measurement.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "The Standard Model has this massless gauge field. A finite reflected mass is undefined and this fold gives no separate partner."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.2,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "nu1",
+      "pair": "N1",
+      "label": "ν₁",
+      "name": "Light neutrino 1",
+      "side": "bottom",
+      "status": "established",
+      "group": "standard",
+      "gap": "paired",
+      "mass_gev": 2.7e-11,
+      "mass_basis": "Illustrative absolute mass with oscillation splittings",
+      "mass_range": "Absolute mass unresolved.",
+      "note": "A mass eigenstate. The three weak flavour states are mixtures of mass eigenstates.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This pair reflects exactly in the aligned type I benchmark. The heavy state has yet to be observed."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.2,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "N1",
+      "pair": "nu1",
+      "label": "N₁",
+      "name": "Heavy neutrino 1",
+      "side": "top",
+      "status": "proposed",
+      "group": "seesaw",
+      "gap": "unseen",
+      "mass_gev": 1102850133333333.4,
+      "mass_basis": "Derived type I benchmark",
+      "mass_range": "Theory-dependent. Other sterile-neutrino scenarios span much lower scales.",
+      "note": "Mostly right-handed Majorana mass eigenstate in this aligned example. Indices follow the light state each N reflects onto.",
+      "proposer": [
+        "Minkowski (1977)",
+        "Yanagida (1979 workshop, 1980 journal treatment)",
+        "Gell-Mann, Ramond and Slansky (1979)",
+        "Glashow (1979 lectures, 1980 proceedings)",
+        "Mohapatra and Senjanović (1980)"
+      ],
+      "source_ids": [
+        "minkowski",
+        "yanagida",
+        "grs",
+        "glashow",
+        "ms80"
+      ],
+      "gap_reason": "The aligned seesaw supplies the pair. In a left-right realization, symmetry breaking can make the right-handed Majorana state heavy. Its mass and detectability depend on the model."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.35,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "nu2",
+      "pair": "N2",
+      "label": "ν₂",
+      "name": "Light neutrino 2",
+      "side": "bottom",
+      "status": "established",
+      "group": "standard",
+      "gap": "paired",
+      "mass_gev": 2.8337254630609506e-11,
+      "mass_basis": "Illustrative absolute mass with oscillation splittings",
+      "mass_range": "Absolute mass unresolved.",
+      "note": "A mass eigenstate. The three weak flavour states are mixtures of mass eigenstates.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This pair reflects exactly in the aligned type I benchmark. The heavy state has yet to be observed."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.35,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "N2",
+      "pair": "nu2",
+      "label": "N₂",
+      "name": "Heavy neutrino 2",
+      "side": "top",
+      "status": "proposed",
+      "group": "seesaw",
+      "gap": "unseen",
+      "mass_gev": 1050805873333803.9,
+      "mass_basis": "Derived type I benchmark",
+      "mass_range": "Theory-dependent. Other sterile-neutrino scenarios span much lower scales.",
+      "note": "Mostly right-handed Majorana mass eigenstate in this aligned example. Indices follow the light state each N reflects onto.",
+      "proposer": [
+        "Minkowski (1977)",
+        "Yanagida (1979 workshop, 1980 journal treatment)",
+        "Gell-Mann, Ramond and Slansky (1979)",
+        "Glashow (1979 lectures, 1980 proceedings)",
+        "Mohapatra and Senjanović (1980)"
+      ],
+      "source_ids": [
+        "minkowski",
+        "yanagida",
+        "grs",
+        "glashow",
+        "ms80"
+      ],
+      "gap_reason": "The aligned seesaw supplies the pair. In a left-right realization, symmetry breaking can make the right-handed Majorana state heavy. Its mass and detectability depend on the model."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.52,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "nu3",
+      "pair": "N3",
+      "label": "ν₃",
+      "name": "Light neutrino 3",
+      "side": "bottom",
+      "status": "established",
+      "group": "standard",
+      "gap": "paired",
+      "mass_gev": 5.6824290580701494e-11,
+      "mass_basis": "Illustrative absolute mass with oscillation splittings",
+      "mass_range": "Absolute mass unresolved.",
+      "note": "A mass eigenstate. The three weak flavour states are mixtures of mass eigenstates.",
+      "proposer": [],
+      "source_ids": [
+        "pdg",
+        "oscillation",
+        "ew"
+      ],
+      "gap_reason": "This pair reflects exactly in the aligned type I benchmark. The heavy state has yet to be observed."
+    },
+    {
+      "conjugate": null,
+      "lane": 0.52,
+      "kind": "neutrino",
+      "color": "#d7ccff",
+      "id": "N3",
+      "pair": "nu3",
+      "label": "N₃",
+      "name": "Heavy neutrino 3",
+      "side": "top",
+      "status": "proposed",
+      "group": "seesaw",
+      "gap": "unseen",
+      "mass_gev": 524018043968555.3,
+      "mass_basis": "Derived type I benchmark",
+      "mass_range": "Theory-dependent. Other sterile-neutrino scenarios span much lower scales.",
+      "note": "Mostly right-handed Majorana mass eigenstate in this aligned example. Indices follow the light state each N reflects onto.",
+      "proposer": [
+        "Minkowski (1977)",
+        "Yanagida (1979 workshop, 1980 journal treatment)",
+        "Gell-Mann, Ramond and Slansky (1979)",
+        "Glashow (1979 lectures, 1980 proceedings)",
+        "Mohapatra and Senjanović (1980)"
+      ],
+      "source_ids": [
+        "minkowski",
+        "yanagida",
+        "grs",
+        "glashow",
+        "ms80"
+      ],
+      "gap_reason": "The aligned seesaw supplies the pair. In a left-right realization, symmetry breaking can make the right-handed Majorana state heavy. Its mass and detectability depend on the model."
+    },
+    {
+      "id": "WR",
+      "label": "Wᵣ⁻",
+      "conjugate": "Wᵣ⁺",
+      "name": "Right-handed W",
+      "mass_gev": 800000000000000,
+      "lane": -0.8,
+      "kind": "gauge",
+      "side": "top",
+      "status": "proposed",
+      "group": "gauge",
+      "note": "A charged right-handed gauge boson. Its mass and the heavy neutrino masses depend on separate couplings. Its benchmark mass stays fixed when the Dirac input changes.",
+      "gap": "unpaired",
+      "color": "#e4efff",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Pati and Salam (1974)",
+        "Mohapatra and Pati (1975)",
+        "Senjanović and Mohapatra (1975)"
+      ],
+      "source_ids": [
+        "ps",
+        "mp",
+        "sm"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "ZR",
+      "label": "Z′",
+      "conjugate": null,
+      "name": "Extra neutral gauge boson",
+      "mass_gev": 2000000000000000,
+      "lane": -0.44,
+      "kind": "gauge",
+      "side": "top",
+      "status": "proposed",
+      "group": "gauge",
+      "note": "Its mass depends on the gauge couplings and breaking sector. The ratio of 2.5 drawn here is a scenario choice from the handoff.",
+      "gap": "unpaired",
+      "color": "#e4efff",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Pati and Salam (1974)",
+        "Mohapatra and Pati (1975)",
+        "Senjanović and Mohapatra (1975)"
+      ],
+      "source_ids": [
+        "ps",
+        "mp",
+        "sm"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "D0",
+      "label": "Δᵣ⁰",
+      "conjugate": null,
+      "name": "Right-handed neutral triplet scalar",
+      "mass_gev": 300000000000000,
+      "lane": -0.15,
+      "kind": "scalar",
+      "side": "top",
+      "status": "proposed",
+      "group": "triplet",
+      "note": "The neutral right-triplet vacuum value helps generate Wᵣ and Z′ masses and gives heavy neutrinos Majorana masses through Yukawa couplings. The plotted scalar mass is a free benchmark.",
+      "gap": "unpaired",
+      "color": "#f6a9dc",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Magg and Wetterich (1980)",
+        "Schechter and Valle (1980)",
+        "Lazarides, Shafi and Wetterich (1981)",
+        "Mohapatra and Senjanović (1981)"
+      ],
+      "source_ids": [
+        "mw",
+        "sv",
+        "lsw",
+        "ms81"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "Dpp",
+      "label": "Hᵣ⁺⁺",
+      "conjugate": "Hᵣ⁻⁻",
+      "name": "Right-handed doubly charged scalar",
+      "mass_gev": 10000000000000,
+      "lane": -0.58,
+      "kind": "scalar",
+      "side": "top",
+      "status": "proposed",
+      "group": "triplet",
+      "note": "The right triplet contains a doubly charged physical scalar. In the minimal benchmark the singly charged right-triplet direction is mostly eaten by Wᵣ. The left triplet can supply the direct type II term.",
+      "gap": "unpaired",
+      "color": "#f6a9dc",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Magg and Wetterich (1980)",
+        "Schechter and Valle (1980)",
+        "Lazarides, Shafi and Wetterich (1981)",
+        "Mohapatra and Senjanović (1981)"
+      ],
+      "source_ids": [
+        "mw",
+        "sv",
+        "lsw",
+        "ms81"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "BH",
+      "label": "H",
+      "conjugate": null,
+      "name": "Extra CP-even bidoublet Higgs",
+      "mass_gev": 20000,
+      "lane": -0.9,
+      "kind": "scalar",
+      "side": "top",
+      "status": "proposed",
+      "group": "bidoublet",
+      "note": "This heavy bidoublet-like scalar can mediate flavour-changing processes. The illustrated mass is a free choice.",
+      "gap": "unpaired",
+      "color": "#f6a9dc",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Pati and Salam (1974)",
+        "Mohapatra and Pati (1975)",
+        "Senjanović and Mohapatra (1975)",
+        "Mohapatra and Senjanović (1981)"
+      ],
+      "source_ids": [
+        "ps",
+        "mp",
+        "sm",
+        "ms81",
+        "scalar",
+        "flavor"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "BA",
+      "label": "A",
+      "conjugate": null,
+      "name": "Extra CP-odd bidoublet Higgs",
+      "mass_gev": 24000,
+      "lane": 0,
+      "kind": "scalar",
+      "side": "top",
+      "status": "proposed",
+      "group": "bidoublet",
+      "note": "The pseudoscalar label assumes a CP-conserving spectrum. The illustrated mass is a free choice.",
+      "gap": "unpaired",
+      "color": "#f6a9dc",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Pati and Salam (1974)",
+        "Mohapatra and Pati (1975)",
+        "Senjanović and Mohapatra (1975)",
+        "Mohapatra and Senjanović (1981)"
+      ],
+      "source_ids": [
+        "ps",
+        "mp",
+        "sm",
+        "ms81",
+        "scalar",
+        "flavor"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    },
+    {
+      "id": "BC",
+      "label": "H⁻",
+      "conjugate": "H⁺",
+      "name": "Extra charged bidoublet Higgs",
+      "mass_gev": 22000,
+      "lane": -0.53,
+      "kind": "scalar",
+      "side": "top",
+      "status": "proposed",
+      "group": "bidoublet",
+      "note": "Predominantly bidoublet-like in the minimal decoupling picture. The illustrated mass is a free choice.",
+      "gap": "unpaired",
+      "color": "#f6a9dc",
+      "mass_basis": "Illustrative placement only",
+      "mass_range": "Unknown, model-dependent.",
+      "proposer": [
+        "Pati and Salam (1974)",
+        "Mohapatra and Pati (1975)",
+        "Senjanović and Mohapatra (1975)",
+        "Mohapatra and Senjanović (1981)"
+      ],
+      "source_ids": [
+        "ps",
+        "mp",
+        "sm",
+        "ms81",
+        "scalar",
+        "flavor"
+      ],
+      "gap_reason": "Left-right breaking can make this state heavy. The neutrino seesaw supplies no light mass image for it."
+    }
+  ]
+}

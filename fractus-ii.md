@@ -1,19 +1,20 @@
 # Fractus-II
+
 ### One Shape, Folded at Every Depth
 
 *A thought experiment on how a single folded geometry might give rise to forces, matter, spin, light, gravity, and the dark universe*
 
 **Ridley DiSiena**
 
-*Version 7 · November 21, 2026*
+*Version 8 · December 6, 2026*
 
 > *The depth was always there, folded and waiting.*
 
----
+------------------------------------------------------------------------
 
-Before anyone can write the mathematics of a new physics, someone first has to build the picture that the mathematics would be a mathematics of. This is that picture.
+## Preface
 
-It is a thought experiment, not a finished theory. It offers no new equations. What it offers is a single way of seeing, followed as far as it will go, with an honest account kept along the way of what it borrows from known physics, what it is guessing at, and what would still have to be proven before any of it counted as science.
+It is a thought experiment, not a finished theory. A dynamical law for the substrate remains to be written. The appendices use equations from established physics and worked models to test particular assumptions. What it offers is a single way of seeing, followed as far as it will go, with an honest account kept along the way of what it borrows from known physics, what it is guessing at, and what would still have to be proven before any of it counted as science.
 
 Read it as a lens to look through, not a claim to be believed.
 
@@ -23,7 +24,7 @@ One habit of this document deserves naming at the start, because it has a preced
 
 A second habit should be named too, because it is a method and not a failing. To picture the shape at all, the mind has to render it with distance and time in it, because those are the only facilities it has. The rendering is then corrected against what is known: that light does not move through time, that there is no frame for it, that two entangled knots are not at a distance in the sense that matters. The jumping back and forth between the picture and the correction is how this document was written, and it is how every physicist works with a spacetime diagram. The pictures are scaffolding. The places where they fail are exactly where the fold is doing something the scaffold cannot hold.
 
----
+------------------------------------------------------------------------
 
 # Part I: The essay
 
@@ -32,6 +33,11 @@ A second habit should be named too, because it is a method and not a failing. To
 Picture spacetime not as an empty stage that things happen on top of, and not as a fine grid of tiny pixels either, but as a single folded shape with real structure inside it.
 
 Think of a coastline, or the branching of a tree, or the inside of a lung. Look closer at any part of it and you find more structure, and the structure you find looks like the structure you already saw, echoed again at a smaller size.
+
+<figure id="fig-003" class="fractus-figure" aria-labelledby="fig-003-label">
+<img src="assets/figures/v7/fig-003.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="One Shape" />
+<figcaption><span id="fig-003-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 003</span>One Shape</span> One Shape is the conceptual cover artwork.</figcaption>
+</figure>
 
 That word echoed matters, and one distinction has to be made right at the start, because everything rests on it. This is not the same picture copied identically at every size, like the endlessly repeating fractal on a poster. It is something looser and more alive: the same way of building, working at every scale, producing patterns that rhyme with one another without being exact copies. The same hand at work at every depth, drawing something a little different each time.
 
@@ -43,7 +49,30 @@ And the shape does not sit on top of some outside clock, waiting for time to mov
 
 One more word belongs in this opening, because the middle of this document turns on it. The substrate is treated here as continuous: a fluid, flowing topology rather than a grid of quantized cells. It is also never still. Its native behavior is a restlessness this document calls the **tide**, always winding in or winding out, with nothing outside driving it. The tide is not caused by anything. It is simply what the substrate is.
 
-Continuity does not mean that everything about a particle can slide smoothly, though, and four things are kept apart from here on. The substrate is continuous. The depths at which a pattern can hold together are discrete, a short list of allowed levels. A particle's identity is protected by something that cannot be smoothly undone. And its persistence, the fact that it stays a finite size for a while, comes from a balance that can eventually tip. Size can vary within a depth. Depth itself does not slide.
+Continuity does not mean that everything about a particle can slide smoothly, though, and four things are kept apart from here on. The substrate is continuous. The depths at which a pattern can hold together are discrete, a short list of allowed levels. A particle's identity is protected by something that cannot be smoothly undone. And its persistence, the fact that it stays a finite size for a while, comes from a balance that can eventually tip. The size of a pattern can vary continuously within one allowed level. In this passage, depth names the proposed discrete level.
+
+::: {.aside .draft-insert aria-labelledby="depth-guide"}
+### Five meanings of depth {#depth-guide toc-label="Five meanings of depth · draft"}
+
+Use ordinary energy scale as the reference. As the manuscript moves from one subject to another, depth can also refer to a family, a coordinate, a repeated rule, or a proposed relation between mechanisms.
+
+**Energy scale**
+: A higher-momentum probe can resolve finer structure. The measured change of the strong coupling with momentum supplies the baseline. [When would depth add something to scale?](#appendix-c-15-depth)
+
+**Generation**
+: The electron, muon and tau occupy three family positions. Fractus proposes that a common rule selects these positions. [The family-selection test](#generations-insert)
+
+**Extra coordinate**
+: In the loop model, a neutrino mode can have different amplitudes at two contacts along a proposed internal direction. [The contact and propagation example](fourth-neutral.html)
+
+**Recursion level**
+: Apply a winding rule again and the drawing gains another layer. The W manifold uses recursion as a visual device. A physical recurrence would need to predict observable level spacings. [W manifold in the Atlas](atlas.html#decay)
+
+**Nesting of grips**
+: Fractus asks whether a particle's coupling to the Higgs and the strong dressing of a quark could be related through a common mechanism at different levels. [The matched quark-dressing comparison](#strong-grip-insert)
+
+[Research table with proposed tests](evidence/depth-table.html)
+:::
 
 On this reading, discreteness is not a sign that the substrate is built from pieces. It is what a continuous, restless thing produces when a pattern has to come back on itself. That is in the spirit of how the hydrogen levels were first derived, as standing waves. What selects the allowed depths is not known, and the section on closure and persistence sets out what would have to be found. There is a second point here, and the rest of this document leans on it. A continuous shape can meet that requirement in more than one way. This document proposes that the different ways show up as different particle properties. That one idea ties together the fourth color, the neutrino, and the hidden turning of mass. The same section sets it out.
 
@@ -53,11 +82,16 @@ If a single shape has to show up differently at different depths, then something
 
 Start with something familiar and see it differently.
 
+<figure id="fig-004" class="fractus-figure" aria-labelledby="fig-004-label">
+<img src="assets/figures/v7/fig-004.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Shared Channel" />
+<figcaption><span id="fig-004-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 004</span>Shared Channel</span> The same proposed geometry is read at different resolutions. The ordering shows scale, with no implied time sequence.</figcaption>
+</figure>
+
 A familiar account of the early universe tells of forces separating as things cooled. The parting of electromagnetism and the weak force belongs to established physics; a common origin with the strong force and gravity remains conjectural. The proposed history is told as a sequence of events after a beginning.
 
 Tell it instead as a fact about scale.
 
-At the finest, most energetic depths, this framework proposes that the channels carrying the forces are not separate things at all. They are one system of passages, undivided. There is nothing yet that distinguishes what we will later call gravity from what we will later call the strong force. Everything runs through the same tunnels.
+Here depth follows the energy scale of the probe. At the finest resolution and highest energy, this framework proposes that the channels carrying the forces are not separate things at all. They are one system of passages, undivided. There is nothing yet that distinguishes what we will later call gravity from what we will later call the strong force. Everything runs through the same tunnels.
 
 Read the same structure at a coarser scale, at lower energy, and the single passage divides. Gravity may be rooted in the deepest workings of the substrate while showing up as its broadest collective behavior, the overall shape of the whole thing. The others resolve inside it, down to the familiar parting of electromagnetism from the weak force.
 
@@ -65,7 +99,7 @@ On this reading the forces were never created one by one. They are the same chan
 
 There is an established fact that favors this reading more than any other, and it is easy to miss because it is usually stated as mathematics. The force carriers are not put into physics by hand. They are forced into existence by a requirement. The requirement says the equations must not change if you rotate a certain internal label of a particle differently at every point in space, and the only way to satisfy that is to add something that compensates for the rotation. That compensating something is the force carrier. Each force has its own internal symmetry, and the size of that symmetry fixes how many carriers there are: one photon for electromagnetism, three carriers for the weak force before they mix, eight gluons for the strong force. Nothing about mass appears anywhere in this story. A pure symmetry demands that every carrier be massless.
 
-So the carriers are not objects added to the geometry. They are what the geometry must contain for its internal orientation to be free at every point. That is the plain-language content of the claim that force is a channel rather than a messenger, and it is already established physics.
+The established construction introduces gauge fields to preserve the local symmetry. Fractus reads those fields as channels of a common geometry. That reading needs a geometry that recovers the measured symmetries and couplings.
 
 The strengths of the three forces are not constants either. Each changes with energy, and the three strengths approach one another at high energy. In the Standard Model alone they come close but do not quite meet. With additional particles added, they can meet at a single point. Whether they do is unknown, and it is one of the main arguments for physics beyond the catalog we have.
 
@@ -74,6 +108,11 @@ The kinship among the forces is not invented here. It is what unification physic
 ### The fourth color
 
 The channel picture has a sharper version in the matter particles themselves. It comes from a worked theory, not from this framework, and its standing is marked as it goes.
+
+<figure id="fig-005" class="fractus-figure" aria-labelledby="fig-005-label">
+<img src="assets/figures/v7/fig-005.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Fourth Color" />
+<figcaption><span id="fig-005-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 005</span>Fourth Color</span> The proposed Pati-Salam multiplet puts a lepton alongside the three quark colors in each row.</figcaption>
+</figure>
 
 **One generation is a package.** Each generation of matter holds an up-type quark and a down-type quark, each in three colors, plus a charged lepton and its neutrino. Take the leptons away and the theory stops being mathematically consistent. Certain quantum leftovers, called anomalies, must cancel within each generation. They cancel only when the quark charges are counted three times, once for each color, against the lepton's charge of minus one. Add up every charge in one generation and the total is exactly zero. So the three colors and the thirds in the quark charges are one fact, not two. It is also why the proton's charge matches the electron's exactly, and why a hydrogen atom is precisely neutral.
 
@@ -103,6 +142,11 @@ In its favor, charge quantization comes free, the three force strengths nearly m
 
 Now a question that any single shape has to answer. If everything comes from one structure, why is the world not perfectly symmetrical?
 
+<figure id="fig-006" class="fractus-figure" aria-labelledby="fig-006-label">
+<img src="assets/figures/v7/fig-006.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Mirror Lean" />
+<figcaption><span id="fig-006-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 006</span>Mirror Lean</span> The Standard Model charged weak current treats the two chiralities differently. The deeper geometric lean remains a Fractus conjecture.</figcaption>
+</figure>
+
 Picture the seam down the middle of a deeply folded figure, the balance point between two mirrored halves. That seam is an equilibrium, but an unstable one. A structure that stays perfectly balanced there stays undifferentiated. To have distinct structure at all, it has to lean.
 
 Somewhere early in its own internal history, the substrate may lean. When it does, one orientation becomes dominant and its mirror becomes recessive, still present but nested underneath and suppressed. Which one we happen to call matter is arbitrary. Had the shape leaned the other way, beings made of the other orientation would write this same paragraph with the labels swapped. The necessity is in the leaning. The direction is free.
@@ -128,6 +172,11 @@ The quantitative thing is why the matter branch ended up more populated. The lea
 ### The unbranched knot
 
 Here is a question the lean forces, and it leads somewhere this document did not expect.
+
+<figure id="fig-007" class="fractus-figure" aria-labelledby="fig-007-label">
+<img src="assets/figures/v7/fig-007.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Neutrino Scales" />
+<figcaption><span id="fig-007-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 007</span>Neutrino Scales</span> The observed light neutrino sector and the model-dependent heavy seesaw scale leave intermediate possibilities open. The spacing is schematic.</figcaption>
+</figure>
 
 An electron carries electric charge of minus one. Its mirror, the positron, carries plus one. Charge is conserved exactly, so an electron can never turn over into its mirror mid-flight. The turnover would have to create or destroy charge. Whatever an electron does as it moves, it is forced to stay an electron, and its mirror lives on the other branch of the lean, reachable only by annihilation. Charge is what keeps the electron on its own side of the seam.
 
@@ -165,17 +214,54 @@ One discomfort belongs beside the high-scale version: it leaves an enormous gap 
 
 One connection is recorded as a question. If two of the heavy partners came out nearly equal in mass, their decays could favor leptons over antileptons far more strongly than usual. This established effect is called resonant leptogenesis. It works when the mass gap between the pair is comparable to how quickly they decay, and it lets the heavy partners sit far below the unification scale. Appendix J tests whether the seam could select such a pair, and that work is open, as Appendix D, task 47, records. So the link is conditional: if the seam selects a near-equal pair, this route becomes available. The pair's splitting has not yet been compared with its decay rate here.
 
+::: {.section .draft-insert aria-labelledby="two-term-fold-insert"}
+#### Where the light neutrino sits in the fold {#two-term-fold-insert toc-label="The neutrino fold · draft"}
+
+The simple seesaw gives the fold a precise starting point. For one family, when a heavy partner dominates the light mass, multiplying the two masses gives approximately the square of the Dirac mass. On a logarithmic ladder the light and heavy masses then lie equally far on either side of that Dirac mass. The top-quark example above puts the hinge near the electroweak scale by choosing a Dirac mass of that size.
+
+**The mirror fold.** Picture the sky reflected in a lake. The sky is the symmetric sanctum. The lake is the shattered realm, where the waves pull the reflection out of alignment. In the drawing, a dashed mark above the hinge shows where a charged particle below would land in a perfect reflection. It marks a position on the mass ladder. The ripples give us a way to picture shattered symmetry.
+
+The neutrinos give the picture a quantitative test within the model. Start with three light masses and give each pair the same Dirac mass, as in the aligned type I seesaw example. The lightest neutrino then pairs with the heaviest of the three proposed partners. Raise the chosen Dirac mass from 172.56 to 500 GeV and all three heavy partners move up by a factor of 8.40. The light masses and the electroweak band stay where they were. The higher hinge is an illustrative input. [Move the hinge and fold the particle map](mirror-fold/index.html) · [Minkowski's 1977 seesaw paper](https://doi.org/10.1016/0370-2693(77)90435-X).
+
+A left-right model with parity and a pair of triplet fields gives a second contribution. The light neutrino can get a mass directly from the left triplet, as well as indirectly through its heavy partner. If the left triplet's vacuum value is induced inversely with the right triplet's, both contributions fall as the right scale rises at fixed couplings. The inverse scaling behind the fold then survives, with a hinge determined by both terms. They can partly cancel. The simple Dirac hinge returns when the direct term is negligible.
+
+The mirror weak carrier also gets its mass from the right scale, through a gauge coupling, while the heavy neutrino gets its mass through a separate triplet coupling. Putting the mirror W at a particular fold scale is therefore a physical hypothesis. The observed light mass alone leaves that scale and the choice of heavy partners open. Those are questions for [The seam](#the-seam), alongside the [separate question of reactor mixing](#reactor-mixing-insert).
+
+<figure id="double-cone-figure" class="round-still">
+<div class="viz-pair">
+<div>
+<h3 id="top-fold">Top fold · −++</h3>
+</div>
+<div>
+<h3 id="direct-mirror">Direct mirror · +++</h3>
+</div>
+</div>
+<figcaption>Gold marks the electroweak hinge. Silver marks the left seam. The upper markers represent hypothetical heavy partners. <a href="double-cone.html">Rotate the double cone and compare the model spectra</a>.</figcaption>
+</figure>
+
+The two-term relation and its assumptions
+
+In the real one-family benchmark the signed mass parameter is *m*~ν~ ≃ *f v*~L~ − *m*~D~^2^ / (*f v*~R~). The calculation takes *v*~L~ = β*k*^2^ / *v*~R~, with electroweak bidoublet scale *k*, fixed scalar coefficient β and shared triplet coupling *f*. With *y*~D~ = *m*~D~ / *k*, the physical mass product is *M*~N~\|*m*~ν~\| ≃ *k*^2^\|β*f*^2^ − *y*~D~^2^\|. In the right-triplet-dominated limit the mirror W mass is proportional to *g*~R~*v*~R~. [Fold derivation and benchmarks](evidence/two-term-fold.html){target="_blank" rel="noopener"} · [Triplet and mirror carrier assumptions](evidence/triplet-seam-statement.html){target="_blank" rel="noopener"}
+
+With both terms present, solving for the heavy sector at fixed light and Dirac inputs and fixed triplet vacuum values gives two branches per mode and eight for three generations in the aligned benchmark. The light spectrum and mixing enter as inputs. A rule that picks the physical branch remains open. [Left-right seesaw duality](https://arxiv.org/abs/hep-ph/0509299){target="_blank" rel="noopener"} · [Heavy-neutrino research map](availability.html#research-archive){target="_blank" rel="noopener"}
+:::
+
 ### The seam
 
 The author takes the unbranched knot further. This subsection is conjecture throughout. Each idea is paired with the hook it has in established or proposed physics, and with what it does not yet have.
 
-**The seam.** Call the place where a particle and its mirror still fit together the seam. On this reading the self-mirrored neutrino is the seam itself. Every other particle carries the seam too, but only the neutrino sits on it. A charged particle cannot be its own antiparticle, so its seam cannot be the same kind.
+**The seam.** Call the place where a particle and its mirror still fit together the seam. The seam conjecture asks whether a physical rule makes the light neutrino self-mirrored, giving it a Majorana mass. Electric neutrality leaves both Dirac and Majorana possibilities open. Fractus still has to derive which outcome follows from the symmetries and interactions of the seam. Establishing a Dirac light neutrino would rule out this self-mirroring conjecture for that neutrino. Establishing a Majorana mass would establish a property the conjecture seeks to explain. The proposed geometry would still need an independent test. Every other particle carries the seam too, but only the neutrino sits on it. A charged particle cannot be its own antiparticle, so its seam cannot be the same kind.
 
 **No before and after.** The usual story reads the four-color break as an event. First the strong force splits, and then the neutrino becomes its own mirror. The author reads it the other way. The neutrino being its own antiparticle is not a consequence of the split. It is the split.
 
-The hook is in the mathematics of the fourth-color theory. There the break is defined by a field settling to a nonzero value, and the heavy neutrino's mass is that same value times a coupling. So the four-color force splitting and the neutrino becoming its own mirror are not two events. They are one quantity read two ways.
+The hook is in the mathematics of the fourth-color theory. There the break is defined by a field settling to a nonzero value, and the heavy neutrino's mass is that same value times a coupling. In this benchmark one background changes the gauge symmetry and can generate a heavy Majorana mass through its own coupling. That shared dependence is the starting point for the conjecture that the two effects describe one geometric change.
 
 **What stays the same across the split.** The phrase the split is the depth becomes precise once we ask what survives the split unchanged. The background that breaks four colors to three carries two nonzero charges. It has one unit of mirror weak isospin and two units of B minus L, signed so that they cancel in the combination that becomes hypercharge. So that combination survives as a long-range label, and electric charge survives with it after the later electroweak break. Mirror isospin and B minus L do not survive separately. Losing B minus L as a sharp label is exactly what lets the right-chiral neutrino take a Majorana mass. One configuration changes which forces stay long-range and opens the neutrino's self-mirrored mass in the same act. That is the strongest version of no before and after.
+
+<figure id="fig-008" class="fractus-figure" aria-labelledby="fig-008-label">
+<img src="assets/figures/v7/fig-008.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Shared Field" />
+<figcaption><span id="fig-008-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 008</span>Shared Field</span> One background in the benchmark leaves hypercharge unbroken. The same background can enter both mass terms while their coefficients remain independent.</figcaption>
+</figure>
 
 That fits a habit this document already has. The opening section tells the parting of the forces as a fact about scale, not a sequence in time. At fine depth the lepton is a fourth color. At coarse depth the same structure shows up as a separate, self-mirrored neutrino. The split is the depth.
 
@@ -185,7 +271,59 @@ What is not established is that the neutrino side is the root. The mathematics i
 
 The seam might also select a pattern among the heavy neutrinos while leaving their common scale free. One possibility is that two of the three heavy neutrinos stay almost equal in mass while the light neutrinos split. Several routes toward either target have been tried, some borrowed from existing models and some worked out fresh. So far each leaves the ratio free unless an added rule fixes it, and none has shown that the seam selects the pattern. The question stays open as Appendix D, task 47, and Appendix J records the routes and where each one stops.
 
+::: {#reactor-mixing-draft .section .draft-insert aria-labelledby="reactor-mixing-insert"}
+#### Can the seam set the reactor angle? {#reactor-mixing-insert toc-label="Reactor mixing · draft"}
+
+The heavy masses are one place to ask what the seam fixes. There is a similar question on the light side, and here a number can already be measured. A reactor sends out electron antineutrinos, each a blend of three states with different masses. As they travel, the states fall out of step, changing how often a detector sees the electron flavor. The reactor angle, θ~13~, tells how much of mass state 3 is in that blend. The ordinary oscillation calculation takes that angle from the data. A geometry for the seam would have to give it a value of its own.
+
+So far the seam leaves the angle free. In a seesaw calculation, the seam's family couplings can be changed to give a reactor angle of zero or fifteen degrees while the light masses and the other mixing angles stay the same. The measured angle was held out. Both choices for the heavy partners allow the change.
+
+**Where the weak current meets the loop.** There is one place to look for the missing rule. In a model of the neutral states as waves on a loop, the third wave has a node. At that point its amplitude goes through zero. A symmetric weak current centered on the node samples the two sides equally and their contributions cancel. Move the current to one side and it picks up some of the third wave, with the same neutral spectrum. The calculation of the charged lepton gives its profile on a separate wall. To fix the overlap, the weak interaction has to say where that wall meets the loop and how the electron current crosses it.
+
+<figure id="node-diagram" class="draft-figure" aria-labelledby="node-title">
+<h4 id="node-title">Move the weak contact across the node</h4>
+<div class="figure-key">
+<span>Third neutral mode</span><span>Test contact</span>
+</div>
+The neutral mode is negative on one side of the node and positive on the other. Moving the contact changes how much it samples each side.
+<div class="axis" aria-hidden="true">
+<span>−π/2</span><span>Node at 0</span><span>π/2</span>
+</div>
+<div class="probe">
+Contact offset (loop degrees)
++30° · overlap +0.253
+</div>
+<p>A centered contact gives zero overlap. Moving it 30° to the right gives +0.253, and moving it 30° left gives −0.253 in the chosen sign convention.</p>
+<figcaption>An unwrapped segment of the neutral loop with a fixed-width test contact. The contact height is schematic and the readout is the signed overlap with mode 3 for the normalized cosine contact. It measures a model amplitude. Converting it to a reactor angle would require the physical weak currents and their normalization. <a href="#reactor-mixing-insert">Back to passage</a></figcaption>
+</figure>
+
+**A test between neighboring depths.** A separate proposal relates the first two neutrino masses to the solar mixing angle and sets the electron--tau entry of the full light-neutrino mass matrix to zero. Both conditions together tie the reactor angle to the atmospheric angle, θ~23~. With the archived reference inputs, the measured reactor angle then requires an atmospheric angle of at least 48.28°. When the inputs are allowed to vary, the published fit profiles admit an example at 48.31°. Below forty-five degrees there is no overlap at level 9 of those profiles. The full joint fit was unavailable, so the cost of imposing the rule is still open.
+
+The loop gives a concrete place to look for a mechanism, and the neighboring-depth rule gives an observable test under its own assumptions. The seam still owes the rule that fixes the electron current. That is the same demand made of the charge conjecture below: a geometry should tell us why the observed values come out as they do.
+
+Topic map and research evidence
+
+[Passage](#reactor-mixing-insert) · [Displaced-node diagram](#node-diagram)
+: The two-pin loop supplies the odd third mode. Translating a unit-normalized test contact changes the signed overlap as the sine of its offset. Its half-width is held fixed at π/6. Relating the overlap to the measured angle requires the physical weak currents, their normalization and a check of contributions from higher states.
+
+Assumptions and reports
+: The [counterexample](evidence/seam-theta13-check.html){target="_blank" rel="noopener"} holds the Dirac mass matrix and triplet field values fixed as well as the light masses and other mixing angles. The [weak-vertex audit](evidence/seam-displaced-node-results.html){target="_blank" rel="noopener"} identifies the missing wall-to-loop match. The [profile report](evidence/seam-neighboring-depth-results.html){target="_blank" rel="noopener"} assumes m~1~/m~2~ = tan² θ~12~ and an exact electron--tau zero in the full effective light matrix. A zero in the elementary triplet alone can be filled in by other mass contributions.
+
+Reproduction and data
+: The 48.28° floor uses archived central solar and mass-splitting inputs and the [Daya Bay reactor center](https://arxiv.org/abs/2406.01007){target="_blank" rel="noopener"}. The [reproduction code](evidence/seam_neighboring_depth.py){target="_blank" rel="noopener"} finds the separate 48.31° example in the normal-ordering [NuFIT 6.1](https://www.nu-fit.org/node/309){target="_blank" rel="noopener"} profiles with IceCube IC24 and Super-Kamiokande atmospheric data. It satisfies the complex zero and passes all 22 profiles, with a maximum profile cost of 1.43. The level-9 lower-octant result uses the released profiles and the reported interpolation. The profiles minimize over different omitted coordinates, so passing them leaves the joint fit penalty and exclusion significance undetermined. The [authors' data archive](https://github.com/szieba/correlations/blob/main/correlationsv61.tar.gz){target="_blank" rel="noopener"} supplies the TByes normal-ordering table.
+
+Open question
+: Can a common weak vertex fix the wall-to-loop matching and the part of the electron current that changes sign under reflection, with θ~13~ held out? See [I.4 for the solar rule and texture test](#solar-rule-evidence), [C.10 for the anchor-matching condition](#appendix-c-10), and [D.16](#appendix-d-16) and [D.29](#appendix-d-29) for the open tasks.
+
+[Back to the passage](#reactor-mixing-insert) · [Mixing, and three changes of basis](#mixing-and-three-changes-of-basis)
+:::
+
 **Charge is the seam held open.** This is the headline conjecture. The neutrino is not the exception. It is the original state. The self-mirrored neutrino is the seam still closed, and every charged particle is the same seam split. Charge is what holds a particle and its antiparticle apart, the crack in the seam seen from the other side. A quark and an antiquark are a split seam, not a separate fact. Charge is the label that tells the two halves apart.
+
+<figure id="fig-002" class="fractus-figure" aria-labelledby="fig-002-label">
+<img src="assets/figures/v7/fig-002.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Seam" />
+<figcaption><span id="fig-002-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 002</span>Seam</span> Fractus seam conjecture. Left, a shared edge represents the proposed self-mirrored configuration. Right, separate edges represent particle and antiparticle distinguishability. The gap indicates no physical distance.</figcaption>
+</figure>
 
 The unbranched knot said charge is what branches the shape. This turns the sentence around. Charge does not only sort particles onto two sides. It is the gap between them.
 
@@ -197,6 +335,19 @@ The label reading also guards against an overreach. Neutral does not mean self-m
 
 **How the seam is met.** Two waves can return around the same shape and still meet the seam in ways that make their contributions to double-beta decay reinforce or oppose each other; the closure and persistence section below works the example, and Appendix I gives its experimental targets.
 
+:::: {.section .draft-insert aria-labelledby="seam-double-beta-insert"}
+::: draft-indicator
+:::
+
+#### What would make the seam testable? {#seam-double-beta-insert toc-label="Double-beta decay · draft"}
+
+Electric neutrality leaves room for a Majorana mass. Whether that mass occurs depends on what breaks lepton number. Even with three light Majorana neutrinos, their contributions to neutrinoless double-beta decay can cancel. The seam by itself leaves that possibility open. In one normal-ordering example, tilting an extra mass term makes room for exact cancellation within the individual oscillation angle bounds. Its phase and strength were chosen to cancel, and the two measured mass splittings were fitted.
+
+To give a null search a target, the seam would need a physical rule that keeps the contributions far enough from cancellation throughout the allowed range. A symmetry might forbid the extra term or fix how it couples to the electron flavor and how its phase is set. The decay mechanism and the nucleus then determine how a minimum effective mass translates into a minimum rate.
+
+[Appendix I.1 · Assumptions and numerical comparison](#seam-double-beta-evidence) · [C.16 · Failure condition](#appendix-c-16)
+::::
+
 To earn its keep it has to say three things. Why charge comes in exactly thirds and whole numbers as signed labels. Why the closed seam is the neutrino and not some other neutral particle. And what happens to color charge, which also branches. Appendix D, task 43, records the work.
 
 **The leak and the jagged edge.** The imbalance between matter and antimatter in particle decays leaks through the mixing of particles, as the mixing section sets out. With no mixing angle there is no leak. That much is established. The author reads mixing, in quarks and in neutrinos alike, as the seam's jagged edge, where the two halves fit together imperfectly. The leak is tiny because the transition has to be fluid. So the crack runs deep, is very fine, and is effectively permanent.
@@ -205,11 +356,16 @@ Leptogenesis supplies a second hook, a proposed one. If heavy self-mirrored neut
 
 **The magnet image.** The author pictures the seam as opposite poles pulled together. The pull may be three-way, the way red, green and blue cancel to neutral as north and south cancel two ways. Or it may be two magnets at a higher order. The image has history behind it. Nambu and Higgs built symmetry breaking from the ferromagnet, whose spins point every way above a temperature and settle into one direction below it. An earlier version of this image said the binding, once split, acts as a push. The author withdrew that. What the binding becomes is the charge reading above.
 
-**The honest boundary.** Established: anomaly cancellation ties the three colors to the charge thirds, and the matter and antimatter imbalance in decays lives in the phases of the mixing matrices. Proposed theory: the fourth color, B minus L inside electric charge, the required right-chiral neutrino, one field doing several jobs while leaving hypercharge intact, the seesaw scale near unification, and leptogenesis. Within that theory the heavy neutrino's coupling and the broken forces' couplings remain independent. Conjecture: the seam, no before and after, the leak as a jagged edge, charge as the seam held open, and the seam met in more than one way. Every idea in this subsection assumes the neutrino is its own antiparticle, so the double-beta search bears on the foundation of all of it.
+**The honest boundary.** Established: anomaly cancellation ties the three colors to the charge thirds, and the matter and antimatter imbalance in decays lives in the phases of the mixing matrices. Proposed theory: the fourth color, B minus L inside electric charge, the required right-chiral neutrino, one field doing several jobs while leaving hypercharge intact, the seesaw scale near unification, and leptogenesis. Within that theory the heavy neutrino's coupling and the broken forces' couplings remain independent. Conjecture: the seam, no before and after, the leak as a jagged edge, charge as the seam held open, and the seam met in more than one way. The seam conjecture proposes that a physical rule selects a Majorana neutrino. The rule remains to be derived. A double-beta search probes the realization through its predicted amplitude and the nucleus used in the search. [Condition 16](#appendix-c-16) gives the rate test, and [Appendix I.1](#seam-double-beta-evidence) shows where phases can cancel.
 
 ## Knots, and the channels between them
 
 A particle with mass is not an object placed into space. In this picture it is a knot in the shape itself, a pattern that holds its identity and is kept at a finite size by a balance the geometry provides. The next section says exactly what holding an identity and keeping a size mean, because they turn out to be two different things.
+
+<figure id="fig-009" class="fractus-figure" aria-labelledby="fig-009-label">
+<img src="assets/figures/v7/fig-009.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Knot &amp; Weave" />
+<figcaption><span id="fig-009-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 009</span>Knot &amp; Weave</span> A speculative view of two persistent knots and the continuous geometry between them. The weave here illustrates ordinary connections in the proposal.</figcaption>
+</figure>
 
 That reading explains something otherwise strange about the particle catalog: its rigidity. You cannot have a particle of any mass you like. Only certain ones exist, always with exactly the same properties. If particles are knots, then only certain knots can be tied, each stable form is a species, and the energy it takes to hold each shape sets its mass. Mass is not a substance added to a particle. It is how the pattern is anchored into the shape. What that anchoring actually is, in this framework, is the subject of the overturn section.
 
@@ -251,6 +407,11 @@ The word closure keeps its narrower meaning. The new idea lives under the return
 
 **What carries the count.** This document proposes that the substrate carries an orientation at every point, a direction that says which way the tide is winding there. A protected count would live in that orientation, and it could not change without the field tearing somewhere, which costs energy. The crease, described later as the path a windfold traces and the record it leaves in the lower order, would also be where the count shows up as a visible line, the core of the field. How those two descriptions of the crease fit together is open, and both are kept.
 
+<figure id="fig-010" class="fractus-figure" aria-labelledby="fig-010-label">
+<img src="assets/figures/v7/fig-010.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Protected Count" />
+<figcaption><span id="fig-010-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 010</span>Protected Count</span> A mathematical example of winding number +1. The orientation rotates once as the loop is traversed, even after the loop is deformed.</figcaption>
+</figure>
+
 One thing can be said about the orientation now. Signed charge, an electron and a positron as opposite closures, needs the field to remember direction somewhere. So the orientation is arrow-like at least where charge lives, rather than a plain axis with no head and no tail. What the crease keeps of that direction is not decided, and this document declines to decide it until something forces the choice.
 
 The idea has an old ancestor. In 1867 Kelvin proposed that atoms were knotted vortex rings in a fluid ether, with each kind of atom a different knot. The proposal was abandoned when the ether was. This document inherits its shape knowingly, and it records a modern relative too: in an ideal fluid, how tangled the swirling lines are is conserved, and the count leaks only when lines cut and reconnect. That is a working example of protection that holds well and fails by degree.
@@ -263,13 +424,18 @@ Stability itself comes in two kinds that are easy to confuse. Something can be s
 
 **What may supply the balance.** The roles can be named while the law is left open. Each is paired with the established mechanism it echoes, and none of the pairings is shown to be an identity.
 
-Two roles may pull inward. The first is confinement holding the tide in, so that it winds inward and builds crease. Its established echo is the strong force's flux tube, which pulls harder as quarks separate. The second is the substrate's pull toward its resting shape. If a wound crease costs shape, the substrate would pull it shorter and tighter. Its echoes are string tension and surface tension, both of which shrink things.
+Two roles may pull inward. The first is confinement holding the tide in, so that it winds inward and builds crease. Its established echo is the strong force's flux tube, whose energy grows as the tube lengthens in the linear-potential regime. The second is the substrate's pull toward its resting shape. If a wound crease costs shape, the substrate would pull it shorter and tighter. Its echoes are string tension and surface tension, both of which shrink things.
 
 Two roles may push outward. The first is restlessness under squeeze. If the tide cannot be still, squeezing it into a smaller region may force it to turn faster, and if a faster turn means more energy, collapse would eventually cost more than it saves. Its established echo is the uncertainty principle, which keeps atoms from collapsing and holds up white dwarf stars. The second is crowding of the count. If a protected count needs room, packing it smaller would make its twists steeper, and steeper twists may cost energy. Its echo is the extra term model builders added to stop their knots from shrinking.
 
 If these roles hold, size would settle where squeezing further costs more than tightening saves. That point would be the metastable equilibrium. One consequence is worth keeping as a possibility. If tighter really means faster, then size, energy, and mass are linked through the turning rate, and very different particles might be different balance points of the same tradeoff. That depends on the first outward role holding, and it is untested.
 
-**Four combinations.** Kept apart, the two properties give four cases. Closed and in metastable equilibrium is a particle, such as the electron. Closed but not in equilibrium is a protected pattern that shrinks or spreads while keeping its count. In equilibrium but not closed is something that persists only because nothing lies below it, and the pure-glue glueball of the quark ladder section is the candidate. Neither closed nor in equilibrium is an ordinary passing disturbance.
+**Four combinations.** Kept apart, the two properties give four cases. A closed, finite-size configuration could model a particle. The electron illustrates the protection question through charge conservation and its position as the lightest charged particle. Whether it has a finite-size configuration or a decay route is a separate model assumption. Closed but not in equilibrium is a protected pattern that shrinks or spreads while keeping its count. In equilibrium but not closed is something that persists only because nothing lies below it, and the pure-glue glueball of the quark ladder section is the candidate. Neither closed nor in equilibrium is an ordinary passing disturbance.
+
+<figure id="fig-011" class="fractus-figure" aria-labelledby="fig-011-label">
+<img src="assets/figures/v7/fig-011.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Closure &amp; Size" />
+<figcaption><span id="fig-011-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 011</span>Closure &amp; Size</span> Closure protects an identity under allowed changes. Finite-size persistence asks a separate question about dynamical balance.</figcaption>
+</figure>
 
 **Cinch.** The energy held in a wound crease. Most of a hadron's mass is energy held in its wound crease. This document calls that held energy the cinch, and keeps the word tension for its established meaning. Cinch is defined by what it does, holding energy by winding, and not by what kind of thing it is.
 
@@ -281,9 +447,9 @@ If these roles hold, size would settle where squeezing further costs more than t
 
 **One count, several depths.** The three charged leptons carry the same electric charge and the same total lepton number. A muon falls to an electron and the charge comes through untouched. So if charge is a protected count, one count closes at three depths. Topology protects identity, but it does not choose depth. That has to be a separate rule.
 
-What that rule is remains open, and two candidates are kept side by side. One is a return condition, the requirement that a pattern come back on itself, which is how one charge allows many energy levels in an atom. The other is the proportion question recorded in Appendix D: why each self-similar copy is the size it is compared with the last. Whatever the rule is, it must stop at three light families, or place any further ones very high. Measurements of how the Z boson decays show exactly three kinds of light neutrino.
+The working hypothesis has two stages. A return condition would select the allowed patterns. The dynamics would then determine which of those patterns persist, their masses, and how strongly the weak current couples to them. Appendix D also asks what sets the proportions of successive patterns. The rule must recover the three observed light families and account for the masses and couplings of any extra states. The Z's invisible width is consistent with three light neutrinos with ordinary weak couplings. An extra mode with a smaller coupling needs its own production and detection calculation.
 
-**The honest boundary.** Established: that topological counts protect configurations in many field theories, that a protected count alone does not fix size, that metastable equilibrium is a standard physical condition, that every rest mass corresponds to a frequency, that the three charged leptons share their conserved charges, and that there are three light neutrino types. Proposed, belonging to this framework: the tide, the orientation field as the carrier of protected counts, its arrow-like character where charge lives, the four balance roles, the crease as the field's core, discrete depth selected by a rule separate from protection, and a return condition that can be met in more than one way, with the different ways read as particle properties. Open: the field space, which invariant it carries, the law that sets the balance, the depth rule, and whether a persistent seam selects one way of returning over another.
+**The honest boundary.** Established: that topological counts protect configurations in many field theories, that a protected count alone does not fix size, that metastable equilibrium is a standard physical condition, that every rest mass corresponds to a frequency, that the three charged leptons share their conserved charges, and that the Z invisible width is consistent with three ordinarily coupled light neutrinos. Proposed, belonging to this framework: the tide, the orientation field as the carrier of protected counts, its arrow-like character where charge lives, the four balance roles, the crease as the field's core, discrete depth selected by a rule separate from protection, and a return condition that can be met in more than one way, with the different ways read as particle properties. Open: the field space, which invariant it carries, the law that sets the balance, the depth rule, and whether a persistent seam selects one way of returning over another.
 
 ## Overturn, and the mass of matter knots
 
@@ -297,6 +463,11 @@ Picture a pattern that keeps turning beneath what we can see, the way a held not
 
 **The framework's reading.** The author proposes that this rhythm reflects a physical turning: a steady, hidden turning within one depth of the geometry, called the **overturn**. A force that grips only one chiral face might be what reveals it. This is an interpretation, not a demonstrated motion. Appendix A sets out the chiral and clock conditions it must meet.
 
+<figure id="fig-012" class="fractus-figure" aria-labelledby="fig-012-label">
+<img src="assets/figures/v7/fig-012.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Overturn" />
+<figcaption><span id="fig-012-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 012</span>Overturn</span> An artistic cross-section of a proposed overturn within a single depth. The amber circulation is an interpretation of the conjecture beneath the established mass-related phase.</figcaption>
+</figure>
+
 Mass sets the pace of that turning. It does not slow the object down, and a heavier knot need not move more slowly. The framework reads the Higgs coupling as a kind of grip, but it must recover the established Higgs field and its couplings before it can claim to explain them. Standard physics takes the fermion masses from measurement, and this framework has not derived them either. Producing even one independently remains the target.
 
 **Mass is a comparison.** Over the same proper time, a muon's phase advances about 207 cycles for each cycle of an electron's, and that ratio is the muon's mass in electron units. The section on time takes this up.
@@ -307,7 +478,7 @@ In this framework the splash is the substrate's resting state ringing. The resti
 
 **Two sources of mass, and whether they are one.** Most of the mass of ordinary matter comes from the strong-force dynamics inside its protons and neutrons, with a smaller contribution from the quarks' own masses. The Higgs mechanism supplies elementary fermion mass terms; confinement and relativistic quark and gluon dynamics supply most nucleon mass. These contributions cannot be summarized by one universal Higgs percentage. Binding nucleons into a nucleus changes their combined mass by a much smaller amount. Appendix A keeps these comparisons apart.
 
-So established physics has two mechanisms, and this document keeps a word for each. A lone knot's mass is proposed to be its overturn. A hadron's mass is mostly its cinch, the energy held in its wound crease. The framework's leaning, recorded as a leaning and not a result, is that these are one grip at two depths. The lone knot grips the substrate directly. The hadron grips itself through its own crease, and the self-coupling of the gluons is what makes that inner grip possible. Whether that unification holds, or whether the two mechanisms must be kept apart, is the sharpest internal question the catalog raises. The glueball, a configuration that would be all cinch and no quark, is now the cleanest test case, and it is taken up in the quark ladder section.
+So established physics has two mechanisms, and this document keeps a word for each. A lone knot's mass is proposed to be its overturn. A hadron's mass is mostly its cinch, the energy held in its wound crease. The first possibility considered here is that these are one grip at two depths. The second keeps the mechanisms distinct and asks whether depth changes the kind of response at fixed physical scales. The [dressing comparison](#strong-grip-insert) below explains what prompted that question. [Condition 14](#appendix-c-14) tests the proposed composite-Higgs branch. [Condition 15](#appendix-c-15) takes up the strong-grip mechanism and the separate depth comparison. The lone knot grips the substrate directly. The hadron grips itself through its own crease, and the self-coupling of the gluons is what makes that inner grip possible. Whether that unification holds, or whether the two mechanisms must be kept apart, is the sharpest internal question the catalog raises. The glueball, a configuration that would be all cinch and no quark, is now the cleanest test case, and it is taken up in the quark ladder section.
 
 **What turns in a cinch.** Every definite-mass state already has the ordinary mass-related phase, including a scalar glueball. It does not need chiral exchange to have that phase. If cinch and overturn are one grip, the framework must still say what physical motion underlies it. Circulation around a closed crease, breathing as the cinch tightens and loosens, and reorientation remain candidates. No one of them has been identified with the Compton phase.
 
@@ -347,19 +518,62 @@ The fourth is the one that matters most here, and it gets its own heading.
 
 **Grip without cinch, cinch without grip.** Models built from twists alone reproduce the strong grip at about the right strength. They do not confine. A quark in such a model is heavy and free. Lattice researchers tried pulling from the other side. They filtered out the near-zero quark states when calculating the hadron signals, while leaving the gluon background in place. The pion signal was lost, but most of the particles they studied still showed up as heavy states. That is evidence that the cinch can survive when the grip is weakened in this calculation. The surviving spectrum is what they measured. Confinement is their reading of it.
 
-So the strong side holds two things, and a calculation can suppress one while signatures of the other survive. One is the grip, the condensate that couples a quark's two chiral faces. The other is the cinch, the energy held in the wound crease. In the real world both dissolve near the same temperature.
+<figure id="fig-013" class="fractus-figure" aria-labelledby="fig-013-label">
+<img src="assets/figures/v7/fig-013.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Grip &amp; Cinch" />
+<figcaption><span id="fig-013-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 013</span>Grip &amp; Cinch</span> Chiral dressing and confinement enter separately. The twist-only model and the gluonic comparison isolate different pieces of the argument.</figcaption>
+</figure>
 
-Separable does not mean unrelated. Suppressing one in a model or a lattice calculation while signatures of the other survive shows they are not one and the same thing. It does not show they are independent, and in nature they switch on and off together. Three readings stay open. One causes the other. Both come from something deeper that they share. Or they are neighbors that happen to dissolve at the same temperature. This bears directly on the leaning recorded above. A grip that can exist without a cinch is not the cinch under another name, but it may still be its partner.
+So the strong side holds two things, and a calculation can suppress one while signatures of the other survive. One is the grip, the condensate that couples a quark's two chiral faces. The other is the cinch, the energy held in the wound crease. Some lattice observables put these changes near the same temperature. [Thermal comparison](#thermal-comparison-insert){.draft-crossref}
+
+Separable does not mean unrelated. Suppressing one in a model or a lattice calculation while signatures of the other survive shows they are not one and the same thing. It leaves open how closely they track each other in QCD. Three readings stay open. One causes the other. Both come from something deeper that they share. Or they are neighbors that happen to dissolve at the same temperature. This bears directly on the leaning recorded above. A grip that can exist without a cinch is not the cinch under another name, but it may still be its partner.
 
 **What the twist says about the two grips.** The two grips differ in one more way, and it may be the telling one. The Higgs grip looks the same at every resolution. However finely an electron is probed, its mass barely moves. The strong grip does not behave that way. At low momentum it changes how a light quark moves a great deal. At high momentum the change fades, and the small Higgs share is what remains. The strong grip fades over a characteristic range of momentum. The Higgs grip, as far as anyone has measured, shows no such range.
 
 That range is a concrete scale for Fractus to explain. Calling it the size of the grip would require saying what spatial feature it measures. Calling it depth would require an observable that separates depth from the ordinary way QCD changes with scale.
 
+::: {.section .draft-insert aria-labelledby="strong-grip-insert"}
+#### What shape does the strong grip leave? {#strong-grip-insert toc-label="The strong grip · draft"}
+
+In QCD the strong interaction dresses a quark, changing the mass function that describes how it propagates. The change depends on the quark mass and on the momentum at which it is probed. To see what a simple rescaling can explain, we can give each calculated dressing curve the same starting height and measure momentum in units of the point where the curve falls to half that height. If the curves differ only in height and width, they should now fall together.
+
+The calculated curves for up and down nearly follow the one for a massless quark. Charm and bottom keep a visibly different shape. Ordinary mass dependence can already produce a difference like this. To test the depth idea, a model would have to specify what changes when the nesting of the grips changes, then predict a difference in a gauge-invariant measurement at matched renormalized quark mass and momentum. If the predicted difference disappears within the agreed precision, or ordinary QCD accounts for it, that version of the depth claim fails its test.
+
+[Explore the aligned dressing curves](qcd/review.html#quark-dressing){target="_blank" rel="noopener"} · [Read the depth test in Appendix C.15](#appendix-c-15)
+
+How the curves were matched and what depth could mean
+
+Across the usable Landau-gauge model settings, the peak deviation from the massless curve over 0.3 to 3 half-height momenta is 0.18--0.30 percentage points for up/down, 2.32--3.94 for strange, 8.57--10.73 for charm and 9.70--9.81 for bottom. One reference subtraction leaves bottom without a usable alignment. The link to a physical correlator remains open. [Scaling calculation](evidence/scaling-and-channels-report.html#quark-dressing){target="_blank" rel="noopener"}
+
+Energy scale is the baseline. Generation is a position on the family ladder, so comparing these flavors changes both the family and the mass. An extra coordinate would require field profiles. A recursion level would require a repeated rule and a predicted spacing pattern. Nesting of the Higgs and strong grips is the sense at issue here. Alignment controls a simple momentum and amplitude rescaling. A test of nesting needs a control at fixed physical scales. [Five meanings of depth](evidence/depth-table.html){target="_blank" rel="noopener"}
+:::
+
 The author's instinct is that this is a difference of nature and not only of strength, and that depth is what makes it so. It may be depth as a dimension in its own right, and not a change of scale alone. Depth and scale are hard to hold apart, and this document does not claim to have done it. The instinct is recorded as a second leaning beside the first, not as a replacement for it.
 
-The twist evidence pulls both ways. Both sectors carry the same winding, which favors one mechanism at two depths. The windings do different jobs, and one grip fades over a range of momentum where the other does not, which favors two mechanisms. If the Higgs grip were ever found to fade at a scale of its own, that would be the composite Higgs of failure condition 14. If the ladder between the two grips were obvious, it would already be known.
+The twist evidence pulls both ways. Both sectors carry the same winding, which favors one mechanism at two depths. The windings do different jobs, and one grip fades over a range of momentum where the other does not, which favors two mechanisms. A specified composite-Higgs model could predict a departure from the elementary-Higgs response over a given range. That prediction would give condition 14 a quantitative target. If the ladder between the two grips were obvious, it would already be known.
 
 Both leanings are kept on purpose. The aim is not to defend either one but to find what lies underneath them, and to let the evidence choose. It remains possible that both are wrong, and that something more fundamental sits below the two grips and below this whole picture.
+
+::: {.section .draft-insert aria-labelledby="thermal-comparison-insert"}
+#### What changes when the strong grip melts? {#thermal-comparison-insert toc-label="Confinement and the Higgs · draft"}
+
+The Higgs and the strong condensate couple a quark's two chiral faces in different ways. In low-temperature QCD the quark mass inherited from the Higgs explicitly breaks chiral symmetry. The strong interaction can form a condensate that breaks it spontaneously even when the light quark masses are set to zero. Heating weakens that condensate. Confinement concerns how the color field behaves, and different ways of tracking it can give different crossover temperatures.
+
+In one lattice comparison, the static-quark entropy peak and the renormalized Polyakov-loop inflection both fall near the chiral-condensate inflection. On the lighter Gen2L ensemble family, a fit to projected vortex geometry puts a change associated with the loss of percolation near twice the FASTSUM chiral crossover from the renormalized condensate. The earlier picture of the grip and cinch melting together fits some observables. The projected vortex result raises a separate question about how long the network stays connected.
+
+The Columbia plot gives that question a way forward. Change the light and strange sea-quark masses and compare the chiral and confinement-sensitive observables on the same ensembles, with each definition and temperature calibration held consistent. The published vortex comparison has an upper benchmark at one pion mass, leaving its mass dependence open. A shared Fractus mechanism would need to predict how the responses move as the masses change.
+
+[View the Columbia plot and thermal comparisons](qcd-boundry/review.html#columbia){target="_blank" rel="noopener"} · [Post-V7 research map](availability.html#research-archive){target="_blank" rel="noopener"}
+
+[I.6 · Compare cluster extent, winding and the finite-volume spectra](#qcd-vortex-evidence)
+
+Which observables set the temperatures?
+
+- At pion masses of 236 and 384 MeV, the static-quark entropy peak divided by the renormalized chiral-condensate inflection gives 0.878(50) and 0.928(29), respectively. The Scheme A Polyakov-loop inflection gives about 1.116 and 1.011 against the same denominator. The loop inflection depends on the renormalization scheme. [Aarts et al., Table 4](https://arxiv.org/html/2007.04188#S7){target="_blank" rel="noopener"}
+- On the updated Gen2L scale at a pion mass of about 239 MeV, the upper fit across six projected-vortex observables is 321.1 ± 1.0 (stat.) ± 5.6 (syst.) MeV. Dividing by FASTSUM's 167 ± 3 MeV renormalized-condensate benchmark gives about 1.92. Dividing by the 164.2 MeV lower vortex inflection gives about 1.96 for the same upper fit. [Mickley et al., equations 28--29](https://arxiv.org/html/2411.19446v2){target="_blank" rel="noopener"}
+- The Higgs-condensate susceptibility peaks at 159.5 ± 1.5 GeV in the electroweak lattice calculation. The physical-mass QCD chiral estimate at zero chemical potentials is 156.5 ± 1.5 MeV from chiral observables. That is a ratio of about 1,020 between two thermal benchmarks. A common mechanism would need evidence beyond this ratio. [Electroweak crossover](https://arxiv.org/abs/1508.07161){target="_blank" rel="noopener"} · [QCD chiral crossover](https://arxiv.org/abs/1812.08235){target="_blank" rel="noopener"}
+
+[Full thermal comparison and scope](evidence/thermal-comparison.html){target="_blank" rel="noopener"}
+:::
 
 **The honest boundary.** Established: the mass term couples chiral components; a definite rest mass corresponds to a phase frequency; the Higgs boson exists; most nucleon mass arises from confined QCD dynamics; the gluon field carries whole-number twists; a unit of winding gives each massless quark flavor one net zero mode of definite chirality, which makes a collective change of chiral face possible; and the condensate is set by the density of near-zero quark states. A universal alternating chiral clock does not follow. Debated: whether twists are the main source of those states, and how the grip and the cinch are related. Conjecture: the phase is a physical hidden overturn, Higgs coupling is grip in the substrate, the twist is kin to closure, the two grips differ by depth, and overturn and cinch have a common mechanism. Neither the physical turning nor its rate has been derived, and no twist has been observed directly. Confinement is strongly supported; the rigorous Yang-Mills existence and mass-gap problem remains open.
 
@@ -368,6 +582,11 @@ One more debt belongs here and should not be hidden. A phase rhythm is a count p
 ## Overturn, and the other turnings
 
 The previous section put one property of a matter particle, its mass, on a rotation. This section asks whether the others go on rotations too. It is the next exploration this document proposes, and it is written as a set of questions with a direction, not as results.
+
+<figure id="fig-014" class="fractus-figure" aria-labelledby="fig-014-label">
+<img src="assets/figures/v7/fig-014.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Four Handles" />
+<figcaption><span id="fig-014-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 014</span>Four Handles</span> The four proposed roles of mass, electric charge, color and spin. A common geometric origin remains an open question.</figcaption>
+</figure>
 
 A fundamental particle carries four kinds of handle: mass, electric charge, color charge, and spin. Established physics treats each as a quantum number, a label the particle has. This framework proposes instead that each is something the particle is experiencing. The knot is not holding these properties. It is being turned by the geometry it sits in, on more than one axis at once, and each handle is one of those turnings seen from inside. The turnings are not all of the same kind. They are different dimensional mechanics at different orders of the topology, which is why they look so unlike one another from here.
 
@@ -389,6 +608,8 @@ One guard applies. The two chiral faces of a massive knot sit together in a stea
 
 **Where the overturn might turn.** Four-dimensional geometry offers a place to look for the hidden turning. It separates rotations into two parts related to the two chiral faces. The mass term couples those faces. The twists of the overturn section live in that same four-dimensional setting. Each sits wholly in one of the two parts, and each makes a change of chiral face possible for the quarks. These are hints, not proof of one hidden motion. Appendix A keeps their different mathematical roles apart.
 
+**A slice through the turnings.** A flat Julia set shows what repeated squaring and adding can do to nearby starting points. The [quaternion lab](julia.html#quaternion) lifts the same rule into four coordinates, fixes one coordinate, and lets us cut through the other three. The central complex plane recovers the flat calculation point for point. This gives the framework a way to picture how much a slice can hide. A physical account still has to specify what turns, how it couples to the particle, and what measurement follows.
+
 **What this proposes to explore.** Whether the four handles can be ordered by the dimensional order of their turning. Whether charge quantization and color's three values fall out as return conditions on continuous rotations. Whether the overturn and the double cover are one. Why the weak force sees only one face of the overturn. And whether the W acts at a boundary where a knot's turnings are reorganized when it changes species. These are listed as tasks in Appendix D. The one firm statement is the stance: these are properties the particle experiences, not properties it has.
 
 ## Time and the phase of mass
@@ -407,7 +628,7 @@ Mass brings a phase rhythm into the picture, and that gives the question of time
 
 The mass phase gives every massive thing exactly that kind of count. The phase completes one full turn for every fixed stretch of the thing's own path, measured the way a carried clock measures it. The mass sets the stretch. The heavier the thing, the shorter the stretch and the tighter the turns. For an electron the stretch is its Compton wavelength, about two and a half trillionths of a meter.
 
-Laid out in the whole shape, then, every massive knot's history is a coil. The opening said the shape simply is, past and future together. The coil is how a knot sits in that whole: a strand carrying a fixed number of turns between any two places on it. Nothing spins. The turns are there the way a spring's turns are there. For a matter knot, this framework reads each turn as one overturn.
+Laid out in the whole shape, then, every massive knot's history is a coil. The opening said the shape simply is, past and future together. The coil is how a knot sits in that whole: a strand carrying a fixed number of turns between any two places on it. Nothing spins. The turns are there the way a spring's turns are there. For a matter knot, this framework reads each turn as one overturn. The coil draws accumulated phase along a history. Whether a physical process produces that phase remains the overturn question, and the [clock checks](#clock-controls-evidence) start with a supplied metric and calibration.
 
 Time, in this picture, is the count of turns read from inside. A knot does not travel along its coil. It is its coil. What we live as time passing is the count rising as we follow our own strand in one direction. That answers half of the opening's promise, what does the counting. The other half, what the grain is, is taken up below.
 
@@ -416,6 +637,11 @@ Light has no coil. Its strand carries no turns, and its whole length counts for 
 **Comparison needs a meeting.** A single coil cannot say how fast it turns, because there is nothing to measure it against. Time shows up only when coils are compared, and a comparison needs a meeting. Picture two strands that begin together and end together, wherever they go in between. If they are the same kind of knot on different routes, their counts differ, and that difference is what we call different amounts of elapsed time. If they are different knots on the same route, their counts differ by the ratio of their masses. That is the earlier line, mass is a comparison, seen whole.
 
 **Light pairs the turns.** No coil turns faster or slower in itself. Each keeps its own pitch everywhere. What changes is how two coils are connected. Light holds no turns of its own, so it can link two coils without adding anything. It pairs a turn on one coil with a turn on the other. When the two coils share a state, the pairing matches: ten turns sent, ten received. When they differ in motion, or sit in different parts of the curved shape, ten turns leave one coil and arrive spread across more turns of the other. That mismatch is what relativity calls time running differently. It is not in either coil. It is in the light that connects them. Light joins two experiences, and relativistic time is the comparison it makes.
+
+<figure id="fig-015" class="fractus-figure" aria-labelledby="fig-015-label">
+<img src="assets/figures/v7/fig-015.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Phase Clocks" />
+<figcaption><span id="fig-015-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 015</span>Phase Clocks</span> An idealized flat-spacetime radar exchange. A emits and receives the light signal and measures the elapsed interval on its own clock.</figcaption>
+</figure>
 
 This is not a new construction. Established relativity can be built entirely this way, from light signals and the ratio of ticks sent to ticks received, with no rulers and no shared now. Appendix A names it.
 
@@ -436,6 +662,11 @@ The author has long reached for a density of the fabric, something finer than di
 The rule that carries one sky to the other is a Moebius transformation. Such a reshuffle never tears the sphere, keeps circles as circles, and keeps the angles of small shapes while letting them grow or shrink. Every one is built from two moves: turning the sphere about an axis, and stretching it away from one pole toward the other. There are three ways to turn and three to stretch. Relativity has exactly six ways to change a coil's state, three rotations and three changes of motion. That match is the identity the fold section calls its strongest hint.
 
 The stretch has a number, and it is the number light pairs. How strongly the sky stretches at the pole dead ahead is exactly the ratio of turns sent to turns received along that line. The sky's stretch and the coils' mismatch are one quantity, seen two ways. Two changes of motion along one line multiply their stretches, just as their ratios multiply. That is how the links combine, at least along a line.
+
+<figure id="fig-016" class="fractus-figure" aria-labelledby="fig-016-label">
+<img src="assets/figures/v7/fig-016.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Mapped Sky" />
+<figcaption><span id="fig-016-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 016</span>Mapped Sky</span> The same sample of incident rays before and after a boost with speed 0.7c. Aberration concentrates their directions toward the boost.</figcaption>
+</figure>
 
 Off the line, something appears that neither step had. Stretch toward one direction, then toward another, and the result is a single stretch plus a small leftover turn. Nothing turned the sky. The turn came from combining changes of motion. Carried around a curved path, those leftover turns add up to a steady turning of a particle's spin, with nothing pushing on it. This was found in 1926 and is measured in the spectra of atoms. It is a turning made only from changes of motion.
 
@@ -463,6 +694,11 @@ No experiment yet tells them apart. Every measurement of time is a comparison ma
 
 Particles have a property called spin, and the name is a liar.
 
+<figure id="fig-017" class="fractus-figure" aria-labelledby="fig-017-label">
+<img src="assets/figures/v7/fig-017.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Spin Return" />
+<figcaption><span id="fig-017-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 017</span>Spin Return</span> A fixed-axis spinor rotation changes the spinor sign after one full turn and restores it after two turns.</figcaption>
+</figure>
+
 Spin is not a particle turning like a tiny planet. In established physics it is a statement about how a pattern behaves when you rotate it. In a geometry that simply is, with time read from the inside, that is exactly the kind of property a knot should have. Not something it does. Something it is.
 
 The rotation angles form a pattern worth pausing on. Some particles, the particle of light among them, come back to themselves after one full turn. Gravity's wave comes back after only half a turn. And then the strange case: an electron has to be turned through two complete revolutions, all the way around twice, before it returns to its original state. Set them in order and each step up the ladder halves the angle of return. Seven hundred and twenty degrees, then three hundred and sixty, then one hundred and eighty.
@@ -473,6 +709,8 @@ This document records the halving as an observed pattern and deliberately declin
 
 What the framework does offer is a reading of the two-turn strangeness itself. If a matter knot is not an isolated object but is tied into the surrounding structure by connective folds, then rotating it once drags those folds along and twists the space around it. A second full rotation untwists them and brings the whole arrangement, knot and surroundings together, back to rest. This is a picture physics already knows in another form, and it is the least speculative part of the idea. Whether this two-turn return and the overturn of the previous sections are the same rotation seen twice is an open question this document now carries.
 
+**Two kinds of rotation.** Drag the [quaternion volume](julia.html#rotation) and the camera moves around a fixed computed field. Turn a spinor through 360 degrees and the state vector changes sign. Its relative sign can be read against an unrotated reference, and 720 degrees restores the original vector. The lab gives us a volume we can inspect from any angle. Connecting that geometry to spin would require a rule for how the spinor itself transforms.
+
 What this framework does not claim is that spin determines stability. It would be tempting to read one particular spin value as too loosely tied to hold, but the data rule that out. There are two particles with exactly the same spin whose lifetimes differ by a factor of ten trillion, because one of them has a conservation law blocking its easiest way to fall apart and the other does not. Same spin, wildly different fate. Stability comes from what decay routes are open, not from a rung on a ladder. In this document's vocabulary, that is a fact about persistence, and it is kept apart from identity.
 
 The ladder stays in this document as an observed echo, not as a mechanism. Appendix F keeps the untwisting idea as a separate conjecture, and nothing in the main text depends on it.
@@ -480,6 +718,11 @@ The ladder stays in this document as an observed echo, not as a mechanism. Appen
 ## Light, and the surface it rides on
 
 Light does not sink into the deep knots. It rides along the surface of the geometry, on a special kind of pathway the structure protects, which is why its speed is so exactly fixed. In the language of the overturn section, light never overturns. It has no grip on the substrate, and that is why it skims.
+
+<figure id="fig-018" class="fractus-figure" aria-labelledby="fig-018-label">
+<img src="assets/figures/v7/fig-018.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Light Surface" />
+<figcaption><span id="fig-018-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 018</span>Light Surface</span> Conceptual artwork for the proposed light surface. Its broad, shallow disturbance contrasts with the narrow confined crease.</figcaption>
+</figure>
 
 How deep light can reach depends on how fine it is. A coarse, long ripple such as a radio wave is too broad to feel the fine interior of things, which is why radio sails through walls and bodies almost untouched. A fine, tight ripple such as an X-ray or a gamma ray has a wavelength short enough to reach the small structures where matter is anchored. High-energy light is destructive not simply because it carries more punch, but because it resolves deeper.
 
@@ -506,6 +749,11 @@ The established mechanics of how light is emitted and absorbed turn out to say m
 **A free electron cannot absorb a photon.** Energy and momentum cannot both balance. Absorption needs a bound system, with a third party to take the recoil, and in an atom that third party is the nucleus. So the photon's energy does not go into the electron alone. It goes into reshaping the whole bound arrangement the electron sits in, and the electron climbs to a higher rung. The same is true in reverse. The photon does not come out of the electron. It comes out of the harness, the whole bound system reorganizing, with the nucleus silently carrying the balance.
 
 **The recoil does not travel to the nucleus.** The nucleus was already part of what absorbed. Electron and nucleus share one center of mass and one momentum, bound by a field that was already stretched across the whole atom before the photon arrived. The photon's push goes into that joint momentum at once, and the energy goes into the internal arrangement. The split happens together because there is one system, not two with a message passing between them. In this framework's language the electron and nucleus already sit in one harness, and that is why they act as one system. This is the weave section's claim at its most literal.
+
+<figure id="fig-019" class="fractus-figure" aria-labelledby="fig-019-label">
+<img src="assets/figures/v7/fig-019.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Recoil" />
+<figcaption><span id="fig-019-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 019</span>Recoil</span> A bound system can absorb or emit a photon while accounting for recoil of the whole system. The arrows show level changes.</figcaption>
+</figure>
 
 **In overturn terms** the electron's own mass does not change, so its phase rhythm does not change. The harness gains the photon's energy. The atom as a whole becomes slightly heavier. Its phase rhythm speeds up by that amount. The photon did not speed the rider's clock. It sped up the harness's.
 
@@ -534,6 +782,11 @@ This framework proposes that gravity is not a messenger at all but the broad col
 The overturn section gives this a second face. The framework proposes that grip loads the substrate, and that this loading is what appears as curvature. But gravity answers to all energy and stress, including motion and binding, not to a simple tally of phase counts. Overturn and cinch supply a ledger. The law that turns that ledger into curvature is still missing.
 
 **Grip, drag, and the half gravity can live in.** The picture has more structure than a ledger, and this may be the most important thread in the whole document. Call the two halves of it grip and drag.
+
+<figure id="fig-020" class="fractus-figure" aria-labelledby="fig-020-label">
+<img src="assets/figures/v7/fig-020.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Grip &amp; Gravity" />
+<figcaption><span id="fig-020-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 020</span>Grip &amp; Gravity</span> Two speculative views of response to concentrated energy and loss of recognizable organization at extreme curvature. The images give no horizon or collapse calculation.</figcaption>
+</figure>
 
 The Higgs coupling and the strong-interaction vacuum give the grip image two physical points of contact. The further idea is that grip loads the substrate, and that its collective response appears as curvature. The link is proposed rather than derived.
 
@@ -573,7 +826,12 @@ One parallel runs the other way. Concentrated radiation can source strong gravit
 
 The clearest place to watch this rhyming at work is a family of particles called the leptons, and the faint partners that shadow them. It is worth going slowly here, because the pattern nests more deeply than it first appears, and the deepest nesting is the most interesting part.
 
-Begin with the outer pattern. There are three charged leptons: the electron, and two heavier versions of it called the muon and the tau. They carry identical charges at three escalating masses. The muon is a heavier echo of the electron. The tau is a heavier echo again. Same shape, three sizes. That is what structural self-similarity looks like at the surface, one form repeated at growing scale.
+<figure id="fig-021" class="fractus-figure" aria-labelledby="fig-021-label">
+<img src="assets/figures/v7/fig-021.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Lepton Echoes" />
+<figcaption><span id="fig-021-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 021</span>Lepton Echoes</span> Three charged-lepton families and their neutrino partners. The organization is established. The proposed depth interpretation remains open.</figcaption>
+</figure>
+
+Begin with the outer pattern. There are three charged leptons: the electron, and two heavier versions of it called the muon and the tau. They carry identical charges at three escalating masses. The muon is a heavier echo of the electron. The tau is a heavier echo again. The repeated electroweak assignments give the family comparison its starting point. The measured masses differ. Fractus proposes a common shape behind those assignments and masses.
 
 One precision matters, because it is easy to get wrong. The muon is not an excited electron that sheds a photon to drop down. That direct route, a muon turning into an electron and a photon, has been searched for intensely and never seen. The most recent search limits it to below about one and a half in ten trillion decays. That is an upper limit, not a proof that the route is forbidden. A muon does fall to an electron, about two microseconds after it forms, but only through the weak force, and it hands its muon-ness to a muon neutrino on the way out.
 
@@ -629,6 +887,11 @@ Standard physics has no explanation for why there are three families rather than
 
 The triad image was built for neutrinos. Changes of basis appear elsewhere too, giving the framework another echo to investigate.
 
+<figure id="fig-022" class="fractus-figure" aria-labelledby="fig-022-label">
+<img src="assets/figures/v7/fig-022.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Misaligned Bases" />
+<figcaption><span id="fig-022-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 022</span>Misaligned Bases</span> Representative mixing angles from v7. The three angles describe different basis rotations, with the complex phase left out of this comparison.</figcaption>
+</figure>
+
 Three separate places in the Standard Model use the same move: an underlying basis, a measured basis, and a rotation between them.
 
 The first is in the bosons. Before the vacuum leans, the electroweak sector holds four carriers, three from the weak symmetry and one from a separate symmetry called hypercharge. None of them is the photon yet. Once the vacuum picks its direction, two of the four are rotated into each other by a single angle, about twenty-nine degrees, called the weak mixing angle. One combination stays massless and becomes the photon. The other picks up mass and becomes the Z. The photon and the Z are not two separate things that existed beforehand. They are two voicings of a single pair, chosen by the lean. The measured angle fixes the ratio of the W and Z masses, and the measurement agrees with the prediction to high precision.
@@ -638,6 +901,8 @@ The second is in the quarks. The states with definite mass and the states the W 
 **Same structure, different tilt.** The two matter rotations share a form and differ greatly in size. Quark mixing is a small rotation, with angles of about thirteen degrees, two degrees and a fifth of a degree. The W turns an up quark into a strange quark about five percent of the time. Lepton mixing is a large rotation, with angles of about forty-five, thirty-three and nine degrees, which is why neutrinos oscillate through all three flavors. Mixing never crosses the families. Quarks mix among quarks, and leptons among leptons.
 
 The phrase neutrino mixing is a convention. Lepton mixing is a mismatch between the neutrino and its charged partner. Flavor is tagged by the charged lepton, so the rotation shows up on the neutrino side.
+
+The [reactor-angle example in The seam](#reactor-mixing-insert) takes up one part of that mismatch by asking what fixes the electron's overlap with the third neutrino mass state.
 
 **The leak lives in the mixing.** In the Standard Model, the broken combined mirror seen in particle decays comes from the complex phase in these two matrices. One number measures it, the Jarlskog invariant, and it goes to zero if any single mixing angle is zero. In quarks it is tiny, about three in a hundred thousand, far too small to explain why matter won. In leptons, early measurements hint at a large phase, possibly near the largest allowed. That is not settled.
 
@@ -654,6 +919,11 @@ The question shared with the previous section is why the quark and lepton mixing
 ## What chaos forgets
 
 A body of established physics describes what complicated systems share. It gives this document a way to think about where structure hides.
+
+<figure id="fig-023" class="fractus-figure" aria-labelledby="fig-023-label">
+<img src="assets/figures/v7/fig-023.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Spectral Memory" />
+<figcaption><span id="fig-023-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 023</span>Spectral Memory</span> Reference level-spacing distributions at unit mean spacing. The GOE surmise shows level repulsion, while the Poisson reference gives nonzero density at zero spacing.</figcaption>
+</figure>
 
 **Universality is forgetting.** Take a quantum system whose classical version is chaotic, and look at the spacing between its energy levels. In 1984 Bohigas, Giannoni and Schmit proposed that the spacings follow the same statistics as the eigenvalues of a large random matrix, whatever the system is. Only its symmetry matters, and the symmetry picks one of three families.
 
@@ -689,17 +959,22 @@ The strong-force spectrum offers a separate comparison, and it is a good control
 
 The electron is not the only lepton, but it is nearly the only one that builds anything, and the reason is telling.
 
+<figure id="fig-024" class="fractus-figure" aria-labelledby="fig-024-label">
+<img src="assets/figures/v7/fig-024.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Depth Ladder" />
+<figcaption><span id="fig-024-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 024</span>Depth Ladder</span> Three versions of the same motif suggest a common count and different nested depths. The figure illustrates the proposal and supplies no derivation of the generation count.</figcaption>
+</figure>
+
 The established facts first, with the framework's reading laid over them afterward and marked as such.
 
 The muon is about two hundred times heavier than the electron, and the tau about seventeen times heavier again. Muonic atoms are real and routinely made: capture a muon around a nucleus and it cascades down through the same shell structure an electron would occupy, giving off a characteristic spectrum measured to high precision. Because the muon is so much heavier it orbits roughly two hundred times closer, and it spends a meaningful part of its time inside the nucleus itself. This makes muonic atoms a sensitive probe of nuclear size, and they sat at the center of a famous puzzle about the size of the proton.
 
 Lifetimes drop sharply down the family. The muon lives about two microseconds. The tau lives about three hundred femtoseconds, roughly ten million times shorter.
 
-And the tau does something no lighter lepton can. About a third of the time it decays the way a muon does, into lighter leptons. About two thirds of the time it decays into hadrons, into the bound quark matter that makes up nuclei. The electron and muon cannot do this. They are too light. The tau is the only lepton heavy enough to decay into strongly interacting matter.
+And the tau does something no lighter lepton can. About a third of the time it decays the way a muon does, into lighter leptons. About two thirds of the time it decays into hadrons, into the bound quark matter that makes up nuclei. The electron and muon cannot do this. They are too light. Among the three known charged leptons, only the tau is heavy enough to decay into hadrons.
 
 Three has one more established distinction. It is the smallest number of generations that lets the mixing carry a matter and antimatter phase, as the mixing section notes. The Standard Model still puts three in by hand. One family of models, called 3-3-1 models, forces the number of generations to equal the number of colors, so that three colors would demand three families. Those models are unconfirmed.
 
-**The framework's reading.** The three generations are one and the same harmonic sampled at three increasing depths, carrying one protected count. The shape does not change from one generation to the next. The depth and the strain do.
+**The framework's reading.** Here depth means a position in the proposed family ladder. Fractus asks whether a common protected pattern can hold at the electron, muon and tau levels. The shape does not change from one generation to the next. The depth and the strain do.
 
 The electron is the gentle, shallow, unfolded version, sitting well outside the nucleus, stable enough for chemistry to happen at all. The muon is the identical harmonic pushed deeper and tighter, moving fast enough for relativity to matter, dipping into the nuclear surface, ringing only briefly before it comes apart. The muonic atom is therefore a physical bridge, a place where the electron-scale pattern and the nuclear-scale pattern overlap: the same self-similar shape reproduced at a smaller, more strained radius. The tau sits at a deeper level still, so massive that if it could bind at all it would orbit inside the nucleus, and so short-lived that no atom ever forms.
 
@@ -707,7 +982,50 @@ The attraction of this reading is the question it poses: could a limit on allowe
 
 The author asks whether the pattern can recur only so far before a further windfold changes its character. The tau alone is heavy enough for hadronic decays, which supplies a real threshold to compare with. Whether that threshold has anything to do with the number of families is conjecture. No rule selecting exactly three has been derived.
 
-The tau's hadronic decay is established. The proposed connection between its mass, a hypothetical bound-state size and a cutoff in depth is interpretation. The rule that would select three families remains a debt.
+The tau's hadronic decay is established. The proposed connection between its mass, a hypothetical bound-state size and a cutoff in depth is interpretation.
+
+::: {.section .draft-insert aria-labelledby="generations-insert"}
+#### What could stop the ladder at three? {#generations-insert toc-label="Three families and a fourth state · draft"}
+
+Winding counts how many times a field's orientation turns on a circuit around a vortex. In a standard vortex model coupled to a fermion, one, two, three and four turns support one, two, three and four real chiral zero modes, respectively. These are solutions at zero eigenvalue in the transverse problem. A real mode in that calculation still needs an electroweak assignment and a mass mechanism before it can be identified with a family. An earlier [vortex model by Libanov and Troitsky](#appendix-k-prior-work) shows how a specified defect can support three families. The Fractus question is what selects and sustains the defect. The two checks below address different ways an extra excitation might appear: a pole in a charged amplitude, or another frequency in a neutral propagation model. The Fractus proposal needs a physical rule for which vortex forms and persists, which of its excitations stay light, and how strongly they couple to the measured currents. The invisible width of the Z constrains extra light neutrinos with ordinary weak couplings. [LEP measurements](https://arxiv.org/abs/hep-ex/0509008)
+
+**A fourth charged state.** Once the state is heavy enough to emit a real W and a neutrino, that decay can give an existing resonance a width. In an illustrative calculation at 105 GeV the W channel alone gives about 0.142 GeV for unit weak-coupling normalization. A published model with an added charged lepton has the same width formula. Fractus still has to calculate whether the fourth return supplies a pole in the charged amplitude and whether the weak current couples to it. [Kumar and Martin, Eq. (2.18)](https://arxiv.org/html/1510.03456) · [Charged benchmark and assumptions](evidence/fourth-charged-fold-results.html)
+
+<figure id="fourth-charged-figure" class="round-still">
+<div class="viz-scroll" tabindex="0" role="region" aria-label="Complex energy comparison">
+
+</div>
+<figcaption>Both examples have the Wν opening in gold. The violet dot marks the pole of a hypothetical pre-existing mode at an illustrative mass of 105 GeV. <a href="charged-threshold.html">Vary the mass and coupling at the W threshold</a>.</figcaption>
+</figure>
+
+**A fourth neutral mode.** The two-pin loop has a fourth oscillation frequency. A weak current can excite that mode and others higher up the spectrum. Their different phases can change the survival probability, and the size of the effect depends on how the source and detector couple to the modes. The loop gives a way to test this dependence with prescribed contacts. A prediction for observed rates still needs the physical currents and propagation model. [Compare survival and the fourth-phase control](fourth-neutral.html) · [Neutral propagation results](evidence/seam-contact-results.html#what-the-fourth-mode-does-during-flight)
+
+<figure class="round-still" aria-labelledby="neutral-still-caption">
+<div class="viz-scroll" tabindex="0" role="region" aria-label="Survival differences by contact half-width">
+<table class="viz-table">
+<thead>
+<tr>
+<th scope="col">Half-width</th>
+<th scope="col">Electron</th>
+<th scope="col">Third family</th>
+</tr>
+</thead>
+<tbody id="neutral-still">
+</tbody>
+</table>
+</div>
+<figcaption>This test asks whether a fourth neutral mode could be hard to spot by the way it oscillates. At about 494 km/GeV in the two-pin loop, its distinct phase changes electron survival by less than one percentage point and lowers third-family survival by about 9–13 points. The model gives the mode no decay lifetime. <a href="fourth-neutral.html">See the full comparison and what a decay test would require</a>.</figcaption>
+</figure>
+
+[C.3 · Failure condition](#appendix-c-3) · [D.30--D.32 · Model checks](#generation-selection-evidence) · [The weak current at the seam](#reactor-mixing-insert)
+:::
+
+**What recurs across the families?** The [Julia atlas](julia.html#atlas) puts the charged leptons and the six quark flavors on the same grid. The iteration is shared, and a chosen parameter rule assigns the measured masses and electric charges to different points. The top-quark picture is reproduced exactly when its parameter is assigned using mass alone. The bottom quark's mass-only parameter first gave an attracting cycle that returns after 31 distinct steps. A later comparison sampled charm, tau and bottom on a shared imaginary slice. Shifting that slice removed the attraction for charm and tau in the tested maps while bottom retained it. These are results about the assigned map. [See the slice and basin controls](julia-basin-volume.html#basin-robustness). An explanation of the family ladder still has to predict a mass, a mixing angle, or where the ladder ends. [Compare the 31-step window on two imaginary slices](julia-slice.html).
+
+<figure id="julia-orbit-still" class="draft-figure">
+<a href="julia-orbit.html"><img src="assets/fractal-3d/julia-orbit-still.png" loading="lazy" width="916" height="320" alt="Cyan paths spiral toward amber beads in two tilted quaternion planes." /></a>
+<figcaption>Amber beads mark the 31 points for the bottom mass-only parameter on the left and top’s fixed point on the right. Cyan traces show the approaches from off-plane starts. <a href="julia-orbit.html">Follow the 31-step orbit through the quaternion cutaway</a>.</figcaption>
+</figure>
 
 ## The shells of the atom, and a symmetry hiding one dimension up
 
@@ -718,6 +1036,11 @@ Begin with what is settled. The order in which electron shells fill up, as you w
 There is now a useful symmetry-based organization of the pattern, although it does not replace the many-electron calculation. That distinction is the heart of this section.
 
 The first clue comes from a symmetry that is hidden in the ordinary three-dimensional description and becomes clear in a four-dimensional construction.
+
+<figure id="fig-025" class="fractus-figure" aria-labelledby="fig-025-label">
+<img src="assets/figures/v7/fig-025.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Hidden Symmetry" />
+<figcaption><span id="fig-025-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 025</span>Hidden Symmetry</span> Fock's map for the ideal hydrogen problem, sampled in a two-dimensional momentum slice. Matching points lie on the corresponding two-sphere slice of the three-sphere.</figcaption>
+</figure>
 
 In 1935 a physicist showed that if you take the hydrogen atom and lift the problem onto the surface of a sphere in four dimensions, the electron states stop looking like a jumble of different shapes and become the simple, regular vibration patterns of that sphere. The famous coincidence of hydrogen, that states of quite different shape happen to sit at exactly the same energy, is not a coincidence at all. It is the shadow of a rotational symmetry that only becomes visible when the problem is lifted one dimension up. Down here it looks like luck. Up there it is exact.
 
@@ -785,6 +1108,11 @@ And it explains why the transition between depths is spiral rather than sudden. 
 
 That passage deserves a name of its own, because until now this document has had names for everything the fold leaves behind and none for the crossing itself. Call it the **windfold**, wind as in winding. The windfold is the tide winding in across a dimensional order, the substrate's convergence from one order into a higher one. It is not a step but a convergence: the geometry approaches the higher order across many windings rather than arriving at it in one move. Confinement does not drive it. The tide is always winding, and confinement only keeps the windings from escaping, so they build. The crease is the path the windfold traces, its record in the lower order, and the knot is what it converges onto. From here the word does real work, because folding is the general image while the windfold is the specific passage. The overturn, introduced earlier, is a different thing again: it is the turning a single knot performs within its depth, not the passage between depths. The two are kept separate on purpose.
 
+<figure id="fig-001" class="fractus-figure" aria-labelledby="fig-001-label">
+<img src="assets/figures/v7/fig-001.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Windfold" />
+<figcaption><span id="fig-001-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 001</span>Windfold</span> A speculative view of the windfold. The amber crease winds inward through progressively finer folds.</figcaption>
+</figure>
+
 There is one piece of established mathematics that makes the spiral crease far less fanciful than it sounds, and it is worth telling in plain terms because it is the strongest hint the whole picture has.
 
 Relativity, the mathematics of changing inertial frames, turns out to be closely tied to a particular way of reshuffling a sphere. Imagine the sky of incoming light around you painted on a globe. Change to a frame moving near light speed and the pattern bunches toward the direction of motion. A relativistic boost acts on those directions as a Moebius transformation. The precise correspondence includes rotations as well as boosts and is given in Appendix A.
@@ -800,6 +1128,11 @@ This suggests a possible reading of the channels, not an established identity. T
 Three cautions keep this honest. First, the moves act on skies, the spheres of directions at each point, and a crease is a channel in the shape. That gap is smaller than it looks, because each sky is the shape's own pattern of connection at that point, and the time section places the creases there, not in ordinary space. Twistor theory makes a related move, relating spacetime points to families of light rays. It is precedent, not support. Second, sharing a set of moves is not being the same thing. Relativity's moves and the moves that draw these fractals are the same family, but that the crease follows them still needs a physical reason. Third, the crease is not the mass. The overturn is the turning within a knot. Whether what shapes the crease also sets a knot's grip is the question of one grip or two, and it stays open.
 
 **What picks out the moves.** A fractal edge forms only from a fixed set of moves. Moves that vary smoothly just blur. So something must pick out the particular moves the crease matches itself under. Two candidates have come up. Confinement keeps turning a trapped thing back the same way. Closure keeps only the sets of moves that come back on themselves. Seen from the whole shape, these may be one thing: closure is what confinement looks like when it is not read as a process.
+
+<figure id="fig-026" class="fractus-figure" aria-labelledby="fig-026-label">
+<img src="assets/figures/v7/fig-026.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Fractal Edge" />
+<figcaption><span id="fig-026-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 026</span>Fractal Edge</span> A contracting single map and the two-map Cantor construction give different limiting sets. These examples show the mathematics of iteration independently of any confinement mechanism.</figcaption>
+</figure>
 
 That answer has a trap in it. If the crease is the way it is because only what closes survives, the claim can explain anything after the fact, and so it explains nothing. The way out is that closure must rule things out. A set of Moebius moves has to pass strict tests to form a clean, discrete pattern, and most sets fail them. Closure is then a filter with definite answers. The question that does not dodge is whether the sets that pass line up with what is observed: three generations, eight gluons, the counts the catalog already holds. If they do, closure is doing work. If they do not, it was a dodge. The question is left open, with that test as how it would be decided. Appendix D, task 37, records it.
 
@@ -845,6 +1178,13 @@ The energy scales carry a clue worth keeping separate from a proof. Atomic trans
 
 **Three levels, not two.** There are three levels here, not two. The atom is loosely bound. The nucleus is bound more tightly, but its nucleons move fairly slowly and binding changes their mass by only about one percent. Inside each nucleon, nearly all the mass comes from the confined strong-force dynamics itself. Where the windfold sits among these three is open. Appendix A, 'Atom, nucleus and nucleon,' gives representative energy, motion and mass scales.
 
+<figure id="fig-027" class="fractus-figure" aria-labelledby="fig-027-label">
+<img src="assets/figures/v7/fig-027.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Binding Scales" />
+<figcaption><span id="fig-027-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 027</span>Binding Scales</span> Representative energies at the atomic, nuclear and nucleon levels. The three labels refer to distinct physical quantities.</figcaption>
+</figure>
+
+[Compare valence quarks, dressed constituents and two nucleons](qcd/review.html#matter)
+
 The shell-windfold conjecture concerns the nucleus. The cinch-fraction idea concerns the mass built inside a nucleon. They stay as separate open questions, with a third question alongside them: how the levels connect. A large mass carried into the nucleus by each nucleon does not by itself explain the nuclear shell structure.
 
 **The weave between nucleons.** The nucleus is held together by something that reaches out from each nucleon without anything colored escaping. At longer range, standard physics describes this force through pion exchange, involving the lightest ripple of the medium that grips the quarks. This document reads it as the weave: the nucleon's own confined structure showing past its edge, tying its neighbors to it. The force is still the force. The proposal is only about what it physically is. Appendix A, 'The weave and the nuclear force,' separates that interpretation from the established description.
@@ -860,6 +1200,11 @@ The unsolved problem is whether the atomic and nuclear ladders can be related by
 ## Bonding, and the edges of the pattern
 
 If each atom's shells are vibration patterns on its own four-dimensional sphere, then a chemical bond invites a reading consistent with everything above. Not two electron clouds touching, but two harmonic structures brought close enough that they must resolve into a single shared pattern spanning both nuclei.
+
+<figure id="fig-028" class="fractus-figure" aria-labelledby="fig-028-label">
+<img src="assets/figures/v7/fig-028.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Two Centers" />
+<figcaption><span id="fig-028-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 028</span>Two Centers</span> Equipotential contours in a plane around one source and around two equal sources. The two-center field visibly breaks the circular symmetry of the one-center slice.</figcaption>
+</figure>
 
 A stable molecule is then a configuration where the combined pattern completes cleanly across the two centers, and a non-bonding arrangement is one where it cannot. This casts bonding in the same shell language used for the nuclear numbers, a gentle version of the same condition. Standard chemistry computes bond energies accurately but does not explain, in a deep geometric sense, why sharing lowers the energy. The completion reading offers a candidate answer: sharing completes a pattern that neither atom could complete alone.
 
@@ -883,9 +1228,14 @@ The caveat here must be firmer than elsewhere. Bonding as completion is a clean 
 
 The established facts first, with the framework's reading marked after.
 
+<figure id="fig-029" class="fractus-figure" aria-labelledby="fig-029-label">
+<img src="assets/figures/v7/fig-029.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Three Mechanisms" />
+<figcaption><span id="fig-029-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 029</span>Three Mechanisms</span> The photon, gluon, and weak carriers play distinct roles. The Higgs is shown separately as a scalar excitation.</figcaption>
+</figure>
+
 Established: the force carriers are the photon, the gluon, the W, and the Z. The photon carries electromagnetism over unlimited range. The gluon carries the strong force and, because its field collapses into a narrow string rather than spreading, it binds quarks in tight confinement. There are eight gluons, and they carry color charge themselves, which is why they grip one another and why the string forms. The W and Z carry the weak force and are heavy, the W about eighty-six times the mass of a proton and the Z about ninety-seven, which is exactly why the weak force reaches only a very short distance.
 
-The W is the distinctive one. It changes one kind of particle into another. It is the carrier present whenever a particle changes species: when a neutron becomes a proton in radioactive decay, and in every one of the tau's decays, both the leptonic kind and the hadronic kind. The Z is its electrically neutral cousin, mediating weak interactions that leave identity unchanged.
+The W is the distinctive one. It changes one kind of particle into another. It mediates charged-current transitions, such as neutron beta decay and the dominant leptonic and hadronic tau decay modes. At those energies the exchange is virtual. A W produced on shell can itself decay, with a different set of branching fractions. The Z is its electrically neutral cousin, mediating weak interactions that leave identity unchanged.
 
 One clarification that is easy to get wrong: the gluon is a force carrier in exactly the same family as the photon, the W, and the Z. It is not a matter particle.
 
@@ -901,9 +1251,22 @@ There is a fourth story, for quarks only, and the Higgs does not tell it. The st
 
 **The W and Z, left open.** The W and Z are different from the other carriers in a way worth naming, and this document leaves their depth mechanism open for now. Every matter particle has partners in all three generations. The W and the Z do not come in generations at all. There is one of each. So if generations are depths, the carriers live on a different axis entirely. Whether the W and Z masses come from a windfold of their own, or from something closer to the standard account of absorbing the vacuum's resting value, is pinned as open. The question of how a carrier that carries no generation can set the mass of knots that do is part of what the overturn exploration is for.
 
+::: {.section .draft-insert aria-labelledby="z-hinge-insert"}
+#### What would make the Z a hinge? {#z-hinge-insert}
+
+Draw the Z on the centerline of a family diagram and the picture shows a neutral carrier shared across the families. The centerline comes from the layout. In the electroweak theory the Z is a neutral partner of the W, with generation-independent couplings for fermions of the same electroweak charges and chirality at tree level. The proposed Fractus hinge would need a separate prediction, for example a derived relation between carrier masses or a specified correction to a Z partial width. The invisible width already limits extra light neutrinos with ordinary couplings. [LEP electroweak measurements](https://arxiv.org/abs/hep-ex/0509008) · [Z hinge analysis](evidence/z-manifold.html)
+
+The heavier Z′ in a left-right model offers a different test. In specified triplet and doublet benchmarks its mass relative to the right-handed W depends on how the right-handed symmetry is broken and on the couplings at that scale. The ratio bears on the field representation. A Majorana mass can arise in either representation by different operators. [Appendix J · Assumptions and branch tests](#mirror-branch-evidence)
+:::
+
 **The W at the boundary.** In this framework the gluon is read as the tide made visible where it is trapped along a tight crease. The W is the carrier involved when a matter pattern changes type through a charged weak interaction. The author asks whether these changes mark boundaries between recursive structures. The carrier is not itself the conduit: conduit remains the word for a crease. The CKM matrix specifies the measured quark-sector couplings that such a reading must recover.
 
 That boundary-crossing role, one self-similar structure passing into another, remains the most promising thread in this section, with the tau's dual decay as the anchoring established example. Appendix D, task 12, sets out that work.
+
+<figure id="atlas-w-decay" class="fractus-figure">
+<a href="decay.html#cutaway"><img src="assets/tau-inset.png" loading="lazy" decoding="async" width="1566" height="884" alt="Mirrored tau decay diagrams, each branching into a hadronic route, a muon route and an electron route" /></a>
+<figcaption>The inset uses the archived inclusive shares of about 64.8% hadronic, 17.4% muonic and 17.8% electronic. Every branch carries a tau-flavor neutrino or antineutrino. Each leptonic branch also carries the light lepton’s neutral partner. The channel shares are inputs. The curls and placement illustrate the proposed Fractus geometry. <a href="decay.html#schematic">Follow the parent W in the decay schematic</a> · <a href="decay.html#cutaway">Compare the diagram with the 3D cutaway</a> · <a href="decay.html#weak">Trace W exchange in ordinary matter</a></figcaption>
+</figure>
 
 **The Higgs, reframed.** The overturn section takes up this work. It reads the Higgs boson as the resting state ringing and the Higgs coupling as a kind of grip. Whether the measured couplings are the rates of a physical overturn remains the interpretation. What remains is the bridge between the established statement that the Higgs gives the fundamental particles mass and the framework's conjecture that a hidden overturn lies beneath the mass-related phase, and it is still recorded as a task rather than a claim.
 
@@ -915,9 +1278,16 @@ There are six quarks in three generations, echoing the three lepton generations.
 
 Which of the heavy ones actually bind is the interesting part. The strange quark binds readily into a family of heavier cousins of the proton, which live a fraction of a nanosecond, long enough to fly a measurable distance through a detector. Charm and bottom bind too, giving their own families of particles, the bottom ones living about a picosecond.
 
+[Compare hadron masses, lifetimes and decay widths](qcd/review.html#spectrum)
+
 The exception is the top quark. It falls apart in roughly ten to the minus twenty-five seconds, far faster than the strong force can even dress it, so it never forms a bound particle of any kind. It exists only as a fleeting bare quark. Its coupling to the Higgs is close to one, the only one of the twelve that is of natural size, which in this document's language makes the top the one knot whose grip is not suppressed at all.
 
 **How the strong grip fades.** The Higgs coupling gives a light quark a small mass. The strong force changes how that quark moves. At low momentum the change is large, and at high momentum it fades. Models of hadrons capture some of that effect by treating a light quark as if it carried a mass of roughly three hundred million electron-volts. That number belongs to the model. The mass of the whole hadron includes the energy of the fields and their interactions.
+
+<figure id="fig-030" class="fractus-figure" aria-labelledby="fig-030-label">
+<img src="assets/figures/v7/fig-030.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Quark Dressing" />
+<figcaption><span id="fig-030-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 030</span>Quark Dressing</span> Light-quark mass functions from the private run-2 MT and QC rainbow calculations. These are model curves under the documented PDG-anchored convention.</figcaption>
+</figure>
 
 The effect matters most for the light quarks. For the heavier quarks the Higgs share already dominates, and the top quark decays before the strong force can act on it at all.
 
@@ -955,11 +1325,18 @@ That is the bonding section's question one depth down. Does a bound state comple
 
 **The glueball as the hinge case.** The strong field is expected to form bound objects of its own. One candidate, X(2370), now has substantial evidence behind it, but its composition remains disputed. It gives the framework an important comparison, with the identification still open. Appendix A separates this candidate from the scalar states predicted in a theory with no quarks.
 
+<figure id="fig-031" class="fractus-figure" aria-labelledby="fig-031-label">
+<img src="assets/figures/v7/fig-031.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Hadron Families" />
+<figcaption><span id="fig-031-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 031</span>Hadron Families</span> Schematic constituent categories for hadrons. Exotic assignments and gluonic candidates carry their own experimental and interpretation questions.</figcaption>
+</figure>
+
 In a pure-glue theory, that would be mass from cinch alone, and two readings are open. In the first, a glueball is cinch with no knot: held winding energy, no protected count, no overturn. If so, mass can exist without a knot, and the overturn reading of mass holds only for matter knots. In the second, a glueball is a knot made of crease, cinch that has closed on itself. A model by Faddeev and Niemi describes glueballs as knotted tubes of flux carrying a protected count. If so, knot and cinch are one thing at different tightness, which would support the one-grip leaning.
 
 Real glueball candidates are expected to decay quickly into ordinary hadrons, which weighs against the second reading in its strict form. One established caution keeps that from settling it. In a world of pure glue with no quarks, the lightest glueball would be completely stable, because there would be nothing lighter for it to fall into. Its stability there would come from having nothing below it, not from protection. In full QCD, mixing and lighter hadronic final states change the decay possibilities; a heavier glueball can also have gluonic decay channels in the pure-gauge theory.
 
 The glueball bears on the electron too. If a glueball is all cinch and the electron is all knot, and the two are one mechanism, the electron's overturn would have to be a very shallow cinch. The electron looks point-like down to about a billionth of a billionth of a meter, so any such cinch would have to hide below that scale. A glueball identification alone would not show whether some cycle is present inside it or absent.
+
+[Compare pure-gauge glueball masses and experimental candidates](qcd-boundry/review.html#glueballs)
 
 These states are almost entirely products of high-energy collisions at the largest accelerators. The collision energy does two jobs: it materializes the heavy quarks out of pure energy, and then the strong force assembles them into fleeting states that fall apart almost at once. Experimenters rarely see the particle at all. They reconstruct it from its debris, as a statistical bump in the wreckage.
 
@@ -983,6 +1360,11 @@ Dark matter cannot be merely the geometry's instantaneous response to visible ma
 
 **A speculative reading, recorded as such.** The word instantaneous leaves one door open. Dark matter could begin as the substrate's response to concentrated energy in the early universe, not only mass but energy of any kind, since gravity answers to both. Under that load the substrate would develop disturbances that wind into curled, inward dimensions, where they cannot interact the way ordinary matter does and still carry weight. Once wound, the disturbance would persist and act as a source in its own right. It would be born as a reaction and live on as a cause. That would let it clump first and leave hot gas behind in colliding clusters, which a response that only tracks present matter could not do. This is speculation, and it is not developed here.
 
+<figure id="fig-032" class="fractus-figure" aria-labelledby="fig-032-label">
+<img src="assets/figures/v7/fig-032.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Dark Response" />
+<figcaption><span id="fig-032-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 032</span>Dark Response</span> An artistic comparison of a response near a concentrated source and a more diffuse geometry. Both are Fractus hypotheses rather than inferred mass distributions.</figcaption>
+</figure>
+
 **An unanchored knot as a candidate.** The first lean section left a gap open: in the standard seesaw nothing sits between the visible neutrino and its enormously heavy hidden partner. If something does sit in that gap, it may be exactly what the dark sector needs, and the idea is mainstream rather than fringe.
 
 A sterile neutrino, a right-chiral partner that mixes only faintly with the ordinary ones, is unstable if it is heavy. At the seesaw scale it would decay in a fraction of a second after the Big Bang, and leptogenesis requires that it does. But a lighter one, in the range of a few thousand electron-volts, is a different story. Its mixing can be so faint that its lifetime exceeds the age of the universe. It would still decay, very slowly, into an ordinary neutrino plus a photon, which gives it a specific X-ray signature. It interacts through nothing else. No charge, no color, no ordinary weak force. It would pass through every detector ever built as if it were not there.
@@ -1003,11 +1385,16 @@ A picture earns respect by exposing itself to falsification. The sharpest astrop
 
 When two clusters collide, the hot gas, which makes up most of the ordinary matter, slams together and lags behind, while anything collisionless sails straight through with the galaxies. Gravitational lensing then shows where the mass actually is. In the famous cases, the mass has gone through with the galaxies, not stayed with the gas. That is the strongest evidence that dark matter is a collisionless component.
 
-With its dark sector modeled as a collisionless condensate, this framework inherits that account rather than fighting it. The condensate passes through with the galaxies while the gas lags. Contested and anomalous cases in the literature remain contested observations, and this framework declines to build custom machinery to explain them.
+<figure id="fig-033" class="fractus-figure" aria-labelledby="fig-033-label">
+<img src="assets/figures/v7/fig-033.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Cluster Offset" />
+<figcaption><span id="fig-033-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 033</span>Cluster Offset</span> A schematic cluster merger. The X-ray gas lags closer to the collision region while the galaxies and lensing mass pass through. Positions are illustrative. Source: Chandra Bullet Cluster overview. <a href="https://www.chandra.harvard.edu/graphics/resources/handouts/lithos/bullet_lithos.pdf">Chandra overview</a>.</figcaption>
+</figure>
+
+The merger test applies to a candidate that already behaves as an independently clumping, nearly collisionless component. A persistent substrate disturbance and a long-lived sterile neutrino are two proposals for supplying such a component. In that regime the gravitating component would pass through with the galaxies while the gas lags. Contested and anomalous cases in the literature remain contested observations, and this framework declines to build custom machinery to explain them.
 
 Declining to build on a contested case is not the same as closing it. Some reconstructions of Abell 520 infer a central concentration of mass near the stalled gas with little galaxy light; others do not establish that excess. Its existence and interpretation remain disputed. It is a complicated merger, so line-of-sight structure and reconstruction uncertainty matter. The framework records a question about multi-group mergers without predicting a different response to them.
 
-The wager is therefore simple and unglamorous: the condensate must reproduce the observed offsets consistently as a collisionless component. At this level it must behave almost exactly like standard cold dark matter. The framework's novelty would lie in deriving that behavior from the geometry and connecting it to the vacuum tension, not in predicting some dramatically different collision.
+Either candidate must reproduce the observed offsets consistently as a collisionless component. At this level it must behave almost exactly like standard cold dark matter. The framework's novelty would lie in deriving that behavior from the geometry and connecting it to the vacuum tension, not in predicting some dramatically different collision.
 
 ## The oldest light, and the question of a beginning
 
@@ -1015,15 +1402,20 @@ The faint glow left over from the early universe is the most severe constraint a
 
 In this framework the ordinary matter and light supply the sound waves visible in that pattern, while the substrate supplies the additional cold clumping mode that establishes and deepens the gravitational wells. A highly connected substrate might well support wave modes of its own. But reproducing the observed pattern requires deriving the full coupled behavior of both components, and matching the measured ratio of dark matter to ordinary matter, which is about five and a half to one, along with the positions and relative heights of the peaks. That is a hard quantitative bar and it has not been cleared.
 
+<figure id="fig-034" class="fractus-figure" aria-labelledby="fig-034-label">
+<img src="assets/figures/v7/fig-034.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Acoustic Peaks" />
+<figcaption><span id="fig-034-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 034</span>Acoustic Peaks</span> Planck 2018 binned temperature power measurements with supplied per-bin uncertainties, via NASA LAMBDA. The peak locations and relative heights constrain any proposed cosmological model. <a href="https://lambda.gsfc.nasa.gov/education/lambda_graphics/more/tt_spectrum_source.html">NASA LAMBDA data source</a>.</figcaption>
+</figure>
+
 Then the oldest question. If the grammar is recursive, where does the universe begin?
 
-The honest answer is that you cannot put your finger on it. A structurally self-similar geometry has no privileged innermost scale, the way a coastline has no first bay. Follow it down and you find only finer folds, and finer again.
+The honest answer is that you cannot put your finger on it. If the proposed substrate keeps recurring without a smallest scale, its recursion can extend beyond the particular levels that sustain a particle. Whether recursion has a cutoff and why a given family has a finite ladder are separate questions. Follow it down and you find only finer folds, and finer again.
 
 But infinite recursive depth does not automatically abolish a beginning. There are real technical questions about whether such a geometry can be extended indefinitely into the past, and this framework does not answer them. The Big Bang may simply mark a horizon of legibility, the boundary beyond which ordinary spacetime language stops being an adequate description, rather than proving either an absolute beginning or an eternal past.
 
 This is the point where the picture shades into open questions, and it is left as one rather than resolved.
 
----
+------------------------------------------------------------------------
 
 To state it once more, plainly.
 
@@ -1033,11 +1425,16 @@ What it offers today is a single organizing image. The physics we see is one way
 
 The depth was always there, folded and waiting, and every gamma ray is a question asked of it.
 
----
+<figure id="fig-035" class="fractus-figure" aria-labelledby="fig-035-label">
+<img src="assets/figures/v7/fig-035.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Further Inward" />
+<figcaption><span id="fig-035-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 035</span>Further Inward</span> Conceptual closing artwork. Nested structure continues beyond the visible detail. Geometrical depth by itself gives no chronology of the universe.</figcaption>
+</figure>
+
+------------------------------------------------------------------------
 
 # Part II: Technical appendices
 
-The main text was written to be read aloud, and technical names were kept out of it deliberately. This is where they live. Appendix A translates the plain language back into the correct scientific terminology, section by section, so that a reader who wants to check the claims or follow them further knows exactly what to search for. Appendix B gives the framework's own vocabulary alongside the established terms. Appendix C holds the failure conditions, Appendix D the research program, Appendix E the source literature. Appendix F carries one conjecture held apart from the main argument. Appendix G is the full particle catalog in table form, with a symmetry inventory. Appendix H holds side notes and open threads that do not yet have a home in the body. Appendix I holds worked checks on the continuous-shape proposal. Appendix J asks whether one background can fix the heavy neutrino's mass, the open question of task 47, and records the routes tried so far.
+The main text was written to be read aloud, and technical names were kept out of it deliberately. This is where they live. Appendix A translates the plain language back into the correct scientific terminology, section by section, so that a reader who wants to check the claims or follow them further knows exactly what to search for. Appendix B gives the framework's own vocabulary alongside the established terms. Appendix C holds the failure conditions, Appendix D the research program, Appendix E the source literature. Appendix F carries one conjecture held apart from the main argument. Appendix G is the full particle catalog in table form, with a symmetry inventory. Appendix H holds side notes and open threads that do not yet have a home in the body. Appendix I holds worked checks on the continuous-shape proposal. Appendix J asks whether one background can fix the heavy neutrino's mass, the open question of task 47, and records the routes tried so far. [Appendix K](#appendix-k-flavor-wall) records conditional flavor-wall mass, mixing and weak-current checks.
 
 ## Appendix A: The technical names behind the plain language
 
@@ -1073,7 +1470,7 @@ Each entry gives a phrase reference, then the established scientific name. Quota
 
 *"The cinch"* has no single established name. Its established content is the energy stored in a confining gluon field, which in the flux-tube picture is the string tension times the tube's length. *"The harness"* is a bound state, such as an atom.
 
-*"Measurements of how the Z boson decays show exactly three kinds of light neutrino"* refers to the invisible width of the Z measured at the LEP collider, which gives a number of light neutrino types very close to three.
+*The Z invisible width measures the effective number of ordinarily coupled light neutrino species.* The result at LEP is close to three. The interpretation uses the Standard Model coupling and phase space for a light neutrino species. [Combined LEP electroweak measurements](https://arxiv.org/abs/hep-ex/0509008).
 
 **On the carriers and the symmetry that requires them.**
 
@@ -1091,9 +1488,7 @@ Each entry gives a phrase reference, then the established scientific name. Quota
 
 *The three conditions any account must meet* are the Sakharov conditions: baryon number violation, C and CP violation, and departure from thermal equilibrium. *"The measured CP violation is far too small"* refers to the Jarlskog invariant of the CKM matrix being many orders of magnitude short of what electroweak baryogenesis would need.
 
-*What the double-beta search can establish.* Electric neutrality permits Dirac and Majorana mass constructions; it does not choose between them. Neutrinoless double beta decay violates lepton number by two units. Under the usual local quantum-field-theory assumptions of the black-box argument, a detection implies a Majorana mass contribution. It need not be dominated by light-neutrino exchange and does not identify Fractus branch reconnection. For standard three-light-neutrino exchange, the effective mass and the inverse half-life are
-$$m_{\beta\beta} = \Big|\sum_i U_{ei}^2\, m_i\Big|, \qquad \big(T^{0\nu}_{1/2}\big)^{-1} = G_{0\nu}\, g_A^4\, \big|M_{0\nu}\big|^2 \left|\frac{m_{\beta\beta}}{m_e}\right|^2.$$
-Phases can cancel contributions, especially in normal ordering. Null searches constrain mechanisms and parameter domains. The framework has not derived a positive minimum rate after allowed cancellations and nuclear uncertainties. Appendix I.1 gives the three-light-neutrino band for each ordering, the normal-ordering cancellation interval, and the floors that follow if a seam condition restricts the relative phases.
+*What the double-beta search can establish.* Electric neutrality permits Dirac and Majorana mass constructions; it does not choose between them. Neutrinoless double beta decay violates lepton number by two units. Under the usual local quantum-field-theory assumptions of the black-box argument, a detection implies a Majorana mass contribution. It need not be dominated by light-neutrino exchange and does not identify Fractus branch reconnection. For standard three-light-neutrino exchange, the effective mass and the inverse half-life are $$m_{\beta\beta} = \Big|\sum_i U_{ei}^2\, m_i\Big|, \qquad \big(T^{0\nu}_{1/2}\big)^{-1} = G_{0\nu}\, g_A^4\, \big|M_{0\nu}\big|^2 \left|\frac{m_{\beta\beta}}{m_e}\right|^2.$$ Phases can cancel contributions, especially in normal ordering. Null searches constrain mechanisms and parameter domains. The framework has not derived a positive minimum rate after allowed cancellations and nuclear uncertainties. Appendix I.1 gives the three-light-neutrino band for each ordering, the normal-ordering cancellation interval, and the floors that follow if a seam condition restricts the relative phases.
 
 The simplest one-generation type I seesaw, for a heavy right-chiral Majorana partner and a Dirac mass much smaller than its mass, gives
 
@@ -1107,16 +1502,14 @@ Here $y$ is the Yukawa coupling and $v$ is about 246 GeV. For $y$ near one, a pa
 
 *"One generation is a package"* refers to gauge anomaly cancellation within each Standard Model generation, including the mixed gravitational condition that the hypercharges sum to zero. *"The Standard Model assigns the charges"* refers to the hypercharge assignments, which are inputs fixed by these conditions and by the observed representations, not derived from a deeper principle. With $N_c$ quark colors and the anomaly conditions imposed, the charges come out as $Q_u = \tfrac12(1 + 1/N_c)$ and $Q_d = \tfrac12(-1 + 1/N_c)$. Three colors give thirds. Four quark colors would give eighths, $+5/8$ and $-3/8$, not quarters. This bears on task 43.
 
-**The fourth color and its charge rule.** *"The lepton is the same particle in a fourth color"* is the Pati-Salam model (1974), with gauge group $\mathrm{SU}(4)_C\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$. *Fifteen carriers* is the dimension of $\mathrm{SU}(4)$. Under $\mathrm{SU}(3)_C\times\mathrm{U}(1)_{B-L}$ the adjoint decomposes as $15 = 8 + 3 + \bar 3 + 1$: the gluons, the vector leptoquarks, and the $B-L$ generator. $\mathrm{SO}(10)$ contains the Pati-Salam group. The charge rule is
-$$Q = T_{3L} + T_{3R} + \tfrac12(B-L),$$
-with left-chiral fields carrying $T_{3L} = \pm\tfrac12$ and right-chiral fields carrying $T_{3R} = \pm\tfrac12$. Equivalently, hypercharge is $Y/2 = T_{3R} + (B-L)/2$.
+**The fourth color and its charge rule.** *"The lepton is the same particle in a fourth color"* is the Pati-Salam model (1974), with gauge group $\mathrm{SU}(4)_C\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$. *Fifteen carriers* is the dimension of $\mathrm{SU}(4)$. Under $\mathrm{SU}(3)_C\times\mathrm{U}(1)_{B-L}$ the adjoint decomposes as $15 = 8 + 3 + \bar 3 + 1$: the gluons, the vector leptoquarks, and the $B-L$ generator. $\mathrm{SO}(10)$ contains the Pati-Salam group. The charge rule is $$Q = T_{3L} + T_{3R} + \tfrac12(B-L),$$ with left-chiral fields carrying $T_{3L} = \pm\tfrac12$ and right-chiral fields carrying $T_{3R} = \pm\tfrac12$. Equivalently, hypercharge is $Y/2 = T_{3R} + (B-L)/2$.
 
-| Particle | Isospin | Half of B minus L | Charge |
-|---|---|---|---|
-| up quark | plus one half | plus one sixth | plus two thirds |
-| down quark | minus one half | plus one sixth | minus one third |
-| neutrino | plus one half | minus one half | zero |
-| electron | minus one half | minus one half | minus one |
+  Particle     Isospin          Half of B minus L   Charge
+  ------------ ---------------- ------------------- -----------------
+  up quark     plus one half    plus one sixth      plus two thirds
+  down quark   minus one half   plus one sixth      minus one third
+  neutrino     plus one half    minus one half      zero
+  electron     minus one half   minus one half      minus one
 
 The table's output is established, because it reproduces the Standard Model hypercharges. The reading of hypercharge as $B-L$ plus right-chiral isospin is the Pati-Salam explanation.
 
@@ -1148,11 +1541,15 @@ The table's output is established, because it reproduces the Standard Model hype
 
 **Atom, nucleus and nucleon.** These are representative scales, not three universal constants or identical definitions of binding.
 
-| Level | Representative energy | Motion | Mass accounting |
-|---|---|---|---|
-| Atom | Electron binding or excitation on an eV scale for light atoms and outer electrons | Hydrogen ground-state characteristic speed about $0.007c$; inner electrons in heavy atoms can be relativistic | Hydrogen binding deficit about $1.45\times10^{-8}$ of atomic mass; other atoms differ |
-| Nucleus | About 8 MeV binding per nucleon in many well-bound nuclei | Characteristic nucleon speeds can be near $0.25c$, depending on nucleus and state | Binding removes roughly 1% of combined free-nucleon mass |
-| Nucleon | Excitations hundreds of MeV above the ground state; not a free-quark binding threshold | Relativistic quark and gluon dynamics; no unique measured quark speed | Most rest mass arises from confined QCD dynamics, with decomposition-dependent quark and gluon shares |
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Level             Representative energy                                                                    Motion                                                                                                          Mass accounting
+  ----------------- ---------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------
+  Atom              Electron binding or excitation on an eV scale for light atoms and outer electrons        Hydrogen ground-state characteristic speed about $0.007c$; inner electrons in heavy atoms can be relativistic   Hydrogen binding deficit about $1.45\times10^{-8}$ of atomic mass; other atoms differ
+
+  Nucleus           About 8 MeV binding per nucleon in many well-bound nuclei                                Characteristic nucleon speeds can be near $0.25c$, depending on nucleus and state                               Binding removes roughly 1% of combined free-nucleon mass
+
+  Nucleon           Excitations hundreds of MeV above the ground state; not a free-quark binding threshold   Relativistic quark and gluon dynamics; no unique measured quark speed                                           Most rest mass arises from confined QCD dynamics, with decomposition-dependent quark and gluon shares
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 The rough million-fold comparison is between eV atomic and MeV nuclear energy scales, not a measured geometric fold ratio. Nucleon excitation gaps are not a binding deficit measured against isolated free quarks.
 
@@ -1172,37 +1569,24 @@ The rough million-fold comparison is between eV atomic and MeV nuclear energy sc
 
 *"The gluon field can twist"* refers to the instanton of Belavin, Polyakov, Schwartz and Tyupkin (1975), a self-dual solution of the Euclidean Yang-Mills equations. *"A whole number of times"* is the topological charge, also called the Pontryagin index or winding number. *"A theorem ties winding to chirality"* is the Atiyah-Singer index theorem together with the axial anomaly of Adler, Bell and Jackiw. *"A special state of almost no energy"* is a fermion zero mode of the Dirac operator in the twist's background. *"A second established result"* is the Banks-Casher relation. *"Sheets, strings and fractional lumps"* are center vortices, monopoles and dyons. *"Models built from twists alone"* are the instanton liquid models of Shuryak and of Diakonov and Petrov. *"Filtered out the near-zero quark states"* is low-mode removal from the valence quark propagators used to compute hadron correlators, with the gauge configurations unchanged (Lang and Schrock 2011, Glozman, Lang and Schrock 2012).
 
-**The twist: count, cost and shape.** In Euclidean four dimensions, with the dual field strength $\tilde F^a_{\mu\nu} = \tfrac12\,\epsilon_{\mu\nu\rho\sigma}F^a_{\rho\sigma}$, the topological charge and the action satisfy
-$$Q = \frac{g^2}{32\pi^2}\int d^4x\; F^a_{\mu\nu}\tilde F^a_{\mu\nu} \in \mathbb{Z}, \qquad S = \frac14\int d^4x\; F^a_{\mu\nu}F^a_{\mu\nu} \;\ge\; \frac{8\pi^2}{g^2}\,|Q|.$$
-The bound is met only by self-dual or anti-self-dual fields, $F = \pm\tilde F$. The unit-charge solution centered at $x_0$ with size $\rho$ is
-$$A^a_\mu(x) = \frac{2}{g}\,\frac{\eta^a_{\mu\nu}\,(x-x_0)_\nu}{(x-x_0)^2+\rho^2},$$
-where $\eta^a_{\mu\nu}$ are the 't Hooft symbols. Classically $\rho$ is free. A single twist contributes to amplitudes with weight $e^{-8\pi^2/g^2}$, which has no expansion in powers of $g$. A self-dual field lies wholly in one factor of $\mathrm{Spin}(4)\cong\mathrm{SU}(2)\times\mathrm{SU}(2)$; an anti-self-dual field lies in the other.
+**The twist: count, cost and shape.** In Euclidean four dimensions, with the dual field strength $\tilde F^a_{\mu\nu} = \tfrac12\,\epsilon_{\mu\nu\rho\sigma}F^a_{\rho\sigma}$, the topological charge and the action satisfy $$Q = \frac{g^2}{32\pi^2}\int d^4x\; F^a_{\mu\nu}\tilde F^a_{\mu\nu} \in \mathbb{Z}, \qquad S = \frac14\int d^4x\; F^a_{\mu\nu}F^a_{\mu\nu} \;\ge\; \frac{8\pi^2}{g^2}\,|Q|.$$ The bound is met only by self-dual or anti-self-dual fields, $F = \pm\tilde F$. The unit-charge solution centered at $x_0$ with size $\rho$ is $$A^a_\mu(x) = \frac{2}{g}\,\frac{\eta^a_{\mu\nu}\,(x-x_0)_\nu}{(x-x_0)^2+\rho^2},$$ where $\eta^a_{\mu\nu}$ are the 't Hooft symbols. Classically $\rho$ is free. A single twist contributes to amplitudes with weight $e^{-8\pi^2/g^2}$, which has no expansion in powers of $g$. A self-dual field lies wholly in one factor of $\mathrm{Spin}(4)\cong\mathrm{SU}(2)\times\mathrm{SU}(2)$; an anti-self-dual field lies in the other.
 
-**The twist and chirality.** For $N_f$ massless flavors the axial current is anomalous:
-$$\partial_\mu J^5_\mu = 2N_f\,\frac{g^2}{32\pi^2}\,F^a_{\mu\nu}\tilde F^a_{\mu\nu} \quad\Longrightarrow\quad \Delta Q_5 = 2N_f\,Q.$$
-The index theorem states the same fact mode by mode. In a background of charge $Q$ each flavor has zero modes of the Dirac operator with $n_+ - n_- = \pm Q$, where $n_\pm$ count modes of each chirality and the overall sign is a convention. Integrating the quarks out leaves the 't Hooft vertex, an interaction among $2N_f$ quarks,
-$$\mathcal{L}_{\text{'t Hooft}} \;\propto\; \det_{f f'}\big[\,\bar q_{fR}\, q_{f'L}\,\big] + \text{h.c.}$$
-It is a four-quark interaction for two flavors and a six-quark interaction for three. It respects $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ and breaks the axial $\mathrm{U}(1)$. A single vertex therefore does not by itself break chiral symmetry spontaneously. That requires an ensemble.
+<figure id="fig-036" class="fractus-figure" aria-labelledby="fig-036-label">
+<img src="assets/figures/v7/fig-036.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Topological Sectors" />
+<figcaption><span id="fig-036-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 036</span>Topological Sectors</span> Topological charge, exact chiral zero modes, and the near-zero spectral density play different roles in the Euclidean discussion.</figcaption>
+</figure>
 
-**From twists to the condensate.** The Banks-Casher relation is
-$$\langle\bar q q\rangle = -\pi\,\rho_D(0),$$
-where $\rho_D(\lambda)$ is the spectral density of the Dirac operator per unit four-volume, taken first to infinite volume and then to zero quark mass. It holds whatever produces the near-zero modes. In the instanton liquid, zero modes of neighboring twists and anti-twists mix into a band near zero. With a density $n \approx 1\ \mathrm{fm}^{-4}$ and mean size $\bar\rho \approx \tfrac13\ \mathrm{fm}$ mean-field treatments of the liquid give a condensate close to the lattice value, which is scheme and scale dependent (Schafer and Shuryak review these calculations). The density and size are phenomenological inputs, later supported by lattice cooling studies. The density is per unit of four-dimensional volume, not per unit of space. The twists fill only a few percent of that volume. The dilute semiclassical size distribution,
-$$\frac{dn}{d\rho} \;\propto\; \rho^{-5}\Big(\frac{8\pi^2}{g^2(\rho)}\Big)^{2N_c} e^{-8\pi^2/g^2(\rho)} \;\sim\; \rho^{\,b-5}, \qquad b = \tfrac{11}{3}N_c - \tfrac23 N_f,$$
-grows without bound at large $\rho$. The dilute calculation fails there, and the liquid's $\bar\rho$ is taken from phenomenology and lattice studies. Classical scale invariance is broken by the running of $g$.
+**The twist and chirality.** For $N_f$ massless flavors the axial current is anomalous: $$\partial_\mu J^5_\mu = 2N_f\,\frac{g^2}{32\pi^2}\,F^a_{\mu\nu}\tilde F^a_{\mu\nu} \quad\Longrightarrow\quad \Delta Q_5 = 2N_f\,Q.$$ The index theorem states the same fact mode by mode. In a background of charge $Q$ each flavor has zero modes of the Dirac operator with $n_+ - n_- = \pm Q$, where $n_\pm$ count modes of each chirality and the overall sign is a convention. Integrating the quarks out leaves the 't Hooft vertex, an interaction among $2N_f$ quarks, $$\mathcal{L}_{\text{'t Hooft}} \;\propto\; \det_{f f'}\big[\,\bar q_{fR}\, q_{f'L}\,\big] + \text{h.c.}$$ It is a four-quark interaction for two flavors and a six-quark interaction for three. It respects $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ and breaks the axial $\mathrm{U}(1)$. A single vertex therefore does not by itself break chiral symmetry spontaneously. That requires an ensemble.
 
-**The dressed quark and the mass function.** In Landau gauge the dressed Euclidean quark propagator is written
-$$S(p) = \frac{Z(p^2)}{i\gamma\!\cdot\! p + M(p^2)}.$$
-*"The strong grip fades over a characteristic range of momentum"* refers to the mass function $M(p^2)$. In the chiral limit it is purely dynamical, roughly 300 to 400 MeV at small momentum, falling at large momentum as $M_\chi(p^2) \propto -\langle\bar q q\rangle/p^2$ up to logarithms. With a nonzero quark mass it approaches the running current mass instead. The function is gauge dependent, and any subtraction of a bare part is scheme dependent. A dressed-minus-bare curve must state its gauge, scheme and scale. *"About three hundred million electron-volts"* is the constituent quark mass of hadron models, a related but distinct quantity. The electron's mass runs only logarithmically and by a few percent across accessible scales. Current mass, the dressed mass function and constituent mass are three different quantities. Subtracting a current mass from a constituent mass does not measure the strong grip's contribution.
+**From twists to the condensate.** The Banks-Casher relation is $$\langle\bar q q\rangle = -\pi\,\rho_D(0),$$ where $\rho_D(\lambda)$ is the spectral density of the Dirac operator per unit four-volume, taken first to infinite volume and then to zero quark mass. It holds whatever produces the near-zero modes. In the instanton liquid, zero modes of neighboring twists and anti-twists mix into a band near zero. With a density $n \approx 1\ \mathrm{fm}^{-4}$ and mean size $\bar\rho \approx \tfrac13\ \mathrm{fm}$ mean-field treatments of the liquid give a condensate close to the lattice value, which is scheme and scale dependent (Schafer and Shuryak review these calculations). The density and size are phenomenological inputs, later supported by lattice cooling studies. The density is per unit of four-dimensional volume, not per unit of space. The twists fill only a few percent of that volume. The dilute semiclassical size distribution, $$\frac{dn}{d\rho} \;\propto\; \rho^{-5}\Big(\frac{8\pi^2}{g^2(\rho)}\Big)^{2N_c} e^{-8\pi^2/g^2(\rho)} \;\sim\; \rho^{\,b-5}, \qquad b = \tfrac{11}{3}N_c - \tfrac23 N_f,$$ grows without bound at large $\rho$. The dilute calculation fails there, and the liquid's $\bar\rho$ is taken from phenomenology and lattice studies. Classical scale invariance is broken by the running of $g$.
 
-**The topological lift of the eta-prime.** The Witten-Veneziano relation,
-$$m_{\eta'}^2 + m_\eta^2 - 2m_K^2 \;\approx\; \frac{2N_f}{f_\pi^2}\,\chi_{\mathrm{top}}, \qquad \chi_{\mathrm{top}} = \frac{\langle Q^2\rangle}{V}\Big|_{\text{pure glue}},$$
-needs a pure-glue susceptibility near $(180\ \mathrm{MeV})^4$ with $f_\pi \approx 92$ MeV. Lattice calculations give values in the range of roughly $(180$ to $190\ \mathrm{MeV})^4$, depending on how the scale is set. It shows that topological fluctuations are physical. It does not show that they come as dilute, countable twists.
+**The dressed quark and the mass function.** In Landau gauge the dressed Euclidean quark propagator is written $$S(p) = \frac{Z(p^2)}{i\gamma\!\cdot\! p + M(p^2)}.$$ *"The strong grip fades over a characteristic range of momentum"* refers to the mass function $M(p^2)$. In the chiral limit it is purely dynamical, roughly 300 to 400 MeV at small momentum, falling at large momentum as $M_\chi(p^2) \propto -\langle\bar q q\rangle/p^2$ up to logarithms. With a nonzero quark mass it approaches the running current mass instead. The function is gauge dependent, and any subtraction of a bare part is scheme dependent. A dressed-minus-bare curve must state its gauge, scheme and scale. *"About three hundred million electron-volts"* is the constituent quark mass of hadron models, a related but distinct quantity. The electron's mass runs only logarithmically and by a few percent across accessible scales. Current mass, the dressed mass function and constituent mass are three different quantities. Subtracting a current mass from a constituent mass does not measure the strong grip's contribution.
+
+**The topological lift of the eta-prime.** The Witten-Veneziano relation, $$m_{\eta'}^2 + m_\eta^2 - 2m_K^2 \;\approx\; \frac{2N_f}{f_\pi^2}\,\chi_{\mathrm{top}}, \qquad \chi_{\mathrm{top}} = \frac{\langle Q^2\rangle}{V}\Big|_{\text{pure glue}},$$ needs a pure-glue susceptibility near $(180\ \mathrm{MeV})^4$ with $f_\pi \approx 92$ MeV. Lattice calculations give values in the range of roughly $(180$ to $190\ \mathrm{MeV})^4$, depending on how the scale is set. It shows that topological fluctuations are physical. It does not show that they come as dilute, countable twists.
 
 **The vacuum angle.** Because configurations fall into sectors of different $Q$, the vacuum carries an angle: $|\theta\rangle = \sum_n e^{in\theta}|n\rangle$, equivalent to a term $\theta\,\frac{g^2}{32\pi^2}F\tilde F$ in the Lagrangian. The neutron electric dipole moment bounds $|\bar\theta| \lesssim 10^{-10}$. The strong CP problem of Appendix G exists because the twists exist.
 
-**The weak twist and the sphaleron.** The weak $\mathrm{SU}(2)$ field has the same winding. It couples only to left-chiral doublets, so its anomaly sits in baryon and lepton number, not in the axial current:
-$$\Delta B = \Delta L = N_{\mathrm{gen}}\,\Delta N_{\mathrm{CS}}, \qquad \Delta(B-L) = 0.$$
-The tunneling rate carries $e^{-16\pi^2/g_2^2} = e^{-4\pi/\alpha_W}$, of order $10^{-160}$ or smaller. The barrier between neighboring vacua has height $E_{\mathrm{sph}} \sim 4\pi v/g_2$ times a factor of order one, about 9 TeV, and the saddle point at its top is the sphaleron of Klinkhamer and Manton. At temperatures above the electroweak crossover the crossing is unsuppressed. Neither process has been observed.
+**The weak twist and the sphaleron.** The weak $\mathrm{SU}(2)$ field has the same winding. It couples only to left-chiral doublets, so its anomaly sits in baryon and lepton number, not in the axial current: $$\Delta B = \Delta L = N_{\mathrm{gen}}\,\Delta N_{\mathrm{CS}}, \qquad \Delta(B-L) = 0.$$ The tunneling rate carries $e^{-16\pi^2/g_2^2} = e^{-4\pi/\alpha_W}$, of order $10^{-160}$ or smaller. The barrier between neighboring vacua has height $E_{\mathrm{sph}} \sim 4\pi v/g_2$ times a factor of order one, about 9 TeV, and the saddle point at its top is the sphaleron of Klinkhamer and Manton. At temperatures above the electroweak crossover the crossing is unsuppressed. Neither process has been observed.
 
 **What the twist account does not establish.** Twists are Euclidean configurations describing tunneling. They are not real-time motions and cannot be identified with a Compton phase or a proposed overturn. The instanton liquid yields no area law and no confinement. Low-mode removal on the lattice restores chiral symmetry in the hadron spectrum while hadrons other than the pion survive as heavy states, which the authors read as confinement persisting without the condensate. In QCD the chiral crossover sits near 156 MeV, where deconfinement also sets in, but in a theory with quarks in the adjoint representation the two temperatures separate widely. Center-vortex removal on the lattice is reported to remove both confinement and chiral symmetry breaking. The H1 search at HERA found no instanton-induced events and set limits that begin to challenge the predicted rate. Searches at the LHC were still inconclusive when checked in November 2026. Reading the twist as kin to closure, and the two grips as differing by depth, is the framework's interpretation.
 
@@ -1222,31 +1606,23 @@ The tunneling rate carries $e^{-16\pi^2/g_2^2} = e^{-4\pi/\alpha_W}$, of order $
 
 **On time and on entanglement.**
 
-**Compton phase and proper time.** For a free definite-rest-mass mode along an inertial timelike trajectory,
-$$\Delta\phi = -\frac{mc^2\,\Delta\tau}{\hbar}, \qquad N = \frac{|\Delta\phi|}{2\pi} = \frac{mc^2\,\Delta\tau}{h}.$$
-The analogous leading eikonal relation on a supplied curved spacetime has its own propagation assumptions. The relation applies to scalar and spinor states, elementary or composite; a mass superposition has several phase rates. Different masses require different count-to-time calibrations. An isolated global phase is not an operational clock: relative-phase measurements and a physical clock construction remain necessary. This correspondence does not derive the metric or gravitational redshift from the substrate. Proper time along a null path vanishes, and a photon has no rest frame. The absence of a shared now is relativity of simultaneity; summing clock counts across a region requires a covariant construction rather than an assumed preferred slice.
+**Compton phase and proper time.** For a free definite-rest-mass mode along an inertial timelike trajectory, $$\Delta\phi = -\frac{mc^2\,\Delta\tau}{\hbar}, \qquad N = \frac{|\Delta\phi|}{2\pi} = \frac{mc^2\,\Delta\tau}{h}.$$ The analogous leading eikonal relation on a supplied curved spacetime has its own propagation assumptions. The relation applies to scalar and spinor states, elementary or composite; a mass superposition has several phase rates. Different masses require different count-to-time calibrations. An isolated global phase is not an operational clock: relative-phase measurements and a physical clock construction remain necessary. This correspondence does not derive the metric or gravitational redshift from the substrate. Proper time along a null path vanishes, and a photon has no rest frame. The absence of a shared now is relativity of simultaneity; summing clock counts across a region requires a covariant construction rather than an assumed preferred slice.
 
 **The coil, the links and the sky.** *"One full turn for every fixed stretch of the thing's own path"* follows from the Compton phase relation above: the count along a timelike path is $N = c\,\Delta\tau/\lambda_C$, with Compton wavelength $\lambda_C = h/(mc)$. For the electron $\lambda_C \approx 2.43\times10^{-12}$ m. The coil is this phase drawn as a shape; it belongs to every definite-mass state, scalar or spinor, elementary or composite.
 
-*"Light pairs the turns"* is Bondi's k-calculus. For two inertial observers separating along a line, ticks sent at proper interval $T$ arrive at proper interval $kT$, with
-$$k = \sqrt{\frac{1+\beta}{1-\beta}} = e^{\chi},$$
-where $\beta = v/c$ and $\chi$ is the rapidity. Collinear factors compose by multiplication, $k_{AC} = k_{AB}\,k_{BC}$, and time dilation, velocity addition and the twin result follow from this alone. Gravitational redshift is the corresponding tick ratio between clocks at different places in a static curved spacetime. *"The routes light could take"* are the null cones, which exist whether or not light is present.
+*"Light pairs the turns"* is Bondi's k-calculus. For two inertial observers separating along a line, ticks sent at proper interval $T$ arrive at proper interval $kT$, with $$k = \sqrt{\frac{1+\beta}{1-\beta}} = e^{\chi},$$ where $\beta = v/c$ and $\chi$ is the rapidity. Collinear factors compose by multiplication, $k_{AC} = k_{AB}\,k_{BC}$, and time dilation, velocity addition and the twin result follow from this alone. Gravitational redshift is the corresponding tick ratio between clocks at different places in a static curved spacetime. *"The routes light could take"* are the null cones, which exist whether or not light is present.
 
 *"Distance from the same links"* is radar distance: on an observer's own clock, $d = c\,(\tau_{\text{return}} - \tau_{\text{send}})/2$. Since 1983 the SI metre has been defined through the speed of light and the second. Only round-trip light speed is measurable without a synchronization convention; the one-way speed depends on Reichenbach's synchronization parameter, conventionally set by Einstein synchronization.
 
 *"Two established results from the 1970s"* are Hawking, King and McCarthy (1976) and Malament (1977). For spacetimes with suitable causal behavior, the causal relations determine the topology, the differential structure and the metric up to a conformal factor. That factor, a local scale or volume element, is not fixed by causal structure. Free Maxwell theory is conformally invariant, so light by itself carries no length. Massless-quark QCD nevertheless acquires a scale through the trace anomaly (dimensional transmutation), which is why the text says "light by itself" rather than "massless physics." Causal set theory makes the same move discretely, under the slogan "order plus number equals geometry."
 
-*"Your sky"* is the celestial sphere of null directions at an event. Proper orthochronous Lorentz transformations act on it as orientation-preserving Moebius maps,
-$$\zeta \mapsto \frac{a\zeta + b}{c\zeta + d}, \qquad ad - bc = 1,$$
-which send circles to circles (Penrose 1959; Terrell rotation). In a stereographic coordinate with its poles along a boost axis, a boost of rapidity $\chi$ acts as $\zeta \mapsto e^{\pm\chi}\zeta$, the sign depending on which pole is placed at the origin. The multiplier is the Bondi factor, which is the precise sense of *"the sky's stretch and the coils' mismatch are one quantity."* The equivalent aberration law is $\tan(\theta'/2) = e^{-\chi}\tan(\theta/2)$, with $\theta$ measured from the direction of motion.
+*"Your sky"* is the celestial sphere of null directions at an event. Proper orthochronous Lorentz transformations act on it as orientation-preserving Moebius maps, $$\zeta \mapsto \frac{a\zeta + b}{c\zeta + d}, \qquad ad - bc = 1,$$ which send circles to circles (Penrose 1959; Terrell rotation). In a stereographic coordinate with its poles along a boost axis, a boost of rapidity $\chi$ acts as $\zeta \mapsto e^{\pm\chi}\zeta$, the sign depending on which pole is placed at the origin. The multiplier is the Bondi factor, which is the precise sense of *"the sky's stretch and the coils' mismatch are one quantity."* The equivalent aberration law is $\tan(\theta'/2) = e^{-\chi}\tan(\theta/2)$, with $\theta$ measured from the direction of motion.
 
 *"A single stretch plus a small leftover turn"* is the Wigner rotation: the composition of two non-collinear boosts is a boost followed by a rotation. For a particle on a curved trajectory it accumulates as Thomas precession (Thomas 1926), which accounts for the factor of one half in the spin-orbit coupling of atomic fine structure. *"The overturn is proposed at the knot's own scale"* contrasts the Thomas rate, set by the orbit, with the Compton rate, set by the mass and many orders of magnitude faster.
 
 *"Curvature is exactly that leftover, collected by going around"* is holonomy: parallel transport around a small closed loop returns a Lorentz transformation whose generator is the Riemann tensor contracted with the loop's area element. *"Arrives squashed into an oval"* is shear in the optical scalar equations of a null congruence (Sachs 1961), sourced by the Weyl part of the curvature; weak gravitational lensing measures it. Holonomy and tidal shear are two readings of the same Riemann tensor. *"Round trips do not close the way a flat triangle would"* refers to the curvature dependence of radar-measured separations, expressible through Synge's world function.
 
-*"A set of Moebius moves has to pass strict tests"* includes Jorgensen's inequality: if $A$ and $B$ generate a non-elementary discrete subgroup of $\mathrm{SL}(2,\mathbb{C})$, then
-$$\big|\operatorname{tr}^2 A - 4\big| + \big|\operatorname{tr}(ABA^{-1}B^{-1}) - 2\big| \ge 1$$
-(Jorgensen 1976). It is a necessary condition for discreteness, not a sufficient one, and discreteness alone does not guarantee a fractal limit set of the kind the crease picture needs. *"Relating spacetime points to families of light rays"* refers to twistor theory (Penrose 1967), in which a point of complexified Minkowski space corresponds to a line in twistor space through the incidence relation.
+*"A set of Moebius moves has to pass strict tests"* includes Jorgensen's inequality: if $A$ and $B$ generate a non-elementary discrete subgroup of $\mathrm{SL}(2,\mathbb{C})$, then $$\big|\operatorname{tr}^2 A - 4\big| + \big|\operatorname{tr}(ABA^{-1}B^{-1}) - 2\big| \ge 1$$ (Jorgensen 1976). It is a necessary condition for discreteness, not a sufficient one, and discreteness alone does not guarantee a fractal limit set of the kind the crease picture needs. *"Relating spacetime points to families of light rays"* refers to twistor theory (Penrose 1967), in which a point of complexified Minkowski space corresponds to a line in twistor space through the incidence relation.
 
 *"Whether the shape grows as outcomes happen"* refers to the growing-block view, set against the static block of eternalism. No measurement distinguishes them. *"That unpredictability is part of why entanglement cannot carry a signal"* refers to the established link between the no-signaling property of quantum correlations that violate Bell inequalities and the impossibility of predicting individual outcomes.
 
@@ -1289,6 +1665,11 @@ Appendix I.7 gives a joint-probability comparison law with the no-signaling prop
 *A counting rule discovered in the 1930s* is the Madelung rule, also called the Klechkowski rule: subshells fill in order of increasing $n + l$, and where two share the same $n + l$, the one with smaller $n$ fills first. This is why the 4s subshell fills before 3d.
 
 *Lifting the problem onto the surface of a sphere in four dimensions* is Fock's 1935 result: the bound states of hydrogen, transformed into momentum space and projected stereographically onto a three-sphere, become the four-dimensional spherical harmonics of the rotation group SO(4). *"The famous coincidence"* is the accidental degeneracy of hydrogen, the fact that energy depends only on the principal quantum number $n$ and not on the angular quantum number $l$.
+
+<figure id="fig-037" class="fractus-figure" aria-labelledby="fig-037-label">
+<img src="assets/figures/v7/fig-037.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Projection Key" />
+<figcaption><span id="fig-037-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 037</span>Projection Key</span> Technical cross-reference to Fig. 025. The momentum-to-sphere map precedes the choice of display projection.</figcaption>
+</figure>
 
 *An even larger symmetry group with operators that step between shells* is the noninvariance dynamical group SO(4,2), extended by a spin factor to SO(4,2) times SU(2), in the work of Barut, Kibler, Ostrovsky and others. This is also the largest group leaving Maxwell's equations invariant. The distinction that matters to this framework is between an invariance group, which acts within one energy level, and a dynamical or noninvariance group, whose ladder operators step between levels.
 
@@ -1357,6 +1738,11 @@ Whether substrate relaxation is ongoing or complete is unknown. A settled tensio
 ## Appendix B: The framework's vocabulary, beside the established terms
 
 This framework deliberately gives one recurring name to phenomena that established science treats under separate, rigorous headings. The established terms are better for calculation and should always be used when speaking to physicists or chemists. The unifying word is what lets a reader see the single pattern across scales. Both are given here side by side so the translation is explicit and nothing is mistaken for a claim that the standard names are wrong.
+
+<figure id="fig-038" class="fractus-figure" aria-labelledby="fig-038-label">
+<img src="assets/figures/v7/fig-038.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Geometry Key" />
+<figcaption><span id="fig-038-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 038</span>Geometry Key</span> Tide names the substrate's restlessness, windfold its passage between depths, crease the trace, and knot the returning configuration.</figcaption>
+</figure>
 
 The intrinsic, never-static dynamics of the substrate, for which established science has no counterpart, is here the **tide**: always winding in or out, driven by nothing outside it. The iterated maps of the fold section are a way of picturing it.
 
@@ -1432,63 +1818,132 @@ The essential honesty of this table is that each established term is real, rigor
 
 To move from a thought experiment to a physical theory, this framework must survive these failure conditions. They are stated as conditions that would kill it, not as conditions it expects to pass.
 
+<figure id="fig-039" class="fractus-figure" aria-labelledby="fig-039-label">
+<img src="assets/figures/v7/fig-039.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Test Map" />
+<figcaption><span id="fig-039-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 039</span>Test Map</span> From the proposed substrate to a testable output. The framework must specify its dynamics and produce a quantitative comparison.</figcaption>
+</figure>
+
 **Can it be built at all?**
 
-1. **Consistency.** Negative-energy excitations, instabilities, or an ill-posed initial-value problem would rule out the mathematical realization of the model.
-2. **The dark sector.** Failure to derive a mode with near-zero sound speed, one that clumps cold and independently, rules out this realization of the geometric dark matter proposal.
-3. **Generations.** Failure to derive exactly three low-energy families with the correct properties, while avoiding extra light families, rules out the chosen structure.
-4. **Light speed.** Failure to prove that Lorentz invariance emerges, resulting in unavoidable frequency-dependent dispersion of light or gravitational waves beyond observed limits, rules out the surface propagation model.
-5. **Chirality.** Failure to realize a chiral sector in the substrate's formal construction rules out the model, because the weak force's maximal parity violation is established and must be reproduced.
+1.  **Consistency.** Negative-energy excitations, instabilities, or an ill-posed initial-value problem would rule out the mathematical realization of the model.
+
+2.  **The dark sector.** Failure to derive a mode with near-zero sound speed, one that clumps cold and independently, rules out this realization of the geometric dark matter proposal.
+
+3.  [**Generations.** Failure to derive exactly three low-energy families with the correct properties, while avoiding extra light families, rules out the chosen structure. The present vortex benchmark supplies a mode count at specified winding. A dynamical selector and its light spectrum remain to be derived.]{#appendix-c-3}
+
+    [Mode count and selection evidence](#generation-selection-evidence)
+
+4.  **Light speed.** Failure to prove that Lorentz invariance emerges, resulting in unavoidable frequency-dependent dispersion of light or gravitational waves beyond observed limits, rules out the surface propagation model.
+
+5.  **Chirality.** Failure to realize a chiral sector in the substrate's formal construction rules out the model, because the weak force's maximal parity violation is established and must be reproduced.
 
 **Does the universe agree?**
 
-6. **Precision gravity.** Unavoidable violations of equivalence-principle tests, solar-system measurements, binary-pulsar timing, or lensing constraints rule out the proposed large-scale limit.
-7. **The acceleration scale.** A specified shared-parameter law is ruled out if its independently derived coefficient or redshift dependence disagrees with observation over its stated domain and uncertainties. The cosmic quantity and coefficient have not yet been selected or derived here, so the scale coincidence alone is not a numerical prediction.
-8. **Cluster collisions.** Failure of the condensate to reproduce observed lensing offsets in cluster mergers rules out this dark sector realization.
-9. **Overturn and the Higgs.** If the framework's reading of a hidden overturn beneath matter mass predicts any departure from the measured mass-scaled Higgs decay branching ratios, or from the measured W to Z mass ratio, it is ruled out. The reading must reproduce the Higgs mechanism's numbers exactly.
-10. **Anchor matching.** A specified anchoring law is ruled out if its independently derived relation between the anchoring of partner families and their relative mixing disagrees with the measured quark and neutrino mixing matrices, using the same observable and allowed uncertainties. No such quantitative relation has yet been derived here.
+6.  **Precision gravity.** Unavoidable violations of equivalence-principle tests, solar-system measurements, binary-pulsar timing, or lensing constraints rule out the proposed large-scale limit.
+
+7.  **The acceleration scale.** A specified shared-parameter law is ruled out if its independently derived coefficient or redshift dependence disagrees with observation over its stated domain and uncertainties. The cosmic quantity and coefficient have not yet been selected or derived here, so the scale coincidence alone is not a numerical prediction.
+
+8.  **Cluster collisions.** Failure of the condensate to reproduce observed lensing offsets in cluster mergers rules out this dark sector realization.
+
+9.  **Overturn and the Higgs.** If the framework's reading of a hidden overturn beneath matter mass predicts any departure from the measured mass-scaled Higgs decay branching ratios, or from the measured W to Z mass ratio, it is ruled out. The reading must reproduce the Higgs mechanism's numbers exactly.
+
+10. ::: {#appendix-c-10}
+    **Anchor matching.** A specified anchoring law is ruled out if its independently derived relation between the anchoring of partner families and their relative mixing disagrees with the measured quark and neutrino mixing matrices, using the same observable and allowed uncertainties. No such quantitative relation has yet been derived here.
+
+    [Conditional light-matrix test](#solar-rule-evidence)
+    :::
+
 11. **The unbranched knot.** A specified realization is excluded if its independently derived decay rates, after allowed cancellations and nuclear uncertainties, are excluded over its entire stated parameter domain. This requires a positive minimum rate within that realization. No such minimum has yet been derived here, so present null results cannot by themselves exclude the general geometric reading.
+
 12. **Signaling and Bell correlations.** A specified realization must reproduce the observed Bell correlations and keep each observer's local probabilities independent of the distant measurement setting. A model that predicts a detectable dependence fails the no-signaling requirement. Both properties need to follow from its rule for joint outcomes. Reading entanglement as an influence carried through the channels would predict such a dependence, so that reading is ruled out however the channel is described.
-13. **The phase-clock interpretation.** A specified physical clock model is ruled out if its calibrated predictions disagree with measured proper-time intervals or gravitational redshift, or imply composition dependence beyond allowed uncertainties. The ordinary mass-phase correspondence on a supplied metric is recovery, not a derived substrate clock. No independent substrate clock law or metric has yet been constructed here.
-14. **One grip at two depths.** The reading of the Higgs grip and the condensate grip as one mechanism predicts a composite Higgs. If the Higgs continues to behave exactly as an elementary particle at the precision expected from the high-luminosity collider program, and no new strong sector appears at the energies that unification would require, the one-grip reading is ruled out and the two mechanisms must be kept apart.
 
-15. **What builds the strong grip.** If controlled lattice comparisons show that instantons account for only a minor share of the near-zero quark states that sustain the condensate, the reading of twists as the main builder of the strong grip falls. The condensate itself would still stand. Finding those states clustered around topological structure would not settle the question alone, since instantons, vortices and dyons are all topological. Task 35e records why controlled comparisons are hard. Separately, the author's second leaning, that the two grips differ in nature by depth, has no failure condition yet, because no observable has been named that separates depth from scale. Until one is named it is a leaning and not a claim. Keeping both leanings open changes what condition 14 stakes. Under the second leaning, continued elementary behavior of the Higgs would count against the first leaning only. It would decide between two readings of the mass story rather than against the framework as a whole. That makes the mass story harder to rule out on this one test, and it is stated here so the reader can weigh it. The two leanings are kept because the aim is to find the underlying nature, not to protect a preferred answer.
+13. ::: {#appendix-c-13}
+    **The phase-clock interpretation.** A specified physical clock model is ruled out if its calibrated predictions disagree with measured proper-time intervals or gravitational redshift, or imply composition dependence beyond allowed uncertainties. The ordinary mass-phase correspondence on a supplied metric is recovery, not a derived substrate clock. No independent substrate clock law or metric has yet been constructed here.
 
-16. **The seam.** A seam realization is excluded if the measured ordering and mass constraints, together with its predicted phase relation and decay mechanism, imply rates that the experimental null results exclude throughout its allowed range. For the three-light-neutrino exchange benchmark with inverted ordering there is a positive rate floor after the oscillation and nuclear uncertainties are included. Normal ordering can allow complete cancellation. Other contributions to the decay change the test and must be included when the realization predicts them. Every reading in the seam subsection assumes the neutrino is its own antiparticle, so this condition bears on all of them.
+    [Clock controls](#clock-controls-evidence)
+    :::
+
+14. ::: {#appendix-c-14}
+    **One grip at two depths.** The Higgs and strong grips may express a common structure at a deeper level. The question is which features they share and what produces their differences. A composite Higgs is one possible realization. It can be tested once a model specifies an observable effect and how large it should be. Elementary-like results that exclude the specified Higgs deviations or new-sector signals would rule out that realization. The precision and energy reach of the test depend on the model.
+
+    [Thermal and quark-mass comparisons](#thermal-comparison-insert)
+    :::
+
+15. ::: {#appendix-c-15}
+    **What builds the strong grip.** If controlled lattice comparisons show that instantons account for only a minor share of the near-zero quark states that sustain the condensate, the reading of twists as the main builder of the strong grip falls. The condensate itself would still stand. Finding those states clustered around topological structure would not settle the question alone, since instantons, vortices and dyons are all topological. Task 35e records why controlled comparisons are hard.
+
+    **Depth versus scale.** For the proposed relation between the Higgs and strong grips, specify a gauge-invariant observable and predict how it changes when the nesting changes at fixed renormalized quark mass and momentum. If ordinary QCD reproduces the predicted difference within the stated precision, the proposed discriminator fails. The aligned dressing curves give a comparison across different quark masses in a gauge-fixed calculation. A model still has to specify the change of nesting and derive its observable effect. Keeping both leanings open changes what condition 14 stakes. Continued elementary-like Higgs behavior can exclude realizations with detectable compositeness. Testing the second leaning still requires an independent depth discriminator. That makes the mass story harder to rule out on this one test, and it is stated here so the reader can weigh it. The two leanings are kept because the aim is to find the underlying nature, not to protect a preferred answer.
+
+    [Aligned dressing comparison](#strong-grip-insert) · [I.6 · Winding and spectral controls](#qcd-vortex-evidence)
+    :::
+
+16. ::: {#appendix-c-16}
+    **The seam.** A seam realization is excluded if the measured ordering and mass constraints, together with its predicted phase relation and decay mechanism, imply rates that the experimental null results exclude throughout its allowed range. Inverted ordering gives a positive effective-mass floor in the three-light-Majorana exchange benchmark. The corresponding rate floor assumes light-exchange dominance and an isotope-specific range of nuclear inputs. Normal ordering allows complete cancellation in that benchmark, and the tilted mass-term example retains cancellation under individual oscillation angle bounds. A null search can exclude a realization only if its full rate stays above the experimental upper limit throughout its allowed domain, accounting for joint oscillation constraints, nuclear uncertainties and any other predicted decay amplitudes and their interference. The condition tests the self-mirrored seam through a specified decay mechanism and its allowed rates.
+
+    [The seam passage](#seam-double-beta-insert) · [Appendix I.1 evidence](#seam-double-beta-evidence)
+    :::
+
 17. **The leak as a jagged edge.** The leak reading points to a large crack on the self-mirrored side. A small measured leptonic CP phase would weaken it. It becomes a failure condition only once the reading predicts a size for the phase, which it does not yet do. Derive an allowed interval for a CP-odd invariant and compare it with oscillation data. Use a separate decay and early-universe calculation if the same mechanism is proposed to account for the matter surplus.
 
 ## Appendix D: Where this could be pushed
 
 The framework is designed to recover standard large-scale results. Its possible distinguishing claims still need construction: a shared-parameter acceleration law, a selector for three families, a physical turning beneath the mass-related phase, protected identity with separate persistence, and a formal action. The steps below record those tasks rather than quantitative predictions already obtained.
 
-1. **Define the action.** Specify the substrate's degrees of freedom, symmetries, state space, energy functional, and coarse-graining map, adopting the tensor-network dictionary explicitly.
-2. **Confront chirality.** Recover the weak interaction's measured chiral couplings. For any proposed discrete regulator, state its locality, spectrum and symmetry assumptions and compare the relevant lattice doubling theorems and domain-wall/overlap alternatives. Apply the separate chiral tensor-state obstruction only if the representation meets its hypotheses. Appendix A, 'Weak chirality on a discrete substrate,' gives the distinction. No working Fractus weak-sector construction has yet been supplied.
-3. **Construct the condensate.** Build a toy model to confirm whether a near-zero-sound-speed clumping mode can coexist with a massless sector. Test whether a keV-scale unanchored knot, the sterile neutrino of the dark sector section, can play this role within the allowed window.
-4. **Derive the coefficient.** Derive the exact number relating the galactic acceleration scale to the cosmological one.
-5. **Test against the oldest light.** Derive the perturbation equations for the condensate and test whether they reproduce the observed acoustic peaks quantitatively.
-6. **Recover the atomic symmetry.** Reconstruct Fock's projection until it can be pictured rather than merely cited. Establish, for this framework's own use, the distinction between an invariance group acting within one level and a dynamical group whose operators step between levels, since a generative grammar requires the latter. Then locate the diagonal ladder operator where the n plus l ordering originates, and ask whether the substrate admits its own counterpart. The decisive question is whether that ladder structure is recursively generative or merely hierarchical, because only the first earns the fractal language.
-7. **Test the windfold conjecture.** Determine whether nuclear shell structure is the atom's SO(4) symmetry carried by windfold into a higher-dimensional, symmetry-broken form. The concrete point of entry is the interacting boson model, whose accepted fits already use U(6), SO(6) and SO(5). The task is to test whether those can be derived as a windfold of SO(4) into a higher order, with the roughly million-fold energy jump read as the cost of the windfold.
-8. **Locate the windfold across the three levels.** Determine where the windfold sits among the atom, the nucleus, and the nucleon. The cinch that gives a nucleon most of its mass lives inside the nucleon. The shell structure the windfold conjecture describes lives one level up, in the nucleus. Ask whether the windfold belongs to the nucleus, to the nucleon, or across both. Ask how the confined structure inside each nucleon shapes the binding between nucleons, and what observation would distinguish these readings. Until a bridge is found, keep the shell-windfold conjecture and the cinch-fraction idea separate.
-9. **Correlate the two ladders.** Find the transformation carrying the clean electron energy ladder into the irregular nuclear one. Consistent with the windfold conjecture this should not be sought as two projections of a single four-dimensional set, since the nuclear side is posited to occupy a higher dimensional order. It is a cross-dimensional relationship, and the transformation is the windfold itself. Reading the selection rules on both sides as return conditions constrains the map from each end.
+<figure id="fig-040" class="fractus-figure" aria-labelledby="fig-040-label">
+<img src="assets/figures/v7/fig-040.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Research Dependencies" />
+<figcaption><span id="fig-040-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 040</span>Research Dependencies</span> Selected research dependencies. Closure, symmetry and couplings must constrain the possible quantitative predictions.</figcaption>
+</figure>
 
-   Three open lines of inquiry follow. None is yet an independently derived windfold test.
+1.  **Define the action.** Specify the substrate's degrees of freedom, symmetries, state space, energy functional, and coarse-graining map, adopting the tensor-network dictionary explicitly.
 
-   **9a.** Find a way to test whether the nuclear ladder carries the signature of windfold. Simple fractal dimension will not do it, since even the ideal hydrogen level set has fractional box dimension. A finite measured table has dimension zero. The test has to predict something controlled ordinary dynamics would not already produce; define the spectral object and limiting procedure before choosing a statistic.
+2.  **Confront chirality.** Recover the weak interaction's measured chiral couplings. For any proposed discrete regulator, state its locality, spectrum and symmetry assumptions and compare the relevant lattice doubling theorems and domain-wall/overlap alternatives. Apply the separate chiral tensor-state obstruction only if the representation meets its hypotheses. Appendix A, 'Weak chirality on a discrete substrate,' gives the distinction. No working Fractus weak-sector construction has yet been supplied.
 
-   **9b.** Some families of Kleinian groups have sharp changes of limit-set behavior as parameters vary. No such family or confinement parameter has been selected here. If one is independently derived, ask whether its spectral consequences distinguish nuclear shape transitions from their established nuclear-structure explanations.
+3.  **Construct the condensate.** Build a toy model to confirm whether a near-zero-sound-speed clumping mode can coexist with a massless sector. Test whether a keV-scale unanchored knot, the sterile neutrino of the dark sector section, can play this role within the allowed window.
 
-   **9c.** A vocabulary pin, to avoid reinventing existing language. The conformal group central to the holographic correspondence and to the conformal bootstrap is the same Moebius family, and it already appears in this document's sources. The existing language for dimension changing under conformal maps, and for conformal symmetry breaking, should be learned from that literature before any independent formalism is attempted.
+4.  **Derive the coefficient.** Derive the exact number relating the galactic acceleration scale to the cosmological one.
+
+5.  **Test against the oldest light.** Derive the perturbation equations for the condensate and test whether they reproduce the observed acoustic peaks quantitatively.
+
+6.  **Recover the atomic symmetry.** Reconstruct Fock's projection until it can be pictured rather than merely cited. Establish, for this framework's own use, the distinction between an invariance group acting within one level and a dynamical group whose operators step between levels, since a generative grammar requires the latter. Then locate the diagonal ladder operator where the n plus l ordering originates, and ask whether the substrate admits its own counterpart. The decisive question is whether that ladder structure is recursively generative or merely hierarchical, because only the first earns the fractal language.
+
+7.  **Test the windfold conjecture.** Determine whether nuclear shell structure is the atom's SO(4) symmetry carried by windfold into a higher-dimensional, symmetry-broken form. The concrete point of entry is the interacting boson model, whose accepted fits already use U(6), SO(6) and SO(5). The task is to test whether those can be derived as a windfold of SO(4) into a higher order, with the roughly million-fold energy jump read as the cost of the windfold.
+
+8.  **Locate the windfold across the three levels.** Determine where the windfold sits among the atom, the nucleus, and the nucleon. The cinch that gives a nucleon most of its mass lives inside the nucleon. The shell structure the windfold conjecture describes lives one level up, in the nucleus. Ask whether the windfold belongs to the nucleus, to the nucleon, or across both. Ask how the confined structure inside each nucleon shapes the binding between nucleons, and what observation would distinguish these readings. Until a bridge is found, keep the shell-windfold conjecture and the cinch-fraction idea separate.
+
+9.  **Correlate the two ladders.** Find the transformation carrying the clean electron energy ladder into the irregular nuclear one. Consistent with the windfold conjecture this should not be sought as two projections of a single four-dimensional set, since the nuclear side is posited to occupy a higher dimensional order. It is a cross-dimensional relationship, and the transformation is the windfold itself. Reading the selection rules on both sides as return conditions constrains the map from each end.
+
+    Three open lines of inquiry follow. None is yet an independently derived windfold test.
+
+    **9a.** Find a way to test whether the nuclear ladder carries the signature of windfold. Simple fractal dimension will not do it, since even the ideal hydrogen level set has fractional box dimension. A finite measured table has dimension zero. The test has to predict something controlled ordinary dynamics would not already produce; define the spectral object and limiting procedure before choosing a statistic.
+
+    **9b.** Some families of Kleinian groups have sharp changes of limit-set behavior as parameters vary. No such family or confinement parameter has been selected here. If one is independently derived, ask whether its spectral consequences distinguish nuclear shape transitions from their established nuclear-structure explanations.
+
+    **9c.** A vocabulary pin, to avoid reinventing existing language. The conformal group central to the holographic correspondence and to the conformal bootstrap is the same Moebius family, and it already appears in this document's sources. The existing language for dimension changing under conformal maps, and for conformal symmetry breaking, should be learned from that literature before any independent formalism is attempted.
 
 10. **Relate the leptons to the core structures.** Develop rigorously how the lepton generations relate to nuclear and quark structure, treating the tau's hadronic decay, the only lepton decay crossing into strongly interacting matter, as the established anchor. Ask whether the three-generation limit follows from a depth cutoff.
+
 11. **Explore the quark ladder as a parallel recursion.** Examine the heavier quarks as a single quark harmonic at candidate deeper levels. Explain the asymmetry in the last generation, the bottom just barely binding while the top decays before any bound state can form, as the fine structure of persistence failing at maximum depth.
+
 12. **Understand the W at the boundary.** Learn the established weak-interaction physics thoroughly before laying any recursive reading over it. The framework's interest is precise: where one self-similar pattern crosses into another level of the structure, the W is the connector, and boundaries of that kind are conjectured to be where the deep structure shows itself. The tau's dual decay is the anchoring example. The CKM matrix is the W's map across generations, so this task and the mixing task below share a thread.
+
 13. **Overturn and cinch: one grip or two.** Decide whether a lone knot's overturn and a hadron's cinch are one mechanism at two depths, as the overturn section leans, or two mechanisms that must be kept apart. Keep the overturn wording scoped to matter knots until this is settled. If one, show how the electron's mass can be read as a very shallow cinch hidden below the scale at which the electron looks point-like, how the Yukawa hierarchy emerges from it, and which cycle a cinch carries: circulation, breathing, or something else. If two, keep the mechanisms apart throughout. The glueball is the hinge case. Its identification alone would not show that a cycle is absent, so the task includes naming observables that would distinguish one grip from two. An explicit change of description, or a limiting relation, is needed before claiming one grip. The strong side now supplies a second discriminator. Twist-only models give the grip without the cinch, and lattice low-mode removal gives the cinch without the grip, so the task must treat the strong grip and the cinch as separable but possibly related, and say which holds: one causes the other, both share a deeper origin, or they only coincide. Failure condition 14 gives one test: a composite Higgs.
+
 14. **Extrapolate the overturn to the other turnings.** This is the next exploration. Treat mass, charge, color, and spin as rotations on separate axes of the topology at different dimensional orders, and ask the following. Can the four be ordered by dimensional order? Do charge quantization and the three values of color fall out as return conditions on continuous rotations? Are the overturn and the spinor double cover one object? How are the distinct charged- and neutral-current chiral couplings recovered? Can one loading law recover the equivalence principle for elementary mass, binding and motion without assuming that every massive state has the same physical turning? The firm stance to carry into this work is that these are properties the particle experiences, not properties it has. The four-dimensional split described in the other-turnings section is the first place to dig, along with the questions it raises: whether the strong sector's refusal to lean follows from coupling to both halves equally, and whether the four-dimensional harmonic of the shell section is the same split showing up in the atom.
+
 15. **The W and Z.** Decide whether the masses of the W and Z come from a windfold of their own or from something closer to the standard account of absorbing the vacuum's resting value. The carriers do not come in generations, so they live on a different axis from the matter ladder, and the framework must say what that axis is.
-16. **Mixing as alignment.** Explore anchor matching rather than anchor counting: can a law for the anchoring of the up/down families and charged-lepton/neutrino families determine their relative bases? Link this to the mass-ratio and profile-selection questions in task 29. Define a comparable CKM/PMNS observable and retain charged-lepton flavor-changing decay limits as separate constraints. The weak mixing angle is a separate gauge-sector quantity; any proposed common origin must be derived. Recover the mixing angles and CP phases without fitting the desired alignment into an undefined anchor rule. This remains an open deep-dive thread, not a selected quantitative model. Task 39 holds the rival candidate, color forbids.
+
+16. ::: {#appendix-d-16}
+    **Mixing as alignment.** Explore anchor matching rather than anchor counting: can a law for the anchoring of the up/down families and charged-lepton/neutrino families determine their relative bases? Link this to the mass-ratio and profile-selection questions in task 29. Define a comparable CKM/PMNS observable and retain charged-lepton flavor-changing decay limits as separate constraints. The weak mixing angle is a separate gauge-sector quantity; any proposed common origin must be derived. Recover the mixing angles and CP phases without fitting the desired alignment into an undefined anchor rule. This remains an open deep-dive thread, not a selected quantitative model. Task 39 holds the rival candidate, color forbids.
+
+    [Light texture evidence](#solar-rule-evidence)
+    :::
+
 17. **The unbranched knot and leptogenesis.** Follow the neutrinoless double beta decay searches and the measurements of CP violation in neutrino mixing. If the neutrino is Majorana, develop the reading that charge is what branches the shape and that the neutrino is where the branches rejoin. Then ask whether leptogenesis, with the heavy seam-sitting partner as the deepest configuration, can be stated in the framework's language as the mechanism that pays the first lean's debt. Tasks 40 to 43 carry the seam conjectures built on this reading, and task 46 the experiments that bear on them.
+
 18. **The first number.** Attempt the Koide relation among the charged lepton masses from depth. It is the one unexplained numerical relation the lepton sector offers for free. Treat it as a benchmark stated with pole masses, not as a selector assumed true. Record every failed attempt.
+
 19. **Probe the tangle of conduits.** Study heavy quark-antiquark spectroscopy as the cleanest established window onto the confining string, and the four-quark, five-quark, and pure-field states as the open frontier where the binding field may itself be taking on structure. Ask whether the compact-versus-molecular debate is the bonding section's one-center-versus-two-center completion question at one depth down.
+
 20. **Keep observational comparisons dated.** Higgs-to-muon decays have evidence-level measurements; measurement is not the same as a five-sigma observation or a direct image of an overturn. Higgs data constrain the trilinear self-coupling, but a nonzero value is not established in the checked fits, and the constraints depend on other coupling assumptions. The muon magnetic-moment comparison depends on the chosen theory prediction and hadronic inputs. Preserve those dependencies, the cancellation and nuclear assumptions in double-beta searches, and composition uncertainty for glueball and exotic candidates. Refresh primary results before a later publication. None tests a Fractus number that has not been independently derived.
 
 **A pinned question on the naming of the mechanism.** Fold remains the general image. Depth labels the discrete level. Windfold names the passage between depths, the tide winding in across a dimensional order. Overturn names the proposed turning within one depth. Whether **advolution**, from *advolvere*, should replace windfold remains open. It carries the winding-toward sense more directly, at the cost of the plain word's immediate meaning.
@@ -1497,13 +1952,13 @@ The framework is designed to recover standard large-scale results. Its possible 
 
 21. **Entanglement, if and when it earns its place.** The entanglement-and-geometry program is corroborating company for this framework's suspicion that geometry is woven from something more basic, and it is the natural home for the Stiffness idea, read as local entanglement density. It is recorded here as kinship, not as support, and deliberately not built into the main argument. Its status, in three tiers, so that it is never overstated.
 
-   Shown as mathematics, in holographic model universes with a negative cosmological constant: the entanglement across a boundary region equals the area of a minimal surface hanging into the bulk. Dialing down the entanglement between two halves of the boundary stretches and then pinches the bulk space connecting them. Small changes in entanglement matching small changes in energy reproduce Einstein's equations to linear order. A version of that last result exists without holography, treating gravity as thermodynamics on local horizons.
+Shown as mathematics, in holographic model universes with a negative cosmological constant: the entanglement across a boundary region equals the area of a minimal surface hanging into the bulk. Dialing down the entanglement between two halves of the boundary stretches and then pinches the bulk space connecting them. Small changes in entanglement matching small changes in energy reproduce Einstein's equations to linear order. A version of that last result exists without holography, treating gravity as thermodynamics on local horizons.
 
-   Conjectured: that any of it applies to our universe, which has a positive cosmological constant and no working holographic dictionary. The proposal that entangled particles are joined by tiny wormholes is a slogan with supporting calculations, not a theorem. The tensor network picture, where depth of the network is the extra dimension, is a demonstration that it can work, not a proof that nature does it.
+Conjectured: that any of it applies to our universe, which has a positive cosmological constant and no working holographic dictionary. The proposal that entangled particles are joined by tiny wormholes is a slogan with supporting calculations, not a theorem. The tensor network picture, where depth of the network is the extra dimension, is a demonstration that it can work, not a proof that nature does it.
 
-   Not shown at all: that entanglement explains the distance between two ordinary electrons. The area law is about fields across a surface, not about two knots.
+Not shown at all: that entanglement explains the distance between two ordinary electrons. The area law is about fields across a surface, not about two knots.
 
-   The honest line: established physics has shown that connectivity of state can be geometry. It has not shown that it is geometry here. For this framework the relevant consequence is the guard drawn in the knots section. Entanglement belongs to the shape, never to the channels.
+The honest line: established physics has shown that connectivity of state can be geometry. It has not shown that it is geometry here. For this framework the relevant consequence is the guard drawn in the knots section. Entanglement belongs to the shape, never to the channels.
 
 22. **What distance is.** If a calibrated mass-related phase reads proper time, distance still needs its own account. Ask what surface a photon reads, whether it is what the entanglement program calls connectivity of state, and whether the interval can be derived rather than supplied. Comparing phase counts assumes a way to compare paths; this assumption is a debt, not a solution. The time section's radar reading supplies one answer: distance is the count a coil makes while light goes out and comes back. What remains is why the links take their pattern, which task 36 sets out.
 
@@ -1514,11 +1969,12 @@ The framework is designed to recover standard large-scale results. Its possible 
 25. **The bottom of the well.** Test the proposed loss of organized turning in strong curvature before assuming any cascade or ordering of species. A Compton length is not automatically a knot size, and failure of a one-particle description does not establish a stopped clock or lost rest mass. If a consistent model yields an unwinding threshold, derive its energy accounting and any dependence on what fell in. Compare with the gravastar, bounce and fuzzball pictures while keeping their different assumptions distinct. No interior-clock law is yet supplied.
 
 26. **Five dark matter strands, kept separate.** The author wants these held apart until there is reason to join them.
-    1. **The unanchored knot.** The keV sterile neutrino of the dark sector section. Cosmic.
-    2. **The persistent response.** Early-universe energy wound into the substrate, born as a reaction and living on as a source. Cosmic. Speculation, recorded in the dark sector section.
-    3. **The core condensate.** Dark matter changing phase at extreme density to stop a collapse and keep the density finite. About black hole interiors. No published version of a dark matter core of this kind has been found. The closest mainstream models, gravastars, have vacuum-energy cores that behave like dark energy, not dark matter. It must remain cold and collisionless on large scales, so any phase change would happen at extreme density only.
-    4. **The imprint.** Knots that lose their organized turning deep inside leave their energy imprinted on the substrate, permanent, no longer turning, still carrying weight. The author's image is a tattoo on the substrate. The crease is already the record of a fold, and an imprint is the same kind of record left by a knot that unwound. It may connect to strand 2 as an imprint made in the early universe instead.
-    5. **The edge.** An alternative to 3 and 4: the bottom of the well is not stored energy at all but the substrate's own curled-back boundary, pure shape with no before or after.
+
+    1.  **The unanchored knot.** The keV sterile neutrino of the dark sector section. Cosmic.
+    2.  **The persistent response.** Early-universe energy wound into the substrate, born as a reaction and living on as a source. Cosmic. Speculation, recorded in the dark sector section.
+    3.  **The core condensate.** Dark matter changing phase at extreme density to stop a collapse and keep the density finite. About black hole interiors. No published version of a dark matter core of this kind has been found. The closest mainstream models, gravastars, have vacuum-energy cores that behave like dark energy, not dark matter. It must remain cold and collisionless on large scales, so any phase change would happen at extreme density only.
+    4.  **The imprint.** Knots that lose their organized turning deep inside leave their energy imprinted on the substrate, permanent, no longer turning, still carrying weight. The author's image is a tattoo on the substrate. The crease is already the record of a fold, and an imprint is the same kind of record left by a knot that unwound. It may connect to strand 2 as an imprint made in the early universe instead.
+    5.  **The edge.** An alternative to 3 and 4: the bottom of the well is not stored energy at all but the substrate's own curled-back boundary, pure shape with no before or after.
 
     Strands 1 and 2 describe dark matter in space. Strands 3, 4, and 5 describe the bottom of a black hole. Whether they meet is the open question. The suggestion that dark energy and dark matter meet at the core, with the resting tension peaking there, belongs here as a question. Any imprint version must clump cold and early and move with galaxies when clusters collide.
 
@@ -1526,19 +1982,47 @@ The framework is designed to recover standard large-scale results. Its possible 
 
 28. **Merging black holes and the cascading condensate.** When galaxies merge, their central black holes pair and combine. Each merger would press two condensate cores together, and the condensate might cascade into deeper layers that reshape the surrounding substrate. The mechanism is unknown. The established context: pulsar timing data show evidence for a background of slow gravitational waves consistent with supermassive black hole pairs, and pairs tend to stall about a parsec apart, the final parsec problem. A 2024 calculation found that self-interacting dark matter can carry pairs through the stall where collisionless dark matter cannot. Others say no exotic physics is required, and future pulsar timing data could decide. The tension for this framework is that colliding clusters cap how strongly dark matter can scatter off itself, so a condensate that grips itself only in extreme cores is the version that might fit.
 
-29. **The proportion question.** The gap the opening's reading of discreteness leaves is not why there are jumps. In a self-similar shape the real question is why each copy is the size it is compared with the last. Several unexplained proportions sit side by side: the Koide two-thirds among the charged lepton masses, the blend recipes of the three neutrino flavors, the much smaller quark mixing, and the fermion mass ratios and phase rates. Standard physics measures each and has no reason for any of them. They are all mixes and ratios of the same kind, which suggests something intrinsic underneath. The caution: patterns can line up by chance, and the real test is predicting one before it is measured. The specific open thread is anchor matching: what jointly selects the mass ladders and the relative alignment of partner families? Coordinate it with task 16; neither a simple anchor count nor a fitted mass pattern supplies that law.
+29. ::: {#appendix-d-29}
+    **The proportion question.** The gap the opening's reading of discreteness leaves is not why there are jumps. In a self-similar shape the real question is why each copy is the size it is compared with the last. Several unexplained proportions sit side by side: the Koide two-thirds among the charged lepton masses, the blend recipes of the three neutrino flavors, the much smaller quark mixing, and the fermion mass ratios and phase rates. Standard physics measures each and has no reason for any of them. They are all mixes and ratios of the same kind, which suggests something intrinsic underneath. The caution: patterns can line up by chance, and the real test is predicting one before it is measured. The specific open thread is anchor matching: what jointly selects the mass ladders and the relative alignment of partner families? Coordinate it with task 16; neither a simple anchor count nor a fitted mass pattern supplies that law.
 
-30. **What exactly is protected.** A charge label is not the whole configuration. Specify the field space and its boundary conditions before naming any invariant. Then ask which invariant that space allows: a winding number, a degree, a Hopf charge, or something else. Carry the pinned choice with it: whether the orientation is arrow-like only where charge lives or everywhere, and what the crease keeps of its direction. The current statement is only that signed charge requires an arrow-like orientation at some depth.
+    [Flavor wall holdouts](#appendix-k-flavor-wall)
+    :::
 
-31. **What persistence requires.** Compare the proposed balance roles, two inward and two outward, against what can be exactly conserved and what only approximately. When a configuration is squeezed, what is held fixed: spatial winding, a conserved flow, or an approximately conserved oscillation? Each gives a different response and a different way to fail. State whether every configuration in the framework is metastable or only the ones considered so far, since some model solutions are stable outright. And state, as the author's choice, whether the resting state of the substrate is a static shape or a preferred stationary organization of the restless tide.
+30. ::: {#appendix-d-30}
+    **What exactly is protected.** A charge label is not the whole configuration. Specify the field space and its boundary conditions before naming any invariant. Then ask which invariant that space allows: a winding number, a degree, a Hopf charge, or something else. Carry the pinned choice with it: whether the orientation is arrow-like only where charge lives or everywhere, and what the crease keeps of its direction. The current statement is only that signed charge requires an arrow-like orientation at some depth.
 
-32. **What selects depth.** Gather prior art on discrete mode selection at a fixed protected identity, kept separate from the selection of geometric size. Keep the two candidate selectors, a return condition and the self-similar proportions of task 29, as competing or complementary. Any selector must yield three light families, or place further ones out of reach, as the Z boson's measured decays require.
+    [Fixed-charge and winding checks](#generation-selection-evidence)
+    :::
+
+31. ::: {#appendix-d-31}
+    **What persistence requires.** Compare the proposed balance roles, two inward and two outward, against what can be exactly conserved and what only approximately. When a configuration is squeezed, what is held fixed: spatial winding, a conserved flow, or an approximately conserved oscillation? Each gives a different response and a different way to fail. State whether every configuration in the framework is metastable or only the ones considered so far, since some model solutions are stable outright. And state, as the author's choice, whether the resting state of the substrate is a static shape or a preferred stationary organization of the restless tide.
+
+    [Stationarity and persistence checks](#generation-selection-evidence)
+    :::
+
+32. ::: {#appendix-d-32}
+    **What selects depth.** Gather prior art on discrete mode selection at a fixed protected identity, kept separate from the selection of geometric size. Test a two-stage hypothesis. First derive a return condition and determine which patterns it allows. Then determine which allowed patterns persist and how they appear in the low-energy spectrum and the weak current. Test whether the self-similar proportions in task 29 follow from those dynamics. The model must recover the three observed light families and account for the masses and weak couplings of any further states.
+
+    Draft evidence for D.30--D.32
+    **Protection and mode count.** In the one-scalar Abelian Higgs vortex with Jackiw--Rossi coupling, winding 1--4 gives the corresponding number of real chiral zero modes. The multi-unit cases have comparable binding preferences near critical coupling. At winding three the radial probe gives two equal response eigenvalues. The mirror-related full-line replicas have zero net chirality. A physical three-family construction still needs flux selection, a check of additional low-lying massive modes, and a gauge and anomaly embedding. [Vortex checks](evidence/vortex-benchmark-report.html) · [Replica check](evidence/common-background-report.html)
+
+    **Persistence at fixed charge.** A separate Hopf calculation gives a stationary 151³ field with independently checked geometric charge. Its comparison number remains stencil-dependent. Charge-two tests also show finite-box and grid effects. Stationarity addresses the configuration at fixed charge. A decay width or a selector requires its own calculation. [CALC-001](availability.html#research-archive) · [Charge-two audit](evidence/charge-two-stability-audit.html) · [I.5 · Persistence example](#i.5.-stability-in-a-continuous-depth-coordinate)
+
+    **Accessibility.** The charged result is a partial width for an assumed mass and current. In the separate two-pin loop, three identical translated contacts leave at least 13.38% of their average squared overlap above mode three. That bound includes the whole higher tower. The propagation comparison varies the fourth phase separately and also compares with a conditional three-mode projection. These controls use a toy vacuum evolution and leave detector rates open. [Charged pole and threshold](evidence/fourth-charged-fold-results.html) · [Neutral overlap and phase checks](evidence/seam-contact-results.html)
+
+    [Back to Three generations](#generations-insert) · [C.3 · Failure condition](#appendix-c-3)
+
+    [Three families and a fourth state](#generations-insert) · [Compare fourth-mode propagation](fourth-neutral.html)
+    :::
 
 33. **The two descriptions of the crease.** The crease is described as the path a windfold traces and the record it leaves in the lower order. It is also proposed as the visible core of the orientation field that carries a protected count. Specify how one object can be both, or decide that they are two things that coincide only in some cases. Both descriptions are kept until then. The weave between nucleons adds a possible discriminator: is it the crease extending outward, a record left by one, or something else? This example supplements rather than replaces the path/record versus orientation-field-core question.
 
 34. **Circulation, breathing, and shared dynamics.** Follow the vorton and oscillon literature in Appendix E. Ask whether one tide dynamics could produce protected spatial organization and long-lived cycling as distinct aspects, and whether the known approximate correspondence between breathing and rotating configurations has a counterpart in three dimensions. Agreement with an established equation would count as recovery. A claim to explain its parameters would need a further result.
 
-35. **What builds the strong grip.** Read 't Hooft's 1976 papers and Schafer and Shuryak's review before drafting further. Then six questions.
+35. ::: {#appendix-d-35}
+    **What builds the strong grip.** Read 't Hooft's 1976 papers and Schafer and Shuryak's review before drafting further. Then six questions.
+
+    [Matched projection and spectral comparisons](#qcd-vortex-evidence) · [Gauge-group, twist and Fisher-zero research controls](qcd/review.html#confinement-study)
 
     **35a. The curve.** For each quark, take the dressed mass across resolution and subtract the bare part, leaving only the dynamical part. State the gauge, the scheme and the scale, and say whether the chiral limit was used. Use the dressed mass function, not constituent masses from hadron models. Look at the shapes side by side without assuming what they mean. The author's first numerical pass, in November 2026, found the light-quark dressing consistent with established dynamical chiral symmetry breaking and no quantitative evidence for a further mechanism. That result stands as the baseline.
 
@@ -1551,8 +2035,10 @@ The framework is designed to recover standard large-scale results. Its possible 
     **35e. The rivals.** Follow center vortices, monopoles and dyons far enough to know which of them, if it won, would change the picture here. The dyon programs matter most, because they aim at the grip and the cinch together. Controlled comparisons are hard. A method that identifies or suppresses instantons may also change vortices and dyons, and then a change in the condensate cannot say which structure was responsible. A test of failure condition 15 has to show that its method separates them.
 
     **35f. The two twists.** The strong twist makes a change of chiral face possible. The weak twist changes a count. Ask whether the lean alone accounts for that difference, and whether the strong sector's refusal to lean, recorded in Appendix G, follows from its twists touching both faces alike.
+    :::
 
-36. **The pattern of the links.** The time section reads time as the turns light pairs between coils, and distance as a coil's count during a light round trip. Established relativity takes the pattern of those links as an input. Fractus would need it as an output. Six properties, each to be derived rather than assumed:
+36. ::: {#appendix-d-36}
+    **The pattern of the links.** The time section reads time as the turns light pairs between coils, and distance as a coil's count during a light round trip. Established relativity takes the pattern of those links as an input. Fractus would need it as an output. Six properties, each to be derived rather than assumed:
 
     **36a. The links combine by the Moebius rule.** Stretch factors along a line multiply, and non-collinear changes of state leave a rotation. Foothold: the Lorentz-Moebius identity and the crease's moves. Ask whether the crease's moves and the link rule are one structure.
 
@@ -1568,11 +2054,22 @@ The framework is designed to recover standard large-scale results. Its possible 
 
     Two further threads belong here. Whether the Thomas turning and the overturn are an echo across depths, the same kind of turning made by combined changes of state at two scales. And whether motion and curvature, two ways of collecting the same Moebius moves, are two aspects of one thing in the fabric.
 
-37. **What picks out the crease's moves.** A fractal edge needs a fixed set of moves. Candidates: confinement, and closure read as confinement seen whole. Guard against the explanation that fits anything: closure must rule things out. Apply discreteness tests such as Jorgensen's inequality to candidate sets of moves, and ask whether the sets that pass line up with observed counts, such as three generations and eight gluons. Separately, give the physical reason the crease would follow these moves at all, since sharing a family of moves is not being the same thing, and state how a pattern on the skies becomes a channel in the shape. Twistor theory is precedent for the second question, not an answer.
+    [Clock calibration and counter checks](#clock-controls-evidence)
+    :::
+
+37. ::: {#appendix-d-37}
+    **What picks out the crease's moves.** A fractal edge needs a fixed set of moves. Candidates: confinement, and closure read as confinement seen whole. Guard against the explanation that fits anything: closure must rule things out. Apply discreteness tests such as Jorgensen's inequality to candidate sets of moves, and ask whether the sets that pass line up with observed counts, such as three generations and eight gluons. Separately, give the physical reason the crease would follow these moves at all, since sharing a family of moves is not being the same thing, and state how a pattern on the skies becomes a channel in the shape. Twistor theory is precedent for the second question, not an answer.
+
+    [Finite-window scaling control](#clock-controls-evidence)
+    :::
 
 38. **The fourth color in the channel picture.** Learn the Pati-Salam model and its SO(10) completions before laying a recursive reading over it. Then ask whether the force splitting, not the particle, can be stated as a windfold: the four-color channel read at coarse depth as eight gluons plus heavy leptoquarks. Say what the framework adds beyond renaming. Keep the constraints in view: leptoquark limits from rare kaon and B decays, the mirror carrier's collider limits, and proton decay. If pursued, check separately whether the one shared background can fix the ratio of the heavy neutrino and heavy carrier masses, task 47.
 
-39. **Color forbids.** Find one structure that produces the lepton angles, about 45, 33 and 9 degrees, and the quark angles, about 13, 2 and 0.2 degrees, together rather than as two separate fits. Compare it with anchor matching in task 16 and decide whether they are one idea seen from two ends. Color alone acts alike on the three quark families, so the structure must include a family-dependent alignment. Appendix I.4 gives the alignment exercise.
+39. ::: {#appendix-d-39}
+    **Color forbids.** Find one structure that produces the lepton angles, about 45, 33 and 9 degrees, and the quark angles, about 13, 2 and 0.2 degrees, together rather than as two separate fits. Compare it with anchor matching in task 16 and decide whether they are one idea seen from two ends. Color alone acts alike on the three quark families, so the structure must include a family-dependent alignment. Appendix I.4 gives the alignment exercise.
+
+    [Relative orientation and CP holdouts](#appendix-k-flavor-wall)
+    :::
 
 40. **No before and after.** Give a reason, beyond preference, why the neutrino side is the root. Name something the inverted reading predicts that the standard reading does not. Until then the two readings are the same mathematics described in different orders. Appendix I.2 and I.3 show where a seam condition would enter.
 
@@ -1588,7 +2085,11 @@ The framework is designed to recover standard large-scale results. Its possible 
 
 46. **Experiments that cut into the seam.** Track these, dated as task 20 requires. Neutrinoless double beta decay (LEGEND, KamLAND-Zen, nEXO) bears on the foundation of every seam reading. The leptonic CP phase (DUNE, Hyper-Kamiokande) bears on the leak. The mass ordering and absolute mass (JUNO, KATRIN, cosmology) set the double-beta target, and recent cosmological limits press close to the floor set by oscillations. Proton decay (Hyper-Kamiokande, DUNE) is the generic test of unification. Leptoquark and mirror-carrier searches at colliders, with rare kaon and B decays, test the four-color and left-right structure directly. Appendix I.1 gives the benchmark bands and the floors under seam-restricted phases.
 
-47. **Tie the two couplings.** In the one-background Pati-Salam benchmark, the same field gives mass to the heavy force carriers and the heavy neutrinos. Separate couplings leave their mass ratios free. Can one Fractus mechanism fix a ratio, or can the seam at least select a heavy-neutrino mass pattern? A permutation-symmetric seam, a member of the known S3 family of flavor symmetries, is a candidate for a nearly degenerate heavy pair, with a split light pair if the Dirac interaction breaks the symmetry. Why the seam would select that symmetry, and why the breaking would mostly enter through the Dirac interaction, remain open. If a near-equal pair is selected, compare its splitting with its decay widths, the condition for resonant leptogenesis. Every route tried so far is partial, and the task stays open. [Appendix J](#appendix-j-can-one-background-fix-the-heavy-neutrinos-mass-task-47) gives the benchmark, the worked tests, and the remaining questions.
+47. ::: {#appendix-d-47}
+    **Tie the two couplings.** In the one-background Pati-Salam benchmark, the same field gives mass to the heavy force carriers and the heavy neutrinos. Separate couplings leave their mass ratios free. Can one Fractus mechanism fix a ratio, or can the seam at least select a heavy-neutrino mass pattern? A permutation-symmetric seam, a member of the known S3 family of flavor symmetries, is a candidate for a nearly degenerate heavy pair, with a split light pair if the Dirac interaction breaks the symmetry. Why the seam would select that symmetry, and why the breaking would mostly enter through the Dirac interaction, remain open. If a near-equal pair is selected, compare its splitting with its decay widths, the condition for resonant leptogenesis. Every route tried so far is partial, and the task stays open. [Appendix J](#appendix-j-can-one-background-fix-the-heavy-neutrinos-mass-task-47) gives the benchmark, the worked tests, and the remaining questions.
+
+    [Mirror scale and branch tests](#mirror-branch-evidence)
+    :::
 
 48. **More than one way to return.** State a rule that makes a charged pattern and its mirror distinct while letting a neutral matter pattern coincide with its mirror. Keep the three questions apart: zero charge, sameness with the mirror, and an allowed Majorana mass. The rule must also explain neutral particles with distinct antiparticles. Then ask whether the dynamics of a persistent seam enforce a definite sign on the relevant patterns, as Appendix I.3 frames it.
 
@@ -1612,13 +2113,19 @@ On circulation and breathing, the precedents are these. Current- and charge-carr
 
 The comparison below separates what each model demonstrates from the correspondence this framework proposes. The correspondences are proposals for comparison, not mechanisms the framework has adopted.
 
-| Model | What it demonstrates | Possible correspondence (proposal) | Limits |
-|---|---|---|---|
-| Hopf soliton | A knotted field configuration with a whole-number protected count, held at a finite size by an added stabilizing term | Closure carried by an orientation field. A glueball as a knot made of crease | A model. The stabilizing term is added by hand. No real particle is identified |
-| Q-ball | A localized lump held together by a conserved charge, with an internal phase turning at a fixed rate | A cycle that is a phase rotation. Persistence supported by a conserved flow | Not topological. Phase rotation is not chiral exchange |
-| Vorton | A closed loop held open against its own tension by a circulating current and charge | Circulation in a cinch, one lap around a closed crease | Early examples unstable. Later stability is numerical and in selected regimes. A loop need not carry Hopf protection |
-| Oscillon | Long-lived breathing without an exactly conserved charge, with an approximate invariant | Breathing in a cinch. Persistence as metastable equilibrium | Approximate. Some exact solutions are fragile. A long life is not by itself a clock |
-| Oscillon from Q-ball | A breathing configuration described as an effective rotating one | One tide dynamics showing different faces in different regimes | One space dimension, leading order, not a three-dimensional particle model |
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Model                  What it demonstrates                                                                                                    Possible correspondence (proposal)                                             Limits
+  ---------------------- ----------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------ ----------------------------------------------------------------------------------------------------------------------
+  Hopf soliton           A knotted field configuration with a whole-number protected count, held at a finite size by an added stabilizing term   Closure carried by an orientation field. A glueball as a knot made of crease   A model. The stabilizing term is added by hand. No real particle is identified
+
+  Q-ball                 A localized lump held together by a conserved charge, with an internal phase turning at a fixed rate                    A cycle that is a phase rotation. Persistence supported by a conserved flow    Not topological. Phase rotation is not chiral exchange
+
+  Vorton                 A closed loop held open against its own tension by a circulating current and charge                                     Circulation in a cinch, one lap around a closed crease                         Early examples unstable. Later stability is numerical and in selected regimes. A loop need not carry Hopf protection
+
+  Oscillon               Long-lived breathing without an exactly conserved charge, with an approximate invariant                                 Breathing in a cinch. Persistence as metastable equilibrium                    Approximate. Some exact solutions are fragile. A long life is not by itself a clock
+
+  Oscillon from Q-ball   A breathing configuration described as an effective rotating one                                                        One tide dynamics showing different faces in different regimes                 One space dimension, leading order, not a three-dimensional particle model
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 On the gauge origin of the force carriers, the foundational work is Yang and Mills (Physical Review 96, 191, 1954). On electroweak unification and the Higgs mechanism, see Glashow (Nuclear Physics 22, 579, 1961), Weinberg (Physical Review Letters 19, 1264, 1967), Salam (1968), and Higgs (Physical Review Letters 13, 508, 1964), with Englert and Brout (Physical Review Letters 13, 321, 1964). The Higgs boson discovery is ATLAS Collaboration (Physics Letters B 716, 1, 2012) and CMS Collaboration (Physics Letters B 716, 30, 2012). On zitterbewegung, the original is Schrodinger's 1930 analysis of the Dirac equation.
 
@@ -1674,6 +2181,11 @@ On the coupling-ratio routes of Appendix J, the shared-background benchmark foll
 
 This appendix presents a conjecture that is logically of a piece with the rest of the framework but does not stand as established science. It is offered explicitly as conjecture. Nothing in the main text depends on it.
 
+<figure id="fig-041" class="fractus-figure" aria-labelledby="fig-041-label">
+<img src="assets/figures/v7/fig-041.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Spin Ladder" />
+<figcaption><span id="fig-041-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 041</span>Spin Ladder</span> The spinor return used in the untwisting discussion. The two-turn sign return gives no criterion for particle stability. See Fig. 017.</figcaption>
+</figure>
+
 The observation that motivates it is the ladder described in the spin section. Each doubling of spin halves the angle of return, 720 degrees, then 360, then 180, with matter on the first rung, the force carriers on the second, gravity's wave on the third, and the spinless Higgs off the ladder because it is not a knot at all. The same scaling by two that this framework proposes elsewhere appears to run through it.
 
 The starting point is the reading given in the spin section: a matter knot is tied into the surrounding configuration space by connective folds, so one full rotation twists them and a second untwists them, returning knot and surroundings together to rest. That is the content of Dirac's belt trick, and it is the least speculative part of the idea.
@@ -1690,65 +2202,90 @@ What would turn this from intuition into physics is a single well-posed question
 
 This is the full list of particles established physics treats as fundamental, with the properties the main text keeps invoking, so that the framework's readings can be checked against every row rather than against the famous ones. Charges are written in words to keep notation out. Masses are approximate, and for the light quarks they depend on how they are defined, because a light quark is never seen alone.
 
+<figure id="fig-042" class="fractus-figure" aria-labelledby="fig-042-label">
+<img src="assets/figures/v7/fig-042.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Particle Key" />
+<figcaption><span id="fig-042-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 042</span>Particle Key</span> Selected particle properties. The inventory distinguishes spin and charge from the speculative geometric roles discussed in the essay.</figcaption>
+</figure>
+
 **Quarks.** Six, in three generations. Each carries electric charge, color charge, and spin one half. Each comes in three colors, so there are eighteen quark states before antiparticles. The charge pattern repeats exactly across generations. Only the mass changes.
 
-| Generation | Name | Electric charge | Mass (approx.) | Binds into hadrons? |
-|---|---|---|---|---|
-| 1 | up | plus two thirds | 2 MeV | yes |
-| 1 | down | minus one third | 5 MeV | yes |
-| 2 | charm | plus two thirds | 1.3 GeV | yes |
-| 2 | strange | minus one third | 95 MeV | yes |
-| 3 | top | plus two thirds | 173 GeV | no |
-| 3 | bottom | minus one third | 4.2 GeV | yes |
+  --------------------------------------------------------------------------------------
+  Generation     Name           Electric charge   Mass (approx.)   Binds into hadrons?
+  -------------- -------------- ----------------- ---------------- ---------------------
+  1              up             plus two thirds   2 MeV            yes
+
+  1              down           minus one third   5 MeV            yes
+
+  2              charm          plus two thirds   1.3 GeV          yes
+
+  2              strange        minus one third   95 MeV           yes
+
+  3              top            plus two thirds   173 GeV          no
+
+  3              bottom         minus one third   4.2 GeV          yes
+  --------------------------------------------------------------------------------------
 
 The masses in the table above are current masses, the parameters set by each quark's Higgs coupling. Their quoted values depend on the renormalization scheme and scale. Hadron models treat quarks as heavier effective objects. The second column below gives the constituent masses of one standard hadron model (as tabulated in Griffiths, Introduction to Elementary Particles, 2008). They vary with the model and are a rough guide only. Subtracting the current mass from the constituent mass does not measure the strong grip's contribution.
 
-| Quark | Current mass | Constituent mass in hadron models |
-|---|---|---|
-| up | 2 MeV | about 336 MeV |
-| down | 5 MeV | about 340 MeV |
-| strange | 95 MeV | about 486 MeV |
-| charm | 1.3 GeV | about 1.55 GeV |
-| bottom | 4.2 GeV | about 4.73 GeV |
-| top | 173 GeV | decays before dressing |
+  Quark     Current mass   Constituent mass in hadron models
+  --------- -------------- -----------------------------------
+  up        2 MeV          about 336 MeV
+  down      5 MeV          about 340 MeV
+  strange   95 MeV         about 486 MeV
+  charm     1.3 GeV        about 1.55 GeV
+  bottom    4.2 GeV        about 4.73 GeV
+  top       173 GeV        decays before dressing
 
 **Leptons.** Six types in three generations. Charged leptons carry spin one half and charge minus one. Neutrinos carry spin one half and no electric or color charge. Oscillations determine two independent differences of squared masses; direct and cosmological measurements constrain the absolute scale without fixing all three masses. The full mass-ratio hierarchy remains unknown.
 
-| Generation | Name | Electric charge | Mass (approx.) | Lifetime |
-|---|---|---|---|---|
-| 1 | electron | minus one | 0.511 MeV | stable |
-| 1 | electron neutrino | zero | below 1 eV | stable, oscillates |
-| 2 | muon | minus one | 105.7 MeV | 2.2 microseconds |
-| 2 | muon neutrino | zero | below 1 eV | stable, oscillates |
-| 3 | tau | minus one | 1777 MeV | 290 femtoseconds |
-| 3 | tau neutrino | zero | below 1 eV | stable, oscillates |
+  Generation   Name                Electric charge   Mass (approx.)   Lifetime
+  ------------ ------------------- ----------------- ---------------- --------------------
+  1            electron            minus one         0.511 MeV        stable
+  1            electron neutrino   zero              below 1 eV       stable, oscillates
+  2            muon                minus one         105.7 MeV        2.2 microseconds
+  2            muon neutrino       zero              below 1 eV       stable, oscillates
+  3            tau                 minus one         1777 MeV         290 femtoseconds
+  3            tau neutrino        zero              below 1 eV       stable, oscillates
 
 **Force carriers.** Four, all spin one. The graviton, if it exists, would be spin two. This document's position is that gravity has no carrier, and the graviton has never been observed, so it is listed only for completeness.
 
-| Carrier | Force | Electric charge | Mass | Range | Self-interacting? |
-|--------------------|--------------------|----------------------|----------|-------------|---------------|
-| photon | electromagnetism | zero | zero | infinite | no |
-| gluon (eight kinds) | strong | zero, carries color | zero | confined | yes |
-| W (plus and minus) | weak, charged | plus one and minus one | 80.4 GeV | very short | yes |
-| Z | weak, neutral | zero | 91.2 GeV | very short | yes |
-| graviton (hypothetical) | gravity | zero | zero | infinite | yes |
+  -----------------------------------------------------------------------------------------------------------------
+  Carrier                   Force              Electric charge          Mass       Range        Self-interacting?
+  ------------------------- ------------------ ------------------------ ---------- ------------ -------------------
+  photon                    electromagnetism   zero                     zero       infinite     no
+
+  gluon (eight kinds)       strong             zero, carries color      zero       confined     yes
+
+  W (plus and minus)        weak, charged      plus one and minus one   80.4 GeV   very short   yes
+
+  Z                         weak, neutral      zero                     91.2 GeV   very short   yes
+
+  graviton (hypothetical)   gravity            zero                     zero       infinite     yes
+  -----------------------------------------------------------------------------------------------------------------
 
 **The Higgs.** One particle. Spin zero, no electric charge, no color, mass 125 GeV. Discovered in 2012. It decays into pairs of photons, Z bosons, W bosons, bottom quarks, and tau leptons, in proportions that match the prediction that its coupling to each particle scales with that particle's mass. It is the only fundamental scalar ever observed.
 
 **Anchor properties and separate flavor observables.** The table records properties and sector comparisons without placing flavor-changing decay limits on a mixing ladder.
 
-| Group | Particle | Spin | Electric charge | Color | Mass | Flavor observable and scope |
-|-------|--------------|---------|----------|-------|----------------|-------------------------------------|
-| 0 | Higgs | none | none | none | 125 GeV | not applicable |
-| 1 | neutrinos | one half | none | none | very small | PMNS relative to charged leptons: two large angles and a smaller third |
-| 2 | charged leptons | one half | yes | none | steep mass hierarchy | Charged-lepton flavor-changing decays: separate constrained amplitudes, not a third mixing rung |
-| 3 | quarks | one half | yes | yes | steep mass hierarchies | CKM up/down alignment: small angles, largest about thirteen degrees |
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Group   Particle          Spin       Electric charge   Color   Mass                     Flavor observable and scope
+  ------- ----------------- ---------- ----------------- ------- ------------------------ -------------------------------------------------------------------------------------------------
+  0       Higgs             none       none              none    125 GeV                  not applicable
+
+  1       neutrinos         one half   none              none    very small               PMNS relative to charged leptons: two large angles and a smaller third
+
+  2       charged leptons   one half   yes               none    steep mass hierarchy     Charged-lepton flavor-changing decays: separate constrained amplitudes, not a third mixing rung
+
+  3       quarks            one half   yes               yes     steep mass hierarchies   CKM up/down alignment: small angles, largest about thirteen degrees
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Symmetries that hold exactly.** The combination of charge, parity, and time reversal has never been seen to fail. Electric charge, color charge, and energy are conserved exactly. Lorentz symmetry, the symmetry the Moebius identity rests on, is tested to extreme precision and holds.
 
 **Symmetries that are broken.** Parity and charge conjugation are broken by the weak interaction, and CP violation is measured. Electroweak symmetry is broken by the Higgs vacuum. Flavor structure enters through Yukawa couplings and mixing matrices, and neutrino masses break individual lepton flavor. Spontaneous breaking of approximate light-quark chiral symmetry gives pion Goldstone modes; small explicit breaking by quark masses makes the pions light but not massless. A further axial symmetry of the light quarks is broken outright by the gluon field's twists, which is why the eta-prime is heavy and is not a ninth light companion to the pions and kaons. This is distinct from proving that confinement alone produces chiral symmetry breaking.
 
 **A symmetry broken for no known reason, and one that is not broken for no known reason.** The strong force is allowed by its own symmetry to violate CP through a parameter called theta. Theta exists because the gluon field can twist. It is the angle that weights each wound state of the vacuum against the next. Measurement of the neutron's electric dipole moment shows theta is zero to better than one part in ten billion. Nothing in the Standard Model requires that. This is the strong CP problem, and the leading proposed fix, the axion, has been searched for since 1977 and not found. For this framework the puzzle is pointed: the first lean says the substrate chose an orientation, and the strong sector apparently did not. Either the lean is confined to the weak sector, or something forces the strong sector back to the seam. The framework must say which.
+
+**Decay inputs.** A rate calculation needs the relevant interaction, masses, mixing and phase space. Hadronic channels can also require nonperturbative matrix elements. The [decay comparison catalog](evidence/standard-model-decay-catalog.html) records the comparison channels used in the flavor studies.
 
 ## Appendix H: Parked notes
 
@@ -1790,75 +2327,85 @@ Assumptions are stated in each section. The circular seam, phase energy and dept
 
 ### I.1. Three-light-neutrino double-beta decay
 
-Assume three light neutrino mass modes and dominance of light Majorana exchange. Let $m_0$ denote the lightest mass. The rounded calculation uses $\Delta_s=74.9\,\mathrm{meV}^2$, $\Delta_a=2500\,\mathrm{meV}^2$ and electron-flavor weights $w_i=|U_{ei}|^2=(0.678,0.300,0.022)$. These are representative inputs, with a common rounded atmospheric splitting for both orderings. With $m_0$ in meV, set
-$$
-\begin{aligned}
+Assume three light neutrino mass modes and dominance of light Majorana exchange. Let $m_0$ denote the lightest mass. The rounded calculation uses $\Delta_s=74.9\,\mathrm{meV}^2$, $\Delta_a=2500\,\mathrm{meV}^2$ and electron-flavor weights $w_i=|U_{ei}|^2=(0.678,0.300,0.022)$. These are representative inputs, with a common rounded atmospheric splitting for both orderings. With $m_0$ in meV, set $$\begin{aligned}
 (m_1,m_2,m_3)_{\mathrm{N}} &= (m_0,\sqrt{m_0^2+\Delta_s},\sqrt{m_0^2+\Delta_a}),\\
 (m_1,m_2,m_3)_{\mathrm{I}} &= (\sqrt{m_0^2+\Delta_a-\Delta_s},\sqrt{m_0^2+\Delta_a},m_0).
-\end{aligned}
-$$
-[Esteban et al., NuFIT 6.0 analysis](https://arxiv.org/abs/2410.05380) · [NuFIT parameter table](https://www.nu-fit.org/sites/default/files/v60.tbl-parameters.pdf)
+\end{aligned}$$ [Esteban et al., NuFIT 6.0 analysis](https://arxiv.org/abs/2410.05380) · [NuFIT parameter table](https://www.nu-fit.org/sites/default/files/v60.tbl-parameters.pdf)
 
-Write $a_i=w_i m_i$. The two independent relative phases enter the decay amplitude as
-$$
-m_{\beta\beta}=\left|a_1+a_2 e^{i\phi_2}+a_3 e^{i\phi_3}\right|.
-$$
-The maximum is the sum of the three lengths. If the longest length exceeds the other two combined, turning the shorter two against it gives the minimum. Otherwise the lengths can close a triangle. Thus
-$$
-m_{\rm max}=\sum_i a_i,\qquad
-m_{\rm min}=\max\!\left(0,2\max_i a_i-\sum_i a_i\right).
-$$
+Write $a_i=w_i m_i$. The two independent relative phases enter the decay amplitude as $$m_{\beta\beta}=\left|a_1+a_2 e^{i\phi_2}+a_3 e^{i\phi_3}\right|.$$ The maximum is the sum of the three lengths. If the longest length exceeds the other two combined, turning the shorter two against it gives the minimum. Otherwise the lengths can close a triangle. Thus $$m_{\mathrm{max}}=\sum_i a_i,\qquad
+m_{\mathrm{min}}=\max\!\left(0,2\max_i a_i-\sum_i a_i\right).$$
 
-| Lightest mass (meV) | Normal band (meV) | Inverted band (meV) |
-|---:|---:|---:|
-| 0 | 1.496 to 3.696 | 18.388 to 48.388 |
-| 2 | 0.208 to 5.122 | 18.360 to 48.472 |
-| 3 | 0 to 5.884 | 18.357 to 48.543 |
-| 5 | 0 to 7.494 | 18.375 to 48.745 |
-| 10 | 1.691 to 11.869 | 18.553 to 49.587 |
-| 20 | 5.838 to 21.282 | 19.441 to 52.632 |
-| 50 | 17.121 to 50.679 | 25.268 to 69.895 |
+    Lightest mass (meV)   Normal band (meV)   Inverted band (meV)
+  --------------------- ------------------- ---------------------
+                      0      1.496 to 3.696      18.388 to 48.388
+                      2      0.208 to 5.122      18.360 to 48.472
+                      3          0 to 5.884      18.357 to 48.543
+                      5          0 to 7.494      18.375 to 48.745
+                     10     1.691 to 11.869      18.553 to 49.587
+                     20     5.838 to 21.282      19.441 to 52.632
+                     50    17.121 to 50.679      25.268 to 69.895
 
-Solving the triangle boundaries gives the normal-ordering cancellation interval $2.343\le m_0\le6.398$ meV for these inputs. If a seam condition restricts the first two amplitudes to $\cos\phi_2\ge0$, the lower bound at $m_0=3$ meV becomes
-$$
-\sqrt{a_1^2+a_2^2}-a_3=2.317\ \mathrm{meV}.
-$$
-If the first two are exactly aligned, the floor is $a_1+a_2-a_3=3.680$ meV. In both cases the third contribution remains free.
+Solving the triangle boundaries gives the normal-ordering cancellation interval $2.343\le m_0\le6.398$ meV for these inputs. If a seam condition restricts the first two amplitudes to $\cos\phi_2\ge0$, the lower bound at $m_0=3$ meV becomes $$\sqrt{a_1^2+a_2^2}-a_3=2.317\ \mathrm{meV}.$$ If the first two are exactly aligned, the floor is $a_1+a_2-a_3=3.680$ meV. In both cases the third contribution remains free.
 
-For a fixed isotope and nuclear matrix element, the rate is proportional to $m_{\beta\beta}^2$. The published combined germanium limit, from LEGEND-200 together with GERDA and the Majorana Demonstrator, is $T_{\rm ref}=1.9\times10^{26}$ years at 90% confidence, equivalent to a matrix-element-dependent mass limit $m_{\rm ref}=75$ to $200$ meV. The analysis also quotes an exclusion sensitivity of $2.8\times10^{26}$ years. That is a separate figure and is not used here. Rescale each endpoint with $T=T_{\rm ref}(m_{\rm ref}/m_{\beta\beta})^2$. In the inverted $m_0=0$ benchmark the aligned case gives $4.57\times10^{26}$ to $3.25\times10^{27}$ years. The opposed case gives $3.16\times10^{27}$ to $2.25\times10^{28}$ years. At fixed nuclear matrix element the aligned rate is 6.92 times higher. The two endpoints of each half-life range describe nuclear model variation. A formal exclusion should also propagate oscillation uncertainties and any correlations in model inputs. [LEGEND Collaboration, Physical Review Letters 136, 2026](https://doi.org/10.1103/25tk-nctn)
+:::: {.section .draft-insert aria-labelledby="seam-double-beta-evidence"}
+::: draft-indicator
+Draft addition to Appendix I.1
+:::
+
+#### Which assumptions protect the minimum? {#seam-double-beta-evidence}
+
+**Which phases enter?** With three massive mixed neutrinos there is one physical mixing phase in the Dirac case and three in the Majorana case. The two extra phases cancel from ordinary oscillation probabilities and can enter the lepton-number-violating decay amplitude. In the CP-conserving two-mode example in I.3, the seam sign can represent a relative CP parity once the modes are identified with the electron-flavor contributions. [PDG neutrino review](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf) · [I.3 · Overlap assumptions](#i.3.-spatial-overlap-of-two-returning-modes)
+
+**Fixed-input phase benchmark.** With the rounded normal-ordering inputs above, exact cancellation requires $\cos\phi_2=(a_3^2-a_1^2-a_2^2)/(2a_1a_2)$ and a third contribution pointing opposite to the sum of the first two. Over the cancellation interval of 2.343--6.398 meV in lightest mass, the largest cancellation-compatible value of $\cos\phi_2$ is about −0.9211, at $m_0=3.712$ meV. With these inputs, an independently derived uniform lower bound above the exact threshold would prevent cancellation even with the third phase free. A bound close to the threshold can still yield a very small minimum. A physical bound must apply to the phases of the electron-flavor amplitudes in the charged-lepton mass basis and survive variation of the oscillation inputs. [Phase-threshold calculation](evidence/README.html#the-phase-threshold-can-be-weaker-than-a-same-sign-rule)
+
+**Changing the mass term.** A separate normal-ordering texture uses diagonal charged leptons, two real rank-one directions, positive atmospheric and solar coefficients and a relative phase of +2π/3. It fits both mass splittings. The rank-two control gives 2.713 meV. When the third vector is confined to the original null direction, the sampled smaller-root branch gives a minimum of about 1.49 meV under the study's three individual angle cuts.
+
+Tilting the third vector by 17.245° toward the atmospheric vector gives a counterexample to extending that minimum to the larger class. The tilt was selected within the angle window, the complex coefficient was chosen to set the electron--electron mass element to zero, and the other coefficients were recalibrated to both splittings. The lightest mass is 4.629 meV and the solar, atmospheric and reactor angles are 32.625°, 42.870° and 8.793°. Each passes the study's cut of three asymmetric marginal errors around the frozen NuFIT 6.1 values. This is a constructed zero of the leading light-neutrino exchange amplitude. Its compatibility with the joint oscillation likelihood remains open. [Rank-two and null-direction checks](evidence/null-projector-report.html) · [Tilted-term calculation](evidence/misaligned-projector-report.html) · [Counterexample data](evidence/angle-compatible-cancellation-results.json) · [NuFIT 6.1 parameter table, IC23 without SK](https://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf) · [Esteban et al., global-fit methods](https://arxiv.org/abs/2410.05380)
+
+**From mass to rate.** A model-wide rate bound requires a specified parameter domain and a lower bound on the full decay rate throughout that domain. Under light-exchange dominance the rate for a given isotope scales as $m_{\beta\beta}^2$, with a factor set by the phase space, axial coupling and nuclear matrix element. Other predicted mechanisms and any allowed interference enter the rate separately. The inverted-ordering floor belongs to the three-light-neutrino benchmark. [Dell'Oro et al., light exchange and nuclear uncertainties](https://onlinelibrary.wiley.com/doi/10.1155/2016/2162659)
+
+[Return to The seam](#seam-double-beta-insert) · [C.16 · Failure condition](#appendix-c-16)
+::::
+
+<figure id="fig-043" class="fractus-figure" aria-labelledby="fig-043-label">
+<img src="assets/figures/v7/fig-043.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Phase Cancellation" />
+<figcaption><span id="fig-043-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 043</span>Phase Cancellation</span> Three-light-Majorana exchange benchmark using the representative masses and weights in Appendix I.1. The lower edge can reach zero over part of the normal-ordering range.</figcaption>
+</figure>
+
+For a fixed isotope and nuclear matrix element, the rate is proportional to $m_{\beta\beta}^2$. The published combined germanium limit, from LEGEND-200 together with GERDA and the Majorana Demonstrator, is $T_{\mathrm{ref}}=1.9\times10^{26}$ years at 90% confidence, equivalent to a matrix-element-dependent mass limit $m_{\mathrm{ref}}=75$ to $200$ meV. The analysis also quotes an exclusion sensitivity of $2.8\times10^{26}$ years. That is a separate figure and is not used here. Rescale each endpoint with $T=T_{\mathrm{ref}}(m_{\mathrm{ref}}/m_{\beta\beta})^2$. In the inverted $m_0=0$ benchmark the aligned case gives $4.57\times10^{26}$ to $3.25\times10^{27}$ years. The opposed case gives $3.16\times10^{27}$ to $2.25\times10^{28}$ years. At fixed nuclear matrix element the aligned rate is 6.92 times higher. The two endpoints of each half-life range describe nuclear model variation. A formal exclusion should also propagate oscillation uncertainties and any correlations in model inputs. [LEGEND Collaboration, Physical Review Letters 136, 2026](https://doi.org/10.1103/25tk-nctn)
 
 Observation of the decay establishes lepton-number violation and implies a Majorana mass term under the assumptions of the black-box argument. Interpreting the observed rate as $m_{\beta\beta}$ uses the light-exchange mechanism above. [Schechter and Valle](https://doi.org/10.1103/PhysRevD.25.2951)
 
 ### I.2. Continuous phase-selection example
 
-Let $\phi$ be a continuous relative phase and assume an illustrative energy
-$$
-V(\phi)=-J\cos\phi+K\cos2\phi,\qquad K>0.
-$$
-For $y=\cos\phi$ this is $2Ky^2-Jy-K$ on $[-1,1]$. Its minimum is $y=\max(-1,\min(1,J/4K))$. The energies at $0,\pi/2,\pi$ are $-J+K,-K,J+K$, so these three values would determine the two coefficients, up to an overall energy offset, if a substrate model gave this form. The minimizer was checked against a 200,000-point phase grid.
+Let $\phi$ be a continuous relative phase and assume an illustrative energy $$V(\phi)=-J\cos\phi+K\cos2\phi,\qquad K>0.$$ For $y=\cos\phi$ this is $2Ky^2-Jy-K$ on $[-1,1]$. Its minimum is $y=\max(-1,\min(1,J/4K))$. The energies at $0,\pi/2,\pi$ are $-J+K,-K,J+K$, so these three values would determine the two coefficients, up to an overall energy offset, if a substrate model gave this form. The minimizer was checked against a 200,000-point phase grid.
 
-| $J/K$ | Angle in $[0,\pi]$ | Inverted $m_0=0$, $m_{\beta\beta}$ (meV) |
-|---:|---:|---:|
-| −5 | 180° | 18.388 |
-| 0 | 90° | 36.603 |
-| 0.5 | 82.819° | 38.275 |
-| 1 | 75.522° | 39.877 |
-| 2 | 60° | 42.902 |
-| 4 or greater | 0° | 48.388 |
+  ------------------------------------------------------------------------------------------
+                    $J/K$      Angle in $[0,\pi]$   Inverted $m_0=0$, $m_{\beta\beta}$ (meV)
+  ----------------------- ----------------------- ------------------------------------------
+                       −5                    180°                                     18.388
+
+                        0                     90°                                     36.603
+
+                      0.5                 82.819°                                     38.275
+
+                        1                 75.522°                                     39.877
+
+                        2                     60°                                     42.902
+
+             4 or greater                      0°                                     48.388
+  ------------------------------------------------------------------------------------------
 
 This numerical application assumes the selected angle enters the decay amplitude directly. With $J\ge0$ the minimum rate increases by a factor of about 3.96 relative to the unrestricted inverted benchmark. With unrestricted $J/K$ the entire benchmark band is recovered. Both the interaction law and the identification of $\phi$ with a decay phase are inputs. The real spatial overlap below gives a separate route to the two CP-conserving limits.
 
 ### I.3. Spatial overlap of two returning modes
 
-On a circle $x\sim x+2\pi$ use the real orthonormal profiles $u_1=\cos x/\sqrt\pi$ and $u_2=\sin x/\sqrt\pi$. Assume a real local coefficient $F(x)=F_0+F_2\cos2x$ for an effective Majorana mass term. Then
-$$
-M_{ij}=\int_0^{2\pi}u_i(x)F(x)u_j(x)\,dx.
-$$
-Reflection makes $u_1u_2F$ odd, so the mixed overlap is zero. Using the double-angle identities in the diagonal integrals gives
-$$
-M=\mathrm{diag}\left(F_0+\tfrac{F_2}{2},\,F_0-\tfrac{F_2}{2}\right).
-$$
-A periodic quadrature with 16,384 points verified this for $(F_0,F_2)=(1,0.6),(0,1),(1,3)$ to within $10^{-12}$. The signed masses were respectively $(1.3,0.7),(0.5,-0.5),(2.5,-0.5)$.
+On a circle $x\sim x+2\pi$ use the real orthonormal profiles $u_1=\cos x/\sqrt\pi$ and $u_2=\sin x/\sqrt\pi$. Assume a real local coefficient $F(x)=F_0+F_2\cos2x$ for an effective Majorana mass term. Then $$M_{ij}=\int_0^{2\pi}u_i(x)F(x)u_j(x)\,dx.$$ Reflection makes $u_1u_2F$ odd, so the mixed overlap is zero. Using the double-angle identities in the diagonal integrals gives $$M=\mathrm{diag}\left(F_0+\tfrac{F_2}{2},\,F_0-\tfrac{F_2}{2}\right).$$ A periodic quadrature with 16,384 points verified this for $(F_0,F_2)=(1,0.6),(0,1),(1,3)$ to within $10^{-12}$. The signed masses were respectively $(1.3,0.7),(0.5,-0.5),(2.5,-0.5)$.
+
+<figure id="fig-044" class="fractus-figure" aria-labelledby="fig-044-label">
+<img src="assets/figures/v7/fig-044.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Mode Overlap" />
+<figcaption><span id="fig-044-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 044</span>Mode Overlap</span> Two periodic mode profiles and the illustrated position-dependent coefficient in Appendix I.3. These are supplied toy inputs for testing signed overlap.</figcaption>
+</figure>
 
 In a real, CP-conserving basis where the electron-flavor couplings to the signed mass modes are real, a negative mass eigenvalue requires a rephasing by $i$ to make the physical mass positive. Its electron-flavor coupling is then imaginary and its square supplies a relative minus sign in the decay. For a nonzero pair, $|F_0|>|F_2|/2$ gives equal signs and $|F_0|<|F_2|/2$ gives opposite signs. A zero eigenvalue contributes zero.
 
@@ -1868,52 +2415,110 @@ For the wider fourth-color interpretation, a generator test and a mode test have
 
 ### I.4. Flavor alignment, heavy scales, and CP
 
-In the leading type-I seesaw with invertible Dirac matrix and light mass matrix,
-$$
-m_\nu=-m_D M_R^{-1}m_D^{\mathsf T},\qquad
-M_R=-m_D^{\mathsf T}m_\nu^{-1}m_D .
-$$
-In the charged-lepton mass basis choose $m_D=\mathrm{diag}(0.001,0.5,100)$ GeV, normal ordering and $m_0=1$ meV. Set $m_\nu=R\,\mathrm{diag}(m_i)R^{\mathsf T}$ with real $R$. Convert all masses to the same units before computing $M_R$. The physical heavy masses in this real exercise are the magnitudes of its eigenvalues.
+In the leading type-I seesaw with invertible Dirac matrix and light mass matrix, $$m_\nu=-m_D M_R^{-1}m_D^{\mathsf T},\qquad
+M_R=-m_D^{\mathsf T}m_\nu^{-1}m_D .$$ In the charged-lepton mass basis choose $m_D=\mathrm{diag}(0.001,0.5,100)$ GeV, normal ordering and $m_0=1$ meV. Set $m_\nu=R\,\mathrm{diag}(m_i)R^{\mathsf T}$ with real $R$. Convert all masses to the same units before computing $M_R$. The physical heavy masses in this real exercise are the magnitudes of its eigenvalues.
 
-| Rotation $R$ | Heavy mass 1 (GeV) | Heavy mass 2 (GeV) | Heavy mass 3 (GeV) |
-|---|---:|---:|---:|
-| Identity | $1.00\times10^6$ | $2.87\times10^{10}$ | $2.00\times10^{14}$ |
-| $45^\circ$ in the 2-3 plane | $1.00\times10^6$ | $8.51\times10^9$ | $6.74\times10^{14}$ |
+  ----------------------------------------------------------------------------------------------
+  Rotation $R$                    Heavy mass 1 (GeV)    Heavy mass 2 (GeV)    Heavy mass 3 (GeV)
+  ----------------------------- -------------------- --------------------- ---------------------
+  Identity                          $1.00\times10^6$   $2.87\times10^{10}$   $2.00\times10^{14}$
 
-This is an inverse calculation with chosen Dirac inputs. A diagonal heavy matrix and diagonal Dirac matrix give zero leptonic mixing in this basis. A different relative orientation preserves the chosen light eigenvalues while changing the inferred heavy scales. In one family $m_{\rm light}\simeq m_D^2/M_R$. Using $m_D=173$ GeV and $m_{\rm light}=0.05$ eV gives $M_R\simeq6.0\times10^{14}$ GeV as an illustration. A high-scale mass relation should use the running Dirac parameter evaluated at a stated scale. [Appendix A, fourth-color and seesaw discussion](#appendix-a-the-technical-names-behind-the-plain-language)
+  $45^\circ$ in the 2-3 plane       $1.00\times10^6$      $8.51\times10^9$   $6.74\times10^{14}$
+  ----------------------------------------------------------------------------------------------
 
-The mixing invariant is $J_{\rm CP}=c_{12}c_{23}c_{13}^2s_{12}s_{23}s_{13}\sin\delta$, with $c_{ij}=\cos\theta_{ij}$ and $s_{ij}=\sin\theta_{ij}$. Using the representative angles of the mixing section $(13^\circ,2.4^\circ,0.2^\circ)$ and $(33^\circ,45^\circ,8.6^\circ)$ in the two sectors gives maxima of $3.20\times10^{-5}$ and $3.34\times10^{-2}$ as $\delta$ varies. Their ratio is about 1,043 at equal nonzero $|\sin\delta|$. For a model expressed in mass matrices, the imaginary part of $\mathrm{Tr}([H_e,H_\nu]^3)$, where $H_f=m_fm_f^\dagger$ in a common left-chiral flavor convention, provides a basis-independent test of oscillation CP violation. The Majorana decay phases in I.1 and the CP asymmetries of heavy-neutrino decays require their own calculations. [Jarlskog](https://doi.org/10.1103/PhysRevLett.55.1039)
+This is an inverse calculation with chosen Dirac inputs. A diagonal heavy matrix and diagonal Dirac matrix give zero leptonic mixing in this basis. A different relative orientation preserves the chosen light eigenvalues while changing the inferred heavy scales. In one family $m_{\mathrm{light}}\simeq m_D^2/M_R$. Using $m_D=173$ GeV and $m_{\mathrm{light}}=0.05$ eV gives $M_R\simeq6.0\times10^{14}$ GeV as an illustration. A high-scale mass relation should use the running Dirac parameter evaluated at a stated scale. [Appendix A, fourth-color and seesaw discussion](#appendix-a-the-technical-names-behind-the-plain-language)
+
+The mixing invariant is $J_{\mathrm{CP}}=c_{12}c_{23}c_{13}^2s_{12}s_{23}s_{13}\sin\delta$, with $c_{ij}=\cos\theta_{ij}$ and $s_{ij}=\sin\theta_{ij}$. Using the representative angles of the mixing section $(13^\circ,2.4^\circ,0.2^\circ)$ and $(33^\circ,45^\circ,8.6^\circ)$ in the two sectors gives maxima of $3.20\times10^{-5}$ and $3.34\times10^{-2}$ as $\delta$ varies. Their ratio is about 1,043 at equal nonzero $|\sin\delta|$. For a model expressed in mass matrices, the imaginary part of $\mathrm{Tr}([H_e,H_\nu]^3)$, where $H_f=m_fm_f^\dagger$ in a common left-chiral flavor convention, provides a basis-independent test of oscillation CP violation. The Majorana decay phases in I.1 and the CP asymmetries of heavy-neutrino decays require their own calculations. [Jarlskog](https://doi.org/10.1103/PhysRevLett.55.1039)
+
+::: {.section .draft-insert aria-labelledby="solar-rule-evidence"}
+[Draft addition to Appendix I.4]{.draft-indicator}
+
+#### A mass test from the solar angle {#solar-rule-evidence}
+
+Assume that the light mass ratio *m*~1~/*m*~2~ equals tan² θ~12~. Combining this rule with the measured solar splitting gives a lightest mass of 4.335 meV in normal ordering, with a 3.791--4.991 meV envelope from the individual 3σ inputs. Inverted ordering has no solution in those inputs. Applying the same rule to *m*~2~/*m*~3~ would give an atmospheric angle near 23.7°, outside the profile range. A decisive inverted ordering or a precise absolute mass outside the allowed band would test the solar rule. [Inputs and ordering check](evidence/step-angle-check.html)
+
+Fritzsch and Xing obtained the analogous relation for a neutrino-sector angle approximately identified with the solar angle in a texture with vanishing diagonal entries in the first position. Their full texture also gave a reactor angle of about 3°, which misses the measured value. For Fractus the task is to derive the solar rule from a specified seam operator and predict a second observable with the same interaction. [Fritzsch and Xing](https://arxiv.org/abs/hep-ph/0601104) · [Comparison and holdout](evidence/conjecture-literature-check.html#verdict-and-what-would-distinguish-fractus)
+
+**Reactor texture test.** The neighboring-depth benchmark adds a complex electron--tau zero in the full effective light mass matrix in the charged-lepton mass basis. Other terms can fill a zero imposed only on the triplet. Released normal-ordering profiles admit an upper-octant example at 48.31° and give no lower-octant overlap at the reported level-9 cut. The joint likelihood penalty remains open. [Profile inputs and weak-current assumptions](#reactor-mixing-evidence) · [C.10 · Anchor matching](#appendix-c-10) · [I.1 · Separate decay test](#seam-double-beta-evidence)
+:::
 
 ### I.5. Stability in a continuous depth coordinate
 
 Choose $V(z)=(z^2-1)^2/4$ in dimensionless units and dynamics $\ddot z+\dot z+V'(z)=0$. The equilibria are $z=-1,0,1$. At an equilibrium $z_*$, a perturbation with exponent $\lambda$ satisfies $\lambda^2+\lambda+(3z_*^2-1)=0$. The endpoints have exponents $-1/2\pm i\sqrt7/2$. The middle has exponents $(-1\pm\sqrt5)/2$, so its unstable perturbation doubles in $\ln2/0.618\simeq1.12$ model time units. The potential deliberately supplies two minima and a barrier. The test for a Fractus background is to compute the perturbation spectrum of its own stationary solutions and see which are persistent.
 
+<figure id="fig-045" class="fractus-figure" aria-labelledby="fig-045-label">
+<img src="assets/figures/v7/fig-045.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Depth Stability" />
+<figcaption><span id="fig-045-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 045</span>Depth Stability</span> The supplied double-well potential has two stable equilibria and an unstable midpoint. This is an illustrative stability check.</figcaption>
+</figure>
+
 An earlier numerical study in the author's research files, recorded as SG-MSM, supplies a separate instability for comparison. It placed a scalar field on a grid of cells along the depth coordinate, kept angular patterns up to order seven (the cutoff labeled L7), and computed the lowest squared mass of the field's linear operator. The result was negative and nearly unchanged as the grid was refined: $m^2=-0.0002158410,-0.0002180862,-0.0002168193$ at 60, 120 and 240 depth cells. A negative value that holds steady under refinement points to a real feature of the operator rather than an artifact of the grid. In the study's original relativistic interpretation, it means the zero-field vacuum is unstable. An evolution toward a persistent configuration would require specifying the nonlinear dynamics and their boundary conditions. The study's report (section 6, lowest-mode stability) is held with the author's research files and is not reproduced here.
 
 ### I.6. QCD spectral crossover
 
-A conventional finite-volume estimate is $E_{\rm Th}\sim F_\pi^2/(\Sigma L^2)$ for a four-dimensional box of side $L$. Using the mean-spacing estimate $\Delta\simeq\pi/(\Sigma L^4)$ gives $E_{\rm Th}/\Delta\sim F_\pi^2 L^2/\pi$. Doubling the side length quarters the crossover energy and quadruples the crossover measured in spacings. With illustrative inputs $F_\pi=92$ MeV, $\Sigma=(270\,\mathrm{MeV})^3$ and $\hbar c=197.327\,\mathrm{MeV\,fm}$, the two estimates are:
+A conventional finite-volume estimate is $E_{\mathrm{Th}}\sim F_\pi^2/(\Sigma L^2)$ for a four-dimensional box of side $L$. Using the mean-spacing estimate $\Delta\simeq\pi/(\Sigma L^4)$ gives $E_{\mathrm{Th}}/\Delta\sim F_\pi^2 L^2/\pi$. Doubling the side length quarters the crossover energy and quadruples the crossover measured in spacings. With illustrative inputs $F_\pi=92$ MeV, $\Sigma=(270\,\mathrm{MeV})^3$ and $\hbar c=197.327\,\mathrm{MeV\,fm}$, the two estimates are:
 
-| $L$ (fm) | $E_{\rm Th}$ estimate (MeV) | $E_{\rm Th}/\Delta$ estimate |
-|---:|---:|---:|
-| 2 | 4.19 | 0.28 |
-| 3 | 1.86 | 0.62 |
-| 4 | 1.05 | 1.11 |
-| 6 | 0.47 | 2.49 |
+  ----------------------------------------------------------------------------------------------
+                 $L$ (fm)   $E_{\mathrm{Th}}$ estimate (MeV)   $E_{\mathrm{Th}}/\Delta$ estimate
+  ----------------------- ---------------------------------- -----------------------------------
+                        2                               4.19                                0.28
+
+                        3                               1.86                                0.62
+
+                        4                               1.05                                1.11
+
+                        6                               0.47                                2.49
+  ----------------------------------------------------------------------------------------------
 
 The estimates set the scale of an ordinary volume effect. Where the estimate gives roughly one level or fewer, a broad spectral window should not be inferred from it. The cited study also reports weaker volume dependence for eigenvalues nearest zero in its instanton-liquid calculation. An empirical Fractus comparison should specify the spectral window, unfolding and topology treatment, measure the crossover with the same estimator at each volume, and identify a residual tied to depth. [Osborn and Verbaarschot, letter](https://arxiv.org/abs/hep-ph/9807490) · [Longer study](https://arxiv.org/abs/hep-ph/9803419)
 
+<figure id="fig-046" class="fractus-figure" aria-labelledby="fig-046-label">
+<img src="assets/figures/v7/fig-046.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Spectral Crossover" />
+<figcaption><span id="fig-046-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 046</span>Spectral Crossover</span> Finite-volume crossover estimates from Appendix I.6, in energy units and in mean spacings. These are estimates under the stated inputs.</figcaption>
+</figure>
+
+::: {.section .draft-insert aria-labelledby="qcd-vortex-evidence"}
+[Draft addition to Appendix I.6]{.draft-indicator}
+
+#### What the finite-volume vortex comparisons measure {#qcd-vortex-evidence}
+
+**Pure gauge.** In finite Wilson SU(3) ensembles, center-projected local topology remains measurable near 1.09 *T*~c~(*L*) on 12³ and 16³ when no winding is detected in the sampled fields. The projected 20³ sample ends near its transition. The paired scans leave the relative timing of the local and winding changes unresolved. Projected charge also correlates weakly with flowed charge on matched fields. [Matched projection and thermometry](evidence/vortex-topology-results.html)
+
+**Valence spectra.** The lowest-mode localization changes with temperature in the pilot. The larger 672-field comparison, which matches other properties of the simulated fields, weakens the case for winding-specific localization. A mass-derivative proxy has substantial low-mode support at the tested mass. Its matched winding contrast and an associated threshold shift remain unresolved. These are finite pure-gauge comparisons with valence probes. [Localization study](evidence/staggered-spectrum-stage2-results.html) · [Feedback proxy](evidence/quark-feedback-results.html)
+
+**Heavy source and dynamical quarks.** At the strongest tested proxy field, *h* = 0.02, the 2σ upper limits on local-minus-winding offsets are 0.04205 and 0.03960 in units of the study's *T*~pc~ for density and branching. The scan leaves a positive trend with *h* unresolved and is sensitive to fit windows. The published dynamical Gen2L study uses cluster extent on spatial slices for its connectivity comparison. Applying both extent and winding to the same ensembles would test how much of the difference follows from the observable. The FASTSUM reader validation and new measurements await gauge-file access. [Heavy-source analysis](evidence/final_summary.html) · [Mickley et al.](https://arxiv.org/html/2411.19446v2) · [FASTSUM scope](evidence/notes.html)
+
+[C.15 · What builds the strong grip](#appendix-c-15) · [D.35 · Comparisons to run](#appendix-d-35) · [Thermal passage](#thermal-comparison-insert) · [Atlas and gauge-group controls](qcd/review.html#confinement-study)
+:::
+
+[Vary the box size in the finite-volume estimate](qcd/review.html#spectral-crossover)
+
 ### I.7. Bell correlations with no signaling
 
-Let outcomes $A,B$ be $\pm1$ and let the settings be angles $a,b$. Use the comparison law
-$$
-P(A,B\mid a,b)=\frac{1+AB\,E(a,b)}4,\qquad E(a,b)=-v\cos(a-b),\quad 0\le v\le1 .
-$$
-Summing either outcome gives $1/2$, independent of the remote setting. At angles $a=0,\pi/2$ and $b=\pi/4,-\pi/4$, the CHSH combination has $S=2\sqrt2\,v$. The evaluated values are $S=1.838$ at $v=0.65$, $2$ at $v=1/\sqrt2$, $2.263$ at $v=0.80$, and $2.828$ at $v=1$. The continuous model would need to produce probabilities with these two properties from its own rules. The cosine correlation is supplied here as the comparison law. [Hensen et al., loophole-free Bell experiment](https://arxiv.org/abs/1508.05949)
+Let outcomes $A,B$ be $\pm1$ and let the settings be angles $a,b$. Use the comparison law $$P(A,B\mid a,b)=\frac{1+AB\,E(a,b)}4,\qquad E(a,b)=-v\cos(a-b),\quad 0\le v\le1 .$$ Summing either outcome gives $1/2$, independent of the remote setting. At angles $a=0,\pi/2$ and $b=\pi/4,-\pi/4$, the CHSH combination has $S=2\sqrt2\,v$. The evaluated values are $S=1.838$ at $v=0.65$, $2$ at $v=1/\sqrt2$, $2.263$ at $v=0.80$, and $2.828$ at $v=1$. The continuous model would need to produce probabilities with these two properties from its own rules. The cosine correlation is supplied here as the comparison law. [Hensen et al., loophole-free Bell experiment](https://arxiv.org/abs/1508.05949)
+
+<figure id="fig-047" class="fractus-figure" aria-labelledby="fig-047-label">
+<img src="assets/figures/v7/fig-047.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Bell Marginals" />
+<figcaption><span id="fig-047-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 047</span>Bell Marginals</span> The supplied Bell comparison law has an angle-dependent joint correlation and constant single-site marginals. The comparison does not derive either property from the substrate.</figcaption>
+</figure>
 
 ### I.8. Light-link travel-time scale
 
 For a constant fractional speed difference $\epsilon=(v-c)/c$ of small magnitude, the arrival residual relative to a signal moving at $c$ is $\Delta t\simeq-(D/c)\epsilon$ for simultaneous emission in this approximation. At $D=40$ Mpc, $|\epsilon|=10^{-15}$ yields $|\Delta t|=4.12$ s. A real comparison needs the emission-time difference and the law for propagation across the frequencies and distances involved. The GW170817 and GRB 170817A analysis gives a concrete measured comparison under its source assumptions. [LIGO-Virgo, Fermi GBM, and INTEGRAL](https://doi.org/10.3847/2041-8213/aa920c)
+
+<figure id="fig-048" class="fractus-figure" aria-labelledby="fig-048-label">
+<img src="assets/figures/v7/fig-048.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Arrival Offset" />
+<figcaption><span id="fig-048-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 048</span>Arrival Offset</span> The arrival residual for a small fractional speed difference under simultaneous emission and a 40 Mpc baseline. The sign distinguishes early and late arrival.</figcaption>
+</figure>
+
+::: {.section .draft-insert aria-labelledby="clock-controls-evidence"}
+[Draft addition to Appendix I.8]{.draft-indicator}
+
+#### What a clock comparison must control {#clock-controls-evidence}
+
+The conformal control gives identical calibration records but different held-out proper times. An equal-elapsed-time control changes geometric phase by changing the quantum path. Standard relativity and quantum mechanics already distinguish these two effects. The reversible counter also needs a prepared reference to retain a tick record. A candidate clock law must specify the metric or its derivation, isolate dynamical from geometric phase, and say how the prepared counter is read. The smooth diffusion comparison supplies a separate control for dimension inferred from a fitted slope over a finite window. [Calibration comparisons](evidence/README.html) · [Equal-time phase](evidence/equal-time-phase-report.html) · [Counter](evidence/reversible-counter-report.html) · [Diffusion](evidence/diffusion-closure-report.html)
+
+[C.13 · Clock test](#appendix-c-13) · [D.36 · Pattern of the links](#appendix-d-36) · [D.37 · Crease moves](#appendix-d-37)
+:::
 
 ### What the appendix establishes for the research program
 
@@ -1925,35 +2530,23 @@ This appendix asks one question. In the one-background Pati-Salam benchmark, a s
 
 ### J.1. What the shared background fixes
 
-Take the one-background Pati–Salam benchmark with a triplet of the mirror weak force in the $(10,1,3)$ representation, listed in $SU(4)_C,SU(2)_L,SU(2)_R$ order. Its neutral vacuum value $v_R$ breaks the extended symmetry while leaving hypercharge intact. At tree level, in a fixed normalization,
-$$
-M_{W_R}=C_Wg_Rv_R,\qquad M_{\rm LQ}=C_{\rm LQ}g_4v_R,\qquad M_R=v_R f.
-$$
-The constants $C_W$ and $C_{\rm LQ}$ are fixed by the representations and field normalization. The symmetric Majorana matrix $f$ has nonnegative Takagi values $\sigma_i(f)$. These are the singular values of a complex symmetric matrix, which is the form a Majorana mass matrix takes, and they determine the heavy masses before small Dirac mixing corrections. Thus $M_{N_i}/M_{W_R}=\sigma_i(f)/(C_Wg_R)$, while the leptoquark comparison uses $C_{\rm LQ}g_4$. The vacuum value cancels from these ratios. The gauge kinetic term and the Majorana interaction remain independent invariants. [Pati and Salam](https://doi.org/10.1103/PhysRevD.10.275) · [Babu and Mohapatra, Eqs. 1–5](https://arxiv.org/pdf/hep-ph/9209215)
+Take the one-background Pati--Salam benchmark with a triplet of the mirror weak force in the $(10,1,3)$ representation, listed in $SU(4)_C,SU(2)_L,SU(2)_R$ order. Its neutral vacuum value $v_R$ breaks the extended symmetry while leaving hypercharge intact. At tree level, in a fixed normalization, $$M_{W_R}=C_Wg_Rv_R,\qquad M_{\mathrm{LQ}}=C_{\mathrm{LQ}}g_4v_R,\qquad M_R=v_R f.$$ The constants $C_W$ and $C_{\mathrm{LQ}}$ are fixed by the representations and field normalization. The symmetric Majorana matrix $f$ has nonnegative Takagi values $\sigma_i(f)$. These are the singular values of a complex symmetric matrix, which is the form a Majorana mass matrix takes, and they determine the heavy masses before small Dirac mixing corrections. Thus $M_{N_i}/M_{W_R}=\sigma_i(f)/(C_Wg_R)$, while the leptoquark comparison uses $C_{\mathrm{LQ}}g_4$. The vacuum value cancels from these ratios. The gauge kinetic term and the Majorana interaction remain independent invariants. [Pati and Salam](https://doi.org/10.1103/PhysRevD.10.275) · [Babu and Mohapatra, Eqs. 1--5](https://arxiv.org/pdf/hep-ph/9209215)
 
 The illustrative one-family seesaw with $m_D=173$ GeV and $m_\nu=0.05$ eV gives $M_N\simeq6.0\times10^{14}$ GeV. For that fixed $M_N$, a lighter $W_R$ requires a larger $|f|/g_R$. A smaller $m_D$ can lower $M_N$ at the same light mass. A quantitative comparison would use the running Dirac input at the appropriate matching scale.
 
 ### J.2. What the existing models supply
 
-- **Gauge–Higgs unification.** In gauge–Higgs unification the Higgs field is the component of a force field that points along an extra dimension, so a higher-dimensional gauge vertex can tie a Dirac Yukawa interaction to the gauge coupling. Lim and Maru show calculable corrections to that equality. In what follows, bulk means spread through the extra dimension and brane means confined to a boundary of it. Hasegawa and Lim's first neutrino model has an independent bulk Majorana mass in Eq. 11. Their second construction uses a higher-dimensional operator and a double seesaw. Hosotani's inverse-seesaw model instead introduces ultraviolet-brane Majorana terms. In the six-dimensional model of Gogoladze, Mimura and Nandi, a vacuum value can break Pati–Salam and enter a brane Majorana interaction, whose coefficient still enters separately. [Lim and Maru](https://arxiv.org/abs/0904.0304) · [Five-dimensional top/weak comparison](https://arxiv.org/abs/2105.03661) · [Hasegawa and Lim](https://arxiv.org/pdf/1804.04270) · [Hosotani](https://arxiv.org/abs/2507.08321) · [Gogoladze, Mimura and Nandi](https://arxiv.org/pdf/hep-ph/0302176)
-- **Reduction of couplings.** Kubo and collaborators find relations between gauge and Yukawa couplings that are preserved as the couplings change with energy, called renormalization-group invariant relations. Their supersymmetric $SO(10)$ examples include reduced interactions involved in heavy-neutrino mixing. The method can test a proposed coupling relation, but the examples examined give no Pati–Salam prediction for $M_{N_i}/M_{W_R}$. [Reduction program](https://arxiv.org/abs/hep-ph/9411222) · [Supersymmetric $SO(10)$ examples](https://arxiv.org/pdf/hep-ph/9512258)
+- **Gauge--Higgs unification.** In gauge--Higgs unification the Higgs field is the component of a force field that points along an extra dimension, so a higher-dimensional gauge vertex can tie a Dirac Yukawa interaction to the gauge coupling. Lim and Maru show calculable corrections to that equality. In what follows, bulk means spread through the extra dimension and brane means confined to a boundary of it. Hasegawa and Lim's first neutrino model has an independent bulk Majorana mass in Eq. 11. Their second construction uses a higher-dimensional operator and a double seesaw. Hosotani's inverse-seesaw model instead introduces ultraviolet-brane Majorana terms. In the six-dimensional model of Gogoladze, Mimura and Nandi, a vacuum value can break Pati--Salam and enter a brane Majorana interaction, whose coefficient still enters separately. [Lim and Maru](https://arxiv.org/abs/0904.0304) · [Five-dimensional top/weak comparison](https://arxiv.org/abs/2105.03661) · [Hasegawa and Lim](https://arxiv.org/pdf/1804.04270) · [Hosotani](https://arxiv.org/abs/2507.08321) · [Gogoladze, Mimura and Nandi](https://arxiv.org/pdf/hep-ph/0302176)
+- **Reduction of couplings.** Kubo and collaborators find relations between gauge and Yukawa couplings that are preserved as the couplings change with energy, called renormalization-group invariant relations. Their supersymmetric $SO(10)$ examples include reduced interactions involved in heavy-neutrino mixing. The method can test a proposed coupling relation, but the examples examined give no Pati--Salam prediction for $M_{N_i}/M_{W_R}$. [Reduction program](https://arxiv.org/abs/hep-ph/9411222) · [Supersymmetric $SO(10)$ examples](https://arxiv.org/pdf/hep-ph/9512258)
 - **Flavor from a common multiplet.** In the restricted $SO(10)$ model with one $10$ and one $126$ in the Yukawa sector, the $126$ matrix appears in both charged-fermion masses and the heavy Majorana matrix. Charged-fermion data can constrain the neutrino flavor pattern under the model's assumptions. The seesaw scale and the gauge-coupling comparison remain separate inputs. [Babu and Mohapatra](https://arxiv.org/abs/hep-ph/9209215) · [Neutrino-mass review](https://arxiv.org/abs/hep-ph/0411131)
-- **Spectral geometry and singlet mediation.** The spectral approach builds a particle model from the spectrum of a generalized Dirac operator. Its composite Pati–Salam example carries a separate $k_{\nu_R}$ entry in its finite Dirac operator. In the Hall–Harigaya–Shpilman example a heavy neutral singlet field $S$ carries the mass between the background and the neutrino. In its heavy-singlet limit, $M_N\simeq |y|^2v_R^2/|M_S|$. Removing a direct triplet Yukawa leaves the mixing $y$ and the scale ratio $M_S/v_R$ to be explained. It is the active light mass that is radiative in this limit. [Spectral Pati–Salam, Eqs. 2.20–2.22](https://arxiv.org/pdf/1507.08161) · [Hall, Harigaya and Shpilman](https://arxiv.org/pdf/2311.10274)
+- **Spectral geometry and singlet mediation.** The spectral approach builds a particle model from the spectrum of a generalized Dirac operator. Its composite Pati--Salam example carries a separate $k_{\nu_R}$ entry in its finite Dirac operator. In the Hall--Harigaya--Shpilman example a heavy neutral singlet field $S$ carries the mass between the background and the neutrino. In its heavy-singlet limit, $M_N\simeq |y|^2v_R^2/|M_S|$. Removing a direct triplet Yukawa leaves the mixing $y$ and the scale ratio $M_S/v_R$ to be explained. It is the active light mass that is radiative in this limit. [Spectral Pati--Salam, Eqs. 2.20--2.22](https://arxiv.org/pdf/1507.08161) · [Hall, Harigaya and Shpilman](https://arxiv.org/pdf/2311.10274)
 
 ### J.3. Mirror return and shared overlap
 
-Mirror return here means a pattern coming back onto its own mirror image, the self-mirrored target of the overturn read as a return, rather than onto itself beside a distinct partner. In the neutral component example, $N_R$ has $(T_R^3,B-L)=(1/2,-1)$ and $\Delta_R^0$ has $(-1,2)$. Both have $Y=T_R^3+(B-L)/2=0$. For $\Delta_R^0=v_Re^{i\theta}$, an involution, an operation that gives back the original when applied twice, that respects changes of phase on the doubled neutral field is
-$$
-J_\theta(N_R,N_R^c)=(e^{-i\theta}N_R^c,e^{i\theta}N_R).
-$$
-The fixed subspace identifies the two chiral components in the doubled description up to a charge-conjugation phase. This is a kinematic candidate for mirror return. At fixed $v_R$ and $\theta$, multiplying the real coefficient of the allowed Majorana interaction by two leaves $J_\theta$ and the gauge masses intact at tree level while doubling the heavy neutrino mass. A protected identity would not remove this variation unless its implementing action also constrains the interaction.
+Mirror return here means a pattern coming back onto its own mirror image, the self-mirrored target of the overturn read as a return, rather than onto itself beside a distinct partner. In the neutral component example, $N_R$ has $(T_R^3,B-L)=(1/2,-1)$ and $\Delta_R^0$ has $(-1,2)$. Both have $Y=T_R^3+(B-L)/2=0$. For $\Delta_R^0=v_Re^{i\theta}$, an involution, an operation that gives back the original when applied twice, that respects changes of phase on the doubled neutral field is $$J_\theta(N_R,N_R^c)=(e^{-i\theta}N_R^c,e^{i\theta}N_R).$$ The fixed subspace identifies the two chiral components in the doubled description up to a charge-conjugation phase. This is a kinematic candidate for mirror return. At fixed $v_R$ and $\theta$, multiplying the real coefficient of the allowed Majorana interaction by two leaves $J_\theta$ and the gauge masses intact at tree level while doubling the heavy neutrino mass. A protected identity would not remove this variation unless its implementing action also constrains the interaction.
 
-The overlap test uses a common circle profile $v(x)=v_0(1+\epsilon\cos2x)$, a flat carrier mode and a neutrino mode proportional to $\cos x$. With normalized mode weights and the group factor suppressed,
-$$
-M_N=fv_0(1+\epsilon/2),\qquad
-M_B^2=g_R^2v_0^2(1+\epsilon^2/2).
-$$
-Even an imposed $f=g_R$ leaves a continuously variable ratio for $|\epsilon|<1$. A shared profile and a shared coefficient still allow different mode weights and different powers of the background.
+The overlap test uses a common circle profile $v(x)=v_0(1+\epsilon\cos2x)$, a flat carrier mode and a neutrino mode proportional to $\cos x$. With normalized mode weights and the group factor suppressed, $$M_N=fv_0(1+\epsilon/2),\qquad
+M_B^2=g_R^2v_0^2(1+\epsilon^2/2).$$ Even an imposed $f=g_R$ leaves a continuously variable ratio for $|\epsilon|<1$. A shared profile and a shared coefficient still allow different mode weights and different powers of the background.
 
 A supersymmetric Higgs example does fix a vector-to-fermion ratio of one. Supersymmetry pairs every boson with a fermion of equal mass. Its massive vector multiplet contains a Dirac fermion. As a quadratic test, keep the vector mass $m$ and replace the Dirac mass matrix by $\left(\begin{smallmatrix}\delta&m\\m&0\end{smallmatrix}\right)$. The two physical masses for real $\delta\ge0$ are $(\sqrt{\delta^2+4m^2}\pm\delta)/2$. They give ratios 1.618 and 0.618 at $\delta=m$. The independent Majorana term shifts the ratio while the vector mass is held fixed. [Supersymmetric vector multiplet](https://arxiv.org/pdf/hep-ph/9709356)
 
@@ -1961,23 +2554,28 @@ A supersymmetric Higgs example does fix a vector-to-fermion ratio of one. Supers
 
 On a circle, let $D=\partial_y+s(y)$ with real periodic $s$. On compatible domains, the squared-mass operators $D^\dagger D$ and $DD^\dagger$, the two orderings of the same first-order operator, have the same positive eigenvalues. If $D^\dagger D u=m^2u$ with $m>0$, then $Du$ is the partner eigenmode. With $s(y)=0.6+A\cos y+0.2\sin2y$ and $A=0,0.5,1,2$, the lowest mass ranged from 0.594 to 0.073, while the lowest eight paired squared masses agreed within $4\times10^{-13}$ in circle units on the 64-point grid. Adding 0.1 to the fermion squared-mass operator alone moved the lowest ratio from 1 to 1.13 and 4.47 at the two ends of that profile scan. The construction requires a symmetry of the action to protect the common operator. A map commuting with unbroken hypercharge cannot pair a charged $W_R$ with a neutral neutrino. A neutral heavy carrier is the more direct comparison for such a map. [Factorization precedent](https://inspirehep.net/literature/10634)
 
+<figure id="fig-049" class="fractus-figure" aria-labelledby="fig-049-label">
+<img src="assets/figures/v7/fig-049.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Ratio Freedom" />
+<figcaption><span id="fig-049-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 049</span>Ratio Freedom</span> The shared-operator benchmark retains ratio one. The independently shifted toy operator changes the ratio at the two reported profile endpoints.</figcaption>
+</figure>
+
 A return sector is the family of modes that share one way of coming back around the circle. Periodic modes return unchanged after one lap, and antiperiodic modes return with their sign flipped. A periodic mode $u$ becomes antiperiodic under $Uu=e^{iy/2}u$. With the fermion operator $D_F=\partial_y+s-i/2$, one has $D_FU=UD$. The paired spectra coincide for every profile, because the derivative connection cancels the boundary sign in the combined return. In the same scan the lowest ratios with no compensation were 1.298, 1.097, 1.058 and 1.048. With half compensation they were 1.083, 1.046, 1.029 and 1.024. With full compensation all were 1.000. The lowest eight paired masses agreed within $2\times10^{-14}$ across the 32-, 64- and 96-point checks. This construction gives equal spectra with an effectively trivial twist, leaving the question of pairing with a physically active twist open.
 
 ### J.5. Discrete return, double circuits and scale
 
-Two reflections in a plane can each square to the identity while their product rotates by twice the angle between their axes. If the two reflections implement successive steps of a return, the full twist stays continuous as the angle varies. Requiring the full return to be a nontrivial orientation-preserving involution in two real dimensions forces $-I$. The reason a seam would enforce that stronger rule remains open. In Scherk–Schwarz models, where a field may come back around a curled dimension with a twist, a mode with eigenphase $e^{2\pi i\omega}$ has compact wave number $(n+\omega)/R$. The first periodic excitation and lowest antiperiodic mode on a uniform circle give the ratio $1/2$. [Barbieri, Hall and Nomura](https://arxiv.org/pdf/hep-th/0107004)
+Two reflections in a plane can each square to the identity while their product rotates by twice the angle between their axes. If the two reflections implement successive steps of a return, the full twist stays continuous as the angle varies. Requiring the full return to be a nontrivial orientation-preserving involution in two real dimensions forces $-I$. The reason a seam would enforce that stronger rule remains open. In Scherk--Schwarz models, where a field may come back around a curled dimension with a twist, a mode with eigenphase $e^{2\pi i\omega}$ has compact wave number $(n+\omega)/R$. The first periodic excitation and lowest antiperiodic mode on a uniform circle give the ratio $1/2$. [Barbieri, Hall and Nomura](https://arxiv.org/pdf/hep-th/0107004)
 
 A double circuit means a pattern that must go around the seam twice before it returns to itself, the same two-lap return as the spin double cover; the term has nothing to do with its electrical meaning of two circuits on one line. On a double cover of the same seam, the sectors still have one-circuit signs $+1$ and $-1$. Use $D=\partial_y+s$ and mass values from its singular spectrum. With $s=A\cos jy$, the ratio of the lowest antiperiodic mass to the first positive periodic mass is:
 
-| Seam harmonic | $A=0.25$ | $A=0.5$ | $A=1$ |
-|---|---:|---:|---:|
-| $\cos y$ | 0.376 | 0.264 | 0.112 |
-| $\cos2y$ | 0.557 | 0.602 | 0.659 |
-| $\cos3y$ | 0.502 | 0.508 | 0.526 |
+  Seam harmonic     $A=0.25$   $A=0.5$   $A=1$
+  --------------- ---------- --------- -------
+  $\cos y$             0.376     0.264   0.112
+  $\cos2y$             0.557     0.602   0.659
+  $\cos3y$             0.502     0.508   0.526
 
 The 49- and 97-mode Fourier calculations agreed to the displayed precision. In $D^\dagger D=-\partial_y^2+s^2-s'$, the first harmonic splits the modes at $\pm1/2$ at first order, yielding masses $1/2\pm A/2+O(A^2)$. The second harmonic instead splits the periodic pair at $\pm1$. Higher mode ratios can also move when a seam harmonic connects the relevant states.
 
-An exact dilation is a separate calculation. Doubling the length and setting $s_{\rm long}(y)=s_{\rm short}(y/2)/2$ scales the whole operator by one half when the boundary conditions correspond. With matching periodic returns the ratio remained 0.500 across the scan. A 10% increase in the prescribed long-profile amplitude changed it to 0.519 at short-profile amplitude 1. With an antiperiodic longer circuit and exact dilation, the lowest fermion to first massive carrier ratio was 0.250, 0.132 and 0.056 for short-profile amplitudes 0, 0.5 and 1. Depth scaling needs a rule pairing the physical return sectors.
+An exact dilation is a separate calculation. Doubling the length and setting $s_{\mathrm{long}}(y)=s_{\mathrm{short}}(y/2)/2$ scales the whole operator by one half when the boundary conditions correspond. With matching periodic returns the ratio remained 0.500 across the scan. A 10% increase in the prescribed long-profile amplitude changed it to 0.519 at short-profile amplitude 1. With an antiperiodic longer circuit and exact dilation, the lowest fermion to first massive carrier ratio was 0.250, 0.132 and 0.056 for short-profile amplitudes 0, 0.5 and 1. Depth scaling needs a rule pairing the physical return sectors.
 
 A seam with threefold repetition removes the first and second harmonics. For $s=A(\cos3y+0.4\sin6y)$, amplitudes 0.05, 0.10 and 0.20 gave ratios 0.500094, 0.500375 and 0.501482, consistent with a quadratic departure. At $A=0.20$, adding $0.01\cos y$ moved the ratio to 0.496469. This is approximate protection against a leading shift, conditional on the seam symmetry. The dilation and threefold checks agreed on 48- and 96-point grids.
 
@@ -1985,28 +2583,35 @@ A seam with threefold repetition removes the first and second harmonics. For $s=
 
 Let $v(y)>0$ be periodic and use $K=-i\sqrt v\,\partial_y\sqrt v$. With $x(y)=\int^y dy'/v(y')$ and wave amplitude multiplied by $\sqrt v$, this becomes $-i\partial_x$ in the travel-time coordinate. For sector times $T_B$ and $T_F$, the first positive periodic frequency is $2\pi/T_B$ and the lowest antiperiodic absolute frequency is $\pi/T_F$. The ratio is $T_B/(2T_F)$. Equal total times give exactly $1/2$ for arbitrary positive speed profiles in this propagation-only operator. On 48- and 96-point grids a common speed gave 0.500000000. With $v_B=\exp(\cos y+0.25\sin2y)$ and $v_F/v_B=\exp(\delta\cos y)$, $\delta=0.1$ and 0.3 shifted the ratio to 0.477 and 0.431. A seam law would need to enforce the travel-time relation and constrain other terms in the operators.
 
-The compact frequency does enter physical four-dimensional mass terms in existing gauge and fermion models. A periodic Kaluza–Klein vector, a copy of a force carrier that gains mass from motion around the curled dimension, acquires $m^2=n^2/R^2$ from the compact derivative. A gaugino is the fermion partner of a force carrier in supersymmetry. A generic Scherk–Schwarz twist $0<\omega<1/2$ gives a Majorana gaugino at $\omega/R$. At exact antiperiodicity the standard maximally twisted model has a degenerate Dirac pair at $1/(2R)$ protected by a residual charge. The half-twist mass value alone leaves the Majorana assignment open. So the cleanest version of the one-half ratio comes with an ordinary Dirac pair, which strains the seam reading without excluding it. An orbifold is a curled dimension folded onto itself so that it has endpoints. An orbifold gaugino and a Kaluza–Klein vector are the nearest existing analogues of the heavy neutrino and $W_R$. [Generic twist](https://arxiv.org/pdf/hep-th/0107004) · [Maximal twist and Dirac gauginos](https://lss.fnal.gov/archive/2015/pub/fermilab-pub-15-526-t.pdf)
+<figure id="fig-050" class="fractus-figure" aria-labelledby="fig-050-label">
+<img src="assets/figures/v7/fig-050.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Two Returns" />
+<figcaption><span id="fig-050-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 050</span>Two Returns</span> The antiperiodic sign reverses after one lap and returns after two. The periodic sector returns after one lap. These boundary conditions alone do not fix a physical mass ratio.</figcaption>
+</figure>
+
+The compact frequency does enter physical four-dimensional mass terms in existing gauge and fermion models. A periodic Kaluza--Klein vector, a copy of a force carrier that gains mass from motion around the curled dimension, acquires $m^2=n^2/R^2$ from the compact derivative. A gaugino is the fermion partner of a force carrier in supersymmetry. A generic Scherk--Schwarz twist $0<\omega<1/2$ gives a Majorana gaugino at $\omega/R$. At exact antiperiodicity the standard maximally twisted model has a degenerate Dirac pair at $1/(2R)$ protected by a residual charge. The half-twist mass value alone leaves the Majorana assignment open. So the cleanest version of the one-half ratio comes with an ordinary Dirac pair, which strains the seam reading without excluding it. An orbifold is a curled dimension folded onto itself so that it has endpoints. An orbifold gaugino and a Kaluza--Klein vector are the nearest existing analogues of the heavy neutrino and $W_R$. [Generic twist](https://arxiv.org/pdf/hep-th/0107004) · [Maximal twist and Dirac gauginos](https://lss.fnal.gov/archive/2015/pub/fermilab-pub-15-526-t.pdf)
 
 Independent terms can move the ratio without changing either return sign. For a compact interval of length $L$ with the fermion mass held at $\pi/(2L)$, add a gauge-invariant endpoint kinetic coefficient $r$ in the vector sector, an extra term at one endpoint that changes how strongly the vector field's motion is weighted there. Solving the first massive vector matching equation gives:
 
-| $r/L$ | Single endpoint, $\tan(m_B L)=-r m_B$ | Equal coefficients at both endpoints, $\cot(m_B L/2)=r m_B$ |
-|---:|---:|---:|
-| 0 | 0.500 | 0.500 |
-| 0.05 | 0.525 | 0.550 |
-| 0.10 | 0.549 | 0.598 |
-| 0.25 | 0.611 | 0.729 |
-| 1.00 | 0.774 | 1.202 |
+  -----------------------------------------------------------------------------------------------------------------------------
+                    $r/L$   Single endpoint, $\tan(m_B L)=-r m_B$   Equal coefficients at both endpoints, $\cot(m_B L/2)=r m_B$
+  ----------------------- --------------------------------------- -------------------------------------------------------------
+                        0                                   0.500                                                         0.500
+
+                     0.05                                   0.525                                                         0.550
+
+                     0.10                                   0.549                                                         0.598
+
+                     0.25                                   0.611                                                         0.729
+
+                     1.00                                   0.774                                                         1.202
+  -----------------------------------------------------------------------------------------------------------------------------
 
 Entries are $M_F/m_B$ from numerical root solving. Equal endpoint terms preserve endpoint exchange while shifting the vector mass. Four-dimensional supersymmetry ties the masses within a vector multiplet, with a Dirac pair in the example above. The residual symmetry of the exact half twist likewise protects a Dirac pair. These tests leave open an action symmetry that both selects a physical Majorana mode and constrains independent bulk and boundary terms. [Localized kinetic operators](https://arxiv.org/abs/hep-th/0302023)
 
 ### J.7. Running toward a ratio
 
-A separate possibility is an attractive renormalization-group trajectory, a path in the running of the couplings toward which different starting values are drawn as the energy changes. In a one-Yukawa truncation with three fermion families, one complex bidoublet (the field that carries the ordinary Higgs, a doublet under both weak forces) and $(10,1,3)$, use the one-loop gauge coefficients $b_R=11/3$ and $b_4=-23/3$ in $16\pi^2\beta_g=b g^3$. Write $x=\sqrt a\,f/g_R$ where $a>0$ is the coefficient of the retained Yukawa self-term. With gauge terms from the right-chiral fermion representation,
-$$
-16\pi^2\frac{d\ln x}{d\ln\mu}=
-\bigl(x^2-9/2-b_R\bigr)g_R^2-\frac{45}{4}g_4^2.
-$$
-The instantaneous zero of this expression moves as $g_4/g_R$ runs. Starting at illustrative values $g_R=0.55$, $g_4=0.60$, and $x=0.5,1,2,4$, numerical integration toward lower energies reduced the maximum-to-minimum spread from 8.00 to 6.94, 5.98, 5.08 and 4.19 after 2, 4, 6 and 8 decades, respectively. The run shows partial convergence for the chosen inputs. Three limits apply. No starting scale or mirror-breaking scale $v_R$ is specified, and the running only applies above $v_R$, where the Pati–Salam symmetry is unbroken, so the decades counted here must fit inside that window. The spread narrows while all four values of $x$ climb, driven mostly by $g_4$, which grows from 0.60 to about 1.0 over eight decades. And the narrowing is not a fixed point, since no value of $x$ is held in place. Establishing a predictive attractor would require the full coupled flavor running and threshold matching. [Reduction of couplings](https://arxiv.org/pdf/hep-ph/9512258)
+A separate possibility is an attractive renormalization-group trajectory, a path in the running of the couplings toward which different starting values are drawn as the energy changes. In a one-Yukawa truncation with three fermion families, one complex bidoublet (the field that carries the ordinary Higgs, a doublet under both weak forces) and $(10,1,3)$, use the one-loop gauge coefficients $b_R=11/3$ and $b_4=-23/3$ in $16\pi^2\beta_g=b g^3$. Write $x=\sqrt a\,f/g_R$ where $a>0$ is the coefficient of the retained Yukawa self-term. With gauge terms from the right-chiral fermion representation, $$16\pi^2\frac{d\ln x}{d\ln\mu}=
+\bigl(x^2-9/2-b_R\bigr)g_R^2-\frac{45}{4}g_4^2.$$ The instantaneous zero of this expression moves as $g_4/g_R$ runs. Starting at illustrative values $g_R=0.55$, $g_4=0.60$, and $x=0.5,1,2,4$, numerical integration toward lower energies reduced the maximum-to-minimum spread from 8.00 to 6.94, 5.98, 5.08 and 4.19 after 2, 4, 6 and 8 decades, respectively. The run shows partial convergence for the chosen inputs. Three limits apply. No starting scale or mirror-breaking scale $v_R$ is specified, and the running only applies above $v_R$, where the Pati--Salam symmetry is unbroken, so the decades counted here must fit inside that window. The spread narrows while all four values of $x$ climb, driven mostly by $g_4$, which grows from 0.60 to about 1.0 over eight decades. And the narrowing is not a fixed point, since no value of $x$ is held in place. Establishing a predictive attractor would require the full coupled flavor running and threshold matching. [Reduction of couplings](https://arxiv.org/pdf/hep-ph/9512258)
 
 ### J.8. A flavor pattern with an open scale
 
@@ -2014,19 +2619,146 @@ If the seam makes three neutrino return modes equivalent under permutations, the
 
 This structure is not new. A mass matrix unchanged by permutations of three flavors belongs to the S3 family of discrete flavor symmetries. Harrison and Scott tied such permutation symmetry to the tribimaximal mixing pattern, which broke in 2012 when the smallest neutrino angle was measured to be nonzero, as the section on what chaos forgets records. Here the permutation acts on heavy return modes, and its orientation relative to the charged leptons is left open, so it does not by itself predict tribimaximal mixing. It inherits that history as context, not as support. [Harrison and Scott](https://arxiv.org/abs/hep-ph/0302025)
 
-To test the smallest simple breaking, take $M_R=\operatorname{diag}(M,M,2M)$ and $m_D=\operatorname{diag}(d,d+\varepsilon,d_S)$ in the doublet, doublet, singlet basis. The rank-one change in $m_D$ leaves the heavy Majorana block degenerate at tree level while splitting the light masses. For the illustrative inputs $m_1=10$ meV, $\Delta m_{21}^2=7.4\times10^{-5}\ {\rm eV}^2$ and $\Delta m_{31}^2=2.5\times10^{-3}\ {\rm eV}^2$, the light masses are 10.000, 13.191 and 50.990 meV. At $M=10^{12}$ GeV the required Dirac masses are 3.162, 3.632 and 10.099 GeV, giving $\varepsilon/d=0.1485$. A 15 percent difference between the two doublet Dirac masses is not a small breaking, so this toy is better read as a symmetric heavy sector with a substantially broken Dirac sector. The exact block formula $2d_i^2/(M_i+\sqrt{M_i^2+4d_i^2})$ confirms the light masses to the displayed precision. The physical heavy eigenmasses also receive tiny tree-level Dirac-mixing shifts beyond the heavy block.
+To test the smallest simple breaking, take $M_R=\operatorname{diag}(M,M,2M)$ and $m_D=\operatorname{diag}(d,d+\varepsilon,d_S)$ in the doublet, doublet, singlet basis. The rank-one change in $m_D$ leaves the heavy Majorana block degenerate at tree level while splitting the light masses. For the illustrative inputs $m_1=10$ meV, $\Delta m_{21}^2=7.4\times10^{-5}\ {\mathrm{eV}}^2$ and $\Delta m_{31}^2=2.5\times10^{-3}\ {\mathrm{eV}}^2$, the light masses are 10.000, 13.191 and 50.990 meV. At $M=10^{12}$ GeV the required Dirac masses are 3.162, 3.632 and 10.099 GeV, giving $\varepsilon/d=0.1485$. A 15 percent difference between the two doublet Dirac masses is not a small breaking, so this toy is better read as a symmetric heavy sector with a substantially broken Dirac sector. The exact block formula $2d_i^2/(M_i+\sqrt{M_i^2+4d_i^2})$ confirms the light masses to the displayed precision. The physical heavy eigenmasses also receive tiny tree-level Dirac-mixing shifts beyond the heavy block.
 
-In a comparison model, the Standard Model plus heavy singlet neutrinos, impose exact heavy-block degeneracy at $100M$ and estimate the splitting from Dirac-Yukawa running alone. With $y_i=d_i/(174\ {\rm GeV})$, the leading-logarithm estimate is $|\Delta M|/M\simeq 2|y_2^2-y_1^2|\ln(100)/(16\pi^2)$. It gives approximately $6.1\times10^{-8}$, $6.1\times10^{-6}$ and $6.1\times10^{-4}$ at $M=10^{10}$, $10^{12}$ and $10^{14}$ GeV, respectively. The calculation holds the Yukawas fixed across the interval and omits the Pati–Salam threshold effects. Direct symmetry breaking in the heavy sector could change the splitting. The light masses were inputs to the exercise. The perturbation's orientation relative to charged leptons, and hence physical mixing and CP phases, need an independent rule. [One-loop seesaw running](https://arxiv.org/abs/hep-ph/0501272)
+In a comparison model, the Standard Model plus heavy singlet neutrinos, impose exact heavy-block degeneracy at $100M$ and estimate the splitting from Dirac-Yukawa running alone. With $y_i=d_i/(174\ {\mathrm{GeV}})$, the leading-logarithm estimate is $|\Delta M|/M\simeq 2|y_2^2-y_1^2|\ln(100)/(16\pi^2)$. It gives approximately $6.1\times10^{-8}$, $6.1\times10^{-6}$ and $6.1\times10^{-4}$ at $M=10^{10}$, $10^{12}$ and $10^{14}$ GeV, respectively. The calculation holds the Yukawas fixed across the interval and omits the Pati--Salam threshold effects. Direct symmetry breaking in the heavy sector could change the splitting. The light masses were inputs to the exercise. The perturbation's orientation relative to charged leptons, and hence physical mixing and CP phases, need an independent rule. [One-loop seesaw running](https://arxiv.org/abs/hep-ph/0501272)
 
 ### J.9. What remains open
 
-| Candidate | Bounded result | Open question |
-|---|---|---|
-| Shared breaking field, mirror return, or common overlap | Each leaves an independent way to vary the ratio. | Can the full action tie the Majorana and gauge coefficients? |
-| Shared operator | Exact pairing survives common profile changes. Pairing opposite return signs by compensation cancels the effective twist. | Can a physical symmetry identify a Majorana mode and protect the operator relation? |
-| Discrete return, doubling, depth scaling | A fixed sign preserves mode admissibility while mass ratios drift. Dilation works within matching sectors, and threefold symmetry suppresses leading drift. | Does seam dynamics relate the operators across the two return sectors? |
-| Equal travel time | Gives one half for pure propagation with different returns. The clean half-twist example gives a Dirac pair, not a self-mirrored state, and boundary terms can shift the ratio. | What symmetry selects a Majorana mode and constrains independent terms? |
-| Running | The tested truncation narrows the spread partway, with no fixed point and no stated scale window. | Can a specified model and thresholds yield a predictive attractive trajectory? |
-| Permutation-symmetric flavor (S3 type) | A nearly degenerate heavy pair can coexist with a split light pair in the toy. | Why would a persistent seam select the permutation symmetry and put the breaking primarily in the Dirac sector? |
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Candidate                                                 Bounded result                                                                                                                                                                    Open question
+  --------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------
+  Shared breaking field, mirror return, or common overlap   Each leaves an independent way to vary the ratio.                                                                                                                                 Can the full action tie the Majorana and gauge coefficients?
+
+  Shared operator                                           Exact pairing survives common profile changes. Pairing opposite return signs by compensation cancels the effective twist.                                                         Can a physical symmetry identify a Majorana mode and protect the operator relation?
+
+  Discrete return, doubling, depth scaling                  A fixed sign preserves mode admissibility while mass ratios drift. Dilation works within matching sectors, and threefold symmetry suppresses leading drift.                       Does seam dynamics relate the operators across the two return sectors?
+
+  Equal travel time                                         Gives one half for pure propagation with different returns. The clean half-twist example gives a Dirac pair, not a self-mirrored state, and boundary terms can shift the ratio.   What symmetry selects a Majorana mode and constrains independent terms?
+
+  Running                                                   The tested truncation narrows the spread partway, with no fixed point and no stated scale window.                                                                                 Can a specified model and thresholds yield a predictive attractive trajectory?
+
+  Permutation-symmetric flavor (S3 type)                    A nearly degenerate heavy pair can coexist with a split light pair in the toy.                                                                                                    Why would a persistent seam select the permutation symmetry and put the breaking primarily in the Dirac sector?
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<figure id="fig-051" class="fractus-figure" aria-labelledby="fig-051-label">
+<img src="assets/figures/v7/fig-051.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="What Stays Free" />
+<figcaption><span id="fig-051-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 051</span>What Stays Free</span> Bounded results from Appendix J. The suggested symmetries or travel-time relations leave open which assumptions a physical seam law would enforce.</figcaption>
+</figure>
 
 Task 47 remains open on both targets. The absolute ratio needs a physical action that constrains all independent shifts. The flavor candidate needs a seam mechanism that predicts its form and breaking. The tests identify where each proposed mechanism loses predictive power under the stated assumptions.
+
+::: {.section .draft-insert aria-labelledby="mirror-branch-evidence"}
+[Draft addition to Appendix J]{.draft-indicator}
+
+#### Tests of the mirror scale and the two-term branches {#mirror-branch-evidence}
+
+The one-family fold example extends to two contributions under the induced-triplet scaling in "The first lean." The aligned benchmark has two heavy solutions per mode, giving eight possible assignments at fixed inputs. The standard multi-family duality assumes symmetric Dirac Yukawas. The parity realization uses a Hermitian Dirac matrix in general, so the aligned branch count by itself leaves the general parity and leptogenesis calculation open. [Two-term assumptions](#two-term-fold-insert) · [Akhmedov and Frigerio](https://arxiv.org/abs/hep-ph/0509299) · [Parity and phase comparison](evidence/phase-check.html)
+
+The elementary triplet can be compared with alternate breaking representations using the Z′ to right-handed W mass ratio at specified couplings and matching scale. Identifying this scale with the fold is an additional hypothesis. The numerical running and the matter yield under exact parity remain research calculations. The one-flavor relative-triplet phase control shows a possible source of CP violation, and in the minimal scalar potential that phase is generally tied to the bidoublet phase. [Representation and running assumptions](evidence/triplet-seam-statement.html) · [Branch comparison](evidence/leptogenesis-chooser.html) · [Relative phase check](evidence/route-c-seam-phase.html)
+
+[Compare the eight branch spectra](double-cone.html#spectra-title) · [D.47 · Tie the two couplings](#appendix-d-47) · [Carriers · Z and Z′](#z-hinge-insert)
+:::
+
+::: {.section .draft-insert aria-labelledby="appendix-k-flavor-wall"}
+[Draft appendix]{.draft-indicator}
+
+## Appendix K: A flavor wall and its holdout tests {#appendix-k-flavor-wall}
+
+In the Standard Model the Higgs couples to each charged fermion with a strength inferred from its mass. This toy wall uses an extra depth coordinate and a compact angle to look for a common geometry behind those strengths. The benchmarks use prescribed or model-dependent wall profiles. They leave family selection, physical wall dynamics and neutrino masses open.
+
+**Scope and confidence.** The study tested charged-lepton masses, weak-current rates, quark mixing, wall width and internal parity on specified model backgrounds. The muon mass was held out of the electron and tau fits. The weak rates and mixing angles provide separate checks on the fitted models. The numbers below are conditional estimates from the stated inputs. Differences between variants measure sensitivity to the choices tested. The study gives no statistical confidence interval or coverage of the full model space. [Experiment record and model assumptions](availability.html#research-archive)
+
+### K.1. Charged-lepton hierarchy
+
+With only the doublet overlap, the frozen wall loses the charged hierarchy. Fitting the electron and tau with a singlet-weighted two-term interaction gives a held-out muon mass of 108.70 MeV, about 2.9% above 105.66 MeV. The heavy-doublet variant gives 107.96 MeV, about 2.2% high, with the portal fitted. A one-term result of 108.98 MeV uses a specified profile point in the lever study. Allowing a direct doublet term in the main benchmark broadens the possible muon masses to 97.76--108.70 MeV across the nonnegative mixtures that fit the electron and tau. This range describes that choice of model and parameters. [Two-term fit and direct-term sensitivity](evidence/higgs-yukawa-results.html) · [Heavy-doublet fit](evidence/yukawa-mediator-results.html) · [Profile sensitivity](evidence/lever-study-results.html)
+
+### K.2. Weak currents
+
+The frozen wall gives a tree-level muonic-to-electronic tau width ratio of 0.99093, about 1.8% above the comparison value of 0.97311 from the branching-fraction central values. The discrepancy stays in the same direction under the tested changes to chirality. This is a comparison of central values. A precision exclusion would require matching the radiative corrections and propagating the uncertainties. In the shared-kink control a universal W pole coexists with family-dependent contact exchange. The rate test probes the full weak interaction. [Decay comparison](evidence/charged-current-holdouts.html) · [Pole and contact exchange](evidence/gauge-wall-results.html)
+
+### K.3. Quark orientation
+
+Fitting quark masses can still miss the CKM angles, because weak currents compare the orientation of the two mass bases. The search found six mass-fitting branches per sector in each of three real texture prescriptions at each tested scale. Across the 36 up/down branch pairs per comparison, none passed all three angle checks. In the tested textures common phases cancel. A relative complex interaction can give a nonzero CP invariant while missing the held-out angles. Conjugating that input reverses the sign without changing the masses or mixing magnitudes. An independent rule must select the orientation and phase. [Orientation and CP controls](evidence/quark-orientation-report.html) · [I.4 · Measured comparison](#i.4.-flavor-alignment-heavy-scales-and-cp)
+
+### K.4. Wall width
+
+Matching the lightest radial doublet fluctuation to the Higgs mass gives an inverse width near 0.7 TeV on one branch and near 1.7 TeV when the singlet term is removed from the potential. The study checked two box sizes and two grid spacings. The two values show how the inferred scale shifts between potential choices. The width has yet to be determined from independent data. [Width calculation](evidence/higgs-wall-width-results.html)
+
+### K.5. Internal parity
+
+The minimal internal parity is broken by the diagonal chiral localization terms. A separate full-line, mirror-related replica can make the localization algebra parity-compatible and has zero net chirality before any boundary projection. [Minimal parity](evidence/charged-current-holdouts.html#what-the-bulk-parity-can-protect) · [Full-line replica](evidence/common-background-report.html)
+
+### K.6. What would rule a model out? {#appendix-k-alternatives}
+
+The frozen wall was tested against two correlated tau weak-current measurements. Using experimental uncertainties alone, the joint comparison gives a χ² of 92.8 for the original wall and 1.8 for lepton universality. This weighs against the frozen calculation. A precision test would have to include the radiative corrections and propagate uncertainties in the model inputs and shared measurements. To exclude a wider class of flavor walls, specify the allowed interactions and parameter ranges and show that every model in that class which fits the calibration data still misses the independent measurements at the stated precision. [Joint weak-current comparison](evidence/charged-current-holdouts.html)
+
+Two alternatives address different parts of the result. A direct Higgs coupling can help explain the mass fit. In the tested wall it introduces a free coefficient after the electron and tau are fitted. An independently predicted muon mass or Higgs coupling ratio would test the choice. A wall with a different parity implementation could change the mode spectrum and weak currents. A version with same-representation fermion copies can preserve parity in the bulk, and its boundary conditions would have to yield the observed chiral modes. Then the same model would need to predict the weak rates and quark mixing without fitting them. [Direct Higgs term](evidence/higgs-yukawa-results.html) · [Parity and mode count](evidence/common-background-report.html)
+
+### K.7. Prior work and comparisons for future tests {#appendix-k-prior-work}
+
+A common model needs a field configuration, such as a wall or vortex, and rules for how particles interact with it. The configuration gives the modes a place to form. The interactions and boundary conditions determine which modes occur and how they couple. The comparisons below give separate tests of those ingredients.
+
+- **Weak decay.** The Standard Model uses a universal charged-current coupling for the charged leptons. Lepton masses change the available phase space, and radiative corrections refine the rates. This is the baseline for a wall model that predicts a change in the currents. [HFLAV lepton universality tests](https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html)
+- **Masses and mixing from overlaps.** Arkani-Hamed and Schmaltz showed how separating fermion profiles in an extra dimension can give very different interaction strengths. Mirabelli and Schmaltz found a configuration that fit the charged-fermion masses and quark mixing data used in their study. A Fractus comparison should state which profile parameters are fixed by the model, which are fitted, and which measurements are held out. [Arkani-Hamed and Schmaltz](https://arxiv.org/abs/hep-ph/9903417) · [Mirabelli and Schmaltz](https://arxiv.org/abs/hep-ph/9912265)
+- **Chirality and family count.** Kaplan showed how chiral modes can arise on a mass defect in a higher-dimensional lattice construction. Libanov and Troitsky obtained three families on a specified vortex, with mass and mixing hierarchies from overlaps. These are precedents for calculating the chiral spectrum of a defect. A dynamical account of family selection would also explain why that defect forms and persists. [Kaplan's domain-wall construction](https://arxiv.org/abs/hep-lat/9206013) · [Libanov and Troitsky's vortex model](https://arxiv.org/abs/hep-ph/0012306) · [D.32 · Family selection](#appendix-d-32)
+- **Family symmetry as an alternative.** Froggatt and Nielsen showed how a broken family symmetry can give a hierarchy of quark masses and mixing angles. A geometry-based model and a family-symmetry model can be assessed with the same calibration data and compared on a quantity they both leave out of the fit. If both explain those measurements, a further test needs an observable on which their predictions differ. [Froggatt and Nielsen](https://doi.org/10.1016/0550-3213%2879%2990316-X)
+
+[D.16 · Alignment](#appendix-d-16) · [D.29 · Proportions](#appendix-d-29) · [D.39 · Color forbids](#appendix-d-39) · [Experiment ledger](availability.html#research-archive)
+:::
+
+## List of figures
+
+- [Fig. 001 · Windfold](#fig-001)
+- [Fig. 002 · Seam](#fig-002)
+- [Fig. 003 · One Shape](#fig-003)
+- [Fig. 004 · Shared Channel](#fig-004)
+- [Fig. 005 · Fourth Color](#fig-005)
+- [Fig. 006 · Mirror Lean](#fig-006)
+- [Fig. 007 · Neutrino Scales](#fig-007)
+- [Fig. 008 · Shared Field](#fig-008)
+- [Fig. 009 · Knot & Weave](#fig-009)
+- [Fig. 010 · Protected Count](#fig-010)
+- [Fig. 011 · Closure & Size](#fig-011)
+- [Fig. 012 · Overturn](#fig-012)
+- [Fig. 013 · Grip & Cinch](#fig-013)
+- [Fig. 014 · Four Handles](#fig-014)
+- [Fig. 015 · Phase Clocks](#fig-015)
+- [Fig. 016 · Mapped Sky](#fig-016)
+- [Fig. 017 · Spin Return](#fig-017)
+- [Fig. 018 · Light Surface](#fig-018)
+- [Fig. 019 · Recoil](#fig-019)
+- [Fig. 020 · Grip & Gravity](#fig-020)
+- [Fig. 021 · Lepton Echoes](#fig-021)
+- [Fig. 022 · Misaligned Bases](#fig-022)
+- [Fig. 023 · Spectral Memory](#fig-023)
+- [Fig. 024 · Depth Ladder](#fig-024)
+- [Fig. 025 · Hidden Symmetry](#fig-025)
+- [Fig. 026 · Fractal Edge](#fig-026)
+- [Fig. 027 · Binding Scales](#fig-027)
+- [Fig. 028 · Two Centers](#fig-028)
+- [Fig. 029 · Three Mechanisms](#fig-029)
+- [Fig. 030 · Quark Dressing](#fig-030)
+- [Fig. 031 · Hadron Families](#fig-031)
+- [Fig. 032 · Dark Response](#fig-032)
+- [Fig. 033 · Cluster Offset](#fig-033)
+- [Fig. 034 · Acoustic Peaks](#fig-034)
+- [Fig. 035 · Further Inward](#fig-035)
+- [Fig. 036 · Topological Sectors](#fig-036)
+- [Fig. 037 · Projection Key](#fig-037)
+- [Fig. 038 · Geometry Key](#fig-038)
+- [Fig. 039 · Test Map](#fig-039)
+- [Fig. 040 · Research Dependencies](#fig-040)
+- [Fig. 041 · Spin Ladder](#fig-041)
+- [Fig. 042 · Particle Key](#fig-042)
+- [Fig. 043 · Phase Cancellation](#fig-043)
+- [Fig. 044 · Mode Overlap](#fig-044)
+- [Fig. 045 · Depth Stability](#fig-045)
+- [Fig. 046 · Spectral Crossover](#fig-046)
+- [Fig. 047 · Bell Marginals](#fig-047)
+- [Fig. 048 · Arrival Offset](#fig-048)
+- [Fig. 049 · Ratio Freedom](#fig-049)
+- [Fig. 050 · Two Returns](#fig-050)
+- [Fig. 051 · What Stays Free](#fig-051)
+
+------------------------------------------------------------------------

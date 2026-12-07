@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mirror Fold · Fractus-II</title>
+<link rel="stylesheet" href="mirror.css">
+<script defer src="particles.js"></script>
+<script defer src="mirror.js"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Fractus-II"><a href="../index.html#mirror-fold">Return to the manuscript</a><a href="../tour.html#mirror-hinge">Return to the Guided Tour</a><a href="#sources">Sources</a></nav>
+  <header>
+    <h1>The Mirror Fold</h1>
+    <p>Fold the symmetric sanctum toward the shattered realm. Change the hinge to see how three proposed heavy neutrinos shift while their light partners stay in place.</p>
+  </header>
+  <section class="workbench" aria-label="Interactive particle map">
+    <div class="stage">
+      <div class="controls">
+        <fieldset class="hinges" aria-describedby="hinge-note">
+          <legend>Seesaw hinge</legend>
+          <label><input type="radio" name="hinge" value="top-like" checked> Top-like · 172.56 GeV</label>
+          <label><input type="radio" name="hinge" value="larger-dirac"> Larger Dirac mass · 500 GeV</label>
+        </fieldset>
+        <div class="slider-heading"><label for="fold">Fold the sheet</label><output for="fold" id="angle"></output></div>
+        <input type="range" id="fold" min="0" max="1" step="0.001" value="0" aria-describedby="phase">
+        <div class="stops"><button data-fold="0">0 · Flat</button><button data-fold=".5">½ · Edge-on</button><button data-fold="1">1 · Folded</button></div>
+      </div>
+      <div class="map-scroll">
+        <svg id="map" viewBox="0 0 960 610" aria-labelledby="map-title map-desc" role="group">
+          <title id="map-title">The Mirror Fold particle map</title>
+          <desc id="map-desc">A logarithmic GeV axis runs vertically. The symmetric sanctum folds around the selected Dirac mass above the shattered realm. Gold dashes show extrapolated mirror positions. A dotted ring marks an open question. Select a marker to inspect it.</desc>
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1">
+              <stop stop-color="#252444"/><stop offset="1" stop-color="#121e33"/>
+            </linearGradient>
+            <linearGradient id="lake" x2="0" y2="1">
+              <stop stop-color="#122b33"/><stop offset="1" stop-color="#0a1a28"/>
+            </linearGradient>
+            <linearGradient id="hinge" x2="1" y2="0">
+              <stop stop-color="#9f773b" stop-opacity=".17"/><stop offset=".48" stop-color="#a87a39" stop-opacity=".39"/><stop offset="1" stop-color="#e9bb70" stop-opacity=".2"/>
+            </linearGradient>
+            <clipPath id="lake-clip"><rect id="lake-window" x="116" width="798"/></clipPath>
+          </defs>
+          <g id="backdrop"></g>
+          <g id="water" clip-path="url(#lake-clip)"></g>
+          <g id="scale"></g>
+          <g id="light"></g>
+          <g id="leaf">
+            <path id="sheet"></path>
+            <g id="sky-lines"></g>
+            <g id="heavy"></g>
+          </g>
+          <g id="seam"></g>
+          <g id="landing"></g>
+          <g id="captions"></g>
+        </svg>
+      </div>
+      <div class="key" aria-label="Map legend">
+        <span><i class="solid"></i> Established</span>
+        <span><i class="ghost"></i> Model / proposed</span>
+        <span><i class="mirror"></i> Extrapolated mirror</span>
+        <span><i class="open"></i> Unknown</span>
+        <span><i class="cross">+</i> Exact landing point</span>
+      </div>
+    </div>
+    <aside class="reading" aria-label="Reading the mirror">
+      <div class="read-note">
+        <h2 id="phase">Flat sheet</h2>
+        <p id="phase-text"></p>
+      </div>
+      <div class="read-note">
+        <h3>Ridley · Sky and lake</h3>
+        <p>Imagine a still sky above a lake. Waves and ripples break up its reflection. The sky is the symmetric sanctum and the lower reflection is the shattered realm. The fold is a lens for thought about shattered symmetry. The drawn offsets have no measured scale.</p>
+      </div>
+      <div class="read-note">
+        <h3>Model · The seesaw</h3>
+        <p class="formula">M<sub>N</sub> × m<sub>ν</sub> ≈ m<sub>D</sub>²</p>
+        <p id="hinge-note" aria-live="polite"></p>
+        <p id="spectrum"></p>
+      </div>
+      <div id="inspector" class="inspector" aria-live="polite"></div>
+    </aside>
+  </section>
+  <section class="below" aria-label="Details and sources">
+    <details id="particles">
+      <summary>Particle and mirror ledger</summary>
+      <p>Each row includes its charge conjugate where the map shows one. The light-neutrino masses are illustrative normal-ordering values. Oscillations constrain mass-squared differences. The chart keeps the axis logarithmic and puts the massless photon and gluon on a separate shelf. The ledger follows the selected hinge. The JSON lists both hinge inputs and records heavy masses at the top-like benchmark.</p>
+      <div id="ledger" class="ledger"></div>
+      <p><a download href="particles.json">Download particle data (JSON)</a></p>
+    </details>
+    <details>
+      <summary>Earlier review captures</summary>
+      <p><a href="flat.png">Flat</a> · <a href="edge-on.png">Edge-on</a> · <a href="folded.png">Folded</a></p>
+    </details>
+    <details id="sources">
+      <summary>Sources and proposers</summary>
+      <div id="citations" class="citations"></div>
+      <p>Heavy-neutrino scales vary with the theory. High-scale thermal leptogenesis is one motivation for heavy states. Other constructions allow far lower scales. The two-term left-right seesaw discussed in the December handoff adds a direct light-neutrino contribution alongside the type I term.</p>
+      <p><a href="../decay.html#schematic">W family schematic</a> · <a href="../evidence/layout.yaml">W family layout</a> · <a href="notes.md">Input and verification notes</a></p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

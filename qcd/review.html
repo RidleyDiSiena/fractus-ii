@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus QCD Atlas</title>
+<link rel="stylesheet" href="atlas.css">
+<script defer src="data/snapshot.js"></script>
+<script defer src="atlas.js"></script>
+<script defer src="relationships.js"></script>
+<script defer src="data/scaling.js"></script>
+<script defer src="scaling.js"></script>
+</head>
+<body>
+<header class="hero">
+<nav aria-label="Fractus projects"><a href="../atlas.html#qcd">Fractus-II Atlas</a><a href="../availability.html#research-archive">Computational visuals</a><a href="../decay.html#schematic">W manifold</a></nav>
+<h1>Fractus QCD Atlas</h1>
+<p>Start inside a proton or neutron. Follow the same quarks into pions, kaons and the light-hadron family.</p>
+<nav aria-label="Atlas sections"><a href="#matter">Ordinary matter</a><a href="#spectrum">Mass and stability</a><a href="#relationships">Particle relationships</a><a href="#colour">Three colours</a><a href="#weak">Weak bridge</a><a href="#dynamics">Chirality and phase</a><a href="#scaling">Scaling and channels</a><a href="#confinement-study">Confinement study</a><a href="#key">Particle key</a></nav>
+</header>
+<main>
+<section id="matter">
+<h2>Ordinary matter</h2>
+<p><a href="../index.html#atlas-nucleon">Read the nucleus and nucleon comparison</a></p>
+<div class="controls" aria-label="Matter detail" id="matter-controls">
+<button type="button" data-layer="valence" aria-pressed="true">Valence</button>
+<button type="button" data-layer="dressed" aria-pressed="false">Dressed</button>
+<button type="button" data-layer="nuclear" aria-pressed="false">Two nucleons</button>
+</div>
+<div id="matter-view" class="panel" aria-live="polite"></div>
+<details><summary>Compare three meanings of mass</summary>
+<div class="grid mass-comparison" id="mass-comparison"></div>
+</details>
+</section>
+<section id="spectrum">
+<h2>Mass and stability</h2>
+<p><a href="../index.html#atlas-hadron-spectrum">Read The quark ladder and the zoo</a></p>
+<div class="controls">
+<label><input id="expand" type="checkbox"> Show pions, kaons and other light hadrons</label>
+<label>Axis <select id="quantity"><option value="mass">Hadron rest mass</option><option value="life">Mean lifetime</option><option value="width">Decay width</option></select></label>
+</div>
+<div id="spectrum-view" class="panel"></div>
+<div id="particle-detail" class="panel detail" aria-live="polite"></div>
+<details><summary>Running quark masses and interaction energy scales</summary><div id="scales"></div></details>
+</section>
+<section id="relationships">
+<h2>Particle relationships</h2>
+<div class="panel">
+<div id="pattern-presets" class="controls" aria-label="Reproducible comparisons">
+<button type="button" data-pattern="pions">Pion lifetime gap</button>
+<button type="button" data-pattern="leptonic">Pions and kaons to μν</button>
+<button type="button" data-pattern="kaons">Neutral kaon lifetimes</button>
+<button type="button" data-pattern="twoPions">Two pions from different forces</button>
+</div>
+<p id="pattern-result" aria-live="polite"></p>
+</div>
+<div class="controls">
+<label>Particle <select id="relationship-primary"></select></label>
+<label>Compare with <select id="relationship-other"></select></label>
+<label>Time track <select id="relationship-time"><option value="life">Mean life · s</option><option value="width">Decay width · MeV</option></select></label>
+<a href="#pathways">Compare decay pathways</a>
+<a href="#dynamics">Compare chirality and phase</a>
+</div>
+<h3 id="portraits">Family portraits</h3>
+<label>Group by <select id="relationship-group"><option value="family">Family</option><option value="spin">Spin</option><option value="charge">Electric charge</option><option value="flavour">Valence flavour</option><option value="interaction">Decay interaction</option></select></label>
+<p class="mapping">All portraits share a 0–1,200 MeV/c² mass scale and one logarithmic time scale. Colour labels denote basis terms in the hadron singlet.</p>
+<div id="portrait-groups" class="portrait-groups"></div>
+<h3 id="pathways">Decay pathways</h3>
+<label>Shown channels <select id="relationship-match"><option value="all">All selected channels</option><option value="daughter">Shared daughters</option><option value="interaction">Shared interactions</option></select></label>
+<p id="pathway-summary"></p>
+<div id="pathway-pair" class="grid"></div>
+<p class="mapping">Selected channels use reference central fractions. The bar spans 0–100% of that parent’s decays. A junction for a charge-summed fraction includes both final states.</p>
+</section>
+<section id="colour">
+<h2>Three colours</h2>
+<div class="grid">
+<div class="panel"><label for="generator">Select a quark–gluon generator</label>
+<select id="generator"></select><div id="gluon-view" aria-live="polite"></div></div>
+<div class="panel"><h3>Colour singlets</h3><div id="singlets"></div></div>
+</div>
+</section>
+<section id="weak">
+<h2>Weak bridge</h2>
+<p><a href="../index.html#atlas-w-decay">Read the W boundary passage</a></p>
+<label class="switch"><input id="weak-toggle" type="checkbox" aria-controls="weak-panel"> Show W⁺ and W⁻ links</label>
+<div class="panel" id="weak-panel" hidden>
+<div class="controls">
+<label>Process <select id="weak-process"></select></label>
+<label>Follow at <select id="weak-scale"><option value="nuclear">Nucleon or nucleus</option><option value="quark">Quark and lepton vertices</option></select></label>
+</div>
+<div id="weak-view" aria-live="polite"></div>
+</div>
+</section>
+<section id="hypothesis">
+<h2>Fourth-colour hypothesis</h2>
+<label class="switch"><input id="fourth-toggle" type="checkbox" aria-controls="hypothesis-note"> Show speculative Fractus mapping</label>
+<div class="slots panel" id="colour-slots">
+<span class="slot" style="--accent:#ff827c">Red quark slot</span><span class="slot" style="--accent:#66d6aa">Green quark slot</span><span class="slot" style="--accent:#86aeff">Blue quark slot</span>
+<span class="slot fourth" style="--accent:#d7adff"><span id="lepton-slot">e⁻, νₑ · colour singlets</span></span>
+</div>
+<div class="detail" id="hypothesis-note" hidden></div>
+</section>
+<section id="dynamics">
+<h2>Chirality, helicity, colour and phase</h2>
+<p id="dynamics-selection"><a href="#relationships">Particle relationships</a></p>
+<label>Process <select id="process"><option value="colour">QCD colour vertex</option><option value="weak">Charged-current chirality</option><option value="pion">Chiral symmetry and pions</option><option value="kaon">Neutral-kaon interference</option><option value="phase">Relative spin phase</option></select></label>
+<div class="panel" id="dynamics-view"></div>
+</section>
+<section id="scaling">
+<h2>Where scaling breaks and channels open</h2>
+<nav aria-label="Scaling and channels views"><a href="#quark-dressing">Quark dressing</a><a href="#spectral-crossover">Volume and spectra</a><a href="#exchange-response">Exchange and production</a></nav>
+<h3 id="quark-dressing">Quark dressing</h3>
+<p><a href="../index.html#strong-grip-insert">Read the strong-grip passage</a></p>
+<div class="panel">
+<div class="controls">
+<label>Kernel <select id="scaling-kernel"><option>MT</option><option>QC</option><option selected value="both">Both</option></select></label>
+<label>Subtraction <select id="scaling-reference"><option value="matched">Matched Run 2</option><option value="old">Old smooth reference</option><option value="trend">Dressed UV trend</option></select></label>
+<label>Axes <select id="scaling-axes"><option value="raw">Momentum and mass</option><option selected value="scaled">Aligned shape</option></select></label>
+</div>
+<p id="scaling-status" aria-live="polite"></p>
+<canvas id="dressing-plot" class="qcd-plot" role="img" aria-label="Quark dynamical mass curves by flavour"></canvas>
+<div id="dressing-key" class="qcd-legend"></div>
+<h4>Residual from the chiral-limit curve</h4>
+<canvas id="dressing-residual" class="qcd-plot" role="img" aria-label="Signed residual heatmap from the chiral-limit shape"></canvas>
+<p class="mapping">Aligned curves divide by Δ(0) and use p/p₅₀. Blue is below the chiral-limit curve, amber is above it, and the scale saturates at ±0.15. Grey indicates unavailable alignment.</p>
+<p id="scale-summary"></p>
+</div>
+<h3 id="spectral-crossover">Finite-volume crossover</h3>
+<p><a href="../index.html#atlas-spectral-crossover">Return to the finite-volume worked check in Appendix I.6</a></p>
+<div class="panel">
+<label for="crossover-volume">Four-dimensional box side L in fm</label>
+<input id="crossover-volume" type="range" min="2" max="12" value="4" step=".1">
+<output id="crossover-result" for="crossover-volume"></output>
+<canvas id="crossover-plot" class="qcd-plot" role="img" aria-label="Thouless energy and crossover in level spacings against box size"></canvas>
+<div class="qcd-legend"><span style="--plot-key:#91dfbe">Thouless energy</span><span style="--plot-key:#ffbd83">Crossover in level spacings</span></div>
+<p class="mapping">Both curves use their values at L = 4 fm as the unit. The V7 inputs are Fπ = 92 MeV and Σ = (270 MeV)³. This is a finite-volume control. The atlas has no matched eigenvalue and hadron-correlator ensemble for an empirical residual.</p>
+</div>
+<h3 id="exchange-response">Virtual exchange and real production</h3>
+<div class="panel">
+<div class="controls"><label>Exchange <select id="exchange-boson"><option value="pion">Static pion exchange</option><option value="weak">Spacelike W propagator</option></select></label>
+<label for="exchange-momentum">Spacelike transfer Q / mediator mass</label></div>
+<input id="exchange-momentum" type="range" min="0" max="2" value=".75" step=".01">
+<output id="exchange-result" for="exchange-momentum"></output>
+<canvas id="exchange-plot" class="qcd-plot" role="img" aria-label="Spacelike transfer response and optional compact-mode benchmark"></canvas>
+<div class="controls" id="compact-control"><label><input id="compact-enabled" type="checkbox"> Include one compact mode</label>
+<label for="compact-radius">Radius R in fm</label><input id="compact-radius" type="range" min=".1" max="1" step=".01" value=".5"></div>
+<p id="compact-result"></p>
+<p id="exchange-context"></p>
+</div>
+<div class="panel">
+<h4>Real π⁰ production in pp collisions</h4>
+<label><input id="production-extra" type="checkbox"> Compare an illustrative extra final-state channel</label><br>
+<label for="production-beam">Beam kinetic energy with a stationary proton in MeV</label>
+<input id="production-beam" type="range" min="180" max="326" step=".1" value="300">
+<output id="production-result" for="production-beam"></output>
+<canvas id="production-plot" class="qcd-plot" role="img" aria-label="Pion production threshold, phase-space control and measured cross sections"></canvas>
+<p class="mapping">Mint is the constant-matrix-element three-body phase-space control, normalised at 300 MeV. Amber dots are selected measurements from Meyer et al., with published pointwise errors. Their calculation also includes outgoing-proton final-state interactions.</p>
+<p id="production-extra-result" hidden></p>
+<p><a href="../evidence/scaling-and-channels-report.html">Methods, results and follow-on</a></p>
+</div>
+</section>
+<section id="confinement-study">
+<h2>Confinement and mass thresholds</h2>
+<p>The Columbia plot, thermal thresholds and quarkonium melting ladder bring published lattice and model results together.</p>
+<p><a href="../qcd-boundry/review.html">Open the visual guide to confinement and mass thresholds</a></p>
+<p><a href="../qcd-boundry/thermal-comparison.html">Compare binding, pion mass and thermal scales</a></p>
+<p><a href="../qcd-boundry/thermal-comparison.html#fastsum">Compare the FASTSUM chiral, Polyakov and vortex thresholds</a></p>
+<p><a href="../availability.html#research-archive">Availability of the wider lattice archive</a></p>
+</section>
+<section id="key">
+<h2>Particle key and sources</h2>
+<details><summary>Open the keyed particle table</summary><div id="particle-key" class="table-wrap"></div></details>
+<details><summary>Open the pinned source list</summary><ul id="sources"></ul></details>
+
+</section>
+</main>
+</body>
+</html>

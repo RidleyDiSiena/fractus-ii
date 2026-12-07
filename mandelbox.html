@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0716">
+<title>Fractus-II · Mandelbox fold layers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/fractal-3d.css">
+    <link rel="stylesheet" href="assets/css/visual-round.css">
+    <script defer src="assets/fractal-3d/mandelbox-data.js"></script>
+    <script defer src="assets/fractal-3d.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the text</a>
+    <div class="frame">
+      <aside class="rail">
+        <div class="elbow">
+          <a class="brand" href="index.html">Fractus-II</a>
+          <p class="tagline">One Shape, Folded at Every Depth</p>
+        </div>
+        <nav class="pills" aria-label="Site">
+          <a class="pill p-cyan" href="index.html">Manuscript</a>
+          <a class="pill p-green" href="tour.html">Guided Tour</a>
+          <a class="pill p-blue" href="atlas.html">Atlas</a>
+          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
+          <a class="pill p-pink" href="NOTICE.html">Notice</a>
+          <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
+          <a class="pill p-orange" href="https://doi.org/10.5281/zenodo.24129274">Published DOI</a>
+          <a class="pill p-blue" href="availability.html">Availability</a>
+        </nav>
+        <details class="toc" id="toc" hidden>
+          <summary>Contents</summary>
+          <ol id="toc-list"></ol>
+        </details>
+        <div class="rail-foot">
+          <span class="seg s1"></span><span class="seg s2"></span><span class="seg s3"></span><span class="seg s4"></span>
+        </div>
+      </aside>
+      <main id="content" class="page">
+        <header class="title">
+  <h1>Mandelbox fold layers</h1>
+  <p>Cut through a volume of starting parameters and see which fold brought each orbit closest to a point trap.</p>
+</header>
+<section class="fractal-lab" data-view="mandelbox">
+  <div class="fractal-tools">
+    <label>Palette <select data-control="palette"><option>Neon</option><option>Prism</option></select></label>
+    <label>Point trap <select data-control="trap"><option value="0">A · (0.35, 0.28, 0.12)</option><option value="1">B · (−0.45, 0.30, −0.55)</option></select></label>
+    <label>Plane <select data-control="axis"><option value="2">Z</option><option value="1">Y</option><option value="0">X</option></select></label>
+    <label>Cut position <input data-control="cut" type="range" min="0" max="80" value="43"></label>
+    <button type="button" data-reset>Reset camera</button>
+  </div>
+  <p class="fractal-readout" data-cut></p>
+  <div class="fractal-cards"><figure>
+    <canvas width="800" height="548" tabindex="0" aria-label="Rotatable Mandelbox volume. Use arrow keys to rotate." data-canvas></canvas>
+    <figcaption><span data-legend></span> <span>White ring · trap location in orbit coordinates</span></figcaption>
+  </figure></div>
+  <p data-probe>Click a displayed sample to read its starting parameter and nearest fold. Drag or use arrow keys to rotate.</p>
+  <p>The solid volume shows starts whose orbit stays within radius 12 for 72 steps on an 81³ grid. The plane exposes the retained side. Color identifies the closest post-fold event. Brightness increases as the distance to the selected trap decreases. A pick reports distance to about 0.008 coordinate units, up to 2. Both palettes use the same samples and clipping.</p>
+  <details><summary>Iteration and checks</summary>
+    <p>Starting at the origin, each step reflects coordinates outside [−1, 1], then applies a sphere fold with inner radius 0.5 and outer radius 1. The inner sphere fold scales by 4. The annular fold scales by the inverse squared radius. The rule then multiplies the point by −1.5 and adds the sampled start parameter. Trap scoring uses folds that move the point, retaining the first event at equal distance. Sampled trajectories were checked independently against the recorded fold, step and distance.</p>
+  </details>
+  <p><a href="julia.html#fractal-cutaways">Back to Julia sets and rotations</a> · <a href="availability.html#research-archive">Computational visuals index</a></p>
+</section>
+
+        <footer class="foot">
+          <p>Fractus-II by Ridley DiSiena. Text licensed CC BY-NC 4.0. Published Fractus-II DOI <a href="https://doi.org/10.5281/zenodo.24129274">10.5281/zenodo.24129274</a>. The first work, <a href="https://ridleydisiena.github.io/fractus/">Fractus</a>, remains available.</p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var page = document.getElementById('content');
+        var heads = page.querySelectorAll('h2[id], [data-toc-label][id]');
+        if (heads.length < 3) return;
+        var toc = document.getElementById('toc');
+        var list = document.getElementById('toc-list');
+        var links = [];
+        heads.forEach(function (h) {
+          if (h.closest('#comments')) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.dataset.tocLabel || h.textContent;
+          if (h.dataset.tocLabel) a.classList.add('draft-toc');
+          li.appendChild(a);
+          list.appendChild(li);
+          links.push({ head: h, link: a });
+        });
+        toc.hidden = false;
+        if (window.matchMedia('(min-width: 1100px)').matches) toc.open = true;
+        list.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A' && !window.matchMedia('(min-width: 1100px)').matches) toc.open = false;
+        });
+        var current = null;
+        function mark() {
+          var y = window.scrollY + 120, pick = links[0];
+          for (var i = 0; i < links.length; i++) {
+            if (links[i].head.getBoundingClientRect().top + window.scrollY <= y) pick = links[i]; else break;
+          }
+          if (pick === current) return;
+          if (current) current.link.classList.remove('here');
+          pick.link.classList.add('here');
+          current = pick;
+          if (toc.open && window.matchMedia('(min-width: 1100px)').matches) {
+            var box = list.getBoundingClientRect(), r = pick.link.getBoundingClientRect();
+            if (r.top < box.top || r.bottom > box.bottom) list.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () { ticking = false; mark(); });
+        }, { passive: true });
+        mark();
+      })();
+    </script>
+  </body>
+</html>
