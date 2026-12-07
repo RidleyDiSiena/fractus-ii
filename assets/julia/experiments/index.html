@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia experiments · Julia experiments</title><style>
+:root { color-scheme: dark; background: #000; color: #edf5ff; font: 16px/1.52 system-ui, sans-serif; }
+body { max-width: 1280px; margin: auto; padding: 22px 22px 56px; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.06; margin: 17px 0; }
+h2 { margin: 24px 0 8px; font-size: 1.3rem; }
+p { color: #bdcde2; margin: 6px 0 12px; max-width: 96ch; }
+a { color: #a7d0ff; text-underline-offset: 3px; }
+nav, .controls, .key, .traits { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 17px; margin: 13px 0; }
+select, button { font: inherit; color: inherit; background: #10192a; border: 1px solid #495b78; padding: 5px 9px; border-radius: 5px; }
+button { cursor: pointer; }
+input[type=range] { accent-color: #61e6d1; max-width: 100%; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media(max-width: 780px) { .pair { grid-template-columns: 1fr; } }
+figure { margin: 0; min-width: 0; }
+figcaption { color: #b5c6dc; font-size: .9rem; margin-top: 6px; }
+img, canvas { display: block; width: 100%; height: auto; border: 1px solid #324462; border-radius: 5px; }
+[data-pick] { cursor: crosshair; }
+.note { border-left: 3px solid #57d5bb; padding: 8px 12px; background: #0a151d; }
+.table { overflow: auto; }
+table { border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid #2b394c; padding: 6px 14px 6px 0; }
+.detail { color: #a8bdd9; font-size: .88rem; }
+.focus { color: #7eeed8; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<nav aria-label="Experiment navigation"><a href="../index.html">Julia atlas</a><a href="../controls/index.html">Mapping controls</a><a href="../../../julia.html">Julia sets and rotations</a></nav>
+<main id="experiments"><h1>Julia experiments</h1><p>Follow a starting point, move its Julia parameter, change the color measurement, then add a third coordinate. Each page explains what was computed and which choices belong to the visual mapping.</p><div class="pair"><article><h2><a href="basins/index.html">Julia basins and orbit traces</a></h2><p>Click a starting point and watch it escape, approach a fixed point, or join a 31-step cycle.</p><a href="basins/index.html"><img src="basins/bottom-mass-basin.webp" alt="Julia basins and orbit traces preview" loading="lazy"></a></article><article><h2><a href="parameter-map/index.html">Two-dimensional parameter map</a></h2><p>Probe the period-31 region and the fixed-point boundary. Switch the atlas rule to move the particle markers.</p><a href="parameter-map/index.html"><img src="parameter-map/parameter-plane.webp" alt="Two-dimensional parameter map preview" loading="lazy"></a></article><article><h2><a href="orbit-traps/index.html">Spectral orbit traps</a></h2><p>Contrast closest approach to a ring, a diagonal line, or two points with escape-time brightness.</p><a href="orbit-traps/index.html"><img src="orbit-traps/bottom-mass-line-512.webp" alt="Spectral orbit traps preview" loading="lazy"></a></article><article><h2><a href="quaternion/index.html">A true 3D Julia slice</a></h2><p>Rotate a quaternion isosurface and compare it with the exact complex Julia cross-section.</p><a href="quaternion/index.html"><img src="quaternion/top-96-blender.webp" alt="A true 3D Julia slice preview" loading="lazy"></a></article><article><h2><a href="volume-lab/index.html">Quaternion overlay lab</a></h2><p>Cut through a blue, pink, and green overlay. Inspect shared structure, trap distances, nine-particle membership, mirror symmetry, and off-plane trajectories.</p><a href="volume-lab/index.html"><img src="volume-lab/central-preview.webp" alt="Quaternion overlay lab preview" loading="lazy"></a></article></div></main>
+
+</body></html>

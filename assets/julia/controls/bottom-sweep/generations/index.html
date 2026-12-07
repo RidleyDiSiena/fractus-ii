@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · Generation sweep</title>
+<style>
+:root {color-scheme:dark;background:#000;color:#eaf3ff;font:16px/1.55 system-ui,sans-serif}
+body {max-width:1160px;margin:auto;padding:25px 20px 55px}
+h1 {font-size:clamp(2rem,4vw,3.3rem);line-height:1.1}
+p {color:#c2d0e5;max-width:94ch} a {color:#a8ccff}
+img {width:100%;height:auto;border:1px solid #303d50;border-radius:5px}
+.key {display:flex;flex-wrap:wrap;gap:6px 16px} .key b {font-weight:600}
+table {border-collapse:collapse;text-align:left} td,th {padding:5px 13px 5px 0;border-bottom:1px solid #293649}
+.scroll {overflow:auto}
+</style>
+<body>
+<a href="../index.html">← Bottom parameter sweep</a>
+<h1>Which other maps reach a cycle?</h1>
+<p>All nine real coordinates come from the mass-only rule. Each row sweeps Im(c) while holding that real coordinate fixed. All samples start at z = 0 and run for up to 32,768 steps.</p>
+<p>Charm and tau reach the same attracting period-31 branch as bottom after shifting their imaginary coordinates. Generation 1 escapes throughout the nearby strip. A wider search finds different cycles for up and down.</p>
+<p class="key"><b style="color:#32e3ba">Period-31 candidate</b><b style="color:#67aaf1">Fixed-point candidate</b><b style="color:#f5b26c">Other candidate period</b><b style="color:#8997b1">Reached budget</b>Dark navy · escaped</p>
+<a href="generation-strips.webp" target="_blank" rel="noopener"><img src="generation-strips.webp" alt="Nine parameter sweep strips with candidate periods. White circles mark refined samples."></a>
+<p>White circles show independently refined sample points. The dotted lines mark Im(c) = 0.1000.</p>
+<h2>Following the same period-31 orbit</h2>
+<p>The lines follow the root of the 31-step return map from bottom to tau and charm. The tracked orbit stayed attracting along both sampled paths. The vertical teal bars show the contiguous run of finite-scan period-31 samples on each of the three real slices. At Im(c) = 0.10108, the tracked period-31 branch crosses unit multiplier near Re(c) = -0.74448803266. This edge is specific to that horizontal cut.</p>
+<a href="connected-period31.webp" target="_blank" rel="noopener"><img src="connected-period31.webp" alt="Two continued paths connect bottom’s period-31 orbit to the tau and charm slices."></a>
+<h2>65-digit spot checks</h2>
+<div class="scroll"><table><thead><tr><th>Gen</th><th>Particle</th><th>Near cap</th><th>Band</th><th>Period</th><th>Im(c)</th><th>Multiplier</th></tr></thead><tbody><tr><td>1</td><td>electron</td><td>0</td><td>·</td><td>·</td><td>·</td><td>·</td></tr><tr><td>1</td><td>up</td><td>0</td><td>wide</td><td>48</td><td>0.066300</td><td>0.967887023</td></tr><tr><td>1</td><td>down</td><td>0</td><td>wide</td><td>51</td><td>0.067100</td><td>0.587022667</td></tr><tr><td>2</td><td>muon</td><td>136</td><td>near</td><td>33</td><td>0.102779</td><td>0.585344863</td></tr><tr><td>2</td><td>charm</td><td>903</td><td>near</td><td>31</td><td>0.101082</td><td>0.933454310</td></tr><tr><td>2</td><td>strange</td><td>0</td><td>wide</td><td>41</td><td>0.076510</td><td>0.389595705</td></tr><tr><td>3</td><td>tau</td><td>1663</td><td>near</td><td>31</td><td>0.101082</td><td>0.699650312</td></tr><tr><td>3</td><td>top</td><td>6001</td><td>near</td><td>1</td><td>0.100000</td><td>0.998135341</td></tr><tr><td>3</td><td>bottom</td><td>2323</td><td>near</td><td>31</td><td>0.101080</td><td>0.109091577</td></tr></tbody></table></div>
+<p><a href="comparison.csv" download>Download spot checks</a> · <a href="branch-continuation.csv" download>Download continued paths</a></p>
+<p><a href="mass-slice/index.html">Compare all nine masses on one imaginary slice</a>.</p>
+</body></html>

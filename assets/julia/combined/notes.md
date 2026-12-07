@@ -1,0 +1,5 @@
+# Combined Julia generation overlay
+
+The input fields are the nine 4,096 × 2,304 integer escape arrays from the individual generation pages. Use one common logarithmic tone lookup. Each color contains one particle from each generation, grouped by absolute charge. At each pixel and for each color, mean brightness is the rounded mean of the three tone values. Shared brightness is their minimum. Generation spread is their maximum minus minimum. The generation-hue view averages the RGB pigments from those same three strengths within each charge family and screen-blends the families into one image. The signed orientation uses the saved fields directly. The common orientation reflects the charged-lepton and down-type rows.
+
+Each page reports counts at the 4,096-step cap. The lobe comparison computes three 880 × 605 windows directly and checks sampled integer counts independently. Smooth counts are packed to 1/8 step for display. Balanced tone uses the pooled 5th and 99th percentiles of completed escapes and an intensity ceiling of 210/255. Spread colors each generation by the difference from its family minimum, and the combined panel by the full range.

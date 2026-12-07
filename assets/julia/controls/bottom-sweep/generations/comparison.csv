@@ -1,0 +1,10 @@
+generation,particle,near_reached_budget,spot_window,refined_period,spot_imaginary_c,refined_multiplier
+1,electron,0,,,,
+1,up,0,wide,48,0.066300,0.967887023
+1,down,0,wide,51,0.067100,0.587022667
+2,muon,136,near,33,0.102779,0.585344863
+2,charm,903,near,31,0.101082,0.933454310
+2,strange,0,wide,41,0.076510,0.389595705
+3,tau,1663,near,31,0.101082,0.699650312
+3,top,6001,near,1,0.100000,0.998135341
+3,bottom,2323,near,31,0.101080,0.109091577

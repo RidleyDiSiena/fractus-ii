@@ -15,7 +15,7 @@ Picture spacetime not as an empty stage that things happen on top of, and not as
 - Read it on the website: https://ridleydisiena.github.io/fractus-ii/
 - Download the PDF: [fractus-ii.pdf](fractus-ii.pdf)
 - Follow the [Guided Tour](https://ridleydisiena.github.io/fractus-ii/tour.html).
-- Listen to the [Version 7 audio reading](https://ridleydisiena.github.io/fractus-ii/#listen).
+- Explore the [full Julia atlas](https://ridleydisiena.github.io/fractus-ii/assets/julia/index.html) and the [original Quaternion Lab](https://ridleydisiena.github.io/fractus-ii/assets/julia/experiments/volume-lab/index.html).
 - Read the source file: [fractus-ii.md](fractus-ii.md)
 
 Fractus-II is the second work in the series. The first, [Fractus](https://github.com/RidleyDiSiena/fractus) ([website](https://ridleydisiena.github.io/fractus/), DOI [10.5281/zenodo.23457481](https://doi.org/10.5281/zenodo.23457481)), remains available and archived.

@@ -29,7 +29,7 @@
           <a class="pill p-cyan" href="index.html">Manuscript</a>
           <a class="pill p-green" href="tour.html">Guided Tour</a>
           <a class="pill p-blue" href="atlas.html">Atlas</a>
-          <a class="pill p-yellow" href="index.html#listen">Listen</a>
+
           <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
           <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
           <a class="pill p-pink" href="NOTICE.html">Notice</a>
@@ -59,32 +59,6 @@
 <p><em>The depth was always there, folded and waiting.</em></p>
 </blockquote>
 <p class="title-by">Licensed <a href="https://github.com/RidleyDiSiena/fractus-ii/blob/main/LICENSE">CC BY-NC 4.0</a>. See the <a href="NOTICE.html">Notice of Authorship</a>. <a href="fractus-ii.pdf">Download the PDF</a>.</p>
-
-<section class="listen" id="listen" aria-label="Audio version">
-  <span class="listen-title">Listen</span>
-  <audio id="reading" controls preload="none" src="fractus-ii.mp3">
-    Your browser cannot play this audio. <a href="fractus-ii.mp3">Download the MP3</a>.
-  </audio>
-  <a class="listen-dl" href="fractus-ii.mp3" download title="Download the MP3">MP3 &darr;</a>
-  <p class="listen-note">Audio reading of the published Version 7.<span id="resume-note"></span></p>
-</section>
-<script>
-  (function () {
-    var a = document.getElementById('reading'), note = document.getElementById('resume-note'), key = 'fractus-ii-audio-pos', saved = 0;
-    try { saved = parseFloat(localStorage.getItem(key)) || 0; } catch (e) {}
-    function fmt(t) { var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = Math.floor(t % 60);
-      return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s).padStart(2, '0'); }
-    if (saved > 30) note.textContent = ' Resumes at ' + fmt(saved) + '.';
-    a.addEventListener('loadedmetadata', function () { if (saved > 30 && saved < a.duration - 10) a.currentTime = saved; }, { once: true });
-    var last = 0;
-    a.addEventListener('timeupdate', function () {
-      if (Math.abs(a.currentTime - last) < 5) return;
-      last = a.currentTime;
-      try { localStorage.setItem(key, a.currentTime); } catch (e) {}
-    });
-    a.addEventListener('ended', function () { try { localStorage.removeItem(key); } catch (e) {} note.textContent = ''; });
-  })();
-</script>
 
 <hr />
 <h2 id="preface">Preface</h2>

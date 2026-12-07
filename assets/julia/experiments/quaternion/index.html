@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia experiments · A true 3D Julia slice</title><style>
+:root { color-scheme: dark; background: #000; color: #edf5ff; font: 16px/1.52 system-ui, sans-serif; }
+body { max-width: 1280px; margin: auto; padding: 22px 22px 56px; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.06; margin: 17px 0; }
+h2 { margin: 24px 0 8px; font-size: 1.3rem; }
+p { color: #bdcde2; margin: 6px 0 12px; max-width: 96ch; }
+a { color: #a7d0ff; text-underline-offset: 3px; }
+nav, .controls, .key, .traits { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 17px; margin: 13px 0; }
+select, button { font: inherit; color: inherit; background: #10192a; border: 1px solid #495b78; padding: 5px 9px; border-radius: 5px; }
+button { cursor: pointer; }
+input[type=range] { accent-color: #61e6d1; max-width: 100%; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media(max-width: 780px) { .pair { grid-template-columns: 1fr; } }
+figure { margin: 0; min-width: 0; }
+figcaption { color: #b5c6dc; font-size: .9rem; margin-top: 6px; }
+img, canvas { display: block; width: 100%; height: auto; border: 1px solid #324462; border-radius: 5px; }
+[data-pick] { cursor: crosshair; }
+.note { border-left: 3px solid #57d5bb; padding: 8px 12px; background: #0a151d; }
+.table { overflow: auto; }
+table { border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid #2b394c; padding: 6px 14px 6px 0; }
+.detail { color: #a8bdd9; font-size: .88rem; }
+.focus { color: #7eeed8; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<nav aria-label="Experiment navigation"><a href="../index.html">Julia experiments</a><a href="../../index.html">Julia atlas</a><a href="../../controls/index.html">Mapping controls</a><a href="../../../../julia.html">Julia sets and rotations</a></nav>
+<main id="quaternion"><h1>A true 3D Julia slice</h1>
+<p>Each surface comes from a volume of quaternion starting points. The map squares <strong>q = x + i y + j z</strong> and adds the same complex parameter used in the Julia atlas. For z = 0, the computation reduces exactly to the complex Julia iteration.</p>
+<div class="controls"><label>Map <select id="map"><option value="top">Top · full rule</option><option value="bottom-mass">Bottom · mass only</option></select></label>
+<label>Surface <select id="level"><option value="24" >Reached 24 steps</option><option value="96" selected>Reached 96 steps</option></select></label><a id="orbit" href="top-96-interactive.html">Rotate the 3D surface</a></div>
+<details id="surface-links"><summary>Direct links to each surface</summary><p><a href="bottom-mass-24-interactive.html">Bottom mass · 24 steps</a> · <a href="bottom-mass-96-interactive.html">Bottom mass · 96 steps</a> · <a href="top-24-interactive.html">Top · 24 steps</a> · <a href="top-96-interactive.html">Top · 96 steps</a></p></details>
+<p id="legend" class="note" aria-live="polite"></p>
+<figure><a id="still-link" href="top-96-preview.webp" target="_blank" rel="noopener"><img id="still" src="top-96-preview.webp" alt="Quaternion fractal surface preview"></a>
+<figcaption id="still-caption">Geometry from the finite-volume escape field.</figcaption></figure>
+<h2>Cut through the volume</h2>
+<p>The first image is the exact complex slice on the volume grid. The other slices show the change along the third coordinate. All three use the same brightness curve.</p>
+<div class="pair" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+<figure><img data-slice="0" src="top-slice-0.webp" alt="Quaternion slice at z=0.000"><figcaption>z = 0.000</figcaption></figure><figure><img data-slice="1" src="top-slice-1.webp" alt="Quaternion slice at z=0.174"><figcaption>z = 0.174</figcaption></figure><figure><img data-slice="2" src="top-slice-2.webp" alt="Quaternion slice at z=0.348"><figcaption>z = 0.348</figcaption></figure>
+</div>
+<p>Visual mapping | Each surface encloses samples that reached the selected iteration level. Triangles interpolate the volume along voxel edges. The finite grid and 384-step budget define the displayed boundary.</p>
+<p><a href="volume-metrics.csv" download>Download sampled volumes and mesh counts</a></p></main>
+<script>
+const scenes={"top": {"label": "Top \u00b7 full rule", "charge": "2/3", "mass": "172690", "turns": 2, "volume": {"24": 0.10152525397052511, "96": 0.09310611256111821}, "blender": true}, "bottom-mass": {"label": "Bottom \u00b7 mass only", "charge": "-1/3", "mass": "4180", "turns": -1, "volume": {"24": 0.10070939061875558, "96": 0.08141562356609648}, "blender": true}};
+const get=id=>document.getElementById(id);
+function update(){
+  const key=get("map").value, level=get("level").value, s=scenes[key];
+  const base=key+"-"+level;
+  const still=level==="96"&&s.blender?base+"-blender.webp":base+"-preview.webp";
+  get("still").src=still;get("still-link").href=still;get("orbit").href=base+"-interactive.html";
+  get("legend").textContent=s.label+" · q "+s.charge+" · "+s.mass+" MeV · "+s.turns+" turns · "+
+    (s.volume[level]*100).toFixed(2)+"% of the sampled box reached this level";
+  get("still-caption").textContent=level==="96"&&s.blender?
+    "Blender glass render of the same voxel-derived surface.":"Static mesh preview of the voxel-derived surface.";
+  for(const img of document.querySelectorAll("[data-slice]"))img.src=key+"-slice-"+img.dataset.slice+".webp";
+}
+get("map").addEventListener("change",update);get("level").addEventListener("change",update);update();
+</script>
+</body></html>

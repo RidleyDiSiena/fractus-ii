@@ -1,0 +1,34 @@
+:root { color-scheme:dark; background:#000; color:#eef6ff; font:16px/1.5 system-ui,sans-serif; }
+body { width:min(1360px,calc(100% - 42px)); margin:22px auto 50px; }
+h1 { font-size:clamp(2rem,5vw,3.5rem); line-height:1.06; margin:16px 0; }
+h2 { font-size:1.15rem; margin:0 0 4px; }
+p { color:#c2d1e5; margin:8px 0 12px; }
+a { color:#abd2ff; }
+nav,.tabs,.controls,.legend { display:flex; align-items:center; flex-wrap:wrap; gap:8px 15px; }
+nav { font-size:.9rem; }
+.tabs { border-bottom:1px solid #263948; padding-bottom:12px; gap:7px; }
+button,select { font:inherit; color:inherit; padding:5px 8px; border:1px solid #455c73; border-radius:5px; background:#101b2b; }
+button { cursor:pointer; }
+button[aria-selected=true] { background:#1e403d; border-color:#60bca5; }
+button:disabled { opacity:.5; cursor:default; }
+input { accent-color:#69dfc0; vertical-align:middle; max-width:100%; }
+.controls { margin:9px 0; }
+.controls label { font-size:.9rem; }
+.legend { min-height:1.6em; font-size:.9rem; margin:8px 0; }
+.legend span span { display:inline-block; width:.65em; height:.65em; border-radius:2px; margin-right:6px; }
+.workspace { display:grid; grid-template-columns:1.45fr 1fr; gap:16px; align-items:start; }
+figure { min-width:0; margin:0; }
+.frame,.slice-frame { background:#070d15; border:1px solid #2a3d55; border-radius:6px; overflow:hidden; }
+.frame { position:relative; }
+canvas { display:block; width:100%; height:auto; }
+#trace,#software-volume { position:absolute; inset:0; pointer-events:none; }
+#volume,#slice { cursor:crosshair; touch-action:none; }
+figcaption,.detail { color:#aebfd9; font-size:.87rem; }
+figcaption { margin:6px 0; }
+figcaption button { font-size:.8rem; }
+.readout { border-left:3px solid #68dcbf; padding:9px 13px; background:#0b151f; margin:14px 0; }
+.readout p { margin:4px 0; overflow-wrap:anywhere; }
+.notice { color:#e1c49b; font-size:.9rem; }
+summary { cursor:pointer; }
+[hidden] { display:none !important; }
+@media(max-width:780px){.workspace {grid-template-columns:1fr} body {width:calc(100% - 24px)}}

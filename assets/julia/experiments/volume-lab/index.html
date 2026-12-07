@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus · Quaternion overlay lab</title>
+<link rel="stylesheet" href="style.css">
+<script src="volume-config.js" defer></script>
+<script src="field.js" defer></script>
+<script src="renderer.js" defer></script>
+<script src="refine.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+<nav aria-label="Atlas links"><a href="../index.html">Julia experiments</a><a href="../../index.html">Julia atlas</a><a href="../../../../julia.html">Julia sets and rotations</a></nav>
+<h1>Quaternion overlay lab</h1>
+<div id="tabs" class="tabs" role="tablist" aria-label="Volume experiments">
+<button type="button" role="tab" data-view="trio">Three-color cutaway</button>
+<button type="button" role="tab" data-view="traps">Spectral traps</button>
+<button type="button" role="tab" data-view="overlap">Nine-particle overlap</button>
+<button type="button" role="tab" data-view="mirror">Conjugate glass</button>
+<button type="button" role="tab" data-view="orbit">Orbit explorer</button>
+</div>
+</header>
+<main id="workspace" role="tabpanel" aria-label="Selected volume experiment">
+<p id="description"></p>
+<section id="refinement" class="readout" aria-labelledby="refinement-title">
+<h2 id="refinement-title">Computed zoom</h2>
+<p>Click the slice for the most precise target, choose <strong>Select colored rim</strong> for an example, or click the 3D view to pick the first occupied voxel under the cursor. The cross marks the selected point. The outline on the slice shows the next box when the selected point is on that plane.</p>
+<p>Choose <strong>Refine selected voxel</strong> to compute a box centered on that point at one eighth of the current width, height, and depth. The fine XY slice appears first. Repeat to go deeper, or use <strong>Back one level</strong> to compare. Scroll over the volume to change only the camera magnification.</p>
+<div class="controls">
+<button type="button" id="refine-example">Select colored rim</button>
+<button type="button" id="refine" disabled>Refine selected voxel</button>
+<label>Sampling <select id="refine-quality"><option value="fine" selected>Fine</option><option value="fast">Fast</option></select></label>
+<label>Iteration budget <select id="refine-cap"><option>512</option><option selected>1024</option><option>2048</option></select></label>
+<button type="button" id="refine-back" disabled>Back one level</button>
+<button type="button" id="refine-detail" hidden aria-pressed="false">Fine center slice</button>
+<button type="button" id="refine-cancel" hidden>Cancel</button>
+</div>
+<p id="refine-target" class="detail"></p>
+<p id="refine-status" role="status" aria-live="polite"></p>
+</section>
+<div class="controls">
+<label id="mode-control">Mode <select id="mode"></select></label>
+<label id="member-control" hidden>Field <select id="member"></select></label>
+<label id="palette-control">Palette <select id="palette"></select></label>
+<label id="level-control">Escape cutoff <select id="level"><option>24</option><option>48</option><option selected>96</option><option>160</option><option>256</option><option hidden>512</option><option hidden>1024</option></select></label>
+<label id="gap-control" hidden>Minimum spread <select id="gap"><option>12</option><option selected>32</option><option>64</option><option>128</option></select></label>
+<label id="minimum-control" hidden>Minimum overlap <select id="minimum"></select></label>
+</div>
+<div id="legend" class="legend" aria-label="Color key"></div>
+<p id="particles" class="detail"></p>
+<div class="workspace">
+<figure class="volume">
+<div class="frame"><canvas id="volume" width="1020" height="735" aria-label="Rotatable quaternion volume"></canvas><canvas id="software-volume" width="408" height="294" aria-hidden="true" hidden></canvas><canvas id="trace" width="1020" height="735" aria-hidden="true"></canvas></div>
+<figcaption><span id="volume-caption">Drag to rotate. Click to inspect a voxel.</span> <button type="button" id="reset-view">Reset camera</button></figcaption>
+<p id="graphics-status" class="notice" hidden></p>
+</figure>
+<figure>
+<div class="slice-frame"><canvas id="slice" width="204" height="116" tabindex="0" aria-label="Movable voxel slice. Use arrow keys to inspect neighboring voxels."></canvas></div>
+<figcaption id="slice-label">Central slice, z = 0</figcaption>
+<a class="detail" id="slice-reference" href="../orbit-traps/index.html">Compare with the earlier 2D fields</a>
+<div class="controls slice-controls">
+<label>Axis <select id="axis"><option value="2">Z</option><option value="1">Y</option><option value="0">X</option></select></label>
+<label>Position <input type="range" id="slice-position" min="0" max="112" value="56"></label>
+</div>
+<div class="controls">
+<label>Cutaway <select id="clip"><option value="1">Keep lower side</option><option value="-1">Keep upper side</option><option value="0">Show whole volume</option></select></label>
+<button type="button" id="center">Center slice</button>
+</div>
+</figure>
+</div>
+<section class="readout" aria-labelledby="sample-title">
+<h2 id="sample-title">Selected voxel</h2>
+<p id="sample" aria-live="polite">Choose a point on either view.</p>
+<div id="orbit-controls" hidden>
+<p id="orbit-result" aria-live="polite"></p>
+<div class="controls">
+<button type="button" id="example">Load example start</button><button type="button" id="play">Play orbit</button>
+<label>Orbit step <input type="range" id="orbit-step" min="0" max="1" value="0"></label><output id="step-value">0</output>
+</div>
+<p class="detail">The recent orbit is drawn over the volume so it stays visible. Pick any visible voxel or point on the slice to start a new orbit.</p>
+</div>
+</section>
+<p id="status" class="notice" role="status" aria-live="polite">Loading computed data…</p>
+<details>
+<summary>Computation and display</summary>
+<p>Each voxel starts a quadratic quaternion orbit with the fourth coordinate fixed at zero. The overview has a 512-step cap. The slice and voxel readout use the samples directly. Orbit playback has a separate budget.</p>
+<p><strong>Visual mapping.</strong> Particle attributes set model parameters. Hue, brightness, transparency, and clipping control the display. The WebGL renderer interpolates display colors between samples. The software renderer uses nearest sampled voxels.</p>
+<p id="checks"></p>
+</details>
+</main>
+</body>
+</html>

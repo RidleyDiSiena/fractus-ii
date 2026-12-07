@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · Generation 3</title>
+<style>
+
+.julia-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; }
+.julia-nav a { border: 1px solid #36445b; border-radius: 6px; color: #cbdaf1;
+               padding: 6px 10px; text-decoration: none; }
+.julia-nav a[aria-current="page"] { background: #192a43; border-color: #7496c7; color: white; }
+
+:root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background: #000; color: #edf2fc; }
+body { max-width: 1380px; margin: auto; padding: 28px 24px 64px; }
+h1 { font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.1; margin: 14px 0; }
+h2 { font-size: 1.25rem; margin-bottom: 6px; }
+a { color: #a7c9ff; text-underline-offset: 3px; }
+p { color: #bfcbdd; margin: 6px 0 12px; }
+.controls { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin: 22px 0 10px; }
+select { font: inherit; color: inherit; background: #0a1019; border: 1px solid #465876; border-radius: 5px; padding: 6px 10px; margin-left: 4px; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; }
+.explain { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px 24px; }
+.explain p { margin: 4px 0 10px; }
+.zoom-section { margin-top: 34px; padding-top: 14px; border-top: 1px solid #303a4d; scroll-margin: 18px; }
+.zoom-section h2 { font-size: 1.65rem; }
+.zoom-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.closeup { margin: 0; }
+.closeup:first-child { grid-column: 1 / -1; }
+.closeup:first-child img { max-width: 1030px; }
+.closeup h3 { margin: 10px 0 8px; }
+.locator { max-width: 520px; margin: 0 0 14px; }
+.zoom-meta { color: #aab8cc; font-size: .87rem; font-variant-numeric: tabular-nums; }
+img { width: 100%; height: auto; display: block; border: 1px solid #303a4d; border-radius: 5px; }
+ul { list-style: none; padding: 0; display: flex; gap: 7px 20px; flex-wrap: wrap; color: #d9e1ed; }
+[hidden] { display: none !important; }
+li span { display: inline-block; vertical-align: baseline; width: .75rem; height: .75rem; margin-right: 8px; border: 1px solid #43506a; }
+.readout { min-height: 2.9em; font-variant-numeric: tabular-nums; }
+footer { border-top: 1px solid #303a4d; margin-top: 20px; padding-top: 16px; }
+@media (max-width: 840px) { .cards, .explain, .zoom-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a href="../../../julia.html">← Julia sets and rotations</a>
+<h1>Julia overlay · Generation 3</h1>
+<nav class="julia-nav" aria-label="Julia atlas"><a href="../index.html">Generation 1</a><a href="../generation-2/index.html">Generation 2</a><a href="index.html" aria-current="page">Generation 3</a><a href="../combined/index.html">All generations</a><a href="../controls/index.html">Mapping controls</a><a href="../experiments/index.html">Julia experiments</a></nav>
+<p>Each pixel starts at one complex coordinate. For tau, top, and bottom we separately iterate z ← z² + c and count the steps until |z| exceeds 2. The three counts become one color.</p>
+<p><a href="#close-ups">Jump to the computed close-ups ↓</a></p>
+<ul aria-label="Particle key"><li><span style="background:#952cff" data-hue="0"></span>Tau · q -1 · 1776.9 MeV · -3 turns · c = -0.7441506-0.1024000i</li><li><span style="background:#00ceaa" data-hue="1"></span>Top · q +2/3 · 172690 MeV · +2 turns · c = -0.7405729+0.1000000i</li><li><span style="background:#f21487" data-hue="2"></span>Bottom · q -1/3 · 4180 MeV · -1 turns · c = -0.7434819-0.0976000i</li></ul>
+<div class="controls">
+<label>View <select id="view"><option value="intensity" selected>Escape-time blend</option><option value="late">Late escapes</option><option value="capped">Reached budget</option><option value="threshold">Threshold overlap</option></select></label>
+<label>Iteration budget <select id="budget"><option value="4096" selected>4,096 steps</option><option value="420">420 steps · original budget</option></select></label>
+<label>Color scheme <select id="palette"><option value="neon">Neon spectral</option><option value="prism">Prism spectral</option><option value="original">Original</option><option value="primaries">Charge primaries</option></select></label>
+<label id="cutoff-control" hidden>Threshold <select id="cutoff"><option value="24" >24 iterations</option><option value="32" >32 iterations</option><option value="48" selected>48 iterations</option><option value="64" >64 iterations</option><option value="96" >96 iterations</option><option value="128" >128 iterations</option><option value="256" >256 iterations</option><option value="420" >420 iterations</option><option value="700" >700 iterations</option><option value="1000" >1000 iterations</option></select></label>
+</div>
+<p id="mode-description" aria-live="polite">Higher escape counts give brighter channels. When one color dominates, its field took longer to escape at that pixel.</p>
+<ul id="key" aria-label="Overlap color key" hidden><li><span style="background:#000000" data-mask="0"></span>Below threshold</li><li><span style="background:#8d22fa" data-mask="1"></span>tau</li><li><span style="background:#00ceaa" data-mask="2"></span>top</li><li><span style="background:#2579b7" data-mask="3"></span>tau + top</li><li><span style="background:#f21487" data-mask="4"></span>bottom</li><li><span style="background:#ec1ef5" data-mask="5"></span>tau + bottom</li><li><span style="background:#8f5b40" data-mask="6"></span>top + bottom</li><li><span style="background:#81498f" data-mask="7"></span>All three</li></ul>
+<div class="cards">
+  <section><h2>Signed charge</h2><p>Uses the three complex parameters as listed above.</p>
+    <a id="signed-link" href="signed-intensity.webp" target="_blank" rel="noopener"><img id="signed" src="signed-intensity.webp" width="4096" height="2304" alt="Signed charge Julia field overlay"></a>
+    <p class="readout" id="signed-stat" aria-live="polite"></p>
+  </section>
+  <section><h2>Common orientation</h2><p>Reflects tau and bottom across the real axis to undo the sign-dependent orientation.</p>
+    <a id="aligned-link" href="aligned-intensity.webp" target="_blank" rel="noopener"><img id="aligned" src="aligned-intensity.webp" width="4096" height="2304" alt="Julia field overlay with charge signs aligned"></a>
+    <p class="readout" id="aligned-stat" aria-live="polite"></p>
+  </section>
+</div>
+<h2>How to read the blend</h2>
+<div class="explain">
+<p><strong>Mixed colors.</strong> Blue-family hues represent tau, green-family hues represent top, and red-family hues represent bottom. Blending light produces intermediate colors. Use the threshold view for an exact key to the contributions. The charge-primary palette uses identical blue, green, and red across all three generations.</p>
+<p><strong>Bright cores and filaments.</strong> Their starting points stay inside the escape radius longer. Thin color fringes mark places where nearby choices of c give different escape counts.</p>
+<p><strong>What more iterations reveal.</strong> 6,231,308 particle-field samples ran past the 420-step budget. Choose <em>Reached budget</em> to see where the calculation hit its limit. Select <em>Late escapes</em> to isolate points that escaped after 420 steps and before the new limit.</p>
+<p><strong>Samples at the 4,096-step cap.</strong> Tau 2,557 · Top 2,827,732 · Bottom 121,773. These counts describe the finite computation. Bright capped areas can hide structure at this budget.</p>
+<p><strong>Why compare orientations?</strong> Charge sign conjugates c in this visual mapping, which reflects the field. The common-orientation panel removes that reflection while keeping the mass and charge-magnitude offsets.</p>
+</div>
+<section id="close-ups" class="zoom-section">
+<h2>Close-ups with smooth shading</h2>
+<p>Each region was recomputed on a finer grid from the signed-charge panel. The color still encodes tau in blue, top in green, and bottom in red. A fractional escape count uses how far the orbit crosses the escape radius to smooth the shade between integer steps.</p>
+<p><strong>Local contrast</strong> stretches each window’s range and follows the selected color scheme. All three channels share the same percentile endpoints within a window. Switch to <strong>Common scale and palette</strong> to compare close-ups across generations.</p>
+<label>Close-up shading <select id="zoom-scale"><option value="local">Local contrast</option><option value="overview">Common scale and palette</option></select></label>
+<figure class="locator">
+  <img src="closeup-locator.webp" width="900" height="506" loading="lazy" alt="Three numbered windows on the full signed-charge Julia blend">
+  <figcaption class="zoom-meta">Locations on the full signed-charge field</figcaption>
+</figure>
+<div class="zoom-grid">
+<figure class="closeup"><h3>1. Pale central lobe</h3><a href="zoom-central-lobe.webp" target="_blank" rel="noopener" data-zoom="zoom-central-lobe"><img src="zoom-central-lobe.webp" width="1600" height="1100" loading="lazy" alt="Pale central lobe with locally stretched RGB escape-time shading"></a><figcaption><p>All three fields contribute across much of the core. The top field reaches the iteration cap across a broad area.</p><p class="zoom-meta">Center (-0.520, -0.055) · span 0.144 · 23.3× magnification · local range 607.2 to 4096.0 smooth steps</p></figcaption></figure>
+<figure class="closeup"><h3>2. Green spiral edge</h3><a href="zoom-spiral-edge.webp" target="_blank" rel="noopener" data-zoom="zoom-spiral-edge"><img src="zoom-spiral-edge.webp" width="1600" height="1100" loading="lazy" alt="Green spiral edge with locally stretched RGB escape-time shading"></a><figcaption><p>Look for the thin boundaries between bright green and the neighboring mixed colors.</p><p class="zoom-meta">Center (-0.280, +0.220) · span 0.160 · 21.0× magnification · local range 18.0 to 4096.0 smooth steps</p></figcaption></figure>
+<figure class="closeup"><h3>3. Outer magenta branch</h3><a href="zoom-outer-branch.webp" target="_blank" rel="noopener" data-zoom="zoom-outer-branch"><img src="zoom-outer-branch.webp" width="1600" height="1100" loading="lazy" alt="Outer magenta branch with locally stretched RGB escape-time shading"></a><figcaption><p>Tau and bottom contribute the magenta branch. Other colors mark places where the top field contributes too.</p><p class="zoom-meta">Center (+0.920, +0.370) · span 0.155 · 21.7× magnification · local range 4.7 to 4096.0 smooth steps</p></figcaption></figure>
+</div>
+</section>
+<footer>
+<p>Visual mapping | Log mass and absolute charge shift c from a shared anchor. Charge sign selects conjugation. Each scheme has a logarithmic brightness curve shared across its generations. The spectral curves leave more room for detail near the iteration cap. Original restores the earlier hues and brightness.</p>
+<p>The grid is 4,096 × 2,304. Real bounds [-1.680, 1.680], imaginary bounds [-0.945, 0.945]. Click a panel to open its full-resolution image.</p>
+</footer>
+<script>
+const counts = {"signed": {"24": [5830848, 14122, 503238, 8808, 9466, 492370, 28684, 2549648], "32": [5842530, 15438, 556194, 12480, 13504, 539220, 68208, 2389610], "48": [5911840, 22090, 720438, 28290, 38434, 586298, 114634, 2015160], "64": [5922392, 23914, 735096, 42002, 43916, 591090, 155516, 1923258], "96": [5938558, 34422, 758180, 93952, 75176, 556448, 268290, 1712158], "128": [5947634, 39864, 784530, 119242, 103842, 517240, 349258, 1575574], "256": [5977356, 60236, 878176, 201508, 195354, 376506, 579306, 1168742], "420": [6035820, 74260, 1060280, 241164, 246100, 253272, 712624, 813664], "700": [6143650, 75194, 1373928, 226916, 262317, 128291, 793118, 433770], "1000": [6249297, 60175, 1675369, 176617, 238541, 61439, 755606, 220140]}, "aligned": {"24": [6317226, 9250, 16860, 13680, 14382, 5948, 23768, 3036070], "32": [6364524, 11010, 34200, 16908, 21350, 13808, 60362, 2915022], "48": [6499668, 20946, 132610, 29434, 20252, 17796, 132816, 2583662], "64": [6516888, 23856, 140600, 42060, 22700, 17868, 176732, 2496480], "96": [6533802, 25960, 162936, 102414, 26616, 18226, 316850, 2250380], "128": [6538198, 25110, 193966, 133996, 27984, 17288, 425116, 2075526], "256": [6546724, 21374, 308808, 240370, 28874, 12480, 745786, 1532768], "420": [6556062, 17714, 540038, 297710, 27614, 8062, 931110, 1058874], "700": [6569184, 12212, 948394, 289898, 24103, 3953, 1031332, 558108], "1000": [6579568, 7978, 1345098, 228814, 20019, 1887, 974128, 279692]}};
+const view = document.getElementById("view");
+const cutoff = document.getElementById("cutoff");
+const budget = document.getElementById("budget");
+const palette = document.getElementById("palette");
+const particleColors = {"neon": ["#952cff", "#00ceaa", "#f21487"], "prism": ["#741de5", "#06afa6", "#d10969"], "original": ["#6641cf", "#009c86", "#c21f76"], "primaries": ["#0000ff", "#00ff00", "#ff0000"]};
+const maskColors = {"neon": ["#000000", "#8d22fa", "#00ceaa", "#2579b7", "#f21487", "#ec1ef5", "#8f5b40", "#81498f"], "prism": ["#000000", "#741de5", "#06afa6", "#3e89ce", "#d10969", "#de22ec", "#976c7c", "#9b67b5"], "original": ["#000000", "#6641cf", "#009c86", "#66b5e8", "#c21f76", "#da58e5", "#c2a8be", "#dabef3"]};
+const descriptions = {
+  intensity: "Higher escape counts give brighter channels. When one color dominates, its field took longer to escape at that pixel.",
+  late: "Only channels whose starting points escaped after 420 and before 4,096 steps are visible.",
+  capped: "Only samples that reached the 4,096-iteration cap are visible.",
+  threshold: "A color channel turns fully on at the selected cutoff. The All three swatch marks the intersection.",
+};
+function update() {
+  const threshold = view.value === "threshold";
+  const late = view.value === "late";
+  const capped = view.value === "capped";
+  const original = Number(budget.value) === 420;
+  budget.disabled = late || capped;
+  const primaryOption = palette.querySelector('option[value="primaries"]');
+  const allowPrimary = view.value === "intensity";
+  primaryOption.disabled = !allowPrimary;
+  if (!allowPrimary && palette.value === "primaries") palette.value = "neon";
+  const primary = palette.value === "primaries";
+  const suffix = palette.value === "neon" || primary ? "" : "-" + palette.value;
+  for (const swatch of document.querySelectorAll("[data-hue]")) {
+    swatch.style.background = particleColors[palette.value][swatch.dataset.hue];
+  }
+  for (const swatch of document.querySelectorAll("[data-mask]")) {
+    swatch.style.background = maskColors[primary ? "neon" : palette.value][swatch.dataset.mask];
+  }
+  document.getElementById("cutoff-control").hidden = !threshold;
+  document.getElementById("key").hidden = !threshold;
+  document.getElementById("mode-description").textContent = descriptions[view.value];
+  for (const option of cutoff.options) {
+    option.disabled = original && Number(option.value) > 420;
+  }
+  if (threshold && original && Number(cutoff.value) > 420) cutoff.value = "420";
+  for (const name of ["signed", "aligned"]) {
+    let file = `${name}-${primary ? "primaries" : "intensity"}${original ? "-420" : ""}${suffix}.webp`;
+    if (threshold) file = `${name}-threshold-${cutoff.value}${suffix}.webp`;
+    if (late) file = `${name}-late${suffix}.webp`;
+    if (capped) file = `${name}-capped${suffix}.webp`;
+    const image = document.getElementById(name);
+    image.src = file;
+    document.getElementById(name + "-link").href = file;
+    const bins = counts[name][cutoff.value];
+    const reached = bins.slice(1).reduce((sum, value) => sum + value, 0);
+    const total = reached + bins[0];
+    document.getElementById(name + "-stat").textContent = threshold
+      ? reached === 0 ? "No samples reached this cutoff." : `${(100 * bins[7] / reached).toFixed(1)}% of selected pixels reach ${cutoff.value} steps in all three fields. At least one field reaches it at ${(100 * reached / total).toFixed(2)}% of the grid.`
+      : late ? "Tau 1,378,221 · Top 0 · Bottom 1,901,025" : capped ? "Tau 2,557 · Top 2,827,732 · Bottom 121,773" : `${Number(budget.value).toLocaleString("en-US")}-step budget`;
+  }
+}
+view.addEventListener("change", update);
+cutoff.addEventListener("change", update);
+budget.addEventListener("change", update);
+update();
+const zoomScale = document.getElementById("zoom-scale");
+function updateCloseups() {
+  for (const link of document.querySelectorAll("[data-zoom]")) {
+    const overview = zoomScale.value === "overview" || palette.value === "primaries";
+    const suffix = overview ? "-overview-scale" : palette.value === "neon" ? "" : "-" + palette.value;
+    const file = link.dataset.zoom + suffix + ".webp";
+    link.href = file;
+    link.querySelector("img").src = file;
+  }
+}
+zoomScale.addEventListener("change", updateCloseups);
+palette.addEventListener("change", () => { update(); updateCloseups(); });
+view.addEventListener("change", updateCloseups);
+</script>
+</body></html>

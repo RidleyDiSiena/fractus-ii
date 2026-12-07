@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · Bottom sweep</title>
+<style>
+:root { color-scheme:dark; background:#000; color:#eff4fc; font:16px/1.55 system-ui,sans-serif; }
+body { max-width:1080px; margin:auto; padding:24px 20px 56px; }
+h1 { font-size:clamp(2rem,4vw,3rem); line-height:1.12; }
+p { color:#c1cfe0; max-width:90ch; }
+img { width:100%; height:auto; border:1px solid #30415d; border-radius:6px; }
+a { color:#a6cfff; text-underline-offset:3px; }
+.table { overflow:auto; } table { border-collapse:collapse; text-align:left; }
+td,th { padding:6px 13px 6px 0; border-bottom:1px solid #283346; }
+.result { border-left:3px solid #7bf8bc; padding-left:12px; }
+</style>
+<body>
+<a href="../index.html">← Mapping controls</a>
+<h1>Where the bottom cycle attracts</h1>
+<p class="result">The tracked period-31 cycle is attracting from Im(c) ≈ 0.0999845195 to 0.1021792526. The width along this line is 0.00219473, about 91% of the strip between the original two rules. The mass-only point is 0.71% of the way from the lower to the upper edge.</p>
+<p>The wider strip samples 6,001 parameters from 0.097 to 0.103, with 32,768 critical steps per sample. 2,323 reached the budget. Candidate tail repeats were 31, 124, 128, 256 steps. Green shading marks the attraction interval for the tracked period-31 branch.</p>
+<p>A 65-digit refinement confirms a separate period-128 example at Im(c) = 0.09784 with multiplier 0.827152029. Near a boundary a finite-tail repeat may be a multiple of the shortest cycle. The sample chart keeps those repeats distinct from the tracked branch.</p>
+<a href="bottom-sweep.webp" target="_blank" rel="noopener"><img src="bottom-sweep.webp" alt="Critical escape times, detected periods, and multiplier magnitude for the bottom parameter sweep."></a>
+<p>Real coordinate -0.743481882693. The full rule places bottom at Im(c) = 0.0976. Mass-only puts it at 0.1. The width applies to this one slice of the parameter plane.</p>
+<p><a href="critical-sweep.csv" download>Download the strip samples</a> · <a href="period31-branch.csv" download>Download the tracked branch</a></p>
+<h2>Did any other assigned particle map do this?</h2>
+<p><a href="generations/index.html">Compare the swept neighborhoods for all nine particles</a>.</p>
+<p>The 18 distinct assigned maps produced 16 critical escapes, 1 attracting fixed point, 1 attracting period-31 cycle, and 0 unclassified critical stays. Only bottom mass-only produced period 31 among the assignments. Conjugation gives equivalent timing and cycle periods, so the audit uses the common orientation.</p>
+<div class="table"><table><thead><tr><th>c</th><th>Assignments</th><th>Outcome from z = 0</th></tr></thead>
+<tbody><tr><td>-0.75052484+0.1024000i</td><td>electron full</td><td>Escaped at 31</td></tr><tr><td>-0.75052484+0.1000000i</td><td>electron mass</td><td>Escaped at 32</td></tr><tr><td>-0.75000000+0.1024000i</td><td>electron charge, muon charge, tau charge</td><td>Escaped at 31</td></tr><tr><td>-0.75000000+0.1000000i</td><td>electron shared, muon shared, tau shared, up charge, up shared, down shared, charm charge, charm shared, strange shared, top charge, top shared, bottom shared</td><td>Escaped at 33</td></tr><tr><td>-0.74635696+0.1024000i</td><td>muon full</td><td>Escaped at 130</td></tr><tr><td>-0.74635696+0.1000000i</td><td>muon mass</td><td>Escaped at 169</td></tr><tr><td>-0.74415061+0.1024000i</td><td>tau full</td><td>Escaped at 316</td></tr><tr><td>-0.74415061+0.1000000i</td><td>tau mass</td><td>Escaped at 408</td></tr><tr><td>-0.74939798+0.1000000i</td><td>up full, up mass</td><td>Escaped at 36</td></tr><tr><td>-0.74879022+0.0976000i</td><td>down full</td><td>Escaped at 34</td></tr><tr><td>-0.74879022+0.1000000i</td><td>down mass</td><td>Escaped at 65</td></tr><tr><td>-0.75000000+0.0976000i</td><td>down charge, strange charge, bottom charge</td><td>Escaped at 33</td></tr><tr><td>-0.74441315+0.1000000i</td><td>charm full, charm mass</td><td>Escaped at 156</td></tr><tr><td>-0.74645254+0.0976000i</td><td>strange full</td><td>Escaped at 68</td></tr><tr><td>-0.74645254+0.1000000i</td><td>strange mass</td><td>Escaped at 278</td></tr><tr><td>-0.74057292+0.1000000i</td><td>top full, top mass</td><td>Attracting period 1</td></tr><tr><td>-0.74348188+0.0976000i</td><td>bottom full</td><td>Escaped at 219</td></tr><tr><td>-0.74348188+0.1000000i</td><td>bottom mass</td><td>Attracting period 31</td></tr></tbody></table></div>
+<p><a href="assigned-parameters.csv" download>Download the assignment audit</a></p>
+</body></html>

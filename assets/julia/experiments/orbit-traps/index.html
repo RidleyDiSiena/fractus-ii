@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia experiments · Spectral orbit traps</title><style>
+:root { color-scheme: dark; background: #000; color: #edf5ff; font: 16px/1.52 system-ui, sans-serif; }
+body { max-width: 1280px; margin: auto; padding: 22px 22px 56px; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.06; margin: 17px 0; }
+h2 { margin: 24px 0 8px; font-size: 1.3rem; }
+p { color: #bdcde2; margin: 6px 0 12px; max-width: 96ch; }
+a { color: #a7d0ff; text-underline-offset: 3px; }
+nav, .controls, .key, .traits { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 17px; margin: 13px 0; }
+select, button { font: inherit; color: inherit; background: #10192a; border: 1px solid #495b78; padding: 5px 9px; border-radius: 5px; }
+button { cursor: pointer; }
+input[type=range] { accent-color: #61e6d1; max-width: 100%; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media(max-width: 780px) { .pair { grid-template-columns: 1fr; } }
+figure { margin: 0; min-width: 0; }
+figcaption { color: #b5c6dc; font-size: .9rem; margin-top: 6px; }
+img, canvas { display: block; width: 100%; height: auto; border: 1px solid #324462; border-radius: 5px; }
+[data-pick] { cursor: crosshair; }
+.note { border-left: 3px solid #57d5bb; padding: 8px 12px; background: #0a151d; }
+.table { overflow: auto; }
+table { border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid #2b394c; padding: 6px 14px 6px 0; }
+.detail { color: #a8bdd9; font-size: .88rem; }
+.focus { color: #7eeed8; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<nav aria-label="Experiment navigation"><a href="../index.html">Julia experiments</a>
+<a href="../../index.html">Julia atlas</a><a href="../../controls/index.html">Mapping controls</a><a href="../../../../julia.html">Julia sets and rotations</a></nav>
+<main id="orbit-traps"><h1>Spectral orbit traps</h1>
+<p>These colors follow an orbit’s <strong>closest pass</strong> to a chosen shape. Escape-time brightness on the right follows how long the same orbit stayed within the escape radius. The two views share starting coordinates and an iteration budget.</p>
+<div class="controls">
+<label>Map <select id="preset"><option value="matched-blend" >Matched 31-cycle blend</option><option value="top" >Top · full rule</option><option value="bottom-mass" selected>Bottom · mass only</option><option value="bottom-full" >Bottom · full rule</option><option value="charm-matched" >Charm · matched Im(c)</option><option value="tau-matched" >Tau · matched Im(c)</option><option value="bottom-matched" >Bottom · matched Im(c)</option></select></label>
+<label>Trap <select id="trap"><option value="ring" >Ring</option><option value="line" selected>Diagonal line</option><option value="pins" >Two points</option></select></label>
+<label>Orbit depth <select id="depth"><option value="32" >32 steps</option><option value="128" >128 steps</option><option value="512" selected>512 steps</option></select></label>
+</div>
+<p id="definition" class="note" aria-live="polite"></p>
+<div class="pair"><figure><a id="trap-link" href="bottom-mass-line-512.webp" target="_blank" rel="noopener"><img id="trap-img" src="bottom-mass-line-512.webp" alt="Spectral orbit trap overlay"></a>
+<figcaption>Closest approach. Bright features pass closer to the selected shape.</figcaption></figure>
+<figure><a id="escape-link" href="bottom-mass-escape-512.webp" target="_blank" rel="noopener"><img id="escape-img" src="bottom-mass-escape-512.webp" alt="Matched escape-time comparison"></a>
+<figcaption>Escape time. Bright features survive longer within this budget.</figcaption></figure></div>
+<p id="key" class="detail"></p>
+<h2>What changes as the orbit runs longer?</h2>
+<p>Each longer depth adds points to the same trajectory until it escapes. The minimum distance can stay the same or decrease. The palette stays fixed across depths. The spectral ramp in a single field goes from violet and blue toward green and gold as the closest distance decreases.</p>
+<p>Visual mapping | The ring, line and points are probe shapes in the complex plane. Their colors encode distances or iteration counts. In the matched blend, hue identifies which particle map supplies the signal.</p>
+<p><a href="trap-metrics.csv" download>Download median closest distances</a></p></main>
+<script>
+const definitions={"ring": "Distance to the circle of radius 0.64 about the origin.", "line": "Perpendicular distance to y = 0.48x + 0.11.", "pins": "Distance to the nearer point, (\u22120.38, 0.22) or (0.33, \u22120.26)."};
+const groups={"top": "Top \u00b7 q 2/3 \u00b7 172690 MeV \u00b7 +2 turns", "bottom-mass": "Bottom \u00b7 q -1/3 \u00b7 4180 MeV \u00b7 -1 turns", "bottom-full": "Bottom \u00b7 q -1/3 \u00b7 4180 MeV \u00b7 -1 turns", "charm-matched": "Charm \u00b7 q 2/3 \u00b7 1270 MeV \u00b7 +2 turns", "tau-matched": "Tau \u00b7 q -1 \u00b7 1776.9 MeV \u00b7 -3 turns", "bottom-matched": "Bottom \u00b7 q -1/3 \u00b7 4180 MeV \u00b7 -1 turns", "matched-blend": "Charm \u00b7 q 2/3 \u00b7 1270 MeV \u00b7 +2 turns / Tau \u00b7 q -1 \u00b7 1776.9 MeV \u00b7 -3 turns / Bottom \u00b7 q -1/3 \u00b7 4180 MeV \u00b7 -1 turns"};
+const get=id=>document.getElementById(id);
+function update(){
+  const [p,t,n]=["preset","trap","depth"].map(key=>get(key).value);
+  const trap=p+"-"+t+"-"+n+".webp", escape=p+"-escape-"+n+".webp";
+  get("trap-img").src=trap;get("trap-link").href=trap;
+  get("escape-img").src=escape;get("escape-link").href=escape;
+  get("definition").textContent=definitions[t];
+  get("key").textContent=p==="matched-blend" ?
+    "Matched Im(c) = 0.10108 · Charm blue · Tau pink · Bottom green · "+groups[p] :
+    groups[p]+" · Spectral colors trace closer passes and longer escape times.";
+}
+for(const name of ["preset","trap","depth"])get(name).addEventListener("change",update);
+update();
+</script>
+</body></html>

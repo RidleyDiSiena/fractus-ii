@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · All generations</title>
+<style>
+
+.julia-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; }
+.julia-nav a { border: 1px solid #36445b; border-radius: 6px; color: #cbdaf1;
+               padding: 6px 10px; text-decoration: none; }
+.julia-nav a[aria-current="page"] { background: #192a43; border-color: #7496c7; color: white; }
+
+:root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background:#000; color:#edf2fc; }
+body { max-width:1380px; margin:auto; padding:28px 24px 64px; }
+h1 { font-size:clamp(2rem,4vw,3.3rem); line-height:1.1; margin:14px 0; }
+h2 { font-size:1.35rem; margin-bottom:6px; }
+a { color:#a7c9ff; text-underline-offset:3px; }
+p,figcaption { color:#bfcbdd; margin:6px 0 12px; }
+.planes,.families,.closeups { display:grid; gap:18px; }
+.planes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.families { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.closeups { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.controls { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; }
+.member { white-space:nowrap; }
+.chip { display:inline-block; width:.75rem; height:.75rem; border-radius:2px; margin-right:5px; }
+figure { margin:0; }
+img,canvas { width:100%; height:auto; display:block; border:1px solid #303a4d; border-radius:5px; }
+section.reference { border-top:1px solid #303a4d; margin-top:22px; padding-top:10px; }
+select { font:inherit; color:inherit; background:#0a1019; border:1px solid #465876; border-radius:5px; padding:6px 10px; margin:8px 0 8px 4px; }
+table { border-collapse:collapse; font-variant-numeric:tabular-nums; text-align:left; }
+th,td { padding:6px 16px 6px 0; border-bottom:1px solid #202733; }
+@media (max-width:840px) { .planes { grid-template-columns:1fr; } }
+@media (max-width:660px) { .families,.closeups { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<a href="../../../julia.html">← Julia sets and rotations</a>
+<h1>Julia overlay · All generations</h1>
+<nav class="julia-nav" aria-label="Julia atlas"><a href="../index.html">Generation 1</a><a href="../generation-2/index.html">Generation 2</a><a href="../generation-3/index.html">Generation 3</a><a href="index.html" aria-current="page">All generations</a><a href="../controls/index.html">Mapping controls</a><a href="../experiments/index.html">Julia experiments</a></nav>
+<p>Nine charged fermions share one complex grid. Blue represents the charged leptons, green the up-type quarks, and red the down-type quarks. Each color compares the three generations within that charge family.</p>
+<div class="families"><p><strong style="color:#448cff">Charged leptons</strong> · q -1 · -3 turns<br><span class="member"><span class="chip" style="background:#00B5FF" title="Electric sky" data-family="0" data-generation="1"></span>electron 0.511 MeV</span> · <span class="member"><span class="chip" style="background:#244DFF" title="Laser blue" data-family="0" data-generation="2"></span>muon 105.66 MeV</span> · <span class="member"><span class="chip" style="background:#952CFF" title="Ultraviolet" data-family="0" data-generation="3"></span>tau 1776.9 MeV</span></p><p><strong style="color:#38e66c">Up-type quarks</strong> · q +2/3 · +2 turns<br><span class="member"><span class="chip" style="background:#82FF0E" title="Acid lime" data-family="1" data-generation="1"></span>up 2.16 MeV</span> · <span class="member"><span class="chip" style="background:#00FA55" title="Neon green" data-family="1" data-generation="2"></span>charm 1270 MeV</span> · <span class="member"><span class="chip" style="background:#00CEAA" title="Laser jade" data-family="1" data-generation="3"></span>top 172690 MeV</span></p><p><strong style="color:#ff586b">Down-type quarks</strong> · q -1/3 · -1 turns<br><span class="member"><span class="chip" style="background:#FF5710" title="Neon vermilion" data-family="2" data-generation="1"></span>down 4.70 MeV</span> · <span class="member"><span class="chip" style="background:#FF0D35" title="Signal red" data-family="2" data-generation="2"></span>strange 93.5 MeV</span> · <span class="member"><span class="chip" style="background:#F21487" title="Hot fuchsia" data-family="2" data-generation="3"></span>bottom 4180 MeV</span></p></div>
+<div class="controls">
+<label>Combination <select id="mode"><option value="hues">Generation hues</option><option value="mean">Mean brightness</option><option value="shared">Shared brightness</option><option value="spread">Generation spread</option></select></label>
+<label>Color scheme <select id="scheme"><option value="neon">Neon spectral</option><option value="prism">Prism spectral</option><option value="original">Original</option></select></label>
+</div>
+<p id="description" aria-live="polite">Each particle contributes its own hue. Each charge family averages its three contributions, then the families blend together.</p>
+<div class="planes">
+<section><h2>Signed charge</h2><p>Uses each particle’s signed Julia parameter.</p>
+<a id="signed-link" href="signed-hues.webp" target="_blank" rel="noopener"><img id="signed" src="signed-hues.webp" width="4096" height="2304" alt="All generations with signed-charge orientation"></a></section>
+<section><h2>Common orientation</h2><p>Reflects the negative-charge fields across the real axis.</p>
+<a id="aligned-link" href="aligned-hues.webp" target="_blank" rel="noopener"><img id="aligned" src="aligned-hues.webp" width="4096" height="2304" alt="All generations with a common charge orientation"></a></section>
+</div>
+<section class="reference" id="lobe-comparison">
+<h2>Same lobe, three generations and combined</h2>
+<p>The four panels share one freshly computed signed-charge window. They follow the combination and color menus above. Balanced contrast uses the same darker brightness range across all four panels so that the late-escape detail stays visible.</p>
+<div class="controls">
+<label>Window <select id="lobe-window"><option value="whole">Whole lobe</option><option value="curls">Inner curls</option><option value="shoulder">Lobe shoulder</option></select></label>
+<label>Contrast <select id="lobe-contrast"><option value="balanced" selected>Balanced</option><option value="overview">Overview scale</option></select></label>
+</div>
+<p id="lobe-status" aria-live="polite">Loading computed lobe…</p>
+<div class="closeups"><figure><canvas width="880" height="605" data-lobe-canvas role="img" aria-label="Generation 1 computed lobe close-up"></canvas><figcaption>Generation 1 · <a href="../index.html#close-ups">See this generation</a></figcaption></figure><figure><canvas width="880" height="605" data-lobe-canvas role="img" aria-label="Generation 2 computed lobe close-up"></canvas><figcaption>Generation 2 · <a href="../generation-2/index.html#close-ups">See this generation</a></figcaption></figure><figure><canvas width="880" height="605" data-lobe-canvas role="img" aria-label="Generation 3 computed lobe close-up"></canvas><figcaption>Generation 3 · <a href="../generation-3/index.html#close-ups">See this generation</a></figcaption></figure><figure><canvas width="880" height="605" data-lobe-canvas role="img" aria-label="Combined computed lobe close-up"></canvas><figcaption>Combined</figcaption></figure></div>
+</section>
+<section class="reference">
+<h2>Three-generation overlap within each color</h2>
+<p>At a cutoff of 128 iterations, this table counts the coordinates that reach the cutoff in all three generations, out of the coordinates where at least one generation reaches it.</p>
+<table><thead><tr><th>Charge family</th><th>Shared / selected pixels</th><th>Shared</th></tr></thead><tbody><tr><th scope="row" style="color:#448cff">Charged leptons</th><td>363,498 / 2,393,812</td><td>15.2%</td></tr><tr><th scope="row" style="color:#38e66c">Up-type quarks</th><td>631,918 / 2,881,270</td><td>21.9%</td></tr><tr><th scope="row" style="color:#ff586b">Down-type quarks</th><td>591,778 / 2,627,130</td><td>22.5%</td></tr></tbody></table>
+</section>
+<section class="reference">
+<p>Visual mapping | Each color scheme gives all nine particles the same logarithmic tone curve. Generation hues blends all nine pigments. Other modes use a common color per charge family. The spectral palettes reduce shared near-white glow and retain more contrast at high counts. Counts at the 4,096-step limit describe the finite computation.</p>
+<p>Each panel uses 4,096 × 2,304 starting coordinates and three computed values per color channel. Click to open an image at full resolution.</p>
+</section>
+<script>
+const descriptions={"hues": "Each particle contributes its own hue. Each charge family averages its three contributions, then the families blend together.", "mean": "Each color channel is the average brightness of its three particles. Each generation has equal weight.", "shared": "Each channel takes the dimmest of its three generations at that pixel. Bright colors therefore require all three to be bright.", "spread": "Each channel shows the gap between its brightest and dimmest generation. Brighter colors mark larger differences within that charge family."};
+const generationColors={"neon": {"1": [["Electric sky", "#00B5FF"], ["Acid lime", "#82FF0E"], ["Neon vermilion", "#FF5710"]], "2": [["Laser blue", "#244DFF"], ["Neon green", "#00FA55"], ["Signal red", "#FF0D35"]], "3": [["Ultraviolet", "#952CFF"], ["Laser jade", "#00CEAA"], ["Hot fuchsia", "#F21487"]]}, "prism": {"1": [["Sky cyan", "#36DBFF"], ["Chartreuse", "#D5FF2C"], ["Tangerine red", "#FF852B"]], "2": [["Royal blue", "#285DF4"], ["Spring green", "#39E741"], ["Crimson", "#F72B44"]], "3": [["Deep iris", "#741DE5"], ["Aquamarine", "#06AFA6"], ["Ruby pink", "#D10969"]]}, "original": {"1": [["Azure", "#189FFF"], ["Lime green", "#62FF38"], ["Coral red", "#FF653A"]], "2": [["Cobalt blue", "#304CFF"], ["Emerald", "#06E477"], ["Scarlet", "#F40F37"]], "3": [["Indigo", "#6641CF"], ["Jade", "#009C86"], ["Raspberry", "#C21F76"]]}};
+const mode=document.getElementById("mode");
+const scheme=document.getElementById("scheme");
+function update() {
+  document.getElementById("description").textContent=descriptions[mode.value];
+  const suffix=scheme.value==="neon" ? "" : "-" + scheme.value;
+  for (const name of ["signed","aligned"]) {
+    const file=`${name}-${mode.value}${suffix}.webp`;
+    document.getElementById(name).src=file;
+    document.getElementById(name+"-link").href=file;
+  }
+  for (const chip of document.querySelectorAll("[data-generation][data-family]")) {
+    const [label, color]=generationColors[scheme.value][chip.dataset.generation][chip.dataset.family];
+    chip.style.background=color;
+    chip.title=label;
+  }
+}
+mode.addEventListener("change",update);
+scheme.addEventListener("change",update);
+</script>
+<script src="lobe-config.js" defer></script>
+<script src="julia_lobes.js" defer></script>
+</body></html>

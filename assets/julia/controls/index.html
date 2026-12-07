@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus Julia atlas · Mapping controls</title>
+<style>
+
+.julia-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; }
+.julia-nav a { border: 1px solid #36445b; border-radius: 6px; color: #cbdaf1;
+               padding: 6px 10px; text-decoration: none; }
+.julia-nav a[aria-current="page"] { background: #192a43; border-color: #7496c7; color: white; }
+
+:root { color-scheme:dark; background:#000; color:#eff4fc; font:16px/1.55 system-ui,sans-serif; }
+body { max-width:1280px; margin:auto; padding:28px 22px 65px; }
+h1 { font-size:clamp(2rem,4.5vw,3.35rem); line-height:1.12; margin:.4em 0; }
+h2 { margin-top:34px; }
+h3 { margin:.5em 0 .2em; }
+a { color:#a8ccff; text-underline-offset:3px; }
+p { color:#c2cedf; margin:.45em 0 .85em; }
+.controls,.legend { display:flex; flex-wrap:wrap; gap:8px 16px; margin:16px 0; }
+select { font:inherit; color:inherit; margin-left:5px; border:1px solid #435573; border-radius:5px; background:#111a2a; padding:5px 8px; }
+.comparison { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+img { display:block; width:100%; height:auto; border:1px solid #303b50; border-radius:6px; }
+.note { background:#111a2a; border-left:3px solid #92caff; padding:10px 14px; }
+.table-wrap { overflow:auto; }
+table { border-collapse:collapse; text-align:left; font-variant-numeric:tabular-nums; }
+th,td { padding:7px 16px 7px 0; border-bottom:1px solid #29364b; }
+.chip { display:inline-block; width:.7rem; height:.7rem; margin-right:.35rem; border-radius:2px; }
+@media (max-width:760px) { .comparison { grid-template-columns:1fr; } }
+.mapping-result { background:#0b181c; border:1px solid #294a47; border-left:3px solid #61dbb1; border-radius:5px; padding:12px 16px; margin-top:28px; scroll-margin-top:18px; }
+.mapping-result h2 { margin:.25em 0 .4em; }
+</style>
+</head>
+<body>
+<h1>What drives the Julia atlas?</h1>
+<nav class="julia-nav" aria-label="Julia atlas"><a href="../index.html">Generation 1</a><a href="../generation-2/index.html">Generation 2</a><a href="../generation-3/index.html">Generation 3</a><a href="../combined/index.html">All generations</a><a href="index.html" aria-current="page">Mapping controls</a><a href="../experiments/index.html">Julia experiments</a></nav>
+<p class="note">For the top field, the full and mass-only rules give identical counts. At the current anchor, the charge-only and shared rules give the same field, with a repelling fixed point.</p>
+<div class="controls">
+<label>Generation <select id="gen"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option></select></label>
+<label>Orientation <select id="sign"><option value="aligned">Common orientation</option><option value="signed">Signed charge</option></select></label>
+<label>View <select id="view"><option value="blend">Escape-time blend</option><option value="cap">Reached 4,096 steps</option><option value="difference">Difference from shared</option></select></label>
+</div>
+<p id="legend" class="legend"></p>
+<div class="comparison">
+<section><h3><label>Left rule <select id="left-rule"><option value="full">Full rule</option><option value="mass">Mass only</option><option value="charge">Charge magnitude only</option><option value="shared">Shared parameter</option></select></label></h3>
+<p id="left-description"></p><a id="left-link" href="g3-aligned-full-blend.webp" target="_blank" rel="noopener"><img id="left" src="g3-aligned-full-blend.webp" width="2048" height="1152" alt="Left Julia rule overlay"></a><p id="left-metrics"></p></section>
+<section><h3><label>Right rule <select id="right-rule"><option value="full">Full rule</option><option value="mass" selected>Mass only</option><option value="charge">Charge magnitude only</option><option value="shared">Shared parameter</option></select></label></h3>
+<p id="right-description"></p><a id="right-link" href="g3-aligned-mass-blend.webp" target="_blank" rel="noopener"><img id="right" src="g3-aligned-mass-blend.webp" width="2048" height="1152" alt="Right Julia rule overlay"></a><p id="right-metrics"></p></section>
+</div>
+<p>Choose <strong>Reached 4,096 steps</strong> to isolate the capped area, or <strong>Difference from shared</strong> to see absolute brightness differences from the shared rule at the same orientation. The overlap number is the fraction of pixels reaching 48 steps in all three fields among those reaching it in at least one. Signed charge reflects the two negatively charged fields across the real axis after selecting the parameter rule.</p>
+<section class="mapping-result" id="mapping-result" aria-labelledby="mapping-result-title">
+<h2 id="mapping-result-title">Result about the mapping</h2>
+<p><strong>Same 31-step pattern, different strengths of attraction.</strong> At Im(c) = 0.10108, charm, tau, and bottom approach cycles on the same tracked period-31 branch. Top approaches a fixed point.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Particle</th><th scope="col">Input mass</th><th scope="col">Small deviation remaining after one 31-step return</th></tr></thead>
+<tbody><tr><th scope="row">Charm</th><td>1.270 GeV</td><td>93%</td></tr>
+<tr><th scope="row">Tau</th><td>1.777 GeV</td><td>70%</td></tr>
+<tr><th scope="row">Bottom</th><td>4.180 GeV</td><td>11%</td></tr></tbody></table></div>
+<p>The tracked window spans equivalent input masses of <strong>1.154–18.851 GeV</strong> at Im(c) = 0.10108 and <strong>3.612–6.069 GeV</strong> at Im(c) = 0.10000. At the latter value, only bottom’s mass falls inside the window.</p>
+<p>These are results of the chosen Julia parameter mapping. The percentages measure local contraction near each mapped cycle. <a href="bottom-sweep/generations/mass-slice/index.html">See the full nine-particle comparison and window plot</a>.</p>
+</section>
+<h2>The top field crosses an attraction boundary</h2>
+<div class="table-wrap"><table><thead><tr><th>Rule</th><th>Top c</th><th>Fixed-point multiplier</th><th>Escape step from z = 0</th><th>Samples at cap</th></tr></thead><tbody><tr><th scope="row">Full rule</th><td>-0.740572919+0.1000000i</td><td>0.998135341 · Attracting</td><td>Held through 65,536</td><td>29.94%</td></tr><tr><th scope="row">Mass only</th><td>-0.740572919+0.1000000i</td><td>0.998135341 · Attracting</td><td>Held through 65,536</td><td>29.94%</td></tr><tr><th scope="row">Charge magnitude only</th><td>-0.750000000+0.1000000i</td><td>1.007455107 · Repelling</td><td>33</td><td>0.00%</td></tr><tr><th scope="row">Shared parameter</th><td>-0.750000000+0.1000000i</td><td>1.007455107 · Repelling</td><td>33</td><td>0.00%</td></tr></tbody></table></div>
+<p>At Im(c) = 0.1, the boundary is Re(c) = -0.7424557266. The crossing occurs at a log-mass coefficient of 0.0014404981, compared with 0.0018000 in the atlas. At the boundary the multiplier has magnitude one. Below one, nearby orbits contract toward the fixed point. The right plot separately measures the finite-step cap occupancy.</p>
+<p>Bottom is a useful control. Its capped fraction rises from 1.31% under the full rule to 16.73% under mass only. The mass-only fixed-point multiplier is 1.001016, above one. Its mass-only critical orbit approaches a period-31 cycle. A 65-digit numerical refinement gave multiplier 0.984487659, return residual 1.0e-65, and shortest earlier return distance 0.082.</p>
+<p>On the same 640 × 360 grid at 32,768 steps, 16.55% of the mass-only bottom field remains at budget, compared with 0.00% under the full rule. <a href="bottom-cap-sweep.csv" download>Download the budget comparison</a>.</p>
+<p><a href="bottom-sweep/index.html">Open the bottom parameter sweep and assignment audit</a>.</p>
+<a href="top-sweep.webp" target="_blank" rel="noopener"><img src="top-sweep.webp" alt="Coefficient sweep showing the fixed-point multiplier and capped fraction, with the exact boundary marked."></a>
+<h3>Where the nine parameters sit</h3>
+<p>The dashed path holds Im(c) fixed and moves from the shared anchor to the top value. The gold curve is the unit-multiplier boundary. All nine points use the common orientation.</p>
+<a href="parameter-plane.webp" target="_blank" rel="noopener"><img src="parameter-plane.webp" alt="Zoom of the complex parameter plane with the nine particle values and the top path crossing the gold boundary."></a>
+<h3>Sensitivity to the imaginary anchor</h3>
+<div class="table-wrap"><table><thead><tr><th>Im(c)</th><th>Log-mass coefficient at crossing</th></tr></thead><tbody><tr><td>0.090</td><td>0.0011655</td></tr><tr><td>0.095</td><td>0.0012993</td></tr><tr><td>0.100</td><td>0.0014405</td></tr><tr><td>0.105</td><td>0.0015891</td></tr><tr><td>0.110</td><td>0.0017452</td></tr><tr><td>0.115</td><td>0.0019087</td></tr></tbody></table></div>
+<p>Visual mapping | The rules assign parameters to the recorded masses and charges. Each overlay uses 2,048 × 1,152 starts. The sweep uses a 640 × 360 comparison grid. Capped samples record finite-time survival. The fixed-point calculation supplies a distinct local stability test.</p>
+<script>
+const data = {"stats": {"1": {"aligned": {"full": {"overlap": 0.6638533626003353, "caps": [0.0, 0.0, 0.0]}, "mass": {"overlap": 0.7081225140826587, "caps": [0.0, 0.0, 0.0]}, "charge": {"overlap": 0.7360693952570941, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 1.0, "caps": [0.0, 0.0, 0.0]}}, "signed": {"full": {"overlap": 0.3007084932791883, "caps": [0.0, 0.0, 0.0]}, "mass": {"overlap": 0.2917357391665366, "caps": [0.0, 0.0, 0.0]}, "charge": {"overlap": 0.31749025567613226, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 0.3489932417336908, "caps": [0.0, 0.0, 0.0]}}}, "2": {"aligned": {"full": {"overlap": 0.8314350797266514, "caps": [0.0, 4.916720920138889e-05, 0.0]}, "mass": {"overlap": 0.8865714209161574, "caps": [0.0, 4.916720920138889e-05, 0.0]}, "charge": {"overlap": 0.7360693952570941, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 1.0, "caps": [0.0, 0.0, 0.0]}}, "signed": {"full": {"overlap": 0.4712956052776096, "caps": [0.0, 4.916720920138889e-05, 0.0]}, "mass": {"overlap": 0.5036718240559607, "caps": [0.0, 4.916720920138889e-05, 0.0]}, "charge": {"overlap": 0.31749025567613226, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 0.3489932417336908, "caps": [0.0, 0.0, 0.0]}}}, "3": {"aligned": {"full": {"overlap": 0.879474868798945, "caps": [0.00026151869032118056, 0.2994350857204861, 0.013080173068576388]}, "mass": {"overlap": 0.9040545657076696, "caps": [0.0013554890950520833, 0.2994350857204861, 0.16726726955837673]}, "charge": {"overlap": 0.7360693952570941, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 1.0, "caps": [0.0, 0.0, 0.0]}}, "signed": {"full": {"overlap": 0.5717425709750886, "caps": [0.00026151869032118056, 0.2994350857204861, 0.013080173068576388]}, "mass": {"overlap": 0.5876525782991631, "caps": [0.0013554890950520833, 0.2994350857204861, 0.16726726955837673]}, "charge": {"overlap": 0.31749025567613226, "caps": [0.0, 0.0, 0.0]}, "shared": {"overlap": 0.3489932417336908, "caps": [0.0, 0.0, 0.0]}}}}, "rules": {"full": ["Full rule", "Log mass shifts Re(c). Charge magnitude shifts Im(c)."], "mass": ["Mass only", "Log mass shifts Re(c). Im(c) stays at the anchor."], "charge": ["Charge magnitude only", "Charge magnitude shifts Im(c). Re(c) stays at the anchor."], "shared": ["Shared parameter", "All particles start with the same c."]}, "legend": {"1": [["Electron", "0.511", "-1", -3, "#00B5FF"], ["Up", "2.16", "2/3", 2, "#82FF0E"], ["Down", "4.70", "-1/3", -1, "#FF5710"]], "2": [["Muon", "105.66", "-1", -3, "#244DFF"], ["Charm", "1270", "2/3", 2, "#00FA55"], ["Strange", "93.5", "-1/3", -1, "#FF0D35"]], "3": [["Tau", "1776.9", "-1", -3, "#952CFF"], ["Top", "172690", "2/3", 2, "#00CEAA"], ["Bottom", "4180", "-1/3", -1, "#F21487"]]}};
+const get = id => document.getElementById(id);
+const percent = x => x === null ? "No selected pixels" : (100*x).toFixed(2)+"%";
+function update() {
+  const genre = get("gen").value, sign = get("sign").value, view = get("view").value;
+  const labels = data.legend[genre];
+  get("legend").replaceChildren(...labels.map(([name,mass,charge,turns,color]) => {
+    const item=document.createElement("span"), chip=document.createElement("span");
+    chip.className="chip"; chip.style.background=color; item.append(chip);
+    item.append(name+" · "+mass+" MeV · q "+charge+" · "+turns+" turns");
+    return item;
+  }));
+  for (const position of ["left","right"]) {
+    const rule=get(position+"-rule").value, info=data.stats[genre][sign][rule];
+    const filename=["g"+genre,sign,rule,view].join("-")+".webp";
+    get(position).src=filename;
+    get(position+"-link").href=filename;
+    get(position+"-description").textContent=data.rules[rule][1];
+    get(position+"-metrics").textContent="Three-way overlap "+percent(info.overlap)+" · At cap "+labels.map((row,i)=>row[0]+" "+percent(info.caps[i])).join(", ");
+  }
+}
+for(const id of ["gen","sign","view","left-rule","right-rule"]) get(id).addEventListener("change",update);
+update();
+</script>
+</body>
+</html>

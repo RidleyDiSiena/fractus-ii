@@ -9,4 +9,9 @@ Prepared 6 December 2026 for local release review.
 - The clock sections distinguish phase accumulation in a supplied metric from a law to be derived. Appendix K records the flavor-wall holdouts, scope of exclusion, alternatives and prior work.
 - The W boundary passage separates real W branching fractions from virtual weak exchange. The focused schematic, tau cutaway and weak bridge are linked from the manuscript and Guided Tour.
 - The four-stop Guided Tour follows tau decay, the Mirror Fold, Julia palettes and cutaways, and the period-31 basin comparison. The site includes focused Julia and QCD views, their displayed comparison data and supporting reports. The Availability page lists the extended archives.
-- The PDF is an illustrated Version 8 reading copy with static figures and equations. Web companions supply interactive controls. The bundled recording is the published Version 7 reading.
+- The PDF is an illustrated Version 8 reading copy with static figures and equations. Web companions supply interactive controls.
+
+## Website update · December 7, 2026
+
+- Restored the full Julia archive, original Quaternion Lab, and 3D surface viewers.
+- Removed the Listen option and Version 7 MP3 from the current site.

@@ -1,0 +1,19 @@
+real_c,imaginary_c,particle_rule_assignments,critical_escape_step,refined_period,cycle_multiplier
+-0.7505248423797575,0.1024,electron full,31,,
+-0.7505248423797575,0.1,electron mass,32,,
+-0.75,0.1024,"electron charge, muon charge, tau charge",31,,
+-0.75,0.1,"electron shared, muon shared, tau shared, up charge, up shared, down shared, charm charge, charm shared, strange shared, top charge, top shared, bottom shared",33,,
+-0.7463569609085683,0.1024,muon full,130,,
+-0.7463569609085683,0.1,muon mass,169,,
+-0.7441506066227509,0.1024,tau full,316,,
+-0.7441506066227509,0.1,tau mass,408,,
+-0.7493979832479283,0.1,"up full, up mass",36,,
+-0.7487902238557157,0.0976,down full,34,,
+-0.7487902238557157,0.1,down mass,65,,
+-0.75,0.0976,"down charge, strange charge, bottom charge",33,,
+-0.7444131533022793,0.1,"charm full, charm mass",156,,
+-0.7464525391004294,0.0976,strange full,68,,
+-0.7464525391004294,0.1,strange mass,278,,
+-0.7405729190588928,0.1,"top full, top mass",,1,0.998135341159052
+-0.7434818826928049,0.0976,bottom full,219,,
+-0.7434818826928049,0.1,bottom mass,,31,0.9844876591409646
