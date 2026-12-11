@@ -9,7 +9,7 @@
   "website_entry": "index.html",
   "guided_tour": "tour.html",
   "reading_sha256": "7ef0217313d18964351d683d0f6dcafc8f13f17bdcc37ff0c7c71c3403fbac32",
-  "illustrated_pdf_sha256": "acbcee323b720e89e60439a75eb4fceb2eac235859783e0b0296b31d6db30c98",
+  "illustrated_pdf_sha256": "080b0151c5d7b2ef119ef0dafba8099b40a55a0edaafb9d9ec5bbebe7a1bcd3a",
   "julia_archive": "assets/julia/index.html",
   "quaternion_lab": "assets/julia/experiments/volume-lab/index.html"
 }
