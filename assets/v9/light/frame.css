@@ -1,0 +1,63 @@
+/* Independent figures are also readable on their own. */
+:focus-visible{outline:3px solid #ffbd79;outline-offset:3px}
+[hidden]{display:none!important}
+button,label,select,output{max-width:100%}
+video{height:auto}
+#previewData{max-width:900px;margin:auto;padding:16px}
+#previewData img{display:block;width:100%;height:auto;margin-bottom:12px;border-radius:10px}
+#previewData p{margin:.45em 0}
+#previewData button{background:#88ebdf;color:#0d1c28;font-weight:600}
+[data-lab="waves"] #scope{padding:8px 14px;margin:0;color:#ffd494;font-size:15px;font-weight:550}
+html.embedded body{display:flow-root;margin:0 auto!important;padding:14px!important;box-sizing:border-box}
+.embedded header,.embedded footer,.embedded body>h1:not([id]),.embedded .full-only{display:none!important}
+.embedded[data-lab="orientation"] header{display:flex!important}
+.embedded[data-lab="orientation"] header :is(strong,.buttons:last-child){display:none}
+.embedded[data-lab="orientation"] article,.embedded[data-lab="electron-map"] main .section,.embedded[data-lab="electron-map"] .tags{display:none}
+.embedded[data-lab="collision"] section:nth-of-type(n+2),.embedded[data-lab="spin"] details{display:none}
+.embedded[data-lab="turns"] :is(.media,.read,details),.embedded[data-lab="one-loop"] :is(.films,.essay,details){display:none}
+.embedded[data-lab="turns"] .below{padding-bottom:0}
+.embedded[data-lab="waves"]:not(.rates) #info~*,.embedded.rates[data-lab="waves"] body>:not(#chances){display:none}
+.embedded[data-lab="waves"] #chances{margin-block:0}
+.embedded[data-lab="waves"] #info{margin-bottom:0}
+.embedded[data-lab="waves"] #mode{margin-top:0}
+.embedded:is([data-lab="current"],[data-lab="compactness"]) #note~*,.embedded:is([data-lab="twos"],[data-lab="closing"],[data-lab="curled"]) details{display:none}
+.embedded :is(#screen,#viewer){max-width:100%}
+.embedded :is([id="screen"]) + article{display:none}
+.embedded :is([id="screen"]) {width:100%}
+.embedded :is(main:has(#stage)){padding:0}
+.embedded #previewData{padding:0}
+.embedded[data-lab="storyboard"] #bottom a{display:none}
+.embedded video{height:auto}
+.embedded[data-lab="spin"] main{margin-block:0}
+.embedded[data-lab="spin"] canvas{max-height:none}
+.embedded[data-lab="collision"] section{padding-bottom:0}
+@media(max-width:660px){
+ html.embedded body{padding:10px!important;width:100%!important}
+ :is([data-lab="compactness"],[data-lab="current"],[data-lab="curled"],[data-lab="orientation"],[data-lab="closing"],[data-lab="twos"]) nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ [data-lab="waves"] #mode{gap:6px}
+ [data-lab="waves"] #mix>div{flex-wrap:wrap}
+ [data-lab="waves"] #mix>div label{width:100%}
+ [data-lab="waves"] section{overflow:auto}
+ [data-lab="waves"] .rate-grid>div{overflow-x:auto}
+ [data-lab="waves"] #chances .rate-grid{grid-template-columns:minmax(0,1fr)}
+ [data-lab="spin"] .row button{white-space:normal}
+ [data-lab="spin"] main{grid-template-columns:minmax(0,1fr)}
+ [data-lab="turns"] #layers label{flex-wrap:wrap}
+ [data-lab="turns"] #scenes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ :is([data-lab="loop-dynamics"],[data-lab="droplet"],[data-lab="birth"]) #stage{min-width:0;touch-action:pan-y pinch-zoom}
+ :is([data-lab="loop-dynamics"],[data-lab="droplet"],[data-lab="birth"]) #screen label{min-width:0}
+ [data-lab="loop-dynamics"] .case{grid-template-columns:minmax(0,1fr)}
+}
+
+.insetNote{display:none}
+.embedded .insetNote{display:block;margin:0;font-size:14px;color:#b8cfdf}
+[data-lab="positronium"] video{aspect-ratio:1200 / 680}
+.embedded[data-lab="orientation"] #pair{max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:680px){
+ .embedded[data-lab="orientation"] #pair{grid-template-columns:minmax(0,1fr);max-width:455px}
+ [data-lab="one-loop"] .controls label{gap:6px;flex-wrap:wrap}
+ [data-lab="one-loop"] .controls label input{width:80px}
+ [data-lab="one-loop"] :is(footer,header,header div){flex-wrap:wrap}
+ [data-lab="one-loop"] .slice .heading{flex-wrap:wrap}
+ [data-lab="orientation"] #pair{grid-template-columns:minmax(0,1fr)}
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-lab="droplet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The closing droplet · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#060c14;color:#f3f7ff;font:17px/1.54 system-ui,sans-serif;--ice:#76e3fc;--sub:#afc4db;--rule:#24384f}
+body{margin:0}main{max-width:1360px;padding:16px 3vw 70px;margin:auto}h1,h2{line-height:1.14;letter-spacing:-.03em}h1{font-size:clamp(1.5rem,3.4vw,2.85rem);margin:0}h2{margin:1.6em 0 .45em}a{color:var(--ice);text-underline-offset:4px}p{color:var(--sub);max-width:82ch}strong{color:#fff}
+header,nav,.bar,.tools,footer{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}header{justify-content:space-between;padding:10px 0 20px}nav{gap:1em;font-size:.93rem}button,select,.save{font:inherit;font-size:.9rem;color:#d5e8ff;background:#101f32;border:1px solid #29415c;border-radius:8px;padding:.47rem .85rem;cursor:pointer;text-decoration:none}
+button:hover,.save:hover,button[aria-pressed=true]{border-color:var(--ice);color:#fff}button[aria-pressed=true],#play{background:#a7edff;color:#041729;font-weight:700}button:focus-visible,a:focus-visible{outline:3px solid #ffa64d}input{accent-color:var(--ice);cursor:pointer}
+#screen{width:min(100%,114vh);margin:auto;scroll-margin:10px}
+#stage{width:100%;display:block;touch-action:pan-y}#time{flex:1;min-width:125px}#play{width:6em}output{font-variant-numeric:tabular-nums;color:#fff}
+.bar{padding:.56rem 0}.tools{justify-content:space-between;border-block:1px solid var(--rule);padding:.7em 0}.tools,.hint,small{color:var(--sub);font-size:.9rem}#stops{display:flex;gap:6px;flex-wrap:wrap}#stops button{font-size:.82rem;padding:.35rem .6rem}#text{margin:.6em 0;font-size:1rem}#chapter{justify-content:center}
+article{max-width:1100px;margin:auto}#lab{padding:1em 0;border-block:1px solid var(--rule)}#probe{width:100%;margin:0}
+.case{display:grid;align-items:center;grid-template-columns:170px auto 195px;gap:16px;padding:9px 0;font-variant-numeric:tabular-nums}.case output{font-size:.9em}canvas.strip{width:100%;height:45px}
+.gallery{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}.gallery button{padding:0;overflow:hidden;text-align:left}.gallery span{display:block;padding:12px}.gallery img{width:100%;display:block}
+footer{gap:1em;border-top:1px solid var(--rule);margin-top:2em;padding-top:1.4em}summary{cursor:pointer;color:var(--ice)}details{margin:1.4em 0}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:10px 12px 44px}nav{font-size:.83em}.gallery{grid-template-columns:1fr}.case{grid-template-columns:1fr auto;gap:3px}.case canvas{grid-row:2;grid-column:1/-1}button,select,.save{font-size:.8rem;padding:.4em .5em}#chapter{gap:.3rem}.bar{gap:.4rem}#stage{min-width:680px}.scroll{overflow:auto}#time{order:5;flex-basis:100%}}
+</style><link rel="stylesheet" href="../frame.css">
+<section id="previewData"><img width="1440" height="810" loading="lazy" src="escape.png" alt="Paired scalar field sections with a comparison over model time"><button>Load interactive comparison · 23 MB</button><p>These are sections of a scalar field. A glow can last for the whole run without remaining stable forever.</p></section><main hidden>
+<header><h1>The closing droplet</h1><nav><a href="#gallery">Scenes</a></nav></header>
+<section id="screen">
+<div class="bar" id="chapter"><button id="c0">01 · Separation</button><button id="c1">02 · Tension</button><button id="c2">03 · Equal energy</button><button id="c3">04 · Escape</button></div>
+<div class="scroll"><canvas id="stage" width="1440" height="810" aria-label="Synchronized field sections, complex probes and energy histories. Detailed interpretation follows."></canvas></div>
+<div class="bar">
+<button id="play">Pause</button><button id="prev" aria-label="Previous sample">−1</button><button id="next" aria-label="Next sample">+1</button>
+<input aria-label="Model time" id="time" type="range" min="0" max="120" value="0"><output id="clock"></output>
+<select aria-label="Playback speed" id="speed"><option value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+</div>
+<div class="tools"><div id="stops"></div><a class="save" id="save" href="#" download="droplet-still.png">Save still</a></div>
+<div class="bar"><label>Compare <select id="variant"></select></label>
+<label>View <select id="layer"></select></label></div>
+<p id="text"></p><p class="insetNote">This is an initially prepared scalar configuration. The color shows its internal phase.</p>
+</section>
+<article>
+<h2>What holds the edge out?</h2>
+<p>Field tension pulls the edge inward. A trapped internal turn can resist that pull. Watch <a href="#escape">Escape</a> to see what happens when the surrounding field can carry the turn away. Both sides start with the same energy and the same amount of rotation. After 80 model time units, one keeps <strong>98.2%</strong> of its energy close. The other keeps <strong>0.48%</strong>.</p>
+<p>These are computed sections through three-dimensional scalar fields. The first scene starts with two connected lobes already turning in opposite senses. The later scenes are separate preparations. They test how a shape holds up once alone. None demonstrates permanent confinement, electric charge or electron spin.</p>
+<h2 id="gallery">Play a comparison</h2>
+<div class="gallery">
+<button id="g0"><img loading="lazy" src="bridge.png" alt="Separated cores beside a reconnected pair"><span>▶ 01 &nbsp; Remove the outward flow</span></button>
+<button id="g1"><img loading="lazy" src="ring.png" alt="Ring crossings beside a collapsing wall"><span>▶ 02 &nbsp; Follow the ring and the wall</span></button>
+<button id="g2"><img loading="lazy" src="turn.png" alt="Two different paths across the complex plane"><span>▶ 03 &nbsp; Turn or change amplitude</span></button>
+<button id="g3"><img loading="lazy" src="escape.png" alt="A shrinking core beside a persistent one"><span>▶ 04 &nbsp; Open an escape channel</span></button>
+</div>
+<p class="hint">Still frames for <a href="bridge.png">separation</a>, <a href="ring.png">tension</a>, <a href="turn.png">equal energy</a> and <a href="escape.png">escape</a>.</p>
+<h2>How to read the motion</h2>
+<p><strong>Upper sections.</strong> Color follows the field angle, with a glow from local energy. Choose energy alone to follow weaker waves on a logarithmic scale. In Escape, choose the second field to see what carries the turn out. The white outline in the default view of Separation tracks amplitude 0.5. A dimmer bridge can still connect the sides.</p>
+<p><strong>Lower circles.</strong> Each dot samples the field near the luminous marker above. Right and left probes trace opposite paths in the first scene. The axes give real and imaginary parts. Going around the circle changes the field’s internal angle. It implies no spinning surface. Distances beyond 1.5 are clipped. The earlier trail fades over 11.2 time units.</p>
+<p><strong>Curves.</strong> Cyan counts energy relative to its starting total. In Separation we count within 7 of each moving center, limited to its own half. Gold gives the strongest field amplitude across the central plane. Elsewhere the dashed circle marks radius 8. Gold tracks the number of vortex rings, the energy beyond 16, or the fraction of the initial internal rotation Q inside 8. Overlapping curves can appear white.</p>
+<p>Try <a href="#turn">Equal energy</a> and select the compression test. The squeezed core expands again and sheds some energy. In <a href="#escape">Escape</a>, halve the coupling to slow the loss, or choose a wave threshold from the Compare menu. Try 0.45 and 0.50 at time 80. The turning rate starts at 0.52. Time and length use model units throughout.</p>
+<footer><a href="../loop-dynamics/index.html">After the waves</a><a href="../one-loop/index.html#join">One loop, two crossings</a><a href="../turns/index.html#interference">The incoming pulses</a><a href="../../../../light.html">Light chapter</a></footer>
+</article></main>
+<script src="../waves/fields.js"></script><script src="../turns/light.js"></script><script src="../one-loop/model.js"></script>
+
+<script src="../frame.js"></script></html>

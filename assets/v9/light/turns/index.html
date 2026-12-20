@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-lab="turns">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can light leave two charges behind? · Fractus</title>
+<link rel="stylesheet" href="turns.css">
+<link rel="stylesheet" href="../frame.css"></head>
+<body>
+<header>
+<a class="small" href="../../../../light.html">Fractus &nbsp; / &nbsp; Light and matter</a>
+<div><a href="../waves/index.html#pair">Original wave guide</a><a href="../storyboard/index.html#4">Storyboard</a></div>
+</header>
+<h1>Can light leave two charges behind?</h1>
+<p class="sub">Two waves, a vanishing point and a pair of opposite turns. Follow the calculation, then try the step we have to put in by hand.</p>
+<nav id="scenes" aria-label="Choose an animation"></nav>
+<main>
+<section class="viewer" id="viewer" aria-label="Animation and controls">
+<div class="stage" id="stage">
+<canvas id="screen" width="1440" height="810" role="img" aria-label="Calculated fields with two synchronized readings">Enable JavaScript for the field calculations.</canvas>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+</div>
+<div id="mobile"><strong></strong><span></span></div>
+<div class="rail">
+<button id="play" class="primary">Play</button>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option></select>
+<input type="range" id="seek" aria-label="Scene progress" min="0" max="10000" value="0">
+<output for="seek" id="progress"></output>
+<select id="repeat" aria-label="After this scene"><option value="all">Play all</option><option value="loop">Loop scene</option><option value="once">Play once</option></select>
+<button id="expand" title="Toggle full screen" aria-label="Toggle full screen">⛶</button>
+</div>
+<div class="marks" id="moments" aria-label="Jump to a moment"></div>
+<div id="layers"></div>
+</section>
+<div class="below"><p id="hint"></p><button id="next"></button></div>
+<section class="read">
+<div><span class="small" id="kind"></span><h2 id="question"></h2><p id="meaning"></p></div>
+<div><span class="small">Try it</span><h2 id="try"></h2><p id="experiment"></p></div>
+</section>
+<section class="media">
+<h2>Play a scene or open a still image</h2>
+<p><a id="save" href="#" download="frame.png">Save this frame</a></p>
+<div id="strip"></div>
+</section>
+<details id="calculation"><summary>What each drawing means</summary>
+<p><b>1 · The light.</b> Two classical modes use the <a href="../waves/index.html#rotating-pair">waves guide’s</a> transverse fields. Blue shows E and gold shows cB. The component fields are drawn separately, even during overlap. They can pass straight through one another in vacuum Maxwell theory. The two dials look along the same axis at probes 1½ wavelengths on either side. The ring axes and timing are illustrative. A single photon has no measured classical arrow.</p>
+<p>For two real, head-on photons of 800 keV each, 1,600 keV is available in the center of momentum. The free-pair threshold is about 1,022 keV. Quantum electrodynamics allows the process, and the <a href="../waves/index.html#chances">incoming polarizations affect its strength</a>. The electron and positron each carry spin ½. No vortex in this study accounts for that spin.</p>
+<p><b>2 · The two moving shapes.</b> Start a separate experiment in two dimensions. At each point take the two numbers in a complex value and read them as a length and angle. Here sech(s) = 1 / cosh(s) and h = sech(0.75).</p>
+<pre>ψ₁ = h − sech(x − t) + i(0.29y + 1)
+ψ₂ = h − sech(x + t) + i(0.29y − 1)
+ψ  = ψ₁ + ψ₂</pre>
+<p>Both are exact solutions of the scalar wave equation at unit speed. Each pulse translates in x while its imaginary part is linear in y. This local example extends indefinitely and has a background. Its length and time have no assigned units. The time control slows down near the zeros. Neither pulse vanishes individually in the displayed strip. Where they add, zero requires y = 0 and a crossing of the white curve with zero.</p>
+<p>At t = −0.75 a zero appears at x = 0. Two zeros separate, reach x = ±0.75 at t = 0, then reunite at t = 0.75. Bright bands mark equal steps in phase and log amplitude. The colors record phase. Each dotted circle has radius 0.31. The two dots sample matching points on the rims. Their complex paths share an automatically adjusted scale. Encircling the origin once counts as one turn, with counterclockwise positive. When a rim hits a zero, the count is undefined. <a href="https://arxiv.org/abs/1807.01027">Optical phase singularities in random waves</a> give a related experiment with a different setup.</p>
+<p><b>3 · A curled coordinate.</b> At every point on each large ring, place a small perpendicular circle. The white thread sits at angle arg ψ on that circle. For visibility the small radius is proportional to |ψ| / (0.215 + |ψ|). The dashed circles are projections. Every wrap is calculated from the same field as in scene 2. The construction explores how an internal angle could look as a curled dimension. It supplies no evidence that space has this extra direction. A phase on a circle also differs from the <a href="../storyboard/index.html#5">three-component magnetic monopole comparison</a>.</p>
+<p><b>4 · The Julia lens.</b> Hold the split pattern at t = 0. On both sides use w₀ = 1.6 ψ, then repeatedly square and add i. Each field zero maps to 0 → i → −1+i → −i → −1+i. Fine branches come from <a href="https://www.math.uci.edu/~vmm/Fractal/julia/index.html">Julia iteration</a>. We estimate distance to the boundary using the derivative of the iterates and finite escape time. The two windows zoom about the zeros separately. They have matching detail because ψ(−x,y) = ψ(x,y). The left and right color palettes are deliberate. The pattern adds no new dynamics.</p>
+<p><b>5 · What a quarter-turn can do.</b> Retain only the positions and winding signs. Replace the actual phases with two ideal point vortices in a plane. Write z = x + iy and v = arg(z − 0.75) − arg(z + 0.75). Start with the gradient of v. Turn every vector clockwise by α. At 90° the arrows follow the gradient of log |(z − 0.75)/(z + 0.75)|. Across any circle enclosing just one center the signed outward flux divided by 2π is ±sin α. The signed counterclockwise circulation divided by 2π is ±cos α. The vectors diverge at the centers. Traces follow the instantaneous directions with decorative light moving along them. Their brightness and speed carry no energy information.</p>
+<p>This mathematical rotation introduces a source and a sink. It supplies neither the force for the turn nor a three-dimensional electric charge. Smooth, source-free electromagnetism gives zero net electric flux through every closed surface. An alternative to the charged electron field would have to explain precisely where this changes.</p>
+<p><b>6 · The endpoint.</b> Now assume a unit source and its opposite in three dimensions. The lines follow the summed Coulomb field at each separation. Moving highlights indicate direction. The spheres are imaginary and the two radial dials indicate the sign of enclosed charge. <a href="https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law">Gauss’s law</a> fixes the flux. Each frame is a static comparison, omitting motion, retardation, radiation and magnetic moments. In QED each excitation carries charge and either alone cannot decay entirely into light. Their neutral combination can annihilate.</p>
+</details>
+</main>
+<footer><a href="../storyboard/index.html#6">The missing step</a><a href="../../../../light.html">Light chapter</a></footer>
+<script src="../waves/fields.js"></script><script src="light.js"></script><script src="captions.js"></script><script src="controls.js"></script>
+<script src="../frame.js"></script></body></html>

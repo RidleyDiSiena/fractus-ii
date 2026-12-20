@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script defer src="../embed.js"></script>
+<title>Which way does the electron go? · Fractus II · Version 9 draft</title>
+<link rel="stylesheet" href="../model.css">
+<style>
+.bar{position:relative;height:20px;display:flex;border-radius:4px;overflow:hidden;margin-top:7px;background:#2c4356}
+.bar i{display:block;background:currentColor}
+.bar::after{content:"";position:absolute;width:1px;height:28px;margin-top:-4px;left:50%;background:white}
+.axes{display:flex;justify-content:space-between;margin-top:16px;font-size:13px;color:var(--muted)}
+.axes span{width:48%;text-align:right}
+.axes span:first-child{text-align:left}
+</style></head>
+<body><main>
+<header>Fractus II · Version 9 draft · Calculated comparison</header>
+<h1>Which way does the electron go?</h1>
+<p>Start with negative muons at rest, all polarized the same way. Choose an electron energy. How many electrons emerge in the half of the sky toward the muon spin?</p>
+<label for="energy">Share of maximum energy <output for="energy" id="level">80%</output></label>
+<input type="range" min="10" max="99" value="80" id="energy">
+<nav aria-label="Sample energies"><button data-energy="25">25%</button><button data-energy="50">50%</button><button data-energy="80">80%</button><button data-energy="95">95%</button></nav>
+<div class="axes"><span>← Toward the spin</span><span>Away from the spin →</span></div>
+<div class="output teal"><strong>Ordinary weak decay <b id="normal"></b></strong><div class="bar"><i id="bar1"></i></div></div>
+<div class="output gold"><strong>Sideways direction lost <b id="random"></b></strong><div class="bar"><i id="bar2"></i></div></div>
+<small>Color shows the share toward the spin. The white tick marks an even split. Both models have the same energy spectrum.</small>
+<p aria-live="polite" id="comment" class="readout"></p>
+<details><summary>How to reproduce the comparison</summary>
+<p>The first row is the tree-level weak contact calculation. It neglects final masses and radiation. Write x for the selected energy fraction and v for the cosine of the electron angle to the negative muon’s spin. The angular density at fixed x is (1 + sv)/2. Its integral from 0 to 1 is ½ + s/4. The usual slope s is (1 − 2x)/(3 − 2x). <a href="https://arxiv.org/abs/1112.3606">TWIST measured the charge-conjugate spectrum</a>, with the opposite sign convention for the asymmetry.</p>
+<p>In the second row, rotate the electron and electron antineutrino together through a uniformly random angle about their total momentum, preserving their energies and the muon neutrino recoil. This is an extra rule for comparison. Averaging the rotated directions removes the transverse correlation. Integrating over the unobserved recoil adds the following term to s, with r the pair’s squared invariant mass divided by the muon mass squared.</p>
+<p>24(1 − x) / [x³(3 − 2x)] × ∫₀ˣ r(x − r)² / (1 − r)² dr</p>
+<p>We integrate numerically using 1,024 equal intervals and Simpson’s rule. At x = 0.8 the two slopes are −0.42857 and +0.18648. This exercise predicts idealized fractions. There is no detector fit or measured emission order here.</p>
+</details>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+function toward(x) {
+  const n=1024, step=x/n;
+  let integral=0;
+  for(let j=1;j<n;j++){
+    const r=j*step;
+    integral+=(j%2?4:2)*r*((x-r)/(1-r))**2;
+  }
+  integral*=step/3;
+  const slope=(1-2*x)/(3-2*x), delta=24*(1-x)*integral/(x**3*(3-2*x));
+  return [50+25*slope,50+25*(slope+delta)];
+}
+const energy=byId('energy'), presets=document.querySelectorAll('[data-energy]');
+function draw(){
+  const [a,b]=toward(+energy.value/100);
+  byId('level').value=energy.value+'%';
+  byId('normal').textContent=a.toFixed(1)+'%';
+  byId('random').textContent=b.toFixed(1)+'%';
+  byId('bar1').style.width=a+'%';
+  byId('bar2').style.width=b+'%';
+  for(const btn of presets)btn.setAttribute('aria-pressed',btn.dataset.energy===energy.value);
+  byId('comment').textContent=a===50?'Ordinary decay gives an even split here. The altered rule still favors the spin side.':(a-50)*(b-50)<0?'The preferred side reverses. An energy measurement alone misses this change.':'Both rules favor the same side at this energy. Try 80% to separate them.';
+}
+energy.oninput=draw;
+for(const btn of presets)btn.onclick=()=>{energy.value=btn.dataset.energy;draw()};
+draw();
+</script></body></html>

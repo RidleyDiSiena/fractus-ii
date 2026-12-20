@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-lab="twos"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five twos · Fractus</title>
+<style>
+*{box-sizing:border-box}body{background:#08131f;color:#eff4fc;font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:1160px;padding:24px}
+header,nav,.time,.options{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.15;letter-spacing:-.04em;margin:12px 0}a,summary,.tag{color:#69e5d2}.tag{font-weight:700;font-size:13px;letter-spacing:.14em}
+p{margin:8px 0 16px;color:#c6d4e3}button,select{background:#14293d;color:inherit;font:inherit;border:1px solid #3b546b;border-radius:8px;padding:7px 11px;cursor:pointer}
+button:hover,select:hover{border-color:#69e5d2}#play{background:#69e5d2;color:#06141e;width:85px;font-weight:700}input{accent-color:#69e5d2;min-width:90px;flex:1;cursor:pointer}
+.time{margin:14px 0}output{font-variant-numeric:tabular-nums}#plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}svg{width:100%;height:auto;display:block}
+.options{margin:16px 0;gap:10px 16px}.options label{font-size:14px;color:#adbed1}select{display:block;margin-top:4px;font-size:16px;color:white}summary{cursor:pointer;font-weight:600}
+#guide{border-left:3px solid #ffbe78;padding-left:14px;color:#ffdbb6;margin:14px 0}details{border-top:1px solid #2c4256;padding:12px 0}
+@media(max-width:930px){#plates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:625px){body{padding:14px}#plates{grid-template-columns:1fr}.time{position:sticky;top:0;background:#08131f;padding:6px 0}.time input{order:4;flex-basis:100%}button{padding:6px 9px}}
+</style><link rel="stylesheet" href="../frame.css"></head><body>
+<header><a class="full-only" href="../../../../light.html">Light chapter</a><span class="tag">FRACTUS   /   ELECTRON STUDIES</span><a href="../electron-map/index.html">Electron map</a></header>
+<h1>Which twos belong together?</h1>
+<p>Follow the gold phase and the green frame. The same slider drives separate tests. Only the first, fourth and fifth panels use elapsed time directly. Angles show magnitudes, with counterclockwise advance for comparison.</p>
+<nav aria-label="Guided comparisons"><button id="half">Stop at half a cycle</button><button id="unlock">Hold the lab still</button><button id="remove">Remove the return sign</button><button id="beat">Mix energy signs</button><button id="reset">Reset</button></nav>
+<p id="guide" aria-live="polite"></p>
+<div class="time"><button id="play">Pause</button><input id="time" type="range" min="0" max="1000" value="0" aria-label="Fraction of one rest phase cycle"><output id="read"></output></div>
+<main id="plates"></main>
+<div class="options">
+<label>02 · Lab rotation<select id="turn"><option value="2">720°</option><option value="1">360°</option><option value="0">Held still</option></select></label>
+<label>03 · Laps per wave<select id="n"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label>03 · Transport sign<select id="sign"><option value="-1">−1 · reversed</option><option value="1">+1 · unchanged</option></select></label>
+<label>04 · State<select id="mix"><option value="0">Positive energy</option><option value="1">Both signs</option></select></label>
+<label>04 · pc / E<select id="b"><option value="0">0</option><option value="0.6">0.6</option><option value="0.8">0.8</option><option value="-0.8">−0.8</option></select></label>
+<label>06 · Response<select id="g"><option value="2">Dirac</option><option value="1">One stream</option><option value="2.00231930436118">Measured</option></select></label>
+</div>
+<details open><summary>What to watch</summary>
+<p>At halfway, the frame has come around once. The spinor in the rotated arm has the opposite sign, so its bright port goes dark. Hold the lab still. The frame keeps turning, but the port stays bright. The apparatus was synchronized by hand.</p>
+<p>In 03 the dot marks travel along a circle drawn at a common display size. Gold shows wave phase. For a single circuit to reproduce the full amplitude, the wave phase factor multiplied by the chosen transport sign must equal +1. Only the wave part is drawn. The sign is an input. A two-lap path on distinct strands need not close after its first lap.</p>
+<p>In 04, E is the positive energy magnitude. The mixed state starts purely left and is a formal Dirac solution. Changing momentum changes both its beat frequency and its amplitude. In 05 all three arrows show unit directions for the rest comparison. The gold direction is an added velocity hypothesis. The chiral currents have equal weights here.</p>
+<p>In 06 charge and energy moving together give 1 for every loop shape in the single-stream model. The measured excess over 2 is smaller than a pixel on this scale. Read the number above the bar. The bars compare magnetic moments at fixed charge, mass and spin.</p></details>
+<details><summary>Models and sources</summary><p><a href="https://davidhestenes.net/geocalc/pdf/ZBW_I_QM.pdf">Hestenes</a> · <a href="https://www.thesimpleuniverse.com/Articles/article-1997IsTheElectronAPhotonWithToroidalTopology.pdf">Williamson and van der Mark</a> · <a href="https://arxiv.org/pdf/1201.4169">Struyve</a> · <a href="https://arxiv.org/pdf/1806.01121">Sebens</a> · <a href="https://arxiv.org/pdf/2209.13084">Fan et al.</a></p></details>
+<script src="views.js"></script><script src="app.js"></script><script src="../frame.js"></script></body></html>

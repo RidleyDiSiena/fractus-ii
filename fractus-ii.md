@@ -6,7 +6,7 @@
 
 **Ridley DiSiena**
 
-*Version 8 · December 6, 2026*
+*Version 9 · Working draft for review · December 20, 2026*
 
 > *The depth was always there, folded and waiting.*
 
@@ -14,15 +14,23 @@
 
 ## Preface
 
-It is a thought experiment, not a finished theory. A dynamical law for the substrate remains to be written. The appendices use equations from established physics and worked models to test particular assumptions. What it offers is a single way of seeing, followed as far as it will go, with an honest account kept along the way of what it borrows from known physics, what it is guessing at, and what would still have to be proven before any of it counted as science.
+**What I don't know.** Why does every electron have that particular mass? Why three families of matter, with such different masses and the same electric charge for each of the three charged leptons? I can use the equations of modern physics to follow an electron with extraordinary precision. I can't start with the shape I'm imagining here and tell you those numbers.
+
+The question I keep coming back to is what happens along the way. When light makes a pair of charged particles, or a muon becomes an electron and two neutrinos, what carries on through the change? Could the motion be continuous even where the properties we measure come in quite definite steps?
+
+Fractus is a thought experiment. A dynamical law for the substrate remains to be written. The appendices use equations from established physics and worked models to test particular assumptions. What it offers is a single way of seeing, followed as far as it will go, with an honest account kept along the way of what it borrows from known physics, what it is guessing at, and what would still have to be proven before any of it counted as science.
 
 Read it as a lens to look through, not a claim to be believed.
 
-The main text is written to be listened to. Technical names, the formal mathematics, and the established research behind each idea are collected in the appendices at the end, so the argument can stay in plain language while anyone who wants the machinery can go and get it.
+I wrote this to be read aloud. The pictures are places to stop and try something. If you want the calculations, the appendices carry most of them. [Open questions](#open-questions) is my list of places to pick up the thread.
+
+**How much of this am I making up?** Quite a lot of the picture. I bring the questions and decide which hunch to follow. I think out loud with AI, including Claude and Codex. We go back and forth over the ideas, the papers, the equations, the programs, the pictures and these words. Sometimes a suggested question sounds like my own thought by the time I ask it back. Sometimes a result that sounds new is sitting in somebody else's paper.
+
+In the new experiments I've tried to tell you when we are looking at a measurement, a calculation in a model, an illustration or a guess. Ask what we gave the program before looking at what came out. I'm responsible for what I put here.
 
 One habit of this document deserves naming at the start, because it has a precedent. The patterns come first and the mechanisms come after. That is how the particle zoo itself was first organized: the hadrons were sorted into families by symmetry alone in 1961, one missing member was predicted from the pattern and then found, and the quarks were proposed afterward as the things that carried it. This document works the same way. It looks for the pattern and leaves the mechanism as a debt.
 
-A second habit should be named too, because it is a method and not a failing. To picture the shape at all, the mind has to render it with distance and time in it, because those are the only facilities it has. The rendering is then corrected against what is known: that light does not move through time, that there is no frame for it, that two entangled knots are not at a distance in the sense that matters. The jumping back and forth between the picture and the correction is how this document was written, and it is how every physicist works with a spacetime diagram. The pictures are scaffolding. The places where they fail are exactly where the fold is doing something the scaffold cannot hold.
+One hazard of drawing the universe is that I have to put distance and time into the drawing to see anything at all. A light ray in vacuum has zero spacetime interval along it, yet a clock on my desk can measure the time between sending out a pulse and getting it back. There is no rest frame for light. Two entangled particles can be very far apart even when their joint statistics resist a local explanation. Sometimes the thing that needs correcting is the drawing.
 
 ------------------------------------------------------------------------
 
@@ -97,13 +105,27 @@ Read the same structure at a coarser scale, at lower energy, and the single pass
 
 On this reading the forces were never created one by one. They are the same channel system seen at different depths, unified where the structure is fine and distinct where it is coarse.
 
-There is an established fact that favors this reading more than any other, and it is easy to miss because it is usually stated as mathematics. The force carriers are not put into physics by hand. They are forced into existence by a requirement. The requirement says the equations must not change if you rotate a certain internal label of a particle differently at every point in space, and the only way to satisfy that is to add something that compensates for the rotation. That compensating something is the force carrier. Each force has its own internal symmetry, and the size of that symmetry fixes how many carriers there are: one photon for electromagnetism, three carriers for the weak force before they mix, eight gluons for the strong force. Nothing about mass appears anywhere in this story. A pure symmetry demands that every carrier be massless.
+**Established physics.** Here is a piece of the mathematics that keeps me coming back to geometry. Suppose I choose a different set of internal directions here than you choose next door. To compare a particle’s orientation in the two places we need a rule for carrying it between them. In a gauge theory that rule involves a field. The symmetry tells us how the field must adjust when we change our labels. We still need equations for what the field does.
 
-The established construction introduces gauge fields to preserve the local symmetry. Fractus reads those fields as channels of a common geometry. That reading needs a geometry that recovers the measured symmetries and couplings.
+The [Standard Model](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf) gives us eight gluon fields, three weak fields and one hypercharge field. The Higgs field in the vacuum leaves the photon massless while the W and Z have mass. All that works with gauge symmetry intact in the underlying equations. Reading the fields as channels of a single shape is my conjecture.
 
-The strengths of the three forces are not constants either. Each changes with energy, and the three strengths approach one another at high energy. In the Standard Model alone they come close but do not quite meet. With additional particles added, they can meet at a single point. Whether they do is unknown, and it is one of the main arguments for physics beyond the catalog we have.
+The strengths we infer for the interactions change with energy too. With the usual unified normalization the three approach one another at high energy, missing an exact meeting in the Standard Model alone. Adding particles can change that outcome. Even a meeting would leave me asking what picked those particular channels.
 
-The kinship among the forces is not invented here. It is what unification physics already says. The particle of light and the particle that binds atomic nuclei really are siblings, built from the same mathematical construction with different symmetries attached. What this framework adds is only the geometric reading: that this structure is the channel system of one shape. To become physics rather than a picture, it would have to specify which symmetry sits underneath, and show why the particular family of forces we observe is the one that falls out. That debt is real and is recorded.
+What is hidden in that word “resolution”? A small turn around a folded direction could make some patterns costly to excite and leave others within easy reach. Physicists have built models in which this happens. The harder question is what chooses the turn. If I choose it to give me the forces I already know, I have put the answer into the fold. [Open questions](#open-forces) follows that problem through some of the attempts to solve it.
+
+### Who chose the turn? {#who-chose-the-turn}
+
+**Checked in a model.** Here is how easy it is to get an answer I like. Imagine carrying five internal directions once around a tiny circle. Three come back as they started. The other two come back reversed. A field connecting the two sets has to vary on the way round. That variation costs energy. At low energy we can miss those connections altogether.
+
+Count what’s left. In this example we get twelve light field directions, with precisely the symmetry pattern of the strong and electroweak interactions. That looked encouraging until we changed which way the five came back.
+
+[Try changing the resolution on both circles](assets/v9/matter/circle/index.html)
+
+Watch just one dashed link on each side. They brighten together, all the way from the coarsest view to the finest. The second circle leaves **sixteen** light directions. Even a perfect measurement of that one relative response would miss the difference.
+
+Then we let the turn itself settle. In this approximation the gauge field alone prefers **all twenty-four** directions light. [Kojima, Takenaga and Yamashita](https://arxiv.org/pdf/1608.05496v2) had already shown how selected matter fields and return conditions can change the answer. We used their one-loop potential and recovered the contrast between their cases 5 and 2. With the second choice the three-and-two split is favored.
+
+I can put the split in the turn. I can move the choice into what travels around the circle. What I would love to do is specify the contents for some other reason and find twelve waiting for me. [The next tests](#open-forces) include what this circle still owes us for the photon and for gravity.
 
 ### The fourth color
 
@@ -369,15 +391,29 @@ A particle with mass is not an object placed into space. In this picture it is a
 
 That reading explains something otherwise strange about the particle catalog: its rigidity. You cannot have a particle of any mass you like. Only certain ones exist, always with exactly the same properties. If particles are knots, then only certain knots can be tied, each stable form is a species, and the energy it takes to hold each shape sets its mass. Mass is not a substance added to a particle. It is how the pattern is anchored into the shape. What that anchoring actually is, in this framework, is the subject of the overturn section.
 
-Then there is the odd business of virtual particles. They appear in every calculation physicists do and are never observed directly, and this framework offers a clean reading of why. They are not particles. They are the weave: the connective channels of the substrate, the grooves between the deep wells along which one anchored pattern's disturbance reaches another.
-
-When two electrons push apart, this framework pictures a disturbance traveling through the weave rather than a ghost particle crossing the gap. Standard physics computes the interaction without requiring virtual particles to be observable objects. Energy remains conserved; an internal line in a calculation is not a particle borrowing energy for a moment. Reading that mathematical connection as a physical weave is the proposal.
+Virtual particles gave me trouble here. When two electrons push apart I want to know what happens between them. In a calculation a virtual photon is an internal connection between currents. We don’t catch one in flight or lend it energy that it has to hurry up and give back. Energy is conserved. In Fractus I picture the connection as a disturbance of the weave.
 
 One line has to be drawn here, firmly. The weave is proposed to carry influence, and influence takes time. It respects the speed of light. Entanglement is a different question: correlated outcomes do not give either observer a way to send a message to the other. Ordinary interactions can create correlations, but a transmitted disturbance through the weave cannot serve as a hidden message explaining Bell correlations. The crease is never a wire for signaling through entanglement.
 
 A continuous shape still owes a rule for the paired outcomes. The rule has to give the observed strength of the pairing and leave each observer's own odds independent of the distant setting. Appendix I gives numbers for both requirements.
 
-The force carriers we do observe are real ripples running along these channels. The particle of light is such a ripple on the open surface, free to travel any distance at all. The particle that binds quarks is its sibling, but not its copy. The difference between them has a precise established cause. A photon carries no electric charge, so it cannot talk to other photons, and its field spreads out and thins. A gluon carries the very color charge it mediates, so gluons pull on one another constantly, and there are eight of them. That self-coupling is the whole reason the strong force collapses into a narrow string between quarks while electromagnetism spreads. It is not light that failed to escape. It is a ripple of a structurally different channel, one that grips itself. In the language of the fold section, a gluon is the tide made visible where it is trapped.
+**Where the comparison stops.** Two beams of light pass through one another in vacuum in classical Maxwell theory. In quantum electrodynamics charged fields let light scatter off light. [ATLAS observed this in lead-ion collisions](https://arxiv.org/abs/1904.03536). Gluons, by contrast, carry color themselves and interact directly with one another. That changes the problem enormously. Deriving confinement takes more than pointing out this difference. Even the familiar narrow tube of color flux has a limit. With light quarks available, pulling two heavy sources far enough apart can leave two mesons. [Bali and colleagues followed that change on the lattice](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.71.114513).
+
+### The geometry between the knots {#hidden-flux}
+
+**Experiment.** The most telling picture I found of what happens between two places is one in which the electron misses the magnet.
+
+Send part of an electron wave through the hole in a ring and the other part around the outside. Shield the magnetic field from both paths. Bring the waves back together. The crests are out of step. [Tonomura and colleagues measured that phase shift in 1986](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.56.792). It’s the Aharonov–Bohm effect.
+
+[Try doubling the tube radius and then reversing the flux](assets/v9/matter/between-knots/index.html)
+
+We’ve replaced the ring with an ideal long tube. Keep the opening setting of a quarter flux period. Compare two tubes carrying the same flux, one twice as wide as the other. The wider one stores a quarter as much magnetic energy per metre. The bands stay put. Reverse the field instead and the shift reverses while the energy stays put.
+
+**Thought experiment.** Now send a muon around, then a tau, giving each its own comparison at zero flux. Good luck bringing the tau back in time. If we could, all three should shift by the same fraction of a fringe. Their masses are very different. They carry the same charge.
+
+**Checked in a model.** At the bottom of the picture the three are spread differently across a wall. The photon mode reaches them equally at every depth. Let the current vary across that depth and three responses separate, but some field now reaches the paths. Move the paths out and the difference dwindles.
+
+I wanted to know where the common charge came from. We’d given them that charge to begin with. We’d learned a way for them to [keep it](#one-charge-three-depths).
 
 ## Closure, persistence, and the words that keep them apart
 
@@ -560,6 +596,12 @@ The Higgs and the strong condensate couple a quark's two chiral faces in differe
 
 In one lattice comparison, the static-quark entropy peak and the renormalized Polyakov-loop inflection both fall near the chiral-condensate inflection. On the lighter Gen2L ensemble family, a fit to projected vortex geometry puts a change associated with the loss of percolation near twice the FASTSUM chiral crossover from the renormalized condensate. The earlier picture of the grip and cinch melting together fits some observables. The projected vortex result raises a separate question about how long the network stays connected.
 
+**How much of the box does a loop occupy?** I was using “all the way across” and “all the way round” as if they meant the same thing. Join the left edge of the picture to its right edge. Let a loop get very wide and come back the way it went. Now try a path that returns to its starting place by going right round the box.
+
+[Try following each loop to the end](assets/v9/matter/winding/index.html)
+
+Both examples reach the largest possible horizontal separation on this periodic grid. Only one winds. This is a drawing to distinguish two questions. In the [Gen2L study by Mickley and colleagues](https://arxiv.org/abs/2411.19446) the cluster extent on a slice and the joint fit to several observables are different measurements. Our finite-box winding checks used different fields. Before I put two melting points into the story I'd like to measure both kinds of connectivity on the very same configurations and change the size of the box.
+
 The Columbia plot gives that question a way forward. Change the light and strange sea-quark masses and compare the chiral and confinement-sensitive observables on the same ensembles, with each definition and temperature calibration held consistent. The published vortex comparison has an upper benchmark at one pion mass, leaving its mass dependence open. A shared Fractus mechanism would need to predict how the responses move as the masses change.
 
 [View the Columbia plot and thermal comparisons](qcd-boundry/review.html#columbia){target="_blank" rel="noopener"} · [Post-V7 research map](availability.html#research-archive){target="_blank" rel="noopener"}
@@ -692,53 +734,105 @@ No experiment yet tells them apart. Every measurement of time is a comparison ma
 
 ## The truth of spin
 
-Particles have a property called spin, and the name is a liar.
+Particles have a property called spin. We have become remarkably good at describing what it does. Whether we have understood what it is remains a rather more interesting question.
+
+What particularly interests me is how it gets there.
+
+Consider an electron. It has a very particular mass, a very particular electric charge and an intrinsic angular momentum we call spin one-half. We can change the orientation of its spin, accelerate it, slow it down, capture it in an atom and release it again. Through all of this it remains an electron of spin one-half.
+
+And an extraordinarily persistent thing it is. [Borexino](https://arxiv.org/abs/1509.01223) looked for electrons disappearing into a neutrino and a photon. For that particular route the experiment put a lower limit of **66 thousand trillion trillion years** on the mean life at 90 percent confidence.
+
+Its antimatter counterpart, the positron, is also stable in isolation. Bring the two together under the right circumstances and they can disappear into light with remarkable ease.
+
+Electric charge must be conserved. A lone electron has nowhere energetically available to go that would preserve its charge. An electron and a positron together have no net charge to preserve. They can annihilate even with very little energy of motion between them.
+
+But now run the story backwards.
+
+[Two photons can produce an electron and a positron](#light). Quantum electrodynamics describes how light interacts with the electron field and gives us remarkably precise predictions about what comes out. The electron field already has the transformation properties of spin one-half. Suppose I wanted to understand how anything acquired those properties in the first place.
+
+**The getting there**
+
+My suspicion is that there is a continuity of motion underlying these transformations. I imagine energy being redirected as the arrangement of the fields changes, perhaps finding its way around dimensions curled up beyond our ordinary experience of space.
+
+Imagine a motion that progressively acquires a twist as it follows the geometry available to it. There may be very few arrangements in which that motion can return upon itself consistently, and fewer still in which it can continue doing so indefinitely.
+
+Perhaps the thing that becomes fixed is the pattern, while everything that makes up that pattern continues to move.
+
+The very motion that brought a particle into existence might be what sustains its existence.
+
+I don't know whether this requires anything fractal at all. A continuous geometry with an additional curled dimension might already provide some of what I am looking for.
+
+**The recurring two**
 
 <figure id="fig-017" class="fractus-figure" aria-labelledby="fig-017-label">
 <img src="assets/figures/v7/fig-017.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Spin Return" />
 <figcaption><span id="fig-017-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 017</span>Spin Return</span> A fixed-axis spinor rotation changes the spinor sign after one full turn and restores it after two turns.</figcaption>
 </figure>
 
-Spin is not a particle turning like a tiny planet. In established physics it is a statement about how a pattern behaves when you rotate it. In a geometry that simply is, with time read from the inside, that is exactly the kind of property a knot should have. Not something it does. Something it is.
+The part of the quantum state that describes the electron's spin is called a spinor. Rotate it through 360 degrees and it changes sign. A sign common to the whole state goes unnoticed. Rotate just one part of a split beam and compare it with the other and the difference can show up in [the interference](https://woosterphysicists.scotblogs.wooster.edu/2021/08/05/spinors/). After 720 degrees the spinor itself is back where it started.
 
-The rotation angles form a pattern worth pausing on. Some particles, the particle of light among them, come back to themselves after one full turn. Gravity's wave comes back after only half a turn. And then the strange case: an electron has to be turned through two complete revolutions, all the way around twice, before it returns to its original state. Set them in order and each step up the ladder halves the angle of return. Seven hundred and twenty degrees, then three hundred and sixty, then one hundred and eighty.
+A transverse electromagnetic field arrow comes round after 360 degrees. The stretching and squeezing pattern of a gravitational wave repeats after [180 degrees about its direction of travel](https://w0.ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll6.html).
 
-The particles sort themselves onto that ladder by kind. Matter sits on the two-turn rung. The force carriers sit on the one-turn rung. Gravity's wave sits on the half-turn rung. And the Higgs, the settled resting form, sits off the ladder entirely, looking the same from every angle because it is not a knot at all. The Higgs is the only fundamental particle with no spin, and every other fundamental particle has some. That fits its reading, in the overturn section above, as the resting state rather than a fold.
+**720. 360. 180.**
 
-This document records the halving as an observed pattern and deliberately declines to build on it. The reason is in a moment.
+I find it difficult to look at that succession of halvings without wondering whether the geometry is trying to tell us something.
 
-What the framework does offer is a reading of the two-turn strangeness itself. If a matter knot is not an isolated object but is tied into the surrounding structure by connective folds, then rotating it once drags those folds along and twists the space around it. A second full rotation untwists them and brings the whole arrangement, knot and surroundings together, back to rest. This is a picture physics already knows in another form, and it is the least speculative part of the idea. Whether this two-turn return and the overturn of the previous sections are the same rotation seen twice is an open question this document now carries.
+We are comparing three different things, a state vector, a field arrow and a tidal pattern. A half turn about an arbitrary axis needn't return a general spin-two state. Those three angles alone give us no reason to conclude that one physical structure is being successively untwisted into another.
+
+But could it be?
+
+What strikes me about these measurements is that we are describing the rotational properties of something that has already formed. I am curious about the rotations that may have taken place in forming it.
+
+Suppose that as light transforms into matter, some of its motion is progressively redirected through a curled dimension. Following that motion around, we might find ourselves back at the same location with some aspect of the configuration still inverted. Another trip around might be required to restore the entire arrangement.
+
+Could the geometry through which that motion flows determine how many such turns are necessary? And could successive changes in that geometry account for the progression we observe?
+
+Of course, I could quite easily draw a geometry that requires two turns to get back where it started. What would interest me considerably more is discovering why the motion had to take that particular form in the first place.
+
+That is the conjecture explored in [Appendix F](#appendix-f-the-spin-ladder-and-the-untwisting). The [ordinary loop](#light-shell) and [two circles](#light-charge) show what we had to supply to get as far as we did.
 
 **Two kinds of rotation.** Drag the [quaternion volume](julia.html#rotation) and the camera moves around a fixed computed field. Turn a spinor through 360 degrees and the state vector changes sign. Its relative sign can be read against an unrotated reference, and 720 degrees restores the original vector. The lab gives us a volume we can inspect from any angle. Connecting that geometry to spin would require a rule for how the spinor itself transforms.
 
-What this framework does not claim is that spin determines stability. It would be tempting to read one particular spin value as too loosely tied to hold, but the data rule that out. There are two particles with exactly the same spin whose lifetimes differ by a factor of ten trillion, because one of them has a conservation law blocking its easiest way to fall apart and the other does not. Same spin, wildly different fate. Stability comes from what decay routes are open, not from a rung on a ladder. In this document's vocabulary, that is a fact about persistence, and it is kept apart from identity.
+**What holds, and for how long**
 
-The ladder stays in this document as an observed echo, not as a mechanism. Appendix F keeps the untwisting idea as a separate conjecture, and nothing in the main text depends on it.
+Two particles can have precisely the same spin and live for enormously different lengths of time. The Delta and the Omega-minus both have spin three-halves, yet their lifetimes differ by a factor of roughly ten trillion. The conservation laws governing their available decay routes explain much of that difference.
+
+Whatever selects a configuration needn't be the only thing that determines how long it survives.
+
+When a muon becomes an electron and two neutrinos, when light becomes matter, when the strong interaction rearranges the contents of a hadron, we encounter transformations with very different rules and outcomes. Neutrinos present a particularly strange variation on the theme. The chances of observing each flavor can change as a neutrino travels.
+
+Could there nevertheless be something familiar happening underneath them all? Some common principle by which motion is redirected, geometry constrains what can form, and one recognizable configuration gives way to another?
+
+Perhaps it repeats at different depths. Perhaps it repeats with variations so considerable that we have difficulty recognizing it.
+
+That is where my interest in fractals comes from.
+
+**The continuity of the transformation is the first question. Whether nature repeats the manner of that transformation elsewhere is the second.**
 
 ## Light, and the surface it rides on
 
-Light does not sink into the deep knots. It rides along the surface of the geometry, on a special kind of pathway the structure protects, which is why its speed is so exactly fixed. In the language of the overturn section, light never overturns. It has no grip on the substrate, and that is why it skims.
+In the picture I'm trying out, light rides along a surface of the geometry. I imagine a ripple that can keep going without the hidden turning I called overturn. I still have to recover the invariant speed of light and the electromagnetic field equations from that picture.
 
 <figure id="fig-018" class="fractus-figure" aria-labelledby="fig-018-label">
 <img src="assets/figures/v7/fig-018.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Light Surface" />
 <figcaption><span id="fig-018-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 018</span>Light Surface</span> Conceptual artwork for the proposed light surface. Its broad, shallow disturbance contrasts with the narrow confined crease.</figcaption>
 </figure>
 
-How deep light can reach depends on how fine it is. A coarse, long ripple such as a radio wave is too broad to feel the fine interior of things, which is why radio sails through walls and bodies almost untouched. A fine, tight ripple such as an X-ray or a gamma ray has a wavelength short enough to reach the small structures where matter is anchored. High-energy light is destructive not simply because it carries more punch, but because it resolves deeper.
+Shorter wavelengths can resolve finer detail. I find that a useful way to think about depth as long as I remember a radio can lose a station inside a metal building and an X-ray can get straight through me. Whether light gets through depends on how the material responds.
 
-Push the energy far enough and something remarkable happens, and this is measured fact, not speculation. A sufficiently energetic light ripple passing near a nucleus can convert itself into a particle of matter and its antimatter twin. In this framework's language, the light's energy excites a pair of anchored knots into being, with the nucleus absorbing the recoil. Light becomes matter by tying its energy into the shape. Run it backward and the reverse happens: a particle meeting its antiparticle releases the energy back onto the surface as light.
+A sufficiently energetic gamma ray can make an electron and a positron in the field of a nucleus. The nucleus can take up recoil. I picture a pair of knots tied into the shape. That's already a considerable leap beyond what the detectors tell us. [What if we take the nucleus away?](#light-angle)
 
 The oldest light we can see, the faint glow filling the sky from the early universe, is often described as the beginning of light. It is not. It marks the moment the universe stopped being opaque and light could travel freely. It is the horizon of transparency, not the horizon of light itself.
 
 **A narrower reading of what light is.** This is offered as conjecture, deliberately claiming less than standard physics does, and it is worth keeping separate.
 
-Light is treated here not as a thing moving through the substrate but as a texture of the substrate's surface, a disturbance that is a feature of the geometry rather than an object laid on top of it. Only two properties are kept, and both are geometric.
+I picture a disturbance of the geometry itself. Two properties of light suggested the picture.
 
-The first is orientation. Light carries a polarization, a direction it points, free to lie anywhere around the full circle in the plane across its travel. That is a geometric freedom living on the surface, not a label added afterward.
+The first is polarization. A linearly polarized wave has a transverse axis. The electric vector can also trace an ellipse or a circle. [Take the two circular components apart](#light-waves) and the difference becomes visible.
 
-The second is the null character, and it is the stranger of the two. Light travels a path along which the spacetime interval is exactly zero. In its own terms it does not cross the geometry so much as connect its two endpoints at no separation at all, joined underneath the geometry rather than across it.
+The second is the null character of a vacuum light ray. The spacetime interval along it is zero. A source here and an observer on the other side of the galaxy can still be separated by many years of travel in the galaxy's frame.
 
-Put together: light is a textured feature on the surface of the shape, orientable around a full circle, bridging its endpoints at zero interval.
+I keep trying to picture what a connection like that would look like from outside the drawing.
 
 The honest boundary: established physics treats light's field as something defined on spacetime, not as a texture of spacetime's own geometry. Reading it as a texture of the shape is this framework's conjecture, and it is recorded in its modest form, with nothing further claimed.
 
@@ -746,32 +840,270 @@ The honest boundary: established physics treats light's field as something defin
 
 The established mechanics of how light is emitted and absorbed turn out to say more about this framework's harness than any other everyday fact. They are told here plainly, with the framework's reading marked after.
 
-**A free electron cannot absorb a photon.** Energy and momentum cannot both balance. Absorption needs a bound system, with a third party to take the recoil, and in an atom that third party is the nucleus. So the photon's energy does not go into the electron alone. It goes into reshaping the whole bound arrangement the electron sits in, and the electron climbs to a higher rung. The same is true in reverse. The photon does not come out of the electron. It comes out of the harness, the whole bound system reorganizing, with the nucleus silently carrying the balance.
+**A free electron can't swallow one real photon and stay a free electron.** We can't balance energy and momentum that way. Scattering with a photon going back out works. An atom can absorb because its internal state can change too. I call that whole arrangement the harness.
 
-**The recoil does not travel to the nucleus.** The nucleus was already part of what absorbed. Electron and nucleus share one center of mass and one momentum, bound by a field that was already stretched across the whole atom before the photon arrived. The photon's push goes into that joint momentum at once, and the energy goes into the internal arrangement. The split happens together because there is one system, not two with a message passing between them. In this framework's language the electron and nucleus already sit in one harness, and that is why they act as one system. This is the weave section's claim at its most literal.
+**Who takes the recoil?** The incoming light changes the momentum of the atom as a whole. In the usual treatment we separate the motion of its center of mass from the motion of the parts relative to one another. That accounting tells us nothing about a signal travelling instantaneously across the atom.
 
 <figure id="fig-019" class="fractus-figure" aria-labelledby="fig-019-label">
 <img src="assets/figures/v7/fig-019.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Recoil" />
 <figcaption><span id="fig-019-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 019</span>Recoil</span> A bound system can absorb or emit a photon while accounting for recoil of the whole system. The arrows show level changes.</figcaption>
 </figure>
 
-**In overturn terms** the electron's own mass does not change, so its phase rhythm does not change. The harness gains the photon's energy. The atom as a whole becomes slightly heavier. Its phase rhythm speeds up by that amount. The photon did not speed the rider's clock. It sped up the harness's.
+**In overturn terms** the electron's rest mass stays the same. The excited atom has a slightly higher rest mass. Take out the energy of recoil before putting the difference on the internal clock.
 
-**The nucleus is a passenger.** For a visible photon the nucleus takes a momentum shove of a few centimeters per second and a recoil energy around a ten-billionth of an electron-volt. Nothing inside it engages. A visible photon is a million times too coarse to touch the nuclear rungs, which are spaced by millions of electron-volts. What the nucleus does feel is a change of environment: the reshaped cloud changes the field the nucleus sits in, and the nucleus's own levels shift by a few millionths of an electron-volt. Physicists call that hyperfine structure. The nucleus is re-situated, not altered.
+**What does the nucleus notice?** Absorb visible light in an ordinary atomic transition and the nucleus usually stays on the same internal rung. It still contributes to the recoil. And the interaction of the nuclear moments with the electrons can split the atomic levels. The small print in the spectrum is called hyperfine structure.
 
-**The rule runs both ways.** Each depth engages only the ripple that resolves it. When a nucleus drops a rung and emits a gamma ray, the electron cloud is the passenger, exactly as the nucleus was for the visible photon. The gamma is a million times too fine for the cloud to notice it going past. A gamma ray is not heavy. It is massless like every photon and never overturns. What it is, is fine.
+A nuclear transition can send out a gamma ray without exciting the electron cloud. A gamma ray can also scatter from an electron or knock one loose. I have to let go of the idea that one depth is deaf to another.
 
-**The bigger harness, taken literally.** Recoil costs energy. An emitted photon comes out slightly below the transition energy because the emitter kicked back, and an absorbing atom needs a photon slightly above, because it will kick back too. For a free atom the two do not match, and a free nucleus can never catch its own gamma: the recoil shift is a million linewidths off target. Lock the atom into a crystal and the lattice takes the recoil, billions of atoms at once. The recoil energy vanishes, emission and absorption match, and the resonance returns. Physicists call this the Mossbauer effect, and it is measured to one part in ten to the fifteenth. In this framework's language, the bigger the harness, the less any single knot has to kick.
+**The bigger harness.** Recoil costs energy. A free emitter sends out a photon a little below the transition energy. A matching free absorber initially at rest needs a little more. For a very narrow nuclear line the difference can be enormous compared with the width of the line.
 
-One caution on the lattice, because it is easy to over-read. The mechanism is not higher symmetry. It is that the lattice has quantized vibrations and sometimes the gamma leaves without exciting a single one, so the crystal takes the momentum as a rigid whole and the energy stays in the photon. A liquid has no such rungs and the effect dies. That is a condition on quantized vibration, not a symmetry. The honest line is this: the nesting of harnesses, knot inside nucleus inside atom inside crystal, is what lets the finest ripple be exchanged losslessly.
+Bind the nucleus in a solid and sometimes the transition leaves no vibrational excitation. The whole crystal can take the momentum at a minute energy cost. Emission and absorption can then match within the linewidth. This is the [Mössbauer effect](https://www.nobelprize.org/prizes/physics/1961/mossbauer/lecture/).
 
 **Gamma rays, one depth down.** The most common gamma is cleanup after a decay. An unstable nucleus throws off an alpha or beta particle, the daughter is left excited on a rung above its ground state, and it drops, often within a picosecond. Cobalt-60 is the textbook case: a beta decay to nickel-60, then two gammas as the nickel settles. In this framework's language the W changes the species, the nucleus finds itself in an arrangement that no longer fits, and the gamma is the sound of it settling into one that does. The other route is capture from outside. A neutron has no charge, so nothing stops it drifting into a nucleus, and once the strong force grabs it the nucleus is around eight million electron-volts too energetic for its new shape and cascades down. That is the mirror of an atom capturing an electron and shedding X-rays, one depth down and a million times the energy.
 
 The emission is electromagnetic at both depths. The strong crease sets up the nuclear ladder, and light reads the step down. That is the two-forces-one-grammar point of the shell section taken literally. But the shared messenger proves less than it seems. Light would read a step off any charged system whatever its internal shape. The stronger leg is the selection rules: both ladders restrict which steps are allowed by the same angular-momentum bookkeeping, and that is a shared grammar of return conditions, not merely a shared messenger.
 
-**A nucleus almost never absorbs a gamma gently.** Outside the lattice case, recoil detunes it. Below about a million electron-volts the gamma is usually taken by an inner electron instead. Above about a million it converts to an electron and positron near the nucleus, the pair production described above. Above about eight million it knocks a neutron out, and that peaks where all the protons slosh against all the neutrons together, a collective ringing of the whole nucleus. And sometimes a nucleus does not emit a gamma at all but hands its energy straight to the electron sitting on top of it and ejects that electron instead. Physicists call that internal conversion, and it works only because the inner harness and the outer harness overlap. It is the nested harness talking to itself.
+**What else can happen?** A gamma ray in matter can eject an electron, scatter or, above threshold, make a pair. Higher energies can open nuclear reactions, including knocking out a neutron. The balance depends on the energy and the target. [NIST's photon tables](https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html) let us compare the electromagnetic channels. An excited nucleus can also transfer energy directly to an atomic electron and eject it without first emitting a real gamma ray. That's internal conversion.
 
-**What is established and what is read.** Every mechanism in this subsection is established and measured. The framework's reading is only that harness is the right word for the bound system that absorbs and emits, that the Mossbauer case is harness size governing how cleanly a knot can exchange energy, and that the nested passivity, each depth deaf to the ripple of the other, is the depth structure of the fold made visible in ordinary matter.
+The measured transition belongs to the bound system. Reading all these different systems as nested folds is the extra step I want to test.
+
+## What's the Matter with Light? {#light}
+
+**We can calculate how light makes a pair. We don't know why the electron has just the mass it has.** And there is a third question, the one I kept trying to draw. Could the very thing that lets an electron last also let it disappear when it meets a positron?
+
+I had written of their life together, “A single simple figure, over quickly.”
+
+I would like my sentence back.
+
+Imagine I could slow the collision down as much as I pleased. I wanted to see the frame in which two ripples stopped going through one another and each came away with something it could keep. One with a negative charge. One with a positive charge. You could take them a galaxy apart. Each would still have the whole of its charge.
+
+**What physics gives us.** In quantum electrodynamics, QED for short, the electromagnetic field and the electron field interact. The latter has both electron and positron excitations. Start with two photons. The interaction gives an amplitude for ending up with one of each charged particle. Alternatives leading to the same outcome can reinforce or cancel. From those amplitudes we can predict probabilities, directions and polarization effects. That is a remarkably specific account of the middle of my drawing.
+
+And there is already a very good answer to the question about lasting. In the Standard Model the electron is the lightest particle carrying a unit of electric charge. There is no lighter collection for a lone electron to decay into that carries its charge. Bring in a positron and the total is zero. Light can carry away the energy and momentum. Experiments such as [Borexino](https://doi.org/10.1103/PhysRevLett.115.231802) have actually looked for a forbidden disappearance into a photon and a neutrino.
+
+**What we supply.** QED already has a charged spinor field, an electron mass and a coupling strength. The Standard Model relates the mass to the Higgs field and the strength of the electron's coupling to it. Why that particular strength? We still have to put a number in. [The particle physics review of the Higgs sector](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf) is a good place to see what enters that relation.
+
+**What I added.** I asked whether the light itself might close up. There is no experimental requirement for it to do so, or even for there to be a unique frame of film of the kind I wanted. A calculation can describe the change without assigning a little classical history to each photon.
+
+[Try following the collision through the eight drawings](assets/v9/light/storyboard/index.html)
+
+*Illustration.* Stop where the drawing runs out. We'd have to earn that frame. The quick way through this story is to [change the collision angle](#light-angle) and then [look at the atom](#light-atom). The long way is the one I took.
+
+### Two lights going the same way {#light-angle}
+
+Give me two photons of 600 thousand electron-volts apiece. I should have enough. An electron and a positron at rest come to just under 1,022 thousand between them.
+
+Now send both photons the same way. I can double their energy, or multiply it by a million, and I still can't make my pair in empty space. What happened to all that energy?
+
+[Try 90°, then 120°, without changing either energy](assets/v9/light/index.html#blank)
+
+**Established result.** Some of the energy has to go along with the motion of the whole arrangement. The number that counts is what's available in the frame where the total momentum vanishes. For equal photon energies that number is especially simple.
+
+$$E_{\mathrm{available}}=2E\sin(\theta/2).$$
+
+At 90 degrees I have about 849 keV. At 120 I have 1,039. At 180 I get the full 1,200. For parallel rays the invariant energy is zero and there isn't even a rest frame for the two together. The extra energy above threshold can go into the departing particles' motion. Getting over that line only makes the outcome possible.
+
+[Breit and Wheeler](https://doi.org/10.1103/PhysRev.46.1087) worked out the reaction in 1934 by considering the reverse of annihilation. Reveal the middle if it is hidden. The two drawings at the top are contributions to one quantum calculation. The line joining the vertices represents a virtual electron. We don't get to mark which photon went first. [STAR](https://arxiv.org/abs/1910.12400) measured pairs and their angular patterns using the nearly real photons in the fields of fast ions. That's an important experimental comparison with a specific source of light.
+
+I wanted to set the arrow of time aside and read the whole arrangement in either direction. Reverse the momenta and spins of the matched states and we can relate the transition probabilities. The incident beams and the number of ways the products can come out still matter. [The two cross sections needn't be equal](https://arxiv.org/pdf/0910.0974#page=42). Time reversal alone doesn't turn an electron into a positron.
+
+There's another way in the previous chapter. One gamma ray can produce a pair near a nucleus because the nucleus can recoil. Run *that* experiment backwards and you have to put the nucleus back in.
+
+### What is turning in the light? {#light-waves}
+
+When I said “show me the wave,” I got a picture that left the magnetic part out. When I got the rotation in as well, the two directions I thought were perpendicular didn't seem to stay perpendicular. It took pulling the picture apart to see what I'd been asking.
+
+[Try hiding the magnetic field and then restoring it](assets/v9/light/waves/index.html)
+
+In the circular example, stop at one place and watch the tip of the electric arrow. It goes round. Follow the whole drawing and you see a corkscrew. Those are two ways of sampling a wave. Nothing in the drawing requires a speck of light to go hurtling down a helical track.
+
+Try scene 7. Give the two opposite circular components equal weight. One sideways motion cancels and the other adds. A straight line. Turn one down and the ellipse opens. Linear polarization is a perfectly good state of light in its own right. In a single-photon experiment the corresponding superposition tells us about detector probabilities.
+
+**Where I started guessing.** In scenes 4 to 6, stop halfway. As soon as we begin curling the fields into the departing objects we've changed the rules. That part is drawn by hand in the program. The real effect of polarization on the chance of making a pair is already in [the calculation](assets/v9/light/waves/index.html#chances). Near threshold, perpendicular linear polarizations in a head-on collision do better than parallel ones. There is no requirement for a mechanical catch.
+
+I pictured two motions shearing past one another and locking. Like a cup that could only exist once it was full. The energy threshold was the bit I'd got hold of. I'd silently added the cup.
+
+### More turns, more chances? {#light-frequency}
+
+If two things are trying to catch as they go by, surely the faster they turn the more chances they'll have in the time they overlap. That was my reasoning. Here's a way to make it stick its neck out.
+
+Keep the beams head on. Hold the photon flux and overlap fixed. Raise the frequency. Each photon's energy goes up with it. Does the rate of pair production keep going up?
+
+[Try 520 keV, then 717, then drag the energy to 1,500](assets/v9/light/waves/index.html#chances)
+
+**Established calculation.** Follow the unpolarized average first. At about 717 keV per photon the cross section, a measure of how readily the reaction happens, is about 170 millibarns. At 1,500 it's down to about 81. More than twice the frequency. Less than half the rate.
+
+Now compare the circular polarizations. Just above threshold, the two photons with the same handedness along their own directions do much better. Farther up the graph the advantage actually switches sides. A count of turns can't explain either curve.
+
+The plots use leading-order QED. Compare [Böttcher on linear polarization](https://arxiv.org/abs/1409.1674) and [Pascalutsa and Vanderhaeghen on the helicity difference](https://arxiv.org/pdf/1008.1088#page=3). The effect of orientation is real. I still wanted to see what two overlapping waves could leave behind.
+
+### The two marks that fooled me {#light-turns}
+
+This was the first picture I wanted to keep turning over.
+
+[Try stopping at Two turns, then hiding either pulse](assets/v9/light/turns/index.html#interference)
+
+**Illustration and calculation in a different field.** We've exchanged the electric and magnetic arrows for a single complex number at each place. Its angle sets the color. Follow a little circle round one dark point. You pass through all the colors once. Go the same way round the other and they come in reverse order. At the point itself the number is zero and its angle is undefined.
+
+Try the Julia zoom. The elaborate boundary is made by iterating a rule on the numbers we already had. Turn that layer down. The two opposite windings were there before we made the fractal.
+
+What I had in mind was something like a mirrored Julia set, an inverted structure that might fit its complement in what I called an *interlocking well*. The geometry could be universal. Any electron and positron could have that complementary relationship.
+
+The fractal in this picture is a different construction. I haven't yet been able to describe the interlocking well precisely enough for us to draw it, much less test whether it could hold anything together or let it come apart.
+
+There is real precedent for asking waves to make lasting objects. [Tanmay Vachaspati](https://arxiv.org/abs/1607.07460) evolved colliding gauge waves into magnetic monopoles and antimonopoles in a theory with a Higgs field. That was the example we used to ask what a continuous change could look like. Different fields, different charges. Our color study is a simpler exercise still.
+
+Now suppose I can see only a thin slice of the field. How many objects have I counted?
+
+### One loop goes through twice {#light-loop}
+
+[Try the front view, then the far side](assets/v9/light/one-loop/index.html#join)
+
+A single loop can come up through my sheet and go down through it again. Count from the sheet and I have a plus and a minus. Look from the side and I have one loop. I can even arrange the return paths differently out of sight. The front view lets me get away with it.
+
+[Wheeler once proposed a line weaving through time](https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/) as a way to think about why electrons are so alike. This is a cut through space. The lesson I wanted from both drawings was how much I was assuming about the far side of a cut.
+
+**The experiment I'd rather do.** Blow a little imaginary soap bubble round the left mark. Another round the right. A third round both. Instead of counting colors along a rim, measure how much electric field passes out through each entire surface. In units of the elementary charge, after converting flux to enclosed charge by Gauss's law, I need **−1, +1, 0**. I want those numbers to stay put as the objects go their separate ways. [Follow the flux through the bubbles](assets/v9/light/turns/index.html#charges). In that drawing we supply the sources.
+
+Uncharged light in source-free Maxwell theory gives me **0, 0, 0**. Getting the big bubble right is remarkably easy.
+
+Looking at everything crossing a boundary together owes something to [Colosi and Oeckl](https://arxiv.org/abs/0710.5203). Their scattering example uses a scalar field. The little bubbles here are ordinary Gauss's law. My extra demand is that a model explain what supplies the sources.
+
+### Take my hands off it {#light-release}
+
+There was a way to find out how much work the illustrator was doing. Prepare the loops. Let the field equation take over.
+
+[Try the two backgrounds and watch which pair comes back](assets/v9/light/loop-dynamics/index.html#background)
+
+**Failed this test.** Neither preparation held together. When the windings first vanished, roughly nine tenths of the initial energy was still nearby in both numerical runs. If I'd measured just a bright spot of energy I'd have reported that the object was still there.
+
+Then two marks came back. That was harder to dismiss. We changed the field farther out, leaving the same central preparation. The initial collapse still happened. In one run the marks returned. In the other they didn't.
+
+A picture cropped close round the object had left out something that mattered to its future. Could the surrounding field actually be what held it in?
+
+I thought of a droplet pinching off. The skin pulls inwards. What pushes back?
+
+### Did the closing make the turn? {#light-birth}
+
+In the [first droplet experiment](assets/v9/light/droplet/index.html#escape) an internal motion pushed back against the surface tension. Give the motion an easy way to leak into another field and the droplet empties. Make escape costly and almost all the energy stays nearby for the length of the run. That's quite a difference for the same outline.
+
+We'd given the droplet the motion we needed it to keep.
+
+So start again. Send in two pulses with no local internal rotation. This time there is a difference in the directions they point in their internal space. Watch the middle of the bridge between them and the signs on the two sides.
+
+[Try finding the first opposite turns, then the instant the two outlines meet](assets/v9/light/birth/index.html#meet)
+
+**Checked in a model.** The opposite turns begin while the pulses overlap, *before* the bright outlines meet. The way we reflected the field across the middle guaranteed opposite signs. How much would transfer was up to the equations. The nonlinear run kept much more of that motion near the departing cores than the free waves did.
+
+Change the brightness level that defines the outline and you change the apparent moment of contact. That line on the screen can't tell me what did the trapping. [Battye and Sutcliffe](https://arxiv.org/abs/hep-th/0003252) studied charge transfer in collisions of already formed field lumps called Q-balls. Our starting pulses have no such initial rotation.
+
+This is the kind of result that keeps me chipping away. It cost me the part of the picture I thought was doing the work and gave me a better question. What could get transferred during overlap, and why would it be so hard to give it back?
+
+These are nonlinear scalar waves. Their conserved internal quantity hasn't been shown to be electric charge. It isn't the angular momentum of an electron either. [The optional droplet comparison](#light-droplet) shows how much the escape rule matters.
+
+### What exactly do you measure? {#light-electron}
+
+I kept asking what was spinning. I kept getting told how far I had to turn it. Eventually I asked what anybody had actually moved in the laboratory.
+
+[Try changing the electron's motion and then its spin](assets/v9/light/electron-map/index.html)
+
+A magnetic field can change the orientation of an electron's spin. In a trap one can compare the frequencies associated with spin and orbital motion. The extraordinarily precise [electron magnetic moment measurement by Fan and colleagues](https://arxiv.org/abs/2209.13084) is one result. Nobody had to measure the speed of a point on the rim of an electron.
+
+A photon has two helicities, the two possible spin projections along its flight. A massive electron has a rest frame and you can choose an axis there. Each spin reading along it gives one of two results, plus or minus half a unit of angular momentum. Two photons coming head on can have zero total projection because their forward directions are opposite. Include orbital angular momentum when comparing what goes in with what comes out. There is no rule that takes each photon's spin and cuts it in half.
+
+A different sort of turn shows up when a spinor is rotated by 360 degrees. Its sign reverses. Compare with an unrotated alternative and the relative sign matters. A second turn restores the original spinor. A spinning ball has no such rule.
+
+I'd collected several twos by now. A double turn. A half unit. A magnetic factor very close to two. And a rest-energy phase that I'd been trying to picture as an internal clock. [Which twos belong together?](#light-twos) turned out to be a much better question than “how do I make a loop?”
+
+### Play it backwards {#light-curl}
+
+I asked if the direction we couldn't find in the drawing could be curled up. Imagine going a very short way in an extra direction and arriving back where you started. An orientation carried round that journey can come back changed. Now imagine that change varying from one place to the next in the room.
+
+[Try taking the two opposite curls apart and playing the sequence in reverse](assets/v9/light/curled/index.html#pair)
+
+**A path we chose.** In this example we can arrange opposite windings, align the two internal frames and continuously undo the pair. Turn the film round and something wonderfully persuasive happens. You see exactly what you asked the animator for.
+
+Where did the energy go on the way out? Where did it come from on the way in? What set the speed of the film? Which spin state did we start with?
+
+We hadn't prepared one. The drawing shows that two shapes can be joined. The dynamics still owe us a reaction. We tried the most direct classical coupling to electromagnetism in this model. Start the curl field exactly empty and even two colliding light pulses leave it empty. The source that was supposed to start the curl already needed some curl field to act on. That closes this particular classical route. We have no quantum production amplitude for the model. In fact we'll shortly meet a state of the pair that this lovely aligned picture misses altogether.
+
+[Williamson and van der Mark](https://physicsdetective.com/wp-content/uploads/electron.pdf#page=18) had already gone a surprising distance along the pictorial route in 1997. Their §7 considers counterpropagating light and a possible intermediate configuration that might yield light again or an electron and positron. Their double loop and its confinement are proposals. Our [extra-dimensional test](#light-charge) uses a different field.
+
+For the next picture I can dispense with the extra dimension. I want something I know nature actually makes.
+
+### An atom with no nucleus {#light-atom}
+
+Let an electron and a positron lose enough energy to bind. Which one am I going to put in the middle? They're the same mass. In their common rest frame each has as much claim as the other. The atom is called **positronium**.
+
+My first impulse was to set them both revolving about their common center, with something going round inside each of them as well. There are already two different questions in that drawing. What are the particles doing relative to one another? And what, if anything, is moving inside the curls?
+
+[Try Revolve, then Approach, then the 1s cloud](assets/v9/light/orientation/index.html#orbit)
+
+**Where the drawing goes wrong.** The first picture gives the pair orbital angular momentum. In the [lowest orbital state](https://archive.int.washington.edu/talks/WorkShops/int_02_3/People/Vetter_P/pstalk.pdf#page=3) that angular momentum is zero. We can get zero by letting both centers approach and retreat along a line. But I chose that line, and I chose the rhythm. The bright marks running round the curls are an illustration of the motion I was wondering about. Both particles have spin one-half regardless of how we animate them.
+
+Now look at the cloud. Each flash picks a fresh pair of possible positions from the simplest quantum calculation, one on either side of the common center. There is no preferred direction. Connect successive flashes and we'd invent a journey between different trials.
+
+To this accuracy the two spin preparations I want to compare have the same cloud. So what *would* tell them apart?
+
+Take two batches in the lowest orbital state. Arrange the first in the spin-zero state and the second in the spin-one state with zero vertical projection. Ask what two ideal spin measurements along the vertical would say.
+
+Opposite. In both batches.
+
+[Try 0° on both samples. Turn the common axis to 90° before revealing the lifetimes](assets/v9/light/positronium/index.html)
+
+Use fresh pairs for each setting. Sideways, the first batch still gives opposite readings. The second now gives matching ones. The difference is in the relative sign between two alternatives. You can see it without ever learning which way either particle was “really pointing.” [Try the two axes separately](assets/v9/light/spin-lab.html).
+
+**Measured in vacuum.** The singlet, para-positronium, lives about **0.125 nanoseconds** on average and usually gives two photons. The triplet, ortho-positronium, lives about **142 nanoseconds** and usually gives three. All three triplet projections share that decay rule. These [vacuum lifetimes](https://arxiv.org/abs/1609.04993) are separate from the ideal spin exercise. The detector doesn't dial the atom's lifetime by turning its axis.
+
+Same particles. Nearly the same energy. More than a thousand times as long to live. And an extra photon.
+
+### Where does the third photon fit? {#light-third}
+
+First make the atom stand still. Send one photon to the left. If there are only two, the other has to go to the right with exactly the same energy. Now try it with three.
+
+[Try the unequal triangle, then hide the gold photon](assets/v9/light/positronium/index.html#triangle)
+
+**Conservation.** Lay the arrows tip to tail. They have to get you home. Three equal arrows at 120 degrees will do. So will a great many unequal arrangements. In the 175-degree example the two large arrows almost fool the eye. They miss closing by exactly the momentum of the little one. Each drawing is a different possible event. To know how often each occurs we need a calculation such as [Ore and Powell's](https://doi.org/10.1103/PhysRev.75.1696).
+
+**Why is the third one needed at all?** Exchange particle with antiparticle and reverse the electromagnetic field. The ground-state singlet keeps its sign under that operation. The triplet changes sign. Each photon brings one minus sign. Electromagnetism respects this symmetry, called [charge conjugation](https://arxiv.org/abs/1602.05226). Two minuses multiply to a plus. Three give a minus.
+
+So the singlet can go to even numbers and the triplet to odd. One photon alone could never get you home. Three is the first available odd number. The symmetry tells us which doors are open. QED also calculates how fast the atom goes through them. In reverse, matching a triplet decay calls for three incoming modes with the corresponding directions and polarizations. Two real photons can reach the singlet resonance. At its energy they still fall just short of making a free pair.
+
+I still had a picture in my head of the triplet getting rid of something extra, settling into the singlet and then doing the ordinary two-photon trick. We can actually persuade it to do that.
+
+### The little flash before the big one {#light-flip}
+
+Shine intense radiation of just the right frequency on the higher, triplet state. About **203 billion cycles a second**. A wavelength of about a millimeter and a half. An enormous wave compared with the atom. It can stimulate a transition down to the singlet.
+
+I had to ask this twice. Does the atom add energy to the wave that's already there? Or does it add another photon?
+
+Both. In a mode that had a definite number of photons, there is now one more. Each quantum still has the same energy. [Yamazaki and colleagues](https://arxiv.org/abs/1204.1129) saw the effect in extra delayed pairs of gamma rays. They inferred the transition from what the atom did next.
+
+[Try following a microwave cycle and pausing partway through the transfer](assets/v9/light/orientation/index.html#transfer)
+
+**Model and measurement.** The curls illustrate amplitudes for relative orientations. The resonance and clocks are supplied benchmarks. In the [frequency scan](https://academic.oup.com/ptep/article/2015/1/011C01/1496098), the gap corresponds to about **0.00084 electron-volts**. The two photons from the subsequent annihilation share about **1,022,000 electron-volts**.
+
+Even the little gold arrow in the last picture carried about fifty million times the energy of that first flash. The usual three-photon decay doesn't consist of a microwave warm-up followed by a pair of gamma rays. The spontaneous transition is far too slow. The singlet does leave a trace near that very soft energy in the [quantum calculation of the spectrum](https://arxiv.org/abs/hep-ph/0311002). We have to combine ways of reaching the same final state before counting outcomes.
+
+Three photons could be the end of either story. Counting them was never going to tell me which story to draw.
+
+### The shape I had left out {#light-return}
+
+Go back to the [two curls](#light-curl). We lined them up because that made them easy to undo. This time hold the centers still and turn both white hands, one each way. They mark directions in the model. We can ask a question about the pair without deciding which of them is doing the turning.
+
+[Try a relative turn of 90° and swap the two angles](assets/v9/light/orientation/index.html#exchange)
+
+Watch the signs. The para amplitude stays positive. The ortho component we chose goes from positive to negative. The numbers have equal magnitudes at this setting. We'd miss the whole distinction if we squared them before asking how the alternatives combine.
+
+**Checked in one model.** In the simplest internally neutral pair of quantum rotors we tried, the spin-one amplitude vanishes at exact alignment. We'd picked a route that missed the very state that had caught my attention. Allowing different relative orientations lets the model imitate the even and odd rule, given additional assumptions about spin and symmetry. The first curl model gave a magnetic factor of one. Use its individual moments alone with the observed energy gap and the magnetic amplitude is half the usual leading value. Square it and we get just a quarter of the expected microwave transition rate.
+
+The [unfinished calculation](#light-rates) is where I would pick this up again. Can one and the same electric current give the magnetic moment of one particle, the strength of the flip and the distribution of energies in the three-photon events? Set its strength once. Leave the other answers covered up.
+
+I began with the idea that an electron might be light that had found a way to keep going round. I still like the question. I have less reason to trust the drawing. The best account we have here is the interaction of quantum fields. The part I'd especially like to understand is why those fields have the properties we started them off with.
+
+A consequence of taking the drawing seriously was that I had to look at what we knew about that little atom. I had managed to hurry past a thousandfold change in its lifetime in a sentence.
+
+[Follow the technical detours](#light-notes) or [continue to gravity](#gravity-the-broadest-ripple).
 
 ## Gravity, the broadest ripple
 
@@ -824,38 +1156,34 @@ One parallel runs the other way. Concentrated radiation can source strong gravit
 
 ## Echoes at every depth: the leptons and their shadows
 
-The clearest place to watch this rhyming at work is a family of particles called the leptons, and the faint partners that shadow them. It is worth going slowly here, because the pattern nests more deeply than it first appears, and the deepest nesting is the most interesting part.
+I have often thought of the neutrino as the shadow of its charged companion. The more I have explored that idea, the more interesting the relationship has become.
 
 <figure id="fig-021" class="fractus-figure" aria-labelledby="fig-021-label">
 <img src="assets/figures/v7/fig-021.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Lepton Echoes" />
 <figcaption><span id="fig-021-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 021</span>Lepton Echoes</span> Three charged-lepton families and their neutrino partners. The organization is established. The proposed depth interpretation remains open.</figcaption>
 </figure>
 
-Begin with the outer pattern. There are three charged leptons: the electron, and two heavier versions of it called the muon and the tau. They carry identical charges at three escalating masses. The muon is a heavier echo of the electron. The tau is a heavier echo again. The repeated electroweak assignments give the family comparison its starting point. The measured masses differ. Fractus proposes a common shape behind those assignments and masses.
+There are three charged leptons, the electron and two heavier relatives called the muon and the tau. Each has a particular association with a neutrino in the weak interaction. To see why I keep calling it a shadow, follow what leaves a muon.
 
-One precision matters, because it is easy to get wrong. The muon is not an excited electron that sheds a photon to drop down. That direct route, a muon turning into an electron and a photon, has been searched for intensely and never seen. The most recent search limits it to below about one and a half in ten trillion decays. That is an upper limit, not a proof that the route is forbidden. A muon does fall to an electron, about two microseconds after it forms, but only through the weak force, and it hands its muon-ness to a muon neutrino on the way out.
+**What comes out of a muon?** A free negative muon ordinarily gives us an electron, a muon neutrino and an electron antineutrino. Radiation can accompany them. The muon’s mean lifetime is about [2.2 microseconds](https://arxiv.org/abs/1211.0960). That gives us a remarkably good prediction for a crowd of muons and no appointment for the next one.
 
-So the three charged leptons share the same exactly conserved charge, and the deeper ones fall to the shallowest while keeping it. In this document's language they are one protected count closed at three depths. The deeper two sit in metastable equilibrium, closed but able to drop. And the rule that picks the three depths is separate from the protection, which is why the closure and persistence section kept the two apart.
+Look at the names. One neutral particle bears the family name of the configuration we started with, the other the family name of the configuration we ended up with.
 
-Now the first nesting. Each of the three carries a shadow: a neutrino, a faint partner of almost no mass. The electron has its neutrino, the muon has its own, the tau has its own. Each is the same pattern folded down to almost nothing, tucked inside the larger form. Three leptons, each holding a smaller companion. The pattern has repeated at a finer scale.
+I find that particularly suggestive.
 
-Then the part that makes it remarkable, and this is established physics, not conjecture.
+Could something about the motion that sustained the original configuration be leaving with one, while the formation of the new configuration requires the release of the other?
 
-A neutrino does not keep a fixed identity as it travels. Each one is a blend of three underlying states, and as it moves the blend shifts, cycling continuously through all three flavors. A neutrino that leaves the sun as one kind arrives as a mixture. This has been measured.
+If the muon were an excited electron in the familiar sense of an excited atom, I'd look for light as it dropped back down. People have looked very hard for that simple two-body transformation. [MEG II’s 2025 search](https://arxiv.org/abs/2504.15711) put the chance of a positive muon giving just a positron and a photon below 1.5 in ten trillion at 90 percent confidence.
 
-It is worth being exact about what travels and what changes. What travels is the three mass states, each unchanged on the way. Flavor is assigned at an interaction, by which charged lepton the neutrino pairs with when it is created or absorbed. Between interactions the blend's alignment drifts, so the flavor one would catch it in changes. Flavor conservation was never built into the theory. It holds in the Standard Model only because nothing in the original model breaks it, and neutrino masses are what break it. So flavor is a relational label, a description of how the neutrino couples, not something it carries on its own. That fits this document's stance that properties are something a particle experiences rather than something it has, and flavor is the clearest established example.
+**Established physics.** A weak interaction that produces a muon neutrino prepares a particular blend of three mass states. In vacuum, while the components stay coherent, their relative phases drift. The chances of detecting each flavor change. The amplitudes and the phases both matter. [NuFIT’s analysis of oscillation experiments](https://arxiv.org/abs/2410.05380) gives us the measured pattern, with uncertainties. Matter can change how the blend evolves.
 
-Hold both facts together and the nested structure appears. Three-ness at the family level, and three-ness inside every single neutrino's identity, each one distinct in which flavor dominates, each performing the identical three-state cycle. Different, and the same pattern, at once. And the mirror completes it: for every one of these there is an antiparticle, the whole triple repeated in the recessive orientation that the first lean suppressed.
+I think of striking a chord once and listening for the beats. Nature needn't walk through the three flavors in order. The mixing angles stay fixed in vacuum while the relative phases evolve. [Appendix A](#appendix-a-the-technical-names-behind-the-plain-language) gives the phase relation. Whether a neutrino and its antiparticle are fundamentally distinct is still open.
 
-The same structure, echoing at every depth, distinct in its particulars and identical in its form. Fractals within fractals.
+**What might the shadow share?** Could that freedom of movement be precisely what becomes constrained when some of the underlying motions participate in a charged configuration? Could the electron, muon and tau represent particular relationships among motions that a free neutrino is able to explore?
 
-In this framework the cycling is read through the same music, and the analogy runs deeper than a passing image. Start with a triad, three notes that make one chord. Keep the same three notes but change which one sits on the bottom and you get an inversion, a chord with a different character though not a single note has changed. The three neutrino flavors are three such inversions of one underlying triad: the electron is the voicing with the high note anchoring the bottom, the tau the voicing with a low note underneath, the muon the one between, always the same three notes, only the base changing.
+I picture something rather like a combination lock. The individual elements can move through a great many arrangements, but particular alignments permit something quite different to happen.
 
-And here is the part that makes the analogy honest rather than decorative. The oscillation is not someone reaching in to flip the inversion. It is the natural ringing of the struck chord. Pluck a triad once and let it sound, and because the three notes vibrate at slightly different rates the chord will not hold still. It swells and shifts and drifts through its own inversions as the notes fall in and out of alignment. What you hear at any instant is the voicing the blend has momentarily landed on. The neutrino analogy works at the level of coherent modes and changing phases, not literal musical inversions. It is struck once at birth as one flavor, and then it simply rings, and the flavor you catch it in is whichever inversion the ringing is passing through when you measure it. The traveling is the ringing. The flavors are the moments it passes through each voicing.
-
-The phase picture has an established basis: the three mass modes propagate with different phases, and their relative phase drift changes the flavor probabilities. The drift depends on the squared mass differences and the propagation conditions. It is not a beat between three literal flips. Appendix A gives the phase relation that a physical model of the ringing would have to recover.
-
-Nothing jumps between depths along the way. All three mass modes are present the whole time, each ringing at its own rate. What changes is how their phases line up, and flavor is read from that alignment only when the neutrino interacts. A model of the ringing would therefore have to reproduce two things: the phase drift between the modes, and the strength with which each mode couples to each charged lepton.
+The weak interaction already tells us how the changing blend affects the chances of making a particular charged lepton, given a suitable target and enough energy. A neutrino can be produced with the right flavor for that reaction in the first place. What I'd like to know is whether the charged configuration itself could hold some such alignment in place. We have no evidence that a fully formed neutrino resides inside a charged lepton. What I am curious about is whether the two share something more fundamental than their observed association through the weak interaction.
 
 **The native ringing.** There is a question standard physics cannot answer, and the anchor ladder gives it a shape.
 
@@ -882,6 +1210,58 @@ Each link has support in models, and some models do produce large neutrino mixin
 **An unexplained number.** There is an empirical relation among the three charged lepton masses, published in 1982 and still unexplained. Take the sum of the three masses and divide it by the square of the sum of their square roots. The result is two thirds, to a precision far beyond any known reason, and it has survived forty years of improved measurement. It is not a Standard Model result. It is a numerical fact. If the three generations are one harmonic at three depths, a relation among their masses is exactly what this framework should predict, and this one is on the table. Producing it from depth would be the first number the framework ever earned. It is recorded as a benchmark, not as a rule assumed true, with the warning that many have tried.
 
 Standard physics has no explanation for why there are three families rather than two or four, or why the masses climb the way they do. The geometry offers the shape of an answer, nested layers of one recursive structure, but the decisive achievement remains unmet. Producing exactly three, and calculating even one mass ratio, is the target. Naming it as unmet is the only responsible move.
+
+### Two routes to the same three particles {#two-routes}
+
+**Established reactions.** I thought I knew how to read a decay diagram. Start on the left, follow the lines, and there you have the order in which things happened. Try that on the last plate.
+
+[Try “Two paths” and trace each route through the tau](assets/v9/matter/neutrino-atlas/index.html)
+
+A negative tau can give us a muon, a tau neutrino and a muon antineutrino directly. Or it can give us a tau neutrino and a charged pion. Let the pion fly a little way and decay into a muon and a muon antineutrino. Write down what you end up with. Same list.
+
+This is where the strong interaction enters a family story. The charged weak current can produce a down quark and an anti-up quark in a combination with no net color. The pion is a bound state in QCD. A tau has enough energy to make one. A free muon doesn’t. [Pich reviews both the leptonic and hadronic channels](https://arxiv.org/abs/1310.7922).
+
+**What would give the route away?** An intervening pion can leave a track. Its fixed mass also restricts the energies that can follow. For the virtual W in ordinary muon decay I have no corresponding track or measured time interval. I’d been reading a definite order of release into the drawing.
+
+Go back to the muon plate and follow the gold line. One possibility I wanted to explore was that the muon neutrino leaves first. Another was that the whole arrangement changes together. In the ordinary low-energy calculation we can organize the same joint probabilities by specifying any one of the three momenta first. The other two have to keep the right correlations. Changing the order of the calculation gives me no clock.
+
+### Does the muon emit the W or become it? {#w-orientation}
+
+There is something about the conventional drawing of muon decay that has bothered me for some time.
+
+The muon comes in from one side of the diagram. A muon neutrino goes off in one direction and a virtual W continues across the page before giving way to an electron and an electron antineutrino.
+
+Follow the electric charge through that drawing. It is there at the beginning, it is carried through the interaction, and it is there at the end.
+
+**What if the motion responsible for that charge never stopped?**
+
+Perhaps the additional motion that distinguishes a muon from an electron is so thoroughly intertwined with the underlying charged circulation that the entire configuration has to reorganize before it can release its excess energy.
+
+I wonder whether what we describe mathematically as a virtual W might be the expression of that reorganization while it is taking place.
+
+There needn't be an intact electron waiting inside the muon to escape. The electron might be what the continuing motion becomes.
+
+If some part of the motion continues throughout the transformation, what else might it carry with it? Could it retain something of the orientation of the original muon? Could the directions in which the resulting particles emerge tell us something about the manner in which the original configuration came apart?
+
+We decided to see what would happen if we deliberately removed some of that relationship from the calculation.
+
+Start with a row of negative muons at rest, their spins pointing up. Give the muon neutrino a particular direction in the calculation. The spin has a component pointing along that direction and, in general, another pointing sideways. Suppose the remaining pair forgets which way sideways was.
+
+[Try the electron at 80% of its maximum energy](assets/v9/matter/orientation/index.html)
+
+**What the scrambling changed.** At that energy the usual calculation puts about 39 of every 100 electrons into the upper half of the sky. Scramble the sideways direction while leaving the recoil unchanged and about 55 go up. The preferred side switches. Count only energies and the two answers are identical.
+
+Those are ideal predictions in a low-energy approximation. [TWIST measured positrons from positive muons](https://arxiv.org/abs/1112.3606). With the charge reversed the ordinary preference reverses too. The [measured asymmetry](https://arxiv.org/abs/1104.3632) and spectrum disfavor our complete scrambling rule. The sliders show a calculation, with no fit to the apparatus.
+
+The surprise for me was how well the [ordinary weak current](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-muon-decay-params.pdf) already carries the sideways relationship. In an antitop decay there's enough energy for a real W resonance. In muon decay there isn't. The orientation can get through in both.
+
+It was the loss of that relationship that got us into trouble. Whether the same circulation continues through the change is still open. So far the two readings of the same calculation give identical predictions. I'd need a further prediction to tell them apart.
+
+**Another way to look.** Let a photon come out too. For fully polarized negative muons at rest, take electrons above 45 MeV and photons above 40 MeV. Our leading calculation with ordinary radiation puts about 63 photons in the upper half of the sky out of 100, assuming the whole sky is visible. [MEG measured a rate with positive muons](https://arxiv.org/abs/1312.3217). The 63 is our ideal projection. A photon can preserve information about the parent even when both neutrinos get away. It still doesn’t tell us when the charge changed shape.
+
+**What would it look like if light really did tell us about the inside?** Try a charged pion. In [PIBETA](https://arxiv.org/abs/0804.1815) a positive pion decays to a positron, a neutrino and a photon. Select events with both visible energies over 50 MeV and an opening angle over 40 degrees. In [Frezzotti and colleagues’ Table IX](https://arxiv.org/pdf/2012.02120#page=22), radiation from the pointlike description gives about 15 percent of the measured branching fraction in that region. Including [structure calculated on a lattice](https://arxiv.org/abs/2006.05358) brings the estimate close within its substantial uncertainty. Other cuts show tensions. That 15 percent compares rates. We can’t sort individual photons into two piles when amplitudes interfere.
+
+[What would distinguish the two stories?](#open-w)
 
 ## Mixing, and three changes of basis
 
@@ -957,32 +1337,38 @@ The strong-force spectrum offers a separate comparison, and it is a good control
 
 ## Three generations, three depths
 
-The electron is not the only lepton, but it is nearly the only one that builds anything, and the reason is telling.
+Of all the properties of the electron, muon and tau, the one I keep coming back to is the sameness of their electric charge.
+
+The muon is roughly 207 times as massive as the electron. The tau is nearly 3,500 times as massive. Their lifetimes are dramatically different. Their opportunities for transformation are different. Yet each carries precisely the same elementary electric charge.
+
+What is it that remains so extraordinarily consistent while so much else is allowed to change?
 
 <figure id="fig-024" class="fractus-figure" aria-labelledby="fig-024-label">
 <img src="assets/figures/v7/fig-024.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Depth Ladder" />
 <figcaption><span id="fig-024-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 024</span>Depth Ladder</span> Three versions of the same motif suggest a common count and different nested depths. The figure illustrates the proposal and supplies no derivation of the generation count.</figcaption>
 </figure>
 
-The established facts first, with the framework's reading laid over them afterward and marked as such.
+Put a negative muon in an atom in place of an electron and you get an immediate reminder of the difference in mass. The muon can settle much closer to the nucleus. In some muonic atoms its wavefunction overlaps the nucleus appreciably. The spectrum gives us a sensitive measure of nuclear size. The radius of the muon's orbitals tells us about the atom. It doesn't measure the size of a muon.
 
-The muon is about two hundred times heavier than the electron, and the tau about seventeen times heavier again. Muonic atoms are real and routinely made: capture a muon around a nucleus and it cascades down through the same shell structure an electron would occupy, giving off a characteristic spectrum measured to high precision. Because the muon is so much heavier it orbits roughly two hundred times closer, and it spends a meaningful part of its time inside the nucleus itself. This makes muonic atoms a sensitive probe of nuclear size, and they sat at the center of a famous puzzle about the size of the proton.
+**What might be common?** I have imagined the electron as something like a fundamental note, with the muon and tau as increasingly complicated ways of sustaining the underlying motion. I use the word harmonic rather loosely here. Their masses certainly don't follow a simple musical progression.
 
-Lifetimes drop sharply down the family. The muon lives about two microseconds. The tau lives about three hundred femtoseconds, roughly ten million times shorter.
+Perhaps there is one arrangement of circulation responsible for the charge and several ways of directing additional motion through the geometry surrounding it. That motion might wind through another dimension, become intertwined with the original circulation, or change the very shape of the configuration that sustains them both.
 
-And the tau does something no lighter lepton can. About a third of the time it decays the way a muon does, into lighter leptons. About two thirds of the time it decays into hadrons, into the bound quark matter that makes up nuclei. The electron and muon cannot do this. They are too light. Among the three known charged leptons, only the tau is heavy enough to decay into hadrons.
+The amount of energy involved could change enormously while the feature responsible for the charge remains protected. Here I use *depth* to name a position in that proposed family of configurations.
 
-Three has one more established distinction. It is the smallest number of generations that lets the mixing carry a matter and antimatter phase, as the mixing section notes. The Standard Model still puts three in by hand. One family of models, called 3-3-1 models, forces the number of generations to equal the number of colors, so that three colors would demand three families. Those models are unconfirmed.
+And then there is the question of why the progression appears to stop.
 
-**The framework's reading.** Here depth means a position in the proposed family ladder. Fractus asks whether a common protected pattern can hold at the electron, muon and tau levels. The shape does not change from one generation to the next. The depth and the strain do.
+Three has an interesting distinction. It is the smallest number of generations that lets the mixing carry a matter and antimatter phase, as the mixing section notes. The Standard Model still puts three in by hand. One family of models, called 3-3-1 models, forces the number of generations to equal the number of colors, so that three colors would demand three families. Those models are unconfirmed.
 
-The electron is the gentle, shallow, unfolded version, sitting well outside the nucleus, stable enough for chemistry to happen at all. The muon is the identical harmonic pushed deeper and tighter, moving fast enough for relativity to matter, dipping into the nuclear surface, ringing only briefly before it comes apart. The muonic atom is therefore a physical bridge, a place where the electron-scale pattern and the nuclear-scale pattern overlap: the same self-similar shape reproduced at a smaller, more strained radius. The tau sits at a deeper level still, so massive that if it could bind at all it would orbit inside the nucleus, and so short-lived that no atom ever forms.
+The muon lives about two microseconds on average. The tau lives about three hundred femtoseconds. And the tau has enough energy available to do something neither of its lighter relatives can do. It can decay into hadrons. In [roughly two out of every three decays](https://arxiv.org/abs/1310.7922), the transformation takes us into the world of quarks and the strong interaction.
 
-The attraction of this reading is the question it poses: could a limit on allowed depths explain why there are three light families?
+I wonder whether we are seeing the beginning of a change in the geometry of the available transformations themselves.
 
-The author asks whether the pattern can recur only so far before a further windfold changes its character. The tau alone is heavy enough for hadronic decays, which supplies a real threshold to compare with. Whether that threshold has anything to do with the number of families is conjecture. No rule selecting exactly three has been derived.
+Could the pattern continue to accumulate energy until the additional ways of redistributing that energy make another persistent configuration increasingly difficult to establish? Could what would otherwise have been a fourth recurrence lead into an entirely different arrangement of motion?
 
-The tau's hadronic decay is established. The proposed connection between its mass, a hypothetical bound-state size and a cutoff in depth is interpretation.
+There is an important distinction here. A particle that forms and disappears almost immediately is still a particle. Explaining why a fourth generation might be extremely short-lived would leave us with the question of whether it forms at all.
+
+I would like to understand what allows the first three configurations to establish themselves, what determines the energy required for each, and what changes when we attempt to carry the process further.
 
 ::: {.section .draft-insert aria-labelledby="generations-insert"}
 #### What could stop the ladder at three? {#generations-insert toc-label="Three families and a fourth state · draft"}
@@ -1026,6 +1412,34 @@ Winding counts how many times a field's orientation turns on a circuit around a 
 <a href="julia-orbit.html"><img src="assets/fractal-3d/julia-orbit-still.png" loading="lazy" width="916" height="320" alt="Cyan paths spiral toward amber beads in two tilted quaternion planes." /></a>
 <figcaption>Amber beads mark the 31 points for the bottom mass-only parameter on the left and top’s fixed point on the right. Cyan traces show the approaches from off-plane starts. <a href="julia-orbit.html">Follow the 31-step orbit through the quaternion cutaway</a>.</figcaption>
 </figure>
+
+### One charge, three depths? {#one-charge-three-depths}
+
+**Checked in a model.** Suppose for a moment that the difference between the three charged leptons is simply how many turns are wound into the field. Could we change that count and keep the electric charge the same?
+
+[Manfried Faber had already worked out three radial profiles](https://arxiv.org/pdf/hep-th/9910221v4). We started with his equations. For the power three example in his equation 47 we recovered his energy ratios, about 1, 5.5 and 11.4, to the precision he printed. Those proportions are far from the lepton masses. Faber also explored how the ratios grow with a different choice of power. We kept his first example fixed to ask what the turns protect.
+
+[Try winding 3 and reverse its angular map](assets/v9/matter/faber/index.html)
+
+Watch the sign of the charge and the count of turns inside. Using the actual outer field direction, with the center fixed as in our calculation, the middle one starts out with the opposite charge. Reverse the map for that one and the charges agree. The inside counts are now **+1, −3 and +5**. [Faber and Kobushkin give the surface rule](https://arxiv.org/pdf/hep-th/0207167v4). The unit of charge is supplied. The two higher profiles also have sharp corners where a smooth solution of the radial equation can’t turn that way.
+
+**Where the additive count failed.** I thought the two neutrinos might take care of the difference in turns. Give each mass state an exact additive count, its antiparticle the opposite count, and leave nothing behind. Look at the piece of ordinary muon decay where both neutral particles use mass state three. [Both flavors have some of that state](#two-routes). The two counts cancel. The muon and electron must already have the same count. The tau runs into the same difficulty.
+
+That closes one very specific way out. It leaves room for a common count with a different arrangement of motion, or for a model that says exactly where the missing turns go and what else changes.
+
+### What actually came back? {#core-return}
+
+**Checked in a model.** Hold the outer map and the inside count fixed at the simplest choice. In the smooth, stationary, radial version of Faber’s example with power three we found just one solution. I wondered if the extra shape could keep itself going by moving. Could the center give energy back to an outer twist at just the right time?
+
+[Try Plus, then step from Reversal to Recovery ends](assets/v9/matter/phase-return/index.html)
+
+The top trace comes back toward its starting pattern. Now read the work done on the twist below it. Over that recovery it **lost** energy. Start the center moving the other way and the amount changes. The loss remains. Freezing the center gives much of the same visible recovery. I could have mistaken ringing for a way to hold a particle together.
+
+**What I’d keep.** In a separate toy model we let a neutral amplitude change the charged shape and let the shape respond in turn. With a chosen attraction the two could support a second resting place. Holding the shape fixed removed it. We’d supplied the attraction. We still had no way to turn that neutral motion into the two outgoing particles.
+
+The weak interaction gives the idea a surprisingly tight check. In one example we changed the charged shape and kept its neutral partner fixed. If that mismatch persists up to the real W mass, with the usual current and no compensating effects, the W would produce only 60 muon events for every 100 electron events. [ATLAS finds a ratio of 0.9995, with uncertainty about 0.0044](https://arxiv.org/abs/2403.02133). Let the partner follow the changed shape and our ratio goes back to one. Other arrangements can do that too.
+
+I’d like to understand how a change big enough to make a muon so much heavier could leave that partnership almost untouched. I’m still looking for my three notes. Failure to find even the second in one field gives me no reason to claim I’ve ruled out a fourth.
 
 ## The shells of the atom, and a symmetry hiding one dimension up
 
@@ -1305,13 +1719,13 @@ First, at the deepest level, binding fails in both families. The tau is too deep
 
 Second, and this is the finer detail, the failure is not a clean cutoff. There is an asymmetry inside the last generation. The bottom quark is a pattern at a deep level that still just barely binds. Its partner the top is one depth past that, where binding fails entirely.
 
-**Thin and rich: the matter and antimatter dance.** Both realms host matter alongside antimatter, but the folded geometry makes a striking difference in richness.
+**Thin and rich.** I used to hurry past the lepton side of this comparison. I was counting the ingredients and missing what they could do together.
 
-In the open lepton realm the only glue is electromagnetism, so the most that ever forms is a fragile pairing of an electron with its antiparticle, which annihilates in well under a microsecond. A single simple figure, over quickly.
+[Positronium](#light-atom) has two very different ways of inhabiting its lowest orbital. Move up a rung and we can measure [the transition between its first two S levels](https://doi.org/10.1103/PhysRevA.48.192). Put two electrons and two positrons together and there is even a molecule, [dipositronium, produced by Cassidy and Mills](https://www.nature.com/articles/nature06094). That's a good deal of physics to hide in the word “pair.”
 
-In the quark realm, the strong interaction supports a much richer family of quark-antiquark and multiquark states. Confinement does not forbid annihilation: these states can decay into other hadrons or, in allowed channels, into photons. Their spectra and lifetimes depend on the available processes, not on a general protection against coming apart.
+There is a more revealing comparison. Supply about 6.8 electron-volts to ground-state positronium and you can separate the two charges. Pull a heavy quark and antiquark far enough apart in ordinary QCD and the color field can make another pair. You can end up holding two color-neutral hadrons. The spectra, thresholds and lifetimes give us something to compare.
 
-Standard physics credits this richness to confinement specifically. Reading that confinement as folded geometry is this framework's interpretation.
+Confinement is essential to the second story. Interpreting it as folded geometry is a further question.
 
 **Heavy quarkonium, the strong-force atom.** The gluons do not care which quark they are binding. They see only color charge. So the glue holding a heavy quark to its antiquark is the same narrow string and the same confinement as in an ordinary proton. Same conduit, heavier occupants.
 
@@ -1434,7 +1848,7 @@ The depth was always there, folded and waiting, and every gamma ray is a questio
 
 # Part II: Technical appendices
 
-The main text was written to be read aloud, and technical names were kept out of it deliberately. This is where they live. Appendix A translates the plain language back into the correct scientific terminology, section by section, so that a reader who wants to check the claims or follow them further knows exactly what to search for. Appendix B gives the framework's own vocabulary alongside the established terms. Appendix C holds the failure conditions, Appendix D the research program, Appendix E the source literature. Appendix F carries one conjecture held apart from the main argument. Appendix G is the full particle catalog in table form, with a symmetry inventory. Appendix H holds side notes and open threads that do not yet have a home in the body. Appendix I holds worked checks on the continuous-shape proposal. Appendix J asks whether one background can fix the heavy neutrino's mass, the open question of task 47, and records the routes tried so far. [Appendix K](#appendix-k-flavor-wall) records conditional flavor-wall mass, mixing and weak-current checks.
+Appendix A translates the plain language back into the correct scientific terminology, section by section, so that a reader who wants to check the claims or follow them further knows exactly what to search for. Appendix B gives the framework's own vocabulary alongside the established terms. Appendix C holds the failure conditions, Appendix D the research program, Appendix E the source literature. Appendix F carries one conjecture held apart from the main argument. Appendix G is the full particle catalog in table form, with a symmetry inventory. Appendix H holds side notes and open threads that do not yet have a home in the body. Appendix I holds worked checks on the continuous-shape proposal. Appendix J asks whether one background can fix the heavy neutrino's mass, the open question of task 47, and records the routes tried so far. [Appendix K](#appendix-k-flavor-wall) records conditional flavor-wall mass, mixing and weak-current checks. [Appendix L](#light-notes) follows the experiments with light and the tests that failed.
 
 ## Appendix A: The technical names behind the plain language
 
@@ -1480,7 +1894,7 @@ Each entry gives a phrase reference, then the established scientific name. Quota
 
 *Two of the four are rotated into each other by a single angle* is electroweak mixing, with the weak mixing angle, also called the Weinberg angle, whose sine squared, $\sin^2\theta_W$, is about 0.23. The Z and photon are the two orthogonal combinations of the neutral weak field and the hypercharge field.
 
-*Eight gluons that carry the very charge they mediate* is gluon self-coupling, a consequence of SU(3) being non-abelian. The photon's lack of self-coupling follows from U(1) being abelian.
+*Eight gluons that carry the very charge they mediate* refers to the direct self-interactions of the non-Abelian SU(3) gauge field. The Abelian U(1) Maxwell term has no corresponding photon vertex. Charged-particle loops mediate light-by-light scattering.
 
 **On the first lean and the unbranched knot.**
 
@@ -1594,15 +2008,15 @@ The rough million-fold comparison is between eV atomic and MeV nuclear energy sc
 
 **On spin.**
 
-*Turned through two complete revolutions before it returns* is the SU(2) double cover, and the property that half-integer spin states require a 720-degree rotation to return to themselves. The image of rotating a knot and dragging the surrounding folds with it is Dirac's belt trick, formally the orientation-entanglement relation. *The two particles with the same spin and wildly different lifetimes* are the Delta baryon, which decays in about ten to the minus twenty-three seconds, and the Omega-minus, which lives about ten to the minus ten seconds because strangeness conservation blocks its strong decay. Both are spin three-halves.
+*Turned through two complete revolutions before it returns* is the SU(2) double cover, and the property that half-integer spin vectors in the quantum state space acquire a minus sign at 360 degrees and return at 720 degrees. A path around a proposed internal dimension is a different operation from rotating the system in space. To connect them, the model has to derive the response to a spatial rotation. *The two particles with the same spin and wildly different lifetimes* are the Delta baryon, which decays in about ten to the minus twenty-three seconds, and the Omega-minus, which lives about ten to the minus ten seconds because strangeness conservation blocks its strong decay. Both are spin three-halves.
 
 **On light.**
 
-*The direction it points* is polarization. *A path along which the spacetime interval is exactly zero* is a null geodesic. A caution belongs here that the main text does not carry: physicists resist granting a photon a genuine rest frame or point of view, because the mathematics of a massless frame breaks down. The zero-interval statement is exact as a geometric fact about the path and should not be over-read as the photon's experience.
+The polarization of a plane wave involves two transverse components with a relative amplitude and phase. In geometric optics in vacuum, rays follow null geodesics. No rest frame can be assigned to a photon.
 
 *"The oldest light"* is the cosmic microwave background, and the moment it was released is recombination.
 
-*"A free electron cannot absorb a photon"* is the statement that energy and momentum conservation cannot be simultaneously satisfied for a free electron absorbing a real photon, which is why the photoelectric effect requires a bound electron and why Compton scattering, not absorption, is what a free electron does. *A momentum shove of a few centimeters per second* is photon recoil, exploited in laser cooling. *"The recoil energy"* is the photon energy squared divided by twice the absorber's rest energy. *Hyperfine structure* is the shift of nuclear levels due to the electron cloud's field at the nucleus, strongest for s orbitals because of their nonzero density at the origin. *The Mossbauer effect* is recoil-free nuclear resonance absorption, with the zero-phonon fraction given by the Lamb-Mossbauer factor. *Taken by an inner electron instead* is the photoelectric effect at gamma energies. *Knocks a neutron out* is photodisintegration, and *"all the protons slosh against all the neutrons"* is the giant dipole resonance. *Hands its energy straight to the electron sitting on top of it* is internal conversion. *Cleanup after a decay* is gamma de-excitation of a daughter nucleus, with cobalt-60 to nickel-60 as the standard example.
+A free on-shell electron cannot absorb a single real photon in isolation and remain on shell. Compton scattering allows a final photon. The leading nonrelativistic recoil energy is the squared photon momentum divided by twice the recoiling mass. The Mössbauer effect involves recoil-free resonant emission and absorption in the zero-phonon channel. Internal conversion transfers nuclear excitation directly to an atomic electron.
 
 **On time and on entanglement.**
 
@@ -1924,11 +2338,11 @@ The framework is designed to recover standard large-scale results. Its possible 
 
 11. **Explore the quark ladder as a parallel recursion.** Examine the heavier quarks as a single quark harmonic at candidate deeper levels. Explain the asymmetry in the last generation, the bottom just barely binding while the top decays before any bound state can form, as the fine structure of persistence failing at maximum depth.
 
-12. **Understand the W at the boundary.** Learn the established weak-interaction physics thoroughly before laying any recursive reading over it. The framework's interest is precise: where one self-similar pattern crosses into another level of the structure, the W is the connector, and boundaries of that kind are conjectured to be where the deep structure shows itself. The tau's dual decay is the anchoring example. The CKM matrix is the W's map across generations, so this task and the mixing task below share a thread.
+12. **Understand the W at the boundary.** In [the muon comparison](#w-orientation) the ordinary weak current already transfers the orientation that our proposed reorganization must preserve. Find an observable that forces a difference. For the tau, calculate how strongly the proposed junction feeds the color-singlet quark current relative to the lepton route. The ordinary W has a universal gauge coupling. If we allow [additional local interactions](https://arxiv.org/abs/2112.02087), their strengths can change the hadronic fraction even at fixed masses. The geometry has to fix or exclude them. Opening a decay route by itself leaves the [fourth-state question](#generations-insert) open.
 
 13. **Overturn and cinch: one grip or two.** Decide whether a lone knot's overturn and a hadron's cinch are one mechanism at two depths, as the overturn section leans, or two mechanisms that must be kept apart. Keep the overturn wording scoped to matter knots until this is settled. If one, show how the electron's mass can be read as a very shallow cinch hidden below the scale at which the electron looks point-like, how the Yukawa hierarchy emerges from it, and which cycle a cinch carries: circulation, breathing, or something else. If two, keep the mechanisms apart throughout. The glueball is the hinge case. Its identification alone would not show that a cycle is absent, so the task includes naming observables that would distinguish one grip from two. An explicit change of description, or a limiting relation, is needed before claiming one grip. The strong side now supplies a second discriminator. Twist-only models give the grip without the cinch, and lattice low-mode removal gives the cinch without the grip, so the task must treat the strong grip and the cinch as separable but possibly related, and say which holds: one causes the other, both share a deeper origin, or they only coincide. Failure condition 14 gives one test: a composite Higgs.
 
-14. **Extrapolate the overturn to the other turnings.** This is the next exploration. Treat mass, charge, color, and spin as rotations on separate axes of the topology at different dimensional orders, and ask the following. Can the four be ordered by dimensional order? Do charge quantization and the three values of color fall out as return conditions on continuous rotations? Are the overturn and the spinor double cover one object? How are the distinct charged- and neutral-current chiral couplings recovered? Can one loading law recover the equivalence principle for elementary mass, binding and motion without assuming that every massive state has the same physical turning? The firm stance to carry into this work is that these are properties the particle experiences, not properties it has. The four-dimensional split described in the other-turnings section is the first place to dig, along with the questions it raises: whether the strong sector's refusal to lean follows from coupling to both halves equally, and whether the four-dimensional harmonic of the shell section is the same split showing up in the atom.
+14. []{#turning-question}**Extrapolate the overturn to the other turnings.** The [two-circle calculation](#light-charge) links electric charge and the rotation sign only after an interaction and a level have been supplied. What would select both? Treat mass, charge, color, and spin as rotations on separate axes of the topology at different dimensional orders, and ask the following. Can the four be ordered by dimensional order? Do charge quantization and the three values of color fall out as return conditions on continuous rotations? Are the overturn and the spinor double cover one object? How are the distinct charged- and neutral-current chiral couplings recovered? Can one loading law recover the equivalence principle for elementary mass, binding and motion without assuming that every massive state has the same physical turning?
 
 15. **The W and Z.** Decide whether the masses of the W and Z come from a windfold of their own or from something closer to the standard account of absorbing the vacuum's resting value. The carriers do not come in generations, so they live on a different axis from the matter ladder, and the framework must say what that axis is.
 
@@ -2095,6 +2509,68 @@ The honest line: established physics has shown that connectivity of state can be
 
 49. **The overturn as a return.** Develop the reading of each overturn as one completed return, with rate as mass and target as the Dirac or Majorana distinction. Keep it consistent with the held chord. Name something this reading predicts that the fallback, the overturn as a separate mechanism, does not. The neutrino mixing phases and the quark phase are the follow-on deep dive.
 
+### Open questions {#open-questions toc-label="Open questions · living reading list"}
+
+*Reading notes · Updated 20 December 2026 · Draft*
+
+Sometimes the question I have been turning over for months has been sitting in somebody else's paper for twenty years. That is one of the pleasures of this exercise. I get to see what they made work, what they had to put in by hand, and where my question changes.
+
+These are the papers I want to return to. The dates below are for preprints or research releases. A preprint can change. Each entry ends with something we can check. For a test that connects the new pictures, see [one current and three measurements](#light-rates).
+
+#### Could one geometry give us different forces at different resolutions? {#open-forces}
+
+Imagine going all the way round a small circle and finding that the directions you carried with you have turned relative to the ones you left behind. Some directions may come back unchanged. A field pointing along one of those directions can be constant around the circle. A field pointing another way may have to vary as it goes round. That variation costs energy. A low-energy experiment could then see only part of a larger family of fields.
+
+There are two questions here. **What can the experiment resolve? What made the directions turn by that particular amount?** Changing the resolution can reveal a difference that was already there. I want to know how much of the difference the geometry itself can explain.
+
+**Already done in models.** [Kawamura](https://arxiv.org/abs/hep-ph/0012125) showed how boundary conditions in a fifth dimension could leave the particles of a supersymmetric Standard Model on a four-dimensional wall. [Haba, Harada, Hosotani and Kawamura](https://arxiv.org/abs/hep-ph/0212035) studied how the turn around an extra dimension can itself be selected by the physics. In 2016, [Kojima, Takenaga and Yamashita](https://arxiv.org/abs/1608.05496) found choices of matter for which the lowest-energy state has the symmetry of the strong and electroweak interactions. Other choices leave other symmetries. Which outcome would our proposed fold select if we had to specify its contents before seeing the answer?
+
+**A new way to arrange the same particles.** [Agrawal, Nee and Reig, *A New GUT*](https://arxiv.org/html/2611.24671v1) (18 November) give a striking example of a failed proof being useful. They report that ChatGPT Astra found a counterexample while helping to classify possible unifications. The smallest example in their new class uses SU(12). It accommodates three generations with a different relationship between the forces. Their Figure 1 shows how extra particles affect where the couplings meet. Could a measurement distinguish two arrangements that agree on the familiar particles? The authors give one possibility in the predicted coupling of a hypothetical axion to light.
+
+**What the OpenAI mathematics can check.** The [November manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115) presents three constructions covering pure gauge fields, massive quarks and a chiral SU(5) theory. In [the SU(5) proposal](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/main/CLAIM.md) the same construction has to support the particles, their interactions and a specified change in force strength across scales. It starts with a gauge group and three families. The [review group](https://github.com/yang-mills-group/chiral) still flags questions about the physical fields and possible unwanted mirror particles. Can we follow the same measurable interaction through every change of resolution, with no freedom to fit a new strength at each step?
+
+**Where a wrong answer would show up.** [Deandrea and colleagues](https://arxiv.org/abs/2612.00232) (30 November) use boundary choices to pass from SO(10) to the fourth-color symmetry. [Koren, Martin and Sesma](https://arxiv.org/abs/2612.19036) (11 December) follow several unifications out to their different consequences for proton decay. If we propose a geometry that connects quarks to leptons, what keeps a proton alive? State the rule and calculate a decay limit before tuning the geometry.
+
+**Still open in Fractus.** [The two circle comparisons](#who-chose-the-turn) agree on every single-link ratio. Can we fix the matter fields and their return conditions independently and then predict twelve light directions? The single SU(5) turn always leaves four independent diagonal directions. Color and electromagnetism together need only three. We still need another ingredient to give the W and Z mass while keeping the photon massless. The circle was held fixed and supplies no gravitational dynamics.
+
+#### Does the fourth color give us the right weak interaction? {#open-fourth-color}
+
+[Boyle and Vaibhav](https://arxiv.org/html/2612.27000v1) (16 December, Figures 2–5) place parts of a fermion field on the points, edges and higher-dimensional faces of a geometric structure. They make a case for the particle content of one fourth-color family, including a right-handed neutrino. In their discrete construction the chiral gauge interaction drops out. [Nathaniel Craig’s account](https://openai.com/index/step-toward-defining-the-standard-model/) (15 November) and [technical paper](https://arxiv.org/abs/2610.09093) approach the handedness problem through the phase assigned to fermions on a grid.
+
+**Test.** After counting the particles, calculate how strongly a left-handed electron and a neutrino couple to the W. Repeat for the opposite handedness. Getting the charge table right is the first check.
+
+#### Can a twist carry a charge? {#open-twist}
+
+[Richard Battye](https://arxiv.org/abs/2611.37498) (27 November) describes the Higgs field using a direction on a sphere and a phase around a circle. He shows how a configuration can have interesting linking while the ordinary electroweak theory still obstructs a smooth isolated magnetic monopole of finite energy. [Triparno Bandyopadhyay](https://arxiv.org/abs/2612.00218) (30 November) asks what the particle states bound to an idealized magnetic core would tell us about the choice of hypercharge.
+
+**Test.** Trace the electric flux through a surface around a proposed charged knot. Check whether the answer survives a change of phase convention. The linking of a field, magnetic charge and electric charge are three different things to calculate.
+
+#### Why a staircase for charged particles and a blend for neutrinos? {#open-families}
+
+[Kirill Krasnov](https://arxiv.org/abs/2612.05745) (3 December) constructs the members of one family as allowed wave patterns in an eight-dimensional internal geometry. Several choices of twist are needed. His [companion calculation](https://arxiv.org/abs/2612.07615) (4 December) shows how to check that the list of allowed zero modes is complete in two other geometries. For our wall in Appendix K, could we prove we had found every light mode, including any unwanted partner?
+
+[Crivellin and King](https://arxiv.org/abs/2612.25295) (15 December) let a hierarchy pass from one Higgs field to its neighbor. The first and third fields can still affect one another through the middle. Does the direct gap proposed at the neutrino seam survive in the final mass matrix? [Xiang-Gan Liu](https://arxiv.org/abs/2611.37924) (27 November) gets a quark mixing phase from geometric parameters in a fitted model. Can a common choice of geometry predict a mixing angle or a phase we held back?
+
+#### What crosses the W boundary? {#open-w}
+
+[Chen, Si and Xu](https://arxiv.org/abs/2612.24399) (15 December) calculate how the spin of a top quark affects the directions of the decay products, including the way the strong interaction shifts that pattern. [Grabarczyk and Lester](https://arxiv.org/abs/2612.27204) (16 December) show how to estimate spin information in simulated collider data even when some events are missed.
+
+**Test after D.12.** [Erasing the sideways correlation](#w-orientation) changes the angular distribution at fixed electron energy. A polarized carrier can also transfer a changed correlation. Predict an observable consequence of continuity that emission cannot copy. For example, does a specified internal evolution predict that the recoil distribution changes with the age of the muon? The survival curve alone would miss that distinction. The [two tau routes](#two-routes) give a comparison where a real intermediate can leave a record.
+
+#### Do three quarks share one junction? {#open-junction}
+
+[Zhao, Shi and Zhuang](https://arxiv.org/abs/2611.27014) (20 November) compare a Y-shaped junction with three pairwise links. The shared junction better fits their combination of measured two-body masses and simulated three-body excitation energies. The [OpenAI massive-QCD review](https://github.com/yang-mills-group/QCD) leaves confinement and the spectrum open.
+
+**Test.** Set the parameters using the two-body data alone. How well does each geometry predict the three-body spacings we kept aside? I want to keep this separate from [the vortex comparison](#qcd-vortex-evidence). Tracking a connected network on a lattice and measuring how the energy of three heavy sources changes with their positions ask different questions. Seeing three lines meet in a drawing settles neither.
+
+#### Can gravity come from the same structure? {#open-gravity}
+
+[Frédéric Hélein](https://arxiv.org/abs/2611.30285) (23 November) studies conditions under which a geometry supporting both Einstein gravity and gauge fields follows from a single action. [Venkatesa Chandrasekaran](https://arxiv.org/abs/2611.34924) (25 November, revised 14 December) starts with intersecting light cones in empty spacetime and asks how to join quantum descriptions of neighboring regions.
+
+**Test.** If the broadest ripple is gravity, show how it responds to the energy of light and to the energy bound in matter with the same gravitational strength. A common drawing of the two regions gives us no such guarantee.
+
+*When I return to these questions, I want to keep the mistakes visible. If a calculation rules out a particular fold, the next entry should say which assumption failed and what question remains.*
+
 ## Appendix E: Sources and foundations
 
 These are sources and routes into the subject, not a claim that every named original has been read or every reference certified. Some entries were checked in originals or selected technical passages; others remain bibliographic leads or depend on later accounts. Mathematical precedent, an observed result and the Fractus interpretation must be assessed separately. Observational descriptions are dated to the material checked in November 2026; later results may change them.
@@ -2105,7 +2581,7 @@ On spacetime being effectively self-similar and scale-dependent, the best entry 
 
 On gravity as shape rather than as a fundamental exchanged particle, the key works are Sakharov's induced gravity, Jacobson's derivation of Einstein's equations as a thermodynamic equation of state (Physical Review Letters 75, 1260, 1995), Verlinde's emergent gravity, and the analog gravity program (Barcelo, Liberati and Visser, Living Reviews in Relativity 14, 3, 2011). That general relativity is the correct large-scale limit is the effective field theory statement of Donoghue.
 
-On particles as features of geometry, see Wheeler's geons, the topological solitons of Skyrme and of 't Hooft and Polyakov, and the braided states of Bilson-Thompson, Markopoulou and Smolin (Classical and Quantum Gravity 24, 3975, 2007), the closest existing proposal to particles as knots in quantized geometry. On spin, the standard results are the spin-statistics theorem, the SU(2) double cover geometry, and Dirac's belt trick. The interpretation of spin strictly as topological anchoring is the conjecture here. The reading of the spin ladder as a stability mechanism does not survive the Delta and Omega-minus lifetimes.
+On particles as features of geometry, see Wheeler's geons, the topological solitons of Skyrme and of 't Hooft and Polyakov, and the braided states of Bilson-Thompson, Markopoulou and Smolin (Classical and Quantum Gravity 24, 3975, 2007), the closest existing proposal to particles as knots in quantized geometry. On spin, the standard results include the spin-statistics theorem and the SU(2) double cover geometry. Fractus asks whether an underlying motion could acquire this transformation law as the configuration forms. The reading of the spin ladder as a stability mechanism does not survive the Delta and Omega-minus lifetimes.
 
 On protected identity and persistence, the oldest ancestor is Kelvin's theory of vortex atoms (Proceedings of the Royal Society of Edinburgh 6, 94, 1867), abandoned with the ether. The topological reading of fluid helicity as the linking of vortex lines is Moffatt (Journal of Fluid Mechanics 35, 117, 1969). The theorem that a protected count alone does not fix size in simple scalar models is Derrick (Journal of Mathematical Physics 5, 1252, 1964). Knotted solitons carrying a Hopf charge, proposed as a model of glueballs, are Faddeev and Niemi (Nature 387, 58, 1997). Localized lumps stabilized by a conserved charge, with a rotating internal phase, are Coleman's Q-balls (Nuclear Physics B 262, 263, 1985). The closed flux-loop picture of glueballs is the flux-tube model of Isgur and Paton (Physical Review D 31, 2910, 1985). The count of three light neutrino types from the Z boson's invisible width is in the combined LEP and SLD electroweak report (Physics Reports 427, 257, 2006).
 
@@ -2127,6 +2603,8 @@ The comparison below separates what each model demonstrates from the corresponde
   Oscillon from Q-ball   A breathing configuration described as an effective rotating one                                                        One tide dynamics showing different faces in different regimes                 One space dimension, leading order, not a three-dimensional particle model
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+### Forces and particles {#sources-forces}
+
 On the gauge origin of the force carriers, the foundational work is Yang and Mills (Physical Review 96, 191, 1954). On electroweak unification and the Higgs mechanism, see Glashow (Nuclear Physics 22, 579, 1961), Weinberg (Physical Review Letters 19, 1264, 1967), Salam (1968), and Higgs (Physical Review Letters 13, 508, 1964), with Englert and Brout (Physical Review Letters 13, 321, 1964). The Higgs boson discovery is ATLAS Collaboration (Physics Letters B 716, 1, 2012) and CMS Collaboration (Physics Letters B 716, 30, 2012). On zitterbewegung, the original is Schrodinger's 1930 analysis of the Dirac equation.
 
 On the confinement of gluons and the absence of free quarks, the governing result is asymptotic freedom (Gross and Wilczek, Physical Review Letters 30, 1343, 1973; Politzer, Physical Review Letters 30, 1346, 1973). On the reinterpretation of virtual particles as connective structure, their representation-dependent status is shown by the fact that the same physics can be computed with none of them in lattice gauge theory. On the decomposition of nucleon mass, see the lattice QCD computations of the hadron spectrum by Durr and collaborators (Science 322, 1224, 2008). The Yang-Mills mass gap is one of the Clay Mathematics Institute Millennium Prize Problems.
@@ -2140,6 +2618,8 @@ On the hadron zoo and its organization, the Eightfold Way is Gell-Mann (Caltech 
 On parity and CP violation, see Wu and collaborators (Physical Review 105, 1413, 1957) and Christenson, Cronin, Fitch and Turlay (Physical Review Letters 13, 138, 1964). The Sakharov conditions are from Sakharov (JETP Letters 5, 24, 1967). Quark mixing is Cabibbo (Physical Review Letters 10, 531, 1963) and Kobayashi and Maskawa (Progress of Theoretical Physics 49, 652, 1973). The strong CP problem and the axion are Peccei and Quinn (Physical Review Letters 38, 1440, 1977).
 
 On the neutrino sector, the Majorana construction is Majorana (Il Nuovo Cimento 14, 171, 1937). The seesaw mechanism appears in Minkowski (Physics Letters B 67, 421, 1977), Gell-Mann, Ramond and Slansky (1979), and Yanagida (1979). Leptogenesis is Fukugita and Yanagida (Physics Letters B 174, 45, 1986). Sterile neutrino dark matter is Dodelson and Widrow (Physical Review Letters 72, 17, 1994). The 3.5 keV line is Bulbul and collaborators (Astrophysical Journal 789, 13, 2014) and Boyarsky and collaborators (Physical Review Letters 113, 251301, 2014). The Koide relation is Koide (Lettere al Nuovo Cimento 34, 201, 1982). Neutrino oscillation, the fact that each flavor is a superposition of mass states that evolves as the neutrino propagates, is standard and well measured, encoded in the PMNS matrix. The search for a muon decaying to an electron and a photon has found nothing. The MEG II Collaboration reports an upper limit of one and a half in ten trillion decays at ninety percent confidence, from data taken in 2021 and 2022 ("New limit on the mu+ to e+ gamma decay with the MEG II experiment," European Physical Journal C, 2025, arXiv 2504.15711, DOI 10.1140/epjc/s10052-025-14906-3). A null search sets an upper limit. It does not prove exact flavor conservation, which neutrino oscillation already shows does not hold. The nested self-similar reading, the native ringing, and the unbranched knot are the conjecture. The oscillation itself is established physics.
+
+### Light, time and gravity {#sources-light}
 
 On light coupling to structure in an energy-dependent way, the closest formalized statement is the energy-dependent metric of Magueijo and Smolin's rainbow gravity. The severe constraint it must respect is that photon speed is independent of energy to beyond the Planck scale, established by Fermi observations of the gamma ray burst GRB 090510 (Abdo et al., Nature 462, 331, 2009).
 
@@ -2160,6 +2640,8 @@ On dark energy and its possible evolution, the acceleration was discovered throu
 On the acoustic peaks of the microwave background, the standard pedagogical reference is Hu and Dodelson (Annual Review of Astronomy and Astrophysics 40, 171, 2002), and the precision measurements pinning the peak structure and the roughly 5.4 dark-to-baryon ratio come from the Planck mission.
 
 On cluster collisions, the Bullet Cluster analysis of Clowe and collaborators (Astrophysical Journal 648, L109-L113, 2006) is a classic case. The disputed Abell 520 core appears in Mahdavi and collaborators (2007), Jee and collaborators (2012), and the contrasting reconstruction by Clowe and collaborators (2012). Harvey and collaborators (Science 347, 1462-1465, 2015) analyzed 72 substructures in 30 merging systems; Wittman and collaborators (2018) reanalyzed the offsets and weakened the inferred self-interaction constraint. The ensemble supports a near-collisionless account with substantial modeling uncertainties, not an exact-zero interaction measurement.
+
+### Shells, flavor and worked examples {#sources-shells}
 
 On the atomic shells, the essential papers are Fock's result (Zeitschrift fur Physik 98, 145-154, 1935) on the hidden four-dimensional symmetry of hydrogen and the group-theoretic treatments of the periodic table by Barut, Kibler and Ostrovsky. Those two together are where the recursion intuition and established group theory are already, demonstrably, describing the same object, and they are the recommended place to dig in first.
 
@@ -2186,17 +2668,19 @@ This appendix presents a conjecture that is logically of a piece with the rest o
 <figcaption><span id="fig-041-label" class="fractus-figure__label"><span class="fractus-figure__number">Fig. 041</span>Spin Ladder</span> The spinor return used in the untwisting discussion. The two-turn sign return gives no criterion for particle stability. See Fig. 017.</figcaption>
 </figure>
 
-The observation that motivates it is the ladder described in the spin section. Each doubling of spin halves the angle of return, 720 degrees, then 360, then 180, with matter on the first rung, the force carriers on the second, gravity's wave on the third, and the spinless Higgs off the ladder because it is not a knot at all. The same scaling by two that this framework proposes elsewhere appears to run through it.
+The three return angles in the spin section compare a spinor, a transverse vector and a quadrupolar wave pattern about its propagation axis. That choice matters. No universal law equating spin with the inverse of a return angle follows.
 
-The starting point is the reading given in the spin section: a matter knot is tied into the surrounding configuration space by connective folds, so one full rotation twists them and a second untwists them, returning knot and surroundings together to rest. That is the content of Dirac's belt trick, and it is the least speculative part of the idea.
+There are two steps I'd like to understand. First, could continuous motion through a curled dimension settle into a configuration that has to go round twice to return in full? Second, would an ordinary rotation in space then change its quantum state by precisely the required phase? The second question is where a drawing of the first can fool me.
 
-The conjecture extends it. The proposal is that this untwisting is recursive: that before a configuration settles into one of the stable spin values it passes through a sequence of partial twists and releases inherited from the fold structure it is tied into, and that the stable spins are precisely the values at which that recursive untwisting returns cleanly on itself. On this reading the spin ladder is not a numerical coincidence but the signature of a self-similar untwisting, each level of the recursive topology contributing a factor of two, and a configuration holding as a particle only when its twist can unwind through every level and return. The same shape at every depth would then apply to rotation itself.
+**The further conjecture.** Could the untwisting be recursive? Before a configuration settles it might pass through a sequence of partial twists and releases inherited from the folds it is tied into. Perhaps only certain arrangements return cleanly through every level. If each level contributed a factor of two, the same shape at every depth might apply to rotation itself.
+
+The first question makes sense even if the untwisting happens only once. Finding a continuous route to one configuration would still leave us the separate question of whether anything like it happens again at another depth.
 
 The overturn section leaves an open connection for this appendix: whether a physical hidden turning and the spinor double cover are related. A spinor phase and an associated rotating frame can have rates differing by a factor of two. That distinction is not an alternation of chiral populations. Specify the returning observable before identifying this appendix's two-turn return with the mass-phase clock.
 
-The honest boundary must be stated as firmly here as anywhere in this document, because this is exactly where the idea is most tempting to overreach. This picture does not predict which spins are stable. The stronger claim, that spin three-halves is unstable because it sits off the doubling ladder, is false: as the spin section records, the Delta and the Omega-minus share that spin and their lifetimes differ by a factor of ten trillion. Stability is set by decay channels and conservation laws, not by a rung on a ladder. The recursive untwisting idea is therefore retained strictly as a topological intuition about why the return angles scale by two and why fermions are double-covered, and explicitly not as a theory of particle stability.
+The [Delta and Omega-minus](#the-truth-of-spin) both have spin three-halves. Their lifetimes differ by roughly ten trillion because their decay channels differ. An account of how a spin value arises would still have to respect those conservation laws. No lifetime follows from a rung on this ladder.
 
-What would turn this from intuition into physics is a single well-posed question, recorded here as the next step for this thread. Can the observed spinor transformation law, the double cover and the 720-degree return, be derived as the return condition of a recursive untwisting on a self-similar configuration space, in a way that reproduces standard results and adds at least one checkable consequence? If it cannot, this appendix remains a picture. If it can, the picture has earned a place in the main text. Until then it is kept here as a conjecture the author finds logically compelling and declines to lose.
+What would turn this from intuition into physics is a single well-posed question, recorded here as the next step for this thread. Can the observed spinor transformation law, the double cover and the 720-degree return, be derived as the return condition of a recursive untwisting on a self-similar configuration space, in a way that reproduces standard results and adds at least one checkable consequence? If it cannot, this appendix remains a picture. If it can, the picture has earned a place in the main text. Until then it is kept here as a conjecture the author finds logically compelling and declines to lose. The [shell and scalar loop](#light-shell) and [two-circle sign test](#light-charge) are two attempts at that question. Both leave the origin of the rule open.
 
 ## Appendix G: The catalog, and a symmetry inventory
 
@@ -2293,7 +2777,7 @@ This appendix holds side notes and open threads that do not yet have a place in 
 
 **On what nothing between the two neutrino scales would mean.** If the standard seesaw is right and nothing lives between the visible neutrino and its hidden partner at a hundred trillion proton masses, then the generation ladder has a rung so far from the others that it may not be a rung at all. Either the seam-sitting partner is a different kind of configuration from the generations, or the ladder is not a ladder in the neutrino sector. The low-scale seesaw variants and the keV sterile neutrino are the two ways the gap could be partly filled. The reactor and short-baseline anomalies that once hinted at a sterile neutrino near one electron-volt have been contradicted by later measurements and most physicists now lean against them. Recorded so the status is not overstated.
 
-**On the neutrino as the shadow of the lepton.** The leptons section calls each neutrino a shadow of its charged lepton. The image carries something the body does not develop: a shadow is produced by the thing it shadows, and in beta decay the neutrino is born alongside the electron, from the same W. Whether that birth pairing is structural, the overturn of one knot producing the other as its shadow, is a question not yet asked in the body.
+**On the neutrino as the shadow of the lepton.** In [beta-minus decay](https://www.energy.gov/science/doe-explainsbeta-decay) an electron and an electron antineutrino emerge together through the weak interaction. In [muon decay](#w-orientation) we also have a muon neutrino associated with the initial charged lepton. Could the release of one relationship and the establishment of another tell us something about the motion they share? The shadow is my image for that possibility. Neither the time order of release nor a pre-existing constituent follows from the pairing.
 
 **On the Higgs self-coupling.** Data already constrain the trilinear coupling, with assumptions about other couplings. A nonzero value is not established in the checked fits, and a trilinear constraint does not reconstruct the whole potential or independently measure its quartic term. The framework must predict a value or relation before these data can distinguish the resting-state interpretation.
 
@@ -2706,6 +3190,112 @@ A common model needs a field configuration, such as a wall or vortex, and rules 
 
 [D.16 · Alignment](#appendix-d-16) · [D.29 · Proportions](#appendix-d-29) · [D.39 · Color forbids](#appendix-d-39) · [Experiment ledger](availability.html#research-archive)
 :::
+
+## Appendix L. The tests behind the light pictures {#light-notes}
+
+There are several different universes in these drawings. I put them next to one another because each let me ask a question I couldn't see how to ask in the previous one. The walls, scalar fields, electric sources and spin prescriptions change. A result in one doesn't carry over for free.
+
+- [What the surrounding field can keep](#light-droplet)
+- [Why the twos keep coming back](#light-twos)
+- [A wall that has to pay for itself](#light-shell)
+- [Can a current choose the size?](#light-current)
+- [Can the moving curl keep its momentum?](#light-momentum)
+- [The two circles and the electric test](#light-charge)
+- [A halfway state and two decay rates](#light-rates)
+
+**How much of the path had already been walked?** [Baring's lecture](https://www.ruf.rice.edu/~baring/phys541/phys541_lec_110624.pdf) takes the threshold and cross section on to free annihilation. [Williamson and van der Mark](https://physicsdetective.com/wp-content/uploads/electron.pdf) proposed a double circuit for light and discussed pair creation. I later came across John Duffield's illustrated [pair production](https://physicsdetective.com/how-pair-production-works/) and [opposite curls and positronium](https://physicsdetective.com/the-screw-nature-of-electromagnetism/). I mention those two essays for their pictorial resemblance. I disagree with the dismissal of QED. The reaction has a quantitative theory. Our experiments ask how much a proposed picture can recover of it.
+
+The results I call ours are specific comparisons made with AI assistance. Some of the papers below supplied the calculation. Some were matches we found afterwards. I have no basis for claiming priority for the path or for a theory of the electron.
+
+### What the surrounding field can keep {#light-droplet}
+
+[Try the escape comparison with Second field and energy selected](assets/v9/light/droplet/index.html#escape)
+
+**Checked in a scalar model.** At model time 80, about 98 percent of the starting energy remained inside radius 8 in the high-threshold run. With a lower threshold for waves of the second field, less than one percent remained. The scale and time are those of the simulation. No conversion to seconds or electron radii is justified.
+
+A finite run can't distinguish permanent confinement from a long delay. Change the outer boundary and the duration before calling a returning signal a property of the core. The [pulse experiment](#light-birth) changes the preparation too. The relative internal angle is an input even when the initial rotation vanishes. The underlying idea of storing a conserved internal quantity in a spatially localized field has a long history, including [Coleman's Q-balls](https://doi.org/10.1016/0550-3213(85)90286-X).
+
+### Which twos belong together? {#light-twos}
+
+[Try removing one assumption at a time](assets/v9/light/twos/index.html)
+
+**Established mathematics.** A spinor along the rotation axis can acquire a factor $e^{-i\theta/2}$. At one turn that factor is −1. At two it's +1. In quantities formed by multiplying the spinor by its complex conjugate, a common sign cancels. The sign can be compared against a second path.
+
+For a free electron of definite positive energy at rest the state has a phase $e^{-im_ec^2t/\hbar}$. Its left and right chiral components share it. The mass term couples them, yet neither population has to drain into the other and refill. [Struyve](https://arxiv.org/pdf/1201.4169#page=4) gives the current split. In [Hestenes's geometric description](https://davidhestenes.net/geocalc/pdf/ZBW_I_QM.pdf#page=10) axes of a frame associated with a Dirac spinor can go round at twice the phase rate. Interpreting that frame as the path of a point charge is an extra step.
+
+**Why I kept the magnetic question.** [Sebens](https://arxiv.org/abs/1806.01121) separates mass flow from charge flow in a Dirac field. A factor of two in the spin contributions in a broad packet doesn't say that every bit of charge travels twice as fast as every bit of energy. I wanted to see whether paying for confinement could give a similar ratio. [Return to the electron map](#light-electron).
+
+### A wall that has to pay for itself {#light-shell}
+
+[Try comparing the wall with the ordinary loop](assets/v9/light/closing/index.html)
+
+We used the spherical Dirac wall of [Aoki and Fukaya](https://arxiv.org/pdf/2203.03782#page=17) and the flow question from Sebens. The smaller the sphere the more the confined mode costs. The bigger the sphere the more wall we have to build. In the thin limit the trial energy is
+
+$$E(R)=a/R+bR^2,\qquad a,b>0.$$
+
+At its minimum $a/R=2bR^2$. One third of the energy is in the wall. Ignore that third and we get the wrong comparison with the charge current. With our specified spinor mode the balanced ideal shell gives $g=2$. We supplied a spinor. When we resolved the wall in the classical field calculation a radial disturbance grew.
+
+**Control.** A loop made from scalar fields could have a mean angular momentum of half a unit too. One part reversed and another part reversed. Rotate the whole thing and the two signs multiply to **plus**. Even getting the average right left us with the wrong rotation law.
+
+**Later comparisons.** [Bardeen and colleagues](https://doi.org/10.1103/PhysRevD.11.1094) studied quarks on a shell. [Rafelski, equations 4.78–79](https://cds.cern.ch/record/132926/files/197712087.pdf#page=47) already gives the two-to-one energy partition in a surface bag. [Carter, equation 4.7](https://arxiv.org/pdf/hep-th/0703023#page=8) obtains two in a limiting current-carrying ring. Different systems can share this number.
+
+### Can a current choose the size? {#light-current}
+
+[Try comparing the charge and energy currents](assets/v9/light/current/index.html#flow)
+
+A useful way to write the magnetic comparison is $\mu=gqJ/(2M)$. Compare the moment along the axis with angular momentum along that axis. Keep the charge sign in $q$. At leading order the Dirac electron gives two. The [measured magnitude](https://arxiv.org/pdf/2209.13084#page=4) is about 2.0023193. The paper reports half that number. QED accounts for the small excess through quantum corrections.
+
+In one of our classical trials a displacement travels at light speed around a compact direction. The motion comes from [Eto and colleagues](https://arxiv.org/pdf/hep-th/0506257#page=16) and [Chen, Eto and Hashimoto](https://arxiv.org/pdf/hep-th/0609142#page=17). Compare the stress and current relations of [Eyras, Townsend and Zamaklar](https://arxiv.org/pdf/hep-th/0012016#page=6). With the chosen weak probe and vanishing total pressure along the circle the angular momentum cancels out of the ratio. Two comes out for *any* nonzero classical angular momentum in this family. We could stop trying to explain why half a unit had been selected by that agreement.
+
+[Try changing the balance at fixed spin](assets/v9/light/compactness/index.html#balance)
+
+That displacement carries orbital motion. A separate axial trial allowed the electromagnetic field to respond. It gave about 2.036 with the electric strength and half spin supplied. The restricted trial left a nonzero force in a direction we hadn't allowed to vary. We have neither a stationary solution of the full equations nor a prediction of the electron moment. [Back to the curls](#light-curl).
+
+### Must the motion stay with the winding? {#light-momentum}
+
+**Open in a model.** We had been optimizing the shape of an object while insisting it carry all the momentum. Could a second, neutral disturbance take the momentum away?
+
+In an earlier model the ordinary photon couples to a projected winding current. In unlimited ordinary space, at fixed circumference and with no cutoff on short wavelengths, we could construct initial fields satisfying both Gauss constraints. A separate neutral packet carried a fixed compact momentum while its extra classical energy approached zero. The conserved momentum includes an interaction term. Comparing this family of possible starting conditions doesn't show a decay taking place. In the packet modes we quantized, demanding a definite momentum stopped that particular cheap transfer. Choosing a quantum sign could protect a half step. The energy comparison didn't select that sign.
+
+**A second limit.** For the twisted periodic field profiles called unit calorons, with a wave traveling at light speed, average over both compact directions and a distant sphere. The wave pressure in this family is bounded below by a positive constant times $1/r^4$. The tension falls as $1/r^6$. They can't balance locally on every distant shell. The sign change in the twist was already in [García Pérez and colleagues](https://arxiv.org/pdf/hep-lat/9903022#page=4), a match we found later. We used the far field of [Kraan and van Baal](https://arxiv.org/pdf/hep-th/9805168#page=24). Integrated balance, slower waves and other shapes are different questions.
+
+I would keep these two tests for any proposed replacement. The first uses the earlier current. Whether the same escape is available with the interaction on the next page remains open.
+
+### Two circles and a minus sign {#light-charge}
+
+The curl we drew starts from the periodic field of [Harrington and Shepard](https://doi.org/10.1103/PhysRevD.17.2122), using the periodic coordinate as space. Tracking a configuration around a closed path raises the sign question of [Finkelstein and Rubinstein](https://doi.org/10.1063/1.1664510). We used [Witten's phase construction](https://strings.itp.ac.ru/Student-Seminar-Papers/witten1983.pdf#page=9). A path that resists shrinking makes a sign choice possible. It needn't tell us which sign to take.
+
+The next test changes the boundary conditions. We cannot simply copy the previous periodic solution into it.
+
+**Hold the picture fixed.** In the joined U(2) model take two compact directions, one unit of determinant flux through them and one unit of the chosen winding. Change only the interaction. The electric charge and the sign compared with an unturned configuration are then as follows.
+
+| Assumptions in this model | Charge | One full spatial turn |
+|---|---:|---:|
+| Kinetic terms alone | 0 | No minus required |
+| Added phase coupling, level one | $-e$ | − |
+| Same coupling, level two | $-2e$ | + |
+
+The added law uses the phase picked up going round the first circle, the Wilson angle, of the same field that includes electromagnetism. That angle winds round the second. We have chosen an orientation, a spin background and an integer level $k$. The rule on these histories is $Q/e=-kNB_y$ and the turn sign is $(-1)^{kNB_y}$ for flux $N$ and winding $B_y$. This is nonlocal around the first circle. The twist in the joined description requires odd flux. It doesn't require this interaction, level one, a particular set of electric probes or the observed coupling strength.
+
+**Where the law came from.** [Lee, Ohmori and Tachikawa](https://arxiv.org/pdf/2009.00033#page=13) give a charge and spin precedent. We used the hemisphere test of [Davighi and Lohitsiri](https://arxiv.org/pdf/2011.10102#page=25). Their equation 5.5 already supplies the spin generator up to sign. Cutting the circle at different places had given us different answers. To cancel this dependence we adapted both papers by Córdova, Freed, Lam and Seiberg, [I, equation 2.6](https://arxiv.org/pdf/1905.09315#page=20) and [II, equations 3.13–14](https://arxiv.org/pdf/1905.13361#page=21).
+
+Later we matched the reduced transport phase to [Cheeger and Simons, example 1.16](https://math.mit.edu/juvitop/pastseminars/notes_2019_Fall/cheeger-simons.pdf#page=8). That extra sign on transport round a circle can change under an allowed constant angle. Keep it separate from rotating in the room. Compare also [Sakai and Sugimoto](https://arxiv.org/pdf/hep-th/0412141#page=32) on the flux mechanism and [Agrawal and Platschorre](https://arxiv.org/pdf/2309.03934#page=13) on using a common field.
+
+The first line of the table is the result I'd keep beside [question D.14](#turning-question). A physical explanation must tell me why I'm allowed to move to the second line and why I have to stop there.
+
+### Halfway to the flip {#light-rates}
+
+[Try turning the relative phase, then switching to a microwave drive](assets/v9/light/spin-lab.html)
+
+In the vertical basis take the two alternatives $|\uparrow\downarrow\rangle$ and $|\downarrow\uparrow\rangle$ with equal weights. Add them for the zero-projection triplet and subtract them for the singlet, dividing by $\sqrt{2}$ either way. For a common axis tilted by $\theta$ the matching probability is $\sin^2\theta$ in that triplet and zero in the singlet. Interpolating the relative phase on a dial is one way to mix the channels. A driven transition needn't follow the same path.
+
+Consider a separate idealized microwave mode, initially with a definite number of quanta. Ignore annihilation during a short pulse. Halfway through the downward transition the two alternatives are triplet with $n$ quanta and singlet with $n+1$. Reverse their relative phase by half a turn. The atom by itself has the same statistics as before. So does the radiation by itself. The direction of their next energy exchange can reverse. A single static drawing of one curl rotated halfway misses that information.
+
+**What we failed to predict.** The long-range torque in our lowest rotor calculation favored the wrong ordering. Hidden field profiles with the same displayed contours gave different trial energy gaps. Our small-disturbance calculation around the vacuum gave a continuum with no isolated triplet peak at that order. None of these supplied a normalized interacting bound state or its coupling to the vacuum. Choosing a profile to fit 203 GHz would still leave the annihilation rates to explain.
+
+The ordinary point-particle calculation includes a virtual annihilation contribution to the level splitting. See [Baker and colleagues](https://arxiv.org/abs/1402.0876). A virtual photon there is no escaping microwave. Nor can we add an independent singlet cascade to an inclusive three-photon spectrum that already includes the same amplitude. And in reverse, preparing a bound resonance about 6.8 eV below the free threshold is different from making two freely separating particles.
+
+[Back to what the aligned curls missed](#light-return).
 
 ## List of figures
 

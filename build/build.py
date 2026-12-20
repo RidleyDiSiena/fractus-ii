@@ -1,7 +1,7 @@
-"""Build the Fractus-II website page (index.html) and PDF from fractus-ii.md.
+"""Build the Version 9 draft reader with Python and Pandoc 3.
 
-Usage: python3 build/build.py [web|pdf|all]
-Requires pandoc (3.x) and tectonic on PATH.
+Use python3 build/build.py web. The previous single-page and PDF routines
+are retained below for historical reference. The PDF belongs to Version 8.
 """
 import pathlib, re, subprocess, sys, tempfile
 
@@ -68,8 +68,7 @@ def pdf():
 
 
 if __name__ == "__main__":
-    what = sys.argv[1] if len(sys.argv) > 1 else "all"
-    if what in ("web", "all"):
-        web()
-    if what in ("pdf", "all"):
-        pdf()
+    if sys.argv[1:] not in ([], ["web"]):
+        sys.exit("This draft builds only the web reader. The PDF is archived with Version 8.")
+    from reader import render, paginate, convert
+    render(paginate(convert()))

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-lab="orientation">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Positronium · Two moving curls and the flip</title>
+<style>
+:root{color-scheme:dark;--bg:#07111d;--plate:#0c1b2a;--line:#2a4358;--text:#f3f7ff;--muted:#b5c9dc;--mint:#65efd6;--gold:#ffbe73;--blue:#7cd9ff;--iris:#c3acff;font:16px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--text)}
+*{box-sizing:border-box}body{max-width:1360px;margin:auto;padding:16px 26px 52px}a,summary{color:var(--mint);text-underline-offset:4px}a:hover,summary:hover{color:white}button,select{font:inherit;font-size:.94rem;font-weight:550;border:1px solid var(--line);background:var(--plate);color:inherit;cursor:pointer;padding:6px 12px;border-radius:7px}button:hover,button[aria-pressed=true],select:hover{border-color:var(--mint);color:var(--mint);background:#0a3036}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}input{accent-color:var(--mint);cursor:pointer;min-width:95px;height:22px;vertical-align:middle}output{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}header,.row,.controls,.extras,nav,footer,.buttons{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}header,.row{justify-content:space-between}header{padding-bottom:10px;border-bottom:1px solid var(--line)}header strong{font-size:.88rem;letter-spacing:.12em;color:var(--mint)}header a{font-size:.91rem}nav{gap:5px;margin:12px 0}nav button{background:transparent;border-color:transparent;padding:6px 10px}nav button[aria-pressed=true]{border-color:var(--line);background:var(--plate)}.buttons button{font-size:1rem;padding:6px 15px}
+h1,h2,p{margin:0}h1{font-size:clamp(1.45rem,2.45vw,2.25rem);line-height:1.13;letter-spacing:-.025em}#cat{color:#95c5d1;letter-spacing:.07em;font-size:.8rem;font-weight:700;margin-bottom:4px}#num{font-size:1.26rem;color:var(--gold);font-weight:650}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px auto;max-width:min(100%,149vh)}canvas{display:block;width:100%;height:auto;background:var(--plate);border-radius:10px}.caption{font-size:1.12rem;margin-top:7px}.sub{font-size:1rem;color:var(--muted);margin-top:4px}.controls{margin:15px 0 11px}#play{background:var(--mint);color:var(--bg);font-weight:700;min-width:86px}#clock{font-size:.9rem;color:var(--muted);min-width:92px}#scrub{flex:1}.extras{background:var(--plate);padding:10px 14px;border-radius:9px;min-height:57px}.extras label{color:var(--muted)}#angle,#tick{flex:1}#angleOut,#tickOut{min-width:54px;text-align:center}.extras button{font-size:.9rem}.extras select{padding:4px 6px}
+article{margin:23px 0;max-width:1000px}h2{font-size:1.4rem;margin:0 0 8px}p{color:var(--muted);margin:9px 0 13px}p strong{color:white}details,footer{margin-top:16px;border-top:1px solid var(--line);padding:14px 0 0}summary{cursor:pointer;font-weight:600}.gold{color:var(--gold)}.mint{color:var(--mint)}.blue{color:var(--blue)}.iris{color:var(--iris)}.formula{font-variant-numeric:tabular-nums;color:white}footer{gap:12px 20px;font-size:.94rem}
+@media(max-width:850px){body{padding:12px}.controls,.extras,.buttons{gap:6px}header{gap:9px}nav button{font-size:.85rem;padding:5px 6px}#pair{gap:5px}.buttons button{font-size:.9rem}.extras{padding:9px}.caption{font-size:1.02rem}#num{font-size:1rem}.controls button,.extras button{padding:6px 9px}}
+@media(max-width:680px){#pair{grid-template-columns:1fr;max-width:455px}#scrub{order:7;flex-basis:100%;margin:0}.controls{position:sticky;bottom:0;z-index:3;background:#07111df7;justify-content:space-between;padding:6px 0}.controls button,.controls select{font-size:.84rem}#clock{min-width:68px;font-size:.8rem}#play{min-width:66px}.buttons{width:100%}.row{gap:5px}header strong{font-size:.78rem}#cat{font-size:.68rem}.extras input{min-width:120px}}
+</style>
+<link rel="stylesheet" href="../frame.css"><style>
+#moving{margin:14px auto;max-width:1100px}
+#moving canvas{aspect-ratio:7/3}
+.key,.optics{display:flex;align-items:center;gap:.5em 1em;flex-wrap:wrap;color:var(--muted);padding:6px 0;font-size:.92rem}
+.key a{margin-left:auto}.optics input{flex:1;min-width:65px}
+#message{white-space:pre-wrap;font-variant-numeric:tabular-nums}
+#chapters{display:flex;flex-wrap:wrap}
+#chapters button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+#play:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:2px}
+@media(max-width:520px){#moving canvas{aspect-ratio:1.7}#chapters{gap:3px}.key{gap:4px 13px}.optics{gap:.45em}}
+</style></head>
+<body>
+<header>
+<strong>FRACTUS &nbsp; / &nbsp; POSITRONIUM</strong>
+<div class="buttons"><button id="states">01 &nbsp; Two or three photons?</button><button id="flip">02 &nbsp; The flip</button></div>
+<div class="buttons"><a id="movie" href="states.mp4">Play film</a><a href="../../../../light.html">Light chapter</a></div>
+</header>
+<nav id="chapters" aria-label="Scenes"></nav>
+<main>
+<div id="cat"></div>
+<div class="row"><h1 id="title">What if both revolved?</h1><output id="num"></output></div>
+<div id="moving">
+<div class="key"><strong class="gold">− Electron</strong><strong class="mint">+ Positron</strong><a href="states.mp4">Film · 72 s ↗</a></div>
+<canvas id="motion" width="980" height="420" role="img" aria-label="An electron and positron seen from their common center"></canvas>
+<div class="optics"><label for="tilt">View angle</label><input type="range" id="tilt" min="8" max="85" step="1" value="24"><output id="tiltOut" for="tilt">24°</output><button id="resetView">Reset</button><button id="repeat" aria-pressed="false">Loop scene</button></div>
+</div>
+<div id="pair" hidden>
+<canvas width="1376" height="1180" id="left" role="img" aria-label="First comparison"></canvas>
+<canvas width="1376" height="1180" id="right" role="img" aria-label="Second comparison"></canvas>
+</div>
+<div class="caption"><strong id="message"></strong></div><div id="note" class="sub"></div>
+<div class="controls">
+<button id="play">Play</button><input type="range" id="scrub" min="0" max="72" step="0.01" value="0" aria-label="Film position in seconds">
+<output id="clock"></output><button id="replay">Restart</button>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1" selected>1× speed</option><option value="1.5">1.5× speed</option></select>
+</div>
+<div class="extras" id="turn">
+<label for="angle">Relative turn</label><input type="range" id="angle" min="0" max="360" value="0" step="1"><output id="angleOut" for="angle"></output>
+<button id="zero">Align</button><button id="ninety">90°</button><button id="half">180°</button><button id="whole">360°</button><button id="swap">Swap angles</button>
+</div>
+<div class="extras" id="choices" hidden><button id="one"></button><button id="two"></button><button id="three"></button></div>
+<div class="extras" id="timing" hidden>
+<label id="tickLabel" for="tick">Time</label><input type="range" id="tick" min="0" max="1000" step="1"><output id="tickOut"></output>
+<label id="freqBox">Rabi frequency <select id="freq"><option value="10">10 MHz</option><option value="15">15 MHz</option><option value="30" selected>30 MHz</option><option value="60">60 MHz</option><option value="100">100 MHz</option></select></label>
+<label id="phaseBox">Carrier <select id="phase"><option value="avg">Cycle average</option><option value="0">Phase 0°</option><option value="90">Phase 90°</option><option value="180">Phase 180°</option></select></label>
+<button id="inspect">Inspect cycle</button><button id="middle">Halfway</button><button id="last">End</button>
+</div>
+<article id="notesA">
+<h2>Which motion are we seeing?</h2>
+<p><strong>Revolve.</strong> The two centers orbit their midpoint. The linked contours turn in opposite directions. White sparks trace the contours. We chose all three motions. None is a measurement of spin. A circular orbit has orbital angular momentum, which rules it out as a literal picture of the lowest orbital state.</p>
+<p><strong>Approach.</strong> Both centers move radially, so their orbital angular momentum vanishes. We chose a line and a rhythm. Neither follows from a 1s orbital. The colors, sizes and timing in both sketches belong to the drawing.</p>
+<p><strong>1s cloud.</strong> Each flash samples a different possible joint position in the center-of-mass frame. The sampling interval has no physical meaning. The same leading spatial distribution works for both spin states. <a href="../positronium/index.html">Try the spin measurements</a> to tell them apart.</p>
+<details><summary>How the cloud is drawn</summary>
+<p>For equal masses the two positions are ±r/2 relative to their common center. In the nonrelativistic Coulomb approximation the Bohr radius for their relative coordinate is about twice that of hydrogen. We draw 24,000 isotropic pairs, weighting the dimensionless separation x = r/a by 4x² exp(−2x). The projected dots accumulate brightness. The sampled points stay fixed when you tilt the view. The picture has a finite field of view.</p>
+<p><a href="https://archive.int.washington.edu/talks/WorkShops/int_02_3/People/Vetter_P/pstalk.pdf#page=3">P. Vetter on the states of positronium</a> · <a href="https://faculty.washington.edu/seattle/physics227/lectures/lecture-27.pdf#page=18">The hydrogen radial distribution</a></p></details>
+<p><strong>Two frames.</strong> Set 90° and swap the angles. Watch the white hands trade directions. Only the ortho amplitude changes sign. Each spin state uses a whole range of relative orientations. Selecting an angle does not prepare the atom or cause a transition.</p>
+<details><summary>How the frame comparison works</summary>
+<p>These linked contours are projections of the Wilson loop around the compact dimension in a fixed gauge. Gold and turquoise have opposite model windings. Both white hands turn about z, one by −χ/2 and the other by +χ/2. Each hand marks a reference direction independent of winding. A full relative turn brings the hands back into alignment in a new common orientation.</p>
+<p class="formula">R = A†B = q₀ I + i q · σ. On this slice, q₀ = cos(χ/2) and q<sub>z</sub> = sin(χ/2).</p>
+<p>The pair is in its lowest orbital state. An odd rotor level and projection onto a common internal singlet give this scalar and vector basis. The values omit common factors and a fixed basis phase. At 360° a lifted amplitude can reverse even though the two hands agree. An isolated overall sign is unobservable.</p></details>
+<details><summary>Why two photons for para and three for ortho?</summary>
+<p>In QED, exchanging matter with antimatter and reversing the electromagnetic field preserves the interaction. The ground-state para pair is even and ortho is odd under this operation. Every photon contributes −1. A mismatch would make the decay amplitude equal to its own negative. It must vanish. In the curl model the analogous result requires the assumed reflection symmetry to survive quantization.</p>
+<p>One real photon cannot carry positive energy with zero momentum. Two and three are therefore the first counts that work for para and ortho respectively. Higher counts of the same parity occur more rarely. The model has yet to calculate either allowed amplitude.</p></details>
+<details><summary>What makes ortho last over a thousand times longer?</summary>
+<p>The exchange rule closes the fast two-photon channel. An extra electromagnetic interaction suppresses the leading ortho rate by a factor of about 137. The spin amplitudes and the integral over the available photon momenta supply a further factor of 8.13. Together they give 1,114. Higher-order QED gives about <strong>1,135</strong>. The survival curves use those QED rates and a shared clock with a change of scale at 1 ns.</p>
+<p>Doubling the allowed three-photon amplitude leaves every curl and exchange sign on this page unchanged. It multiplies that rate by four. Orientation alone cannot predict the ratio.</p></details>
+</article>
+<article id="notesB" hidden>
+<h2>What flips?</h2>
+<p>Watch the two rows in <strong>Ideal transfer</strong>. They hold the frames at 0° and 180°. Their brightness follows the wavefunction density at those orientations, with faint outlines kept for reference. The curve fills in the other angles. The percentages below it give spin populations. A drive changes the wave across many orientations. The equations give no trajectory for an individual curl.</p>
+<p>Choose <strong>Inspect cycle</strong> and press Play to see the two quarter-turn samples at half transfer. Or try <strong>Halfway</strong>, then switch the carrier between 0° and 180°. The coherent density moves to opposite sides while the spin probabilities stay the same. The phase setting samples the fast cycle at a chosen slow envelope. The default averages over that cycle.</p>
+<details><summary>Three clocks and one magnetic field</summary>
+<p>The microwave magnetic field oscillates along z. The difference between the two magnetic moments couples the spin-one state with zero projection along z to spin zero. The other triplet components do not couple to the singlet through this field. The supplied 203.39 GHz resonance corresponds to 4.92 ps per carrier cycle. The slower transfer frequency depends on the field strength. At an illustrative 30 MHz an ideal transfer takes 16.67 ns.</p>
+<p>The ideal scene suspends annihilation until the pulse ends. The final scene starts again in ortho with decay active throughout, using 142 ns and 0.125 ns mean lives and a continuous 50 ns exposure. It omits rare decays and material effects. Change the drive to 15 MHz to halve the coupling as in the original one-body g = 1 comparison at fixed field. These frequencies are examples.</p></details>
+<details><summary>What was actually measured?</summary>
+<p>A strong microwave field stimulated an ortho to para transition. The experiment found extra delayed, opposite 511 keV photons from subsequent annihilation. It did not image the internal orientations or see an entire sample perform an ideal flip. The emitted microwave in the stimulated transition is separate from the two gamma rays. Ordinary three-photon annihilation needs no prior microwave transition.</p>
+<p><a href="https://arxiv.org/abs/1204.1129">Direct observation</a> · <a href="https://doi.org/10.1093/ptep/ptu181">Resonance scan</a></p></details>
+</article>
+</main>
+<footer><a href="states.mp4">Two or three · 72 s</a><a href="flip.mp4">The flip · 48 s</a><a href="../spin-lab.html">Spin lab</a><a href="../curled/index.html#curls">Earlier curls</a></footer>
+<script src="../curled/views.js"></script><script src="model.js"></script><script src="curls.js"></script><script src="story.js"></script><script src="panels.js"></script><script src="together.js"></script><script src="app.js"></script>
+<script src="../frame.js"></script></body></html>

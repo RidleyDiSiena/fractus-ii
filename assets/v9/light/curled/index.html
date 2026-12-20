@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-lab="curled"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A curled dimension · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#07121f;color:#f3f6ff;font:17px/1.45 system-ui,sans-serif;--m:#65efd6;--a:#ffbd71;--sub:#b7cbdc;--rule:#334b62}
+*{box-sizing:border-box}body{margin:auto;max-width:1190px;padding:24px 28px 48px}a,summary{color:var(--m);text-underline-offset:4px}header,nav,.play,.adjust,footer{display:flex;align-items:center;gap:10px 15px;flex-wrap:wrap}header{justify-content:space-between;font-size:15px;color:var(--m)}h1{font-size:clamp(32px,4vw,49px);line-height:1.12;letter-spacing:-.035em;margin:14px 0 9px}p{color:var(--sub);margin:7px 0 16px;max-width:980px}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--rule);background:#102237;border-radius:7px;padding:7px 11px}button:hover,select:hover,button[aria-pressed=true]{color:var(--m);border-color:var(--m);background:#10323a}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:13px 0}nav button{font-size:15px;text-align:left;padding:7px 9px}#panels{display:grid;grid-template-columns:1fr 1fr;gap:12px}svg{display:block;width:100%;height:auto;border-radius:12px}#play{background:var(--m);color:#07212a;font-weight:700;min-width:88px}.play{margin:14px 0}.play input{flex:1;min-width:120px}input{accent-color:var(--m);cursor:pointer;vertical-align:middle}output{font-variant-numeric:tabular-nums}#pos{min-width:72px;text-align:center;font-size:20px;font-weight:650}.adjust{background:#0d1d30;padding:12px 16px;border-radius:9px;font-size:16px;color:var(--sub);gap:10px 22px}.adjust select{color:white;padding:4px 7px}.adjust output{color:white}.adjust label{white-space:nowrap}.adjust input{width:113px}[hidden]{display:none!important}article{margin:20px 0;border-left:3px solid var(--a);padding-left:17px}h2{margin:0;font-size:22px}details,footer{border-top:1px solid var(--rule);padding-top:12px;margin-top:14px}summary{cursor:pointer}strong{color:white}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media(max-width:940px){nav{grid-template-columns:repeat(3,1fr)}.play{gap:6px}.play button{font-size:15px}body{padding:14px}}
+@media(max-width:740px){#panels{grid-template-columns:1fr;gap:7px}svg{max-width:510px;margin:auto}nav{grid-template-columns:1fr 1fr}nav button{font-size:14px}.play{position:sticky;bottom:0;background:#07121ff7;padding:6px 0;justify-content:space-between;z-index:2}#time{order:5;flex-basis:100%}.play button{padding:6px 9px}#pos{font-size:16px;min-width:40px}.adjust{padding:9px}.adjust label{white-space:normal}}
+</style><link rel="stylesheet" href="../frame.css"></head><body>
+<header><strong>FRACTUS &nbsp; / &nbsp; ELECTRON STUDIES</strong> <a href="turns.mp4">Watch the film</a></header>
+<h1>What comes back after one turn?</h1>
+<p id="intro"></p>
+<nav aria-label="Tests">
+<button id="s0">01 &nbsp; One turn</button><button id="s1">02 &nbsp; Whole wave</button><button id="s2">03 &nbsp; Change axes</button><button id="s3">04 &nbsp; Track or turn</button><button id="s4">05 &nbsp; Local twist</button>
+<button id="s5">06 &nbsp; Opposite curls</button><button id="s6">07 &nbsp; Both directions</button><button id="s7">08 &nbsp; Light alone</button><button id="s8">09 &nbsp; Confinement</button>
+</nav>
+<div id="panels"></div>
+<div class="play"><button id="play">Play</button><input aria-label="Progress through test" type="range" min="0" max="720" step="1" id="time"><output id="pos"></output><button id="first">Start</button><button id="mid">360°</button><button id="end">720°</button><button id="next">Next →</button></div>
+<div class="adjust">
+<label id="kLab">Twist k <select id="k"><option>1</option><option>2</option><option>3</option><option>-1</option></select></label>
+<label id="nLab">Wave number n <select id="n"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>-1</option></select></label>
+<label id="tiltLab">Axis tilt <input id="tilt" type="range" min="0" max="90"><output id="tiltVal"></output></label>
+<label id="latLab">Latitude <input id="lat" type="range" min="0" max="90"><output id="latVal"></output></label>
+<label id="levelLab">Right action level <select id="level"><option>0</option><option selected>1</option><option>2</option><option>3</option></select></label>
+<label id="sizeLab">Field size λ <select id="size"><option>0.25</option><option>0.45</option><option selected>0.65</option><option>0.75</option></select></label>
+<label id="spinLab">Both spins <select id="spin"><option value="1">Up</option><option value="-1">Down</option></select></label>
+<label id="phaseLab">Reference phase <input id="phase" type="range" min="0" max="360"><output id="phaseVal"></output></label>
+<label id="energyLab">Each photon <input id="energy" min="400" max="800" type="range"><output id="energyVal"></output></label>
+<label id="angleLab">Collision angle <input id="angle" type="range" min="0" max="180"><output id="angleVal"></output></label>
+<label id="dLab">Left support <select id="d"><option value="1">String</option><option value="2">Surface</option><option value="3">Volume</option></select></label>
+<button id="reverse" aria-pressed="false" hidden>Play backwards</button><button id="slow" aria-pressed="false">Half speed</button><button id="reset">Reset test</button>
+</div>
+<article><h2 id="head"></h2><p id="body"></p></article>
+<details><summary>How do I read the small hands and the large dial?</summary>
+<p>Imagine a tiny circle attached to each point of a sphere. Each hand follows one mark in that extra dimension as its point moves with the grid. The white dot sets zero in a local coordinate system. The orange bead on the globe marks one grid point. A change of coordinates can move the hands partway through a turn. Compare them when the grid comes home. A wave with n cycles around each circle reads n times the hand angle.</p>
+<p>The large dial compares the rotated amplitude with a fixed copy. Right means identical. Left means a relative minus sign. Distance from the center is interference visibility. The purple direction selects the reference phase. Port A reads ½[1 + Re(eⁱᶿ C)] for complex overlap C and reference setting θ. Sweep the reference phase. A shared phase change in both arms has no effect. Ordinary time evolution is removed.</p>
+<p>This assumes a coherent comparison of the same charge sector in one common frame. A single state has no observable overall sign. A change of gauge in one description requires transforming its reference as well. All port readings are theoretical.</p></details>
+<details><summary>What is rotating in the linked curves?</summary>
+<p>In this model we assume an extra spatial circle. One circuit gives a matrix at each point in ordinary space. The colored curves trace where its first column has a chosen complex ratio. They show three families of linked curves in a fixed gauge. They are field contours, with white reference marks. They carry no assigned particle speed. Both the spatial and extra components of the field rotate. The dial in 05 uses the lowest rigid rotor states after choosing the action level.</p>
+<p>In 06 the curl arrows indicate the orientation of that circuit in the field. The spin and dipole arrows use the common lab axis. The two candidates use one probe convention. The moment is a leading slow-rotation prediction and comes out half as large as needed. A laboratory rotation of the state is independent of the sign of the spin projection.</p></details>
+<details><summary>Can the pair become two photons?</summary>
+<p>07 separates the quantum endpoints from a sequence of static field shapes. The path keeps the internal frames aligned and prepares no quantum spin state. Reversing the sequence does not describe a formation process. The field graph uses a signed winding density. Each number integrates a half of space. The charge in that half is minus the displayed number in probe units. Total charge remains zero. Field energy changes along the trial path. No missing energy has been assigned to photons. Read 08 for a separate exact classical light solution and an adjustable kinematic test for real photons.</p></details>
+<footer><a href="overview.png">Four rotation tests</a><a href="../closing/index.html">Earlier shell</a><a href="../../../../light.html">Light chapter</a></footer>
+<script src="path.js"></script><script src="views.js"></script><script src="app.js"></script>
+<script src="../frame.js"></script></body></html>

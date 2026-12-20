@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How far? How many turns? · Version 9 draft</title>
+<link rel="stylesheet" href="../model.css"><script defer src="../embed.js"></script>
+<style>
+#drawing{width:100%;display:block;margin:8px 0}
+#readings{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#readings div{background:#142739;padding:10px;border-radius:6px}
+output{font-size:1.25em}#readings small{font-size:13px}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body><main>
+<header>Geometry exercise · Periodic box</header>
+<h1>A wide loop or a winding loop?</h1>
+<p>Identify the left edge with the right. The dots at opposite edges are copies of one another. Follow the bright path for a complete circuit.</p>
+<nav aria-label="Closed paths"><button id="wide" aria-pressed="true">Out and back</button><button id="once" aria-pressed="false">Around once</button></nav>
+<svg viewBox="0 0 570 206" role="img" aria-labelledby="alt" id="drawing">
+<title id="alt">One periodic interval with copies at each side</title>
+<defs>
+<pattern id="mesh" width="25" height="25" x="85" y="3" patternUnits="userSpaceOnUse"><path d="M0 25V0H25" stroke="#2a495c" stroke-width="1.5"/></pattern>
+<g id="curve"><path id="trail" stroke="#6ef3ce" stroke-width="5"/><circle id="dot" r="7" fill="#ffbe80" stroke="#08141f" stroke-width="2"/></g>
+</defs>
+<rect x="85" y="3" width="400" height="200" fill="url(#mesh)"/>
+<path stroke="#a595e7" stroke-dasharray="3 5" stroke-width="2" d="M85 3V203M485 3V203"/>
+<use href="#curve" x="-400" opacity=".3"/><use href="#curve"/><use href="#curve" x="400" opacity=".3"/>
+</svg>
+<label for="progress">Follow the loop <output id="step"></output></label>
+<input type="range" id="progress" min="0" max="100" value="100">
+<div id="readings" aria-live="polite">
+<div><small>Horizontal extent · full path</small><output class="teal">8 cells</output></div>
+<div><small>Net horizontal travel so far</small><output id="travel" class="gold"></output></div>
+</div>
+<p class="readout" id="meaning"></p>
+<small>Horizontal extent here means the largest shortest horizontal separation of any two points on the path. We count net travel before identifying the edges. This is an illustration in one periodic direction. The measurements in the lattice studies use more dimensions.</small>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+let winding=false;
+function point(u){
+  const a=u*2*Math.PI;
+  return winding ? [85+400*u,103-57*Math.sin(a)] : [285-147*Math.cos(a),103-57*Math.sin(a)];
+}
+function paint(){
+  const v=+byId('progress').value;
+  const [x,y]=point(v/100);
+  byId('trail').setAttribute('d','M'+Array.from({length:201},(_,i)=>point(i/200).join(' ')).join('L'));
+  byId('dot').setAttribute('cx',x);byId('dot').setAttribute('cy',y);
+  byId('step').value=v+'%';
+  byId('travel').value=((x-point(0)[0])/25).toFixed(1)+' cells';
+  byId('wide').setAttribute('aria-pressed',!winding);
+  byId('once').setAttribute('aria-pressed',winding);
+  byId('meaning').textContent=winding?'The path returns to the same point one box farther along. Its winding is one.':'The path turns back. The total horizontal displacement is zero, even though the loop reaches across more than half the box.';
+}
+byId('wide').onclick=()=>{winding=false;paint()};
+byId('once').onclick=()=>{winding=true;paint()};
+byId('progress').oninput=paint;paint();
+</script></body></html>

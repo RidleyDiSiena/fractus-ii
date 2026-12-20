@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-lab="collision"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Light and the electron pair · Fractus</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:clamp(16px,4vw,48px);background:#0c141c;color:#fcf5e7;font:17px/1.5 system-ui,sans-serif}
+small,h2{letter-spacing:.12em;text-transform:uppercase;color:#90d8d2;font:bold 13px system-ui}
+h1{font:normal clamp(35px,5.5vw,64px)/1.08 Georgia,serif;margin:14px 0}p{max-width:78ch;color:#c9d6e0;margin:10px 0 16px}section{padding:22px 0;border-top:1px solid #41505c}
+button{font:inherit;color:inherit;background:transparent;border:1px solid #607485;border-radius:6px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#9ae1d8;color:#102032}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}svg{width:100%;display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+label{display:block;margin:12px 0}input{width:100%;accent-color:#94e1d5}output{float:right;color:#ffcf75;font-variant-numeric:tabular-nums}
+strong{color:#ffcf75}a{color:#9ce1db}#status{font:28px Georgia;color:#9de8dc}
+.choose{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}.choose nav{margin:0}#middle{border-color:#ffca77;color:#ffca77}#middle:hover{color:#132333}#board{background:#111f2b;border-radius:9px}svg text{fill:currentColor;text-anchor:middle;font-family:system-ui}
+#note{margin:10px 0}#angles button{font-size:15px}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:4px}button{font-size:14px}body{font-size:16px}}
+</style><link rel="stylesheet" href="frame.css">
+<header><small>Fractus &nbsp; / &nbsp; Fermion studies &nbsp; · &nbsp; 01</small>
+<h1>Light and the electron pair</h1>
+<p>Cover the arrows. What must agree across the two sides before we decide which particles to send in?</p></header>
+<div class="choose"><nav id="modes" aria-label="Choose how to read the connection">
+<button aria-pressed="true">No time arrow</button><button aria-pressed="false">Pair creation</button><button aria-pressed="false">Annihilation</button><button aria-pressed="false">Where is the Z?</button></nav><button id="middle" aria-controls="board">Hide the middle</button></div>
+<svg id="board" role="img" aria-label="Interaction diagrams" viewBox="0 0 760 264"></svg>
+<p id="note" aria-live="polite"></p>
+<section><h2>02 &nbsp; / &nbsp; Can the four momenta fit together?</h2>
+<div class="grid">
+<div>
+<svg viewBox="0 0 400 238" role="img" aria-label="Incoming photon directions and their total momentum">
+<defs><marker id="tip" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#ffcf75"/></marker></defs>
+<circle cx="176" cy="117" r="97" stroke="#536373" stroke-dasharray="3 5" fill="none"/>
+<g stroke="#ffcf75" stroke-width="3" marker-end="url(#tip)"><path id="a"/><path id="b"/></g>
+<path id="sum" stroke="#95ddd7" stroke-width="4" stroke-linecap="round"/>
+<circle cx="176" cy="117" r="4" fill="#fff"/>
+<text x="200" y="235" font-size="14">Gold · photons     Mint · net momentum × c</text>
+</svg>
+</div>
+<div><label>Energy per photon <output id="ev" for="en"></output><input id="en" type="range" min="400" max="1000" value="600"></label>
+<label>Crossing angle <output id="av" for="ang"></output><input id="ang" type="range" min="0" max="180" value="120"></label>
+<nav id="angles" aria-label="Example crossing angles"><button>0°</button><button>90°</button><button>120°</button><button>180°</button></nav>
+<div aria-live="polite"><div id="status"></div><p id="balance"></p></div></div></div>
+<p>The arrows give directions. Lengths use a common scale relative to one beam at the selected energy. Each photon has zero invariant mass. Together their available energy is 2E sin(θ/2). The free pair needs 1,022 keV, rounded. At 0° the photons travel together and there is no common rest frame. The diagram tests energy and momentum only.</p>
+</section>
+<section><h2>03 &nbsp; / &nbsp; Turn the polarization, keep the energy</h2>
+<p>Now put the same two beams head-on. Compare the total pair-production cross sections for parallel and perpendicular electric-field axes. Both bars use the same scale in units of the Thomson cross section.</p>
+<svg viewBox="0 0 600 100" role="img" aria-label="Polarization cross sections">
+<g font-size="17"><text x="73" y="30">Parallel</text><text x="73" y="77">Perpendicular</text>
+<rect id="par" x="158" y="13" height="22" fill="#ffcf75"/><rect id="perp" x="158" y="60" height="22" fill="#95ddd7"/>
+<text id="pval" x="556" y="31"/><text id="qval" x="556" y="78"/></g></svg>
+<p id="comparison"></p><button id="near">Try 520 keV</button> <button id="reset">Reset study</button>
+</section>
+<section><p>Leading-order vacuum QED, two real photons, free outgoing pair. For bound positronium the mass and spin conditions change. No particles are created from empty space here.</p>
+<a href="https://arxiv.org/pdf/1409.1674#page=3">Polarization equations</a> · <a href="https://arxiv.org/pdf/0910.0974#page=42">Inverse reaction</a> · <a href="../../../light.html">Light chapter</a></section>
+<script>
+const $=id=>document.getElementById(id),gold='#ffcf75',mint='#95ddd7',rose='#fea8b7'
+const modes=Array.from($('modes').children)
+let blank=typeof location!=='undefined'&&location.hash==='#blank',reading=0
+function draw(n){
+ reading=n
+ $('middle').hidden=n===3
+ $('middle').textContent=blank?'Show QED terms':'Hide the middle'
+ modes.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
+ let s=''
+ const label=(x,y,t,size=24,color='#fcf5e7')=>s+='<text x="'+x+'" y="'+y+'" font-size="'+size+'" style="fill:'+color+'">'+t+'</text>'
+ function line(x,y,X,Y,color,wave=false){
+  const dx=X-x,dy=Y-y,len=Math.hypot(dx,dy),angle=Math.atan2(dy,dx)*180/Math.PI
+  let d='M0 0'
+  if(wave){for(let i=1;i<=120;i++) d+=' L'+(len*i/120)+' '+(5*Math.sin(i*Math.PI/10))}
+  else d+=' L'+len+' 0'
+  s+='<g transform="translate('+x+' '+y+') rotate('+angle+')"><path d="'+d+'" stroke="'+color+'" stroke-width="3.2" fill="none"/>'
+  if(n) s+='<path transform="translate('+len/2+' 0) rotate('+(n===2?180:0)+')" d="M-9 -8L10 0L-9 8Z" fill="'+color+'"/>'
+  s+='</g>'
+ }
+ const point=(x,y)=>s+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="#fcf5e7"/>'
+ if(n!==3&&blank){
+  for(let j=0;j<2;j++){
+   const y=54+156*j,inner=102+60*j
+   label(70,y+10,j?'γ₂':'γ₁',34,gold)
+   line(105,y,267,inner,gold,true)
+   line(493,inner,655,y,j?rose:mint)
+   label(692,y+10,j?'e⁺':'e⁻',34,j?rose:mint)
+  }
+  s+='<ellipse cx="380" cy="132" rx="112" ry="81" stroke="#7290a8" stroke-width="2" stroke-dasharray="5 7" fill="none"/>'
+  $('board').innerHTML=s
+  $('note').textContent=['Two photons on the left. An electron and a positron on the right. Which way would you read this?','The photons go in. The charges come out. Can the two photons supply both the energy and the momentum?','The charges go in. The photons come out. Could they leave in the same direction if the pair starts at rest?'][n]+' The gap leaves the interaction undrawn. Only the lower diagram shows beam angles.'
+  return
+ }
+ if(n!==3){
+  for(let j=0;j<2;j++){
+   let x=20+402*j
+   for(let i=0;i<2;i++){
+    const y=54+i*136, vy=91+i*62
+    label(x+26,y+8,'γ'+(['₁','₂'][i^j]),25,gold)
+    line(x+50,y,x+157,vy,gold,true)
+    line(x+157,vy,x+272,y,i?rose:mint)
+    label(x+294,y+8,i?'e⁺':'e⁻',25,i?rose:mint)
+   }
+   s+='<path d="M'+(x+157)+' 91v62" stroke="#c4cfdd" stroke-width="3"/>'
+   point(x+157,91);point(x+157,153)
+   label(x+157,239,j?'Swap photon attachments':'First attachment pattern',19)
+  }
+  label(380,135,'+',42)
+ }else{
+  for(let i=0;i<2;i++){
+   let y=50+130*i
+   label(65,y+8,i?'e⁺':'e⁻',30,i?rose:mint)
+   line(98,y,248,115,i?rose:mint);line(512,115,662,y,i?rose:mint)
+   label(695,y+8,i?'μ⁺':'μ⁻',30,i?rose:mint)
+  }
+  line(248,115,512,115,gold,true);point(248,115);point(512,115)
+  label(380,81,'γ* or Z',30,gold);label(380,235,'A different final state · muon pair',22)
+ }
+ $('board').innerHTML=s
+ $('note').textContent=[
+ 'Two ways to attach the same photons to a charged fermion line. Add the amplitudes before squaring. The short central line is a virtual electron propagator. Its length sets no time interval. These diagrams show how to calculate an amplitude.',
+ 'Read gold photons in and charged particles out. Arrows show which particles enter and leave. Conventional fermion-flow arrows would differ. The two drawings contribute to one event, with no measured order of attachment.',
+ 'Read charged particles in and gold photons out. To reverse a specific state, reverse momenta and spins and time-reverse its polarization and phase information too.',
+ 'Change the final particles to muons. A virtual photon and a Z can both contribute and interfere. An isolated real spin-one Z cannot decay to two real photons. The controls below always explore the two-photon channel.'
+ ][n]
+}
+function update(){
+ let E=+$('en').value,a=+$('ang').value,h=a*Math.PI/360,W=2*E*Math.sin(h),m=510.99895
+ $('ev').textContent=E+' keV';$('av').textContent=a+'°'
+ for(const i of [-1,1])$(i<0?'a':'b').setAttribute('d','M'+(176-97*Math.cos(h))+' '+(117+97*i*Math.sin(h))+'L176 117')
+ $('sum').setAttribute('d','M176 117h'+194*Math.cos(h))
+ $('status').textContent=W>=2*m?'Free pair allowed':'Below threshold'
+ $('balance').textContent=W.toFixed(2)+' keV available · '+Math.abs(W-2*m).toFixed(2)+' keV '+(W>=2*m?'excess':'short')
+ let b=Math.sqrt(Math.max(0,1-(m/E)**2)),t=b*b,L=2*Math.atanh(b),k=3/16*(1-t)
+ let p=k*((5+2*t-3*t*t)*L/2-b*(5-3*t)),q=k*((7-2*t-t*t)*L/2-b*(3-t))
+ $('par').setAttribute('width',p*970);$('perp').setAttribute('width',q*970)
+ $('pval').textContent=p.toFixed(5);$('qval').textContent=q.toFixed(5)
+ $('comparison').textContent=b?'At '+E+' keV per photon, perpendicular polarization gives '+(q/p).toFixed(2)+' times the parallel cross section head-on.':'Even head-on, these beams cannot produce a free pair.'
+}
+$('middle').onclick=()=>{blank=!blank;draw(reading)}
+modes.forEach((b,i)=>b.onclick=()=>draw(i))
+for(let b of $('angles').children)b.onclick=()=>{$('ang').value=parseInt(b.textContent);update()}
+$('en').oninput=$('ang').oninput=update
+$('near').onclick=()=>{$('en').value=520;$('ang').value=180;update()}
+$('reset').onclick=()=>{blank=false;$('en').value=600;$('ang').value=120;draw(0);update()}
+draw(0);update()
+</script><script src="frame.js"></script></html>

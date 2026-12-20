@@ -4,7 +4,9 @@
 
 By Ridley DiSiena
 
-**Version 8 · December 6, 2026**
+**Version 9 · Working draft for review · December 20, 2026**
+
+Start with the local [reader](index.html), [what’s new](whats-new.html), [guided tour](tour.html) or [light chapter](light.html). Use the Contents menu or turn a page with the arrows. The manuscript and new illustrations on this branch are unpublished. [Positronium](light-atom.html) includes three ways of picturing the pair, a separate comparison of internal orientations, and a [72-second film](assets/v9/light/orientation/states.mp4). The PDF, DOI, release metadata, citation, checksums, [changes in Version 8](changes.html) and older companion pages refer to Version 8.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24129274.svg)](https://doi.org/10.5281/zenodo.24129274)
 
@@ -28,10 +30,12 @@ This is a thought experiment, not a finished theory.
 
 See the [Notice of Authorship](NOTICE.md) for what is original to the author and how to credit it. The text is licensed under CC BY-NC 4.0. See [LICENSE](LICENSE) for the full legal text.
 
-## How to cite
+## How to cite the published work
 
 The DOI for this work is [10.5281/zenodo.24129274](https://doi.org/10.5281/zenodo.24129274). It always points to the newest archived version. Citation details are in [CITATION.cff](CITATION.cff). GitHub also shows a "Cite this repository" button on the repository page, built from that file.
 
 ## Website files
 
-GitHub Pages serves the checked-in static Version 8 site. The manuscript, PDF, Guided Tour, and supporting data ship together. See the [change log](CHANGELOG.md) and [site checksums](SHA256SUMS). The build scripts under `build/` record the earlier Version 7 workflow.
+GitHub Pages serves the checked-in static Version 8 site. The manuscript, PDF, Guided Tour, and supporting data ship together. See the [change log](CHANGELOG.md) and [site checksums](SHA256SUMS). For the draft, run `python3 build/reader.py` with Pandoc 3 on PATH. It turns the manuscript into static HTML with MathML. The original canvas controls and link inventory are in `build/plates.json`. Open `index.html` directly. No server is required.
+
+For offline validation run `python3 build/check_reader.py` and `node build/check_controls.cjs` from the repository root. These check static links and selected control logic. Run `node build/check_positronium.cjs` with FFmpeg and ffprobe available to check both films, the position samples and scene controls. The experiments include ideal comparisons and conjectural paths. Three larger sets of field samples load on request in the embedded views.

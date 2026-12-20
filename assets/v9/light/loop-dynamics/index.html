@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-lab="loop-dynamics">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the waves · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#060c14;color:#f3f7ff;font:17px/1.54 system-ui,sans-serif;--ice:#76e3fc;--sub:#afc4db;--rule:#24384f}
+body{margin:0}main{max-width:1360px;padding:16px 3vw 70px;margin:auto}h1,h2{line-height:1.14;letter-spacing:-.03em}h1{font-size:clamp(1.5rem,3.4vw,2.85rem);margin:0}h2{margin:1.6em 0 .45em}a{color:var(--ice);text-underline-offset:4px}p{color:var(--sub);max-width:82ch}strong{color:#fff}
+header,nav,.bar,.tools,footer{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}header{justify-content:space-between;padding:10px 0 20px}nav{gap:1em;font-size:.93rem}button,select,.save{font:inherit;font-size:.9rem;color:#d5e8ff;background:#101f32;border:1px solid #29415c;border-radius:8px;padding:.47rem .85rem;cursor:pointer;text-decoration:none}
+button:hover,.save:hover,button[aria-pressed=true]{border-color:var(--ice);color:#fff}button[aria-pressed=true],#play{background:#a7edff;color:#041729;font-weight:700}button:focus-visible,a:focus-visible{outline:3px solid #ffa64d}input{accent-color:var(--ice);cursor:pointer}
+#screen{width:min(100%,123vh);margin:auto;scroll-margin:10px}
+#stage{width:100%;display:block;touch-action:pan-y}#time{flex:1;min-width:125px}#play{width:6em}output{font-variant-numeric:tabular-nums;color:#fff}
+.bar{padding:.56rem 0}.tools{justify-content:space-between;border-block:1px solid var(--rule);padding:.7em 0}.tools,.hint,small{color:var(--sub);font-size:.9rem}#stops{display:flex;gap:6px;flex-wrap:wrap}#stops button{font-size:.82rem;padding:.35rem .6rem}#text{margin:.6em 0;font-size:1rem}#chapter{justify-content:center}
+article{max-width:1100px;margin:auto}#lab{padding:1em 0;border-block:1px solid var(--rule)}#probe{width:100%;margin:0}
+.case{display:grid;align-items:center;grid-template-columns:170px auto 195px;gap:16px;padding:9px 0;font-variant-numeric:tabular-nums}.case output{font-size:.9em}canvas.strip{width:100%;height:45px}
+.gallery{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.gallery button{padding:0;overflow:hidden;text-align:left}.gallery span{display:block;padding:12px}.gallery img{width:100%;display:block}
+footer{gap:1em;border-top:1px solid var(--rule);margin-top:2em;padding-top:1.4em}summary{cursor:pointer;color:var(--ice)}details{margin:1.4em 0}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:10px 12px 44px}nav{font-size:.83em}.gallery{grid-template-columns:1fr}.case{grid-template-columns:1fr auto;gap:3px}.case canvas{grid-row:2;grid-column:1/-1}button,select,.save{font-size:.8rem;padding:.4em .5em}#chapter{gap:.3rem}.bar{gap:.4rem}#stage{min-width:680px}.scroll{overflow:auto}#time{order:5;flex-basis:100%}}
+</style><link rel="stylesheet" href="../frame.css">
+<section id="previewData"><img width="1440" height="810" loading="lazy" src="background.png" alt="Paired scalar field sections with a comparison over model time"><button>Load interactive comparison · 18 MB</button><p>We start with prepared loops in a scalar field. Look for the first interval when the winding disappears.</p></section><main hidden>
+<header><h1>After the waves</h1><nav><a href="#lab">Equal energy</a></nav></header>
+<section id="screen">
+<div class="bar" id="chapter"><button id="c0">01 · Winding</button><button id="c1">02 · Background</button><button id="c2">03 · Energy</button></div>
+<div class="scroll"><canvas id="stage" width="1440" height="810" aria-label="Paired scalar field simulations with synchronized front slices and measured time histories"></canvas></div>
+<div class="bar">
+<button id="play">Pause</button><button id="prev" aria-label="Previous sample">−1</button><button id="next" aria-label="Next sample">+1</button>
+<input aria-label="Model time" id="time" type="range" min="0" max="96" value="0"><output id="clock"></output>
+<select aria-label="Playback speed" id="speed"><option value=".5">½ speed</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+</div>
+<div class="tools"><div id="stops"></div><label id="overlay"><input id="julia" type="checkbox"> Julia decoration</label><a class="save" id="save" href="#" download="after-still.png">Save still</a></div>
+<p id="text"></p><p class="insetNote">The drive is off. These are prepared scalar loops. A winding count alone says nothing about electric charge.</p>
+</section>
+<article>
+<p class="hint">Scalar model · The drive is off from the first frame. We prepare the loops by hand. The angle around the grid is a spatial coordinate. Drag the grid to rotate it. One step advances model time by 1/48. Playback speed only changes the pace of the replay.</p>
+<h2>Does more energy buy more time?</h2>
+<p>Give the same joined loop a push in either direction. Both starts now have almost exactly the energy of the split pair at rest. Drag across time to see when winding disappears from the full box.</p>
+<section id="lab">
+<div class="case">Joined · inward<canvas class="strip" id="s0" width="960" height="60"></canvas><output id="v0"></output></div>
+<div class="case">Split · at rest<canvas class="strip" id="s1" width="960" height="60"></canvas><output id="v1"></output></div>
+<div class="case">Joined · outward<canvas class="strip" id="s2" width="960" height="60"></canvas><output id="v2"></output></div>
+<input type="range" id="probe" min="0" max="192" value="48" aria-label="Equal energy comparison time">
+<div class="bar"><output id="when"></output><button id="follow">Play comparison</button><button id="loss">First gap</button><button id="late">Late return</button><button id="hidden">Beyond the front</button></div>
+<small>Cyan marks detected winding anywhere. The gold curve tracks the fraction of initial energy within radius 1.5. Readouts give the front count and inner energy. Each strip runs from t = 0 to 4.</small>
+</section>
+<p>The joined loop loses winding first with an inward push and last with the opposite push. <strong>The direction of the motion matters even when the starting energy is the same.</strong> All three runs lose their winding by t = 2.50. Choose <strong>Beyond the front</strong>. All three front counts read zero, yet the outward run still has winding elsewhere. The gap in each strip separates the first collapse from a short return.</p>
+<h2>Replay a finding</h2>
+<div class="gallery">
+<button id="g0"><img loading="lazy" src="crossings.png" alt="Still of the four crossings"><span>▶ Watch the signs reverse</span></button>
+<button id="g1"><img loading="lazy" src="background.png" alt="Still of the two background tests"><span>▶ Change the outer field</span></button>
+<button id="g2"><img loading="lazy" src="energy.png" alt="Still of the expanding energy fronts"><span>▶ Follow the outgoing waves</span></button>
+</div>
+<p class="hint">Each still starts its animation. The three chapters replay the experiment from release.</p>
+<details><summary>How to read the colors and the gaps</summary>
+<p>The white curves follow estimated zeros. Their luminous edges make them easier to see. The cyan grid marks the observing plane at angle zero. Moving outward in the curled view corresponds to moving right in the circular front slice. Read the signs from left to right on that slice. A plus means the complex phase winds once counterclockwise as you walk counterclockwise around a crossing.</p>
+<p>Hue maps the complex phase. Light and dark bands follow phase and magnitude. The optional Julia layer iterates a scaled field value under w → w² + i for decoration. It never enters the solver. The energy view uses its own fixed logarithmic palette and shows the front plane. The percentages include all angles.</p>
+<p>A gap means no winding was detected at the sampled resolution. A subsequent pair can have reversed signs. We cannot track identity through a gap. These signs do not imply electric charge or spin. The background test changes the radial transition to a uniform vacuum, leaving the initial cores alone.</p></details>
+<footer><a href="../one-loop/index.html#join">One loop, two crossings</a><a href="../turns/index.html#interference">The incoming pulses</a><a href="../../../../light.html">Light chapter</a></footer>
+</article></main>
+<script src="../waves/fields.js"></script><script src="../turns/light.js"></script><script src="../one-loop/model.js"></script>
+
+<script src="../frame.js"></script></html>

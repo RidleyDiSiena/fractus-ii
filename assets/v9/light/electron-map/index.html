@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en" data-lab="electron-map"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The electron · A map of the evidence</title>
+<style>
+:root{color-scheme:dark;--bg:#060e18;--panel:#0a1421;--text:#edf4fb;--soft:#b3c6d8;--sky:#72e3ff;--gold:#ffbd72;--mint:#7de0b1;--lilac:#c0a4ff;--line:#25364a;font:17px/1.52 system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:1240px;margin:auto;padding-inline:clamp(12px,4vw,54px)}
+a{color:var(--sky);text-decoration-thickness:1px;text-underline-offset:4px}
+nav,.flex,.row,.tabs,.navs,.filters,.buttons,.tags,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,footer{padding-block:16px;justify-content:space-between;font-size:.87rem}
+nav{border-bottom:1px solid var(--line)}.navs{gap:18px}nav a,footer a{text-decoration:none}a:hover{text-decoration:underline}
+small,.tag,.note,footer{font-size:.86rem;color:var(--soft)}
+.eyebrow,.lab,.id{font:600 .72rem/1.35 ui-monospace,'SF Mono',monospace;letter-spacing:.105em;text-transform:uppercase;color:var(--sky)}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.04em;line-height:1.09}h1{font-size:clamp(2.2rem,4.4vw,3.6rem);font-weight:650}
+h2{font-size:clamp(1.7rem,3.3vw,2.55rem);margin:9px 0 16px}h3{font-size:1.15rem;letter-spacing:-.02em}p{color:var(--soft)}strong{color:var(--text)}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:23px 0}.intro p{margin:5px 0 0}.invariants{display:flex;gap:23px}
+.invariants b{display:block;color:var(--text);font-size:1.15rem;font-variant-numeric:tabular-nums}.invariants div{font-size:.77rem;color:var(--soft)}
+input,button,select{font:inherit;accent-color:var(--sky);cursor:pointer}input[type=search]{cursor:text}
+button,select,input[type=search]{background:#102032;border:1px solid #324960;border-radius:7px;color:var(--text);padding:8px 13px;font-size:.88rem}
+button:hover,select:hover,summary:hover{border-color:var(--sky);color:white}button[aria-pressed=true],button.strong{background:var(--sky);color:#051627;font-weight:680;border-color:var(--sky)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.tabs{gap:4px;flex-wrap:nowrap;overflow:auto;border-bottom:1px solid var(--line);scrollbar-width:thin}.tabs button{flex:1;white-space:nowrap;border:0;border-bottom:3px solid transparent;background:transparent;border-radius:0;padding:11px 8px;color:var(--soft)}.tabs button[aria-pressed=true]{color:var(--sky);border-color:var(--sky);background:#0e2131}
+.labgrid{display:grid;grid-template-columns:640fr 440fr;gap:3px;background:var(--line);border-bottom:1px solid var(--line)}svg{display:block;width:100%;height:auto}
+.workspace{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.controls{background:#0d1b2b;padding:12px 19px;border-bottom:1px solid var(--line)}.row{gap:8px}.adjust{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-right:auto;flex:1}
+.adjust label{display:flex;align-items:center;gap:10px;flex:1;min-width:230px;white-space:nowrap;font-size:.86rem}.adjust input{flex:1;min-width:74px;width:120px}.adjust output{font-variant-numeric:tabular-nums;color:var(--sky);min-width:60px;font-weight:650}
+.buttons{gap:6px}.buttons button{padding:7px 11px}#flip{color:var(--gold)}#read{font-size:.96rem;color:var(--text);margin-bottom:6px}.desc{padding:14px 21px}.tags{gap:6px 16px;font-size:.84rem;margin-top:9px}
+#demonstration{scroll-margin:7px}.section{margin-top:58px;scroll-margin:16px}#read strong{color:var(--sky)}
+.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.48;text-align:left}td,th{padding:13px 15px;vertical-align:top;border-bottom:1px solid var(--line);min-width:145px}td{color:var(--soft)}th{font-weight:600}thead th{color:var(--sky);background:var(--panel)}td:last-child{color:#e2e8f0}tr:hover{background:#0a1726}
+.legend,.matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.legend{grid-template-columns:repeat(4,minmax(0,1fr));margin-block:19px}
+.legend div,.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:17px}.legend p,.card p{font-size:.9rem;margin-top:6px}
+[data-type="0"]{color:var(--sky)}[data-type="1"]{color:var(--mint)}[data-type="2"]{color:var(--lilac)}[data-type="3"]{color:var(--gold)}
+.filters{gap:8px;margin-bottom:19px}.filters input{flex:1;min-width:180px}.filters select{max-width:100%}
+#count{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.87rem}
+details{border-bottom:1px solid var(--line);scroll-margin:16px}details[open]{background:var(--panel);border-left:2px solid var(--sky);border-radius:4px}
+summary{list-style:none;display:grid;grid-template-columns:32px minmax(220px,1fr) 1.25fr 95px 22px;align-items:center;column-gap:12px;padding:15px 12px;cursor:pointer}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--sky);font-size:1.25rem}details[open] summary:after{content:'−'}.id{color:#7993ab}.tag{font-size:.83rem}.typ{font-weight:600;font-size:.8rem;text-align:right}
+.body{padding:0 22px 20px 55px}.body p{font-size:.93rem}.body b{display:block;font-size:.88rem;margin-bottom:4px}.body .where{color:#dce8f3;border-top:1px solid var(--line);padding-top:12px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px 25px;margin-top:16px}.body .limit{margin-top:14px;padding-left:12px;border-left:2px solid var(--gold)}.limit b{color:var(--gold)}.group{color:var(--soft);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;margin:28px 0 6px}
+.card h3{color:var(--gold)}.card.wide{grid-column:1/-1}.card.wide h3{color:var(--sky)}footer{margin-block:48px 12px}.fine{font-size:.84rem;margin-top:13px}#conditions{color:var(--soft)}[hidden]{display:none!important}
+@media(max-width:850px){.legend{grid-template-columns:repeat(2,minmax(0,1fr))}.invariants{gap:18px}.labgrid{grid-template-columns:1fr}.labgrid svg:nth-child(2){width:min(100%,480px);margin:auto}.labgrid{background:var(--panel)}.labgrid svg:first-child{border-bottom:1px solid var(--line)}.buttons{margin-top:5px}summary{grid-template-columns:24px 1fr 82px 16px;padding:12px 3px;gap:6px}.tag{grid-column:2/4;grid-row:2}.body{padding:0 14px 16px}.controls{padding:10px}.tabs{display:grid;grid-template-columns:repeat(3,1fr)}.tabs button{font-size:.8rem;padding:10px 3px;white-space:normal}.intro p{font-size:.92rem}.desc{padding:13px}.intro{padding:15px 0}.row{gap:4px}.row .adjust{flex-basis:100%}}
+@media(max-width:570px){.pair,.matrix{grid-template-columns:1fr}.legend div{padding:10px}.invariants b{font-size:.97rem}.navs{gap:12px}.buttons button{padding:6px 9px}.section{margin-top:40px}.labgrid svg:first-child{min-width:0}.labgrid{overflow:hidden}.labgrid svg:nth-child(2){max-width:calc(100vw - 28px);margin-left:0}td,th{padding:8px}.body p{font-size:.9rem}}
+@media print{*{print-color-adjust:exact}body{background:white;color:black}header nav,button,.filters,.controls,.tabs,footer,.tags a[href^="#"]{display:none!important}p,td,td:last-child,.id,.tag,.note,.body .where,.limit b,.lab,.eyebrow,.typ,strong,.invariants b,a,.group,.card h3,.legend b,.invariants div,thead th{color:#102033!important}details,.card,.legend div,.workspace,thead th,details[open]{background:white;break-inside:avoid}summary{padding:5px;font-size:10pt}.body,.card{padding:7px}p,.body p,.card p,td,th{font-size:9pt}.section{margin-top:18px}.labgrid{display:grid;grid-template-columns:640fr 440fr}.tablewrap{overflow:visible}.labgrid svg{min-width:0!important}.pair{gap:8px}.legend{grid-template-columns:repeat(4,1fr)}}
+</style><link rel="stylesheet" href="../frame.css"></head>
+<body>
+<header><a class="full-only" href="../../../../light.html">Light chapter</a><nav><span class="eyebrow">Fractus &nbsp; / &nbsp; Physics atlas</span><div class="navs"><a href="#comparison">Rest vs motion</a><a href="#rates">Four rates</a><a href="#catalog">Evidence</a><a href="#questions">Open questions</a></div></nav>
+<div class="intro"><div><h1>The electron</h1><p>What moves, what turns, and what can we measure?</p></div>
+<div class="invariants"><div>Charge<b>−1 e</b></div><div>Rest energy<b>511 keV</b></div><div>Spin<b>½</b></div><div>Species<b>Lepton</b></div></div></div></header>
+<main>
+<section id="demonstration" class="workspace" aria-label="Interactive electron">
+<div class="tabs" id="tabs"></div>
+<div class="controls"><div class="row">
+<div class="adjust" id="adjust"></div>
+<div class="buttons"><button id="rest">At rest</button><button id="fast">+0.8c</button><button id="reverse">Reverse</button><button id="flip">Flip spin</button><button id="play" class="strong">Play</button><button id="reset">Reset</button></div>
+</div></div>
+<div id="fig" class="labgrid"></div>
+<div class="desc"><p id="read"></p><p class="note" id="conditions"></p><div id="related" class="tags"></div></div>
+</section>
+<p class="fine">The diagrams use different experiments and scales. The electron marker gives a location, with no assumed diameter. Cyan and amber distinguish quantities within each view. <a href="index.html#guide">How the controls work</a></p>
+<section class="section" id="comparison"><div class="eyebrow">01 &nbsp; / &nbsp; What can vary?</div>
+<h2>Rest and motion, side by side</h2>
+<p>Here “at rest” means zero momentum in a chosen inertial frame for an ideal free electron. A localized packet can instead have zero <em>mean</em> momentum with a spread of momenta. Compare the same spin preparation in frames along z. Changing the slider compares states or frames. It does not simulate acceleration.</p>
+<div class="matrix" style="margin:18px 0">
+<div class="card"><h3>Independent choices</h3><p>For a free electron, choose the three components of momentum. At each momentum, choose amplitudes for two spin outcomes. A pure spin state needs two real angles after removing the overall phase and fixing normalization. A general wave packet can correlate spin and momentum.</p></div>
+<div class="card"><h3>Quantities that follow</h3><p>Energy follows from momentum and mass. Helicity compares spin with momentum. Chirality weights follow from the free spinor. The magnetic moment follows the spin for a given g. Neither chirality nor the Compton rate adds an independent spatial axis.</p></div></div>
+<div class="tablewrap"><table><thead><tr><th>Quantity</th><th>At rest</th><th id="speedhead">Moving at +0.80c</th><th>What it describes</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="fine" id="tablehelp"></p></section>
+<section class="section" id="rates">
+<div class="eyebrow">One electron &nbsp; / &nbsp; Four different rates</div>
+<h2>What changes when you turn up a magnet?</h2>
+<p>Set a uniform applied magnetic field. Compare the ideal low-speed orbit of a moving electron with spin precession in the same field. A spin exactly along the field stays aligned. The precession rate describes a tilted spin or the level splitting divided by h.</p>
+<div class="adjust" style="margin:18px 0"><label>Applied field B<input type="range" id="tesla" min="0" max="300" step="1" value="100"><output id="fieldValue">1.00 T</output></label><button id="zeroB">Field off</button><button id="oneB">1 tesla</button></div>
+<div class="matrix">
+<div class="card"><h3>Orbital frequency</h3><strong id="cyc"></strong><p>A beam with transverse velocity bends under the magnetic force. In the low-speed limit the rate is eB/(2πm). A stationary charge has no orbit to track.</p></div>
+<div class="card"><h3>Spin precession</h3><strong id="larmor"></strong><p>The magnetic moment couples to the field. The spin rate is |g|/2 times the orbital rate in this limit. The difference is <strong id="difference"></strong>. Trap experiments resolve this small difference.</p></div>
+<div class="card"><h3>Rest-energy phase</h3><strong>1.23559 × 10²⁰ Hz</strong><p>mc²/h is the free mass contribution. A field can shift energy levels. The invariant mass used here is held fixed. This number is calculated from mass and physical constants.</p></div>
+<div class="card"><h3>Left–right switching</h3><strong>No universal flip rate</strong><p>The free positive-energy state has stationary chiral weights at fixed momentum. To quote a transition rate, specify the prepared state, interaction and outcome. Neither magnetic frequency counts chiral switches.</p></div>
+</div>
+<p class="fine">A tesla (T) measures magnetic field strength. Frequencies here are in cycles per second. GHz means billions and MHz means millions. See <a href="#force">field forces</a>, <a href="#moment">magnetic moment</a> and <a href="#chiral">chirality</a>.</p></section>
+<section id="catalog" class="section"><div class="eyebrow">02 &nbsp; / &nbsp; The evidence</div>
+<h2>From a detector reading to a property</h2>
+<p>Open any entry to see what the experimenter changes, what the instrument records and how the conclusion follows. Each tag describes the main claim. A precise measurement can rely on substantial theory.</p>
+<div class="legend">
+<div><b data-type="0">Measured</b><p>Extracted from observations with calibration and a stated model.</p></div>
+<div><b data-type="1">Derived</b><p>Calculated from other measurements and established relations.</p></div>
+<div><b data-type="2">Theory</b><p>A rule or structure in a tested framework. Its predictions can be checked.</p></div>
+<div><b data-type="3">Bound</b><p>A search has limited a possibility within a specified test.</p></div>
+</div>
+<div class="filters"><input id="query" type="search" placeholder="Find a property or experiment" aria-label="Search evidence"><select id="group" aria-label="Topic"></select><select id="kind" aria-label="Evidence type"></select><button id="all">Expand all</button><button id="clear">Clear</button><span id="count" aria-live="polite"></span></div>
+<div id="entries"></div></section>
+<section id="questions" class="section"><div class="eyebrow">03 &nbsp; / &nbsp; Where the evidence ends</div>
+<h2>What kind of thing is an electron?</h2>
+<div class="matrix">
+<div class="card wide"><h3>What is well established</h3><p>Electrons transfer discrete charge, energy, momentum and angular momentum. They produce local detector events and show interference and exchange effects. Quantum field theory describes an electron as a spin-½ excitation of the electron field, coupled to other fields. This description makes quantitative predictions across very different experiments. A detector registers a particular interaction. Reconstructing a state or testing a theory usually takes many such events.</p></div>
+<div class="card"><h3>Where is the rotation?</h3><p>A spin orientation refers to axes in ordinary space. A spinor specifies how amplitudes change when we rotate about those axes. A relative phase can shift fringes. These facts identify no observed track around an internal axis and no extra spatial coordinate. A steady spin state can have a steady magnetic moment.</p></div>
+<div class="card"><h3>What is keeping time?</h3><p>Rest mass fixes a phase scale. Two distinct energies can produce a measurable beat. Assigning an absolute tick to one free mass eigenstate would need a second observable to compare with it. The calculated Compton period alone supplies no record of a periodic chiral exchange.</p></div>
+<div class="card"><h3>Why this mass and charge?</h3><p>The field equations describe how charge is conserved and how the Higgs background links chiral components. They use measured parameters. They leave the numerical electron Yukawa coupling, the hierarchy of lepton masses and the deeper origin of the charge assignments unexplained.</p></div>
+<div class="card"><h3>What remains unresolved experimentally?</h3><p>Searches for decay, substructure and a permanent electric dipole constrain particular effects. A null result has a range and sensitivity. It cannot prove an exact zero, infinite lifetime or the absence of every conceivable internal structure. Different interpretations of a quantum state can also predict identical counts.</p></div>
+<div class="card wide"><h3>A test for the curled-motion hypothesis</h3><p>Start with one proposed geometry and specify what changes under spatial rotation, spin reversal, velocity reversal and charge conjugation. It must reproduce the two-turn amplitude law, the magnetic moment and its sign, the unchanged charge flux, the chiral weak response and fermion exchange. A circulating scalar phase alone has none of those guarantees.</p><p>Then choose a measurement the geometry predicts independently, such as a particular energy dependence of a scattering asymmetry or a correction to the magnetic moment. Compare it with the Standard Model prediction and experimental uncertainty. If the two give identical results, those data cannot choose between them.</p></div>
+</div></section>
+<section id="guide" class="section"><div class="eyebrow">04 &nbsp; / &nbsp; Reading the map</div><h2>Three ways to test your intuition</h2>
+<div class="matrix">
+<div class="card"><h3><a href="#fields">Flip spin at rest</a></h3><p>Choose At rest and Flip spin. The dipole arrows reverse and the electric arrows still point in. Set +0.8c. The left diagram shows the field of the moving charge alone. The right diagram deliberately retains the rest-frame magnetic dipole.</p></div>
+<div class="card"><h3><a href="#chirality">Overtake the electron</a></h3><p>Set +0.8c with spin along +z. Reverse velocity without changing spin. The two chiral weights exchange, helicity changes sign, and the rest mass stays fixed. Pause at zero speed to see why helicity has no value there.</p></div>
+<div class="card"><h3><a href="#spin">Rotate a single path</a></h3><p>Set the analyzer at 90° and rotate the other control from 0° through 720°. The two ideal spin outcomes stay equally likely. The interference output changes. The rotation is about the prepared spin axis, so it changes the relative phase without tipping that spin.</p></div>
+<div class="card"><h3>Units and scope</h3><p>c is light speed, h is Planck’s constant and ħ = h/(2π). A pm is 10⁻¹² m. A keV is 1,000 electronvolts. γ = 1/√(1 − v²/c²). The map uses rounded <a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=46">2022 CODATA constants</a>. Animated phases are slowed. A moving point on a dial represents a complex amplitude.</p></div>
+</div></section>
+</main>
+<footer><span>Fractus · Version 9 draft &nbsp; / &nbsp; Electron and positron</span><a href="#demonstration">Return to the electron ↑</a></footer>
+<script>
+(()=>{
+'use strict';
+const MapArt=(()=>{
+ const {floor,PI,sin,cos,sqrt,abs,exp,sign,round,pow,max,min}=Math,T=PI*2
+ const C='#72e3ff',G='#ffbd72',P='#c0a4ff',R='#ff94ac',W='#f3f6f7',D='#a8bacb',M='#7de0b1',grid='#243549'
+ const f=x=>Number(x.toFixed(2)),pc=x=>(100*x).toFixed(1)+'%',pm=x=>x<0?'−':'+'
+ const base={b:0,s:1,a:60,r:0,l:1,pol:-27,u:0}
+ function calc(x){
+  const b=x.b/100,g=1/sqrt(1-b*b),s=x.s
+  return {b,g,s,h:b===0?null:s*sign(b)/2,L:(1-s*b)/2,K:(g-1)*510.99895069,
+   p:g*b*510.99895069,lambda:b?2.42631023538/(g*abs(b)):Infinity,
+   plus:(1+s*cos(x.a*PI/180))/2,port:(1+cos(x.r*PI/360))/2,j:x.l+s/2}
+ }
+ const names=['Fields','Motion & phase','Spin & rotation','Chirality','Orbital motion','Scattering']
+ const slugs=['fields','phase','spin','chirality','orbit','scattering']
+ function draw(k,x){
+  const {b,g,s,h,L,K,p,lambda,plus,port,j}=calc(x),time=x.u,l=x.l
+  let a='',panels=[]
+  const add=t=>a+=t
+  function text(X,Y,t,z=17,c=W,anchor='start',bold=false){
+    add('<text x="'+X+'" y="'+Y+'" text-anchor="'+anchor+'" font-size="'+z+'" font-weight="'+(bold?700:400)+'" fill="'+c+'">'+String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</text>')
+  }
+  const mid=(X,Y,t,z,c,bold=false)=>text(X,Y,t,z,c,'middle',bold)
+  function path(d,c,w=1,o=1,dash=''){add('<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" opacity="'+o+'" stroke-linecap="round" stroke-linejoin="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>')}
+  const line=(X,Y,U,V,c=grid,w=1,o=1,dash='')=>path('M'+f(X)+' '+f(Y)+'L'+f(U)+' '+f(V),c,w,o,dash)
+  const circle=(X,Y,r,c,w=0,fill='none',o=1)=>add('<circle cx="'+f(X)+'" cy="'+f(Y)+'" r="'+f(r)+'" fill="'+fill+'" stroke="'+c+'" stroke-width="'+w+'" opacity="'+o+'"/>')
+  const dot=(X,Y,r,c,o=1)=>circle(X,Y,r,'none',0,c,o)
+  function bead(X,Y,c,r=4){dot(X,Y,4*r,c,.075);dot(X,Y,2*r,c,.18);dot(X,Y,r,c);dot(X,Y,r*.52,W)}
+  function tip(X,Y,t,c,r=8){
+   const A=X-r*cos(t),B=Y-r*sin(t)
+   path('M'+f(A+r*.55*sin(t))+' '+f(B-r*.55*cos(t))+'L'+f(X)+' '+f(Y)+'L'+f(A-r*.55*sin(t))+' '+f(B+r*.55*cos(t)),c,1.8)
+  }
+  function arrow(X,Y,U,V,c,w=2){line(X,Y,U,V,c,w);tip(U,V,Math.atan2(V-Y,U-X),c,8)}
+  const poly=(pts,c,w=1,o=1)=>path(pts.map(([X,Y],i)=>(i?'L':'M')+f(X)+' '+f(Y)).join(''),c,w,o)
+  function bar(X,Y,len,z,c){line(X,Y,X+len,Y,grid,9);if(z>.001)line(X,Y,X+len*z,Y,c,9)}
+  function dial(X,Y,r,t,c,scale=1){
+   circle(X,Y,r,grid,1.5)
+   for(let j=0;j<48;j++){const u=T*j/48,z=j%12?3:9;line(X+(r-z)*cos(u),Y-(r-z)*sin(u),X+r*cos(u),Y-r*sin(u),D,1,j%12?.42:.95)}
+   line(X-r+10,Y,X+r-10,Y,grid);line(X,Y-r+10,X,Y+r-10,grid)
+   for(let n=1;n<=34;n++)dot(X+r*scale*cos(t+n*.035),Y-r*scale*sin(t+n*.035),2.4,c,(35-n)*.018)
+   line(X,Y,X+r*scale*cos(t),Y-r*scale*sin(t),c,2.6);bead(X+r*scale*cos(t),Y-r*scale*sin(t),c,5);dot(X,Y,3,W)
+  }
+  let w=640
+  function start(title,tag){
+    a='';text(23,33,title,18,W,'start',true);text(w-22,33,tag,13,D,'end',true);line(22,52,w-22,52)
+  }
+  function finish(desc){
+   add('')
+   panels.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' 430" role="img" aria-label="'+desc+'" font-family="Inter, Arial, sans-serif"><rect width="'+w+'" height="430" fill="#0a1421"/>'+a+'</svg>')
+   w=440
+  }
+  function row(Y,lab,val,c=W){text(22,Y,lab,16,D);text(418,Y,val,18,c,'end',true)}
+  if(k===0){
+   start('Electric field of the charge',b?'LAB  /  UNIFORM MOTION':'REST FRAME')
+   const X=320,Y=224
+   // Field of a uniformly moving point charge. Rays map uniform rest-frame solid angle.
+   for(let r of [53,96,139])circle(X,Y,r,grid,1)
+   for(let i=0;i<48;i++){
+    let t=T*i/48,u=Math.atan2(sin(t),cos(t)/g),dx=cos(u),dy=sin(u)
+    const r=min(156/max(.01,abs(dy)),289/max(.01,abs(dx))),q=1/(g*g*pow(1-b*b*dy*dy,1.5))
+    line(X+dx*30,Y+dy*30,X+dx*r,Y+dy*r,C,1.2,.18+.57*min(1,q/g))
+    if(!(i%2))tip(X+dx*(r*.75),Y+dy*(r*.75),u+PI,C,6)
+   }
+   // A fixed reference grid moves past the charge. No claim of a moving substance.
+   if(b)for(let n=0;n<10;n++){
+     let z=X+((n*88-(x.grid??b*time)*64+26400)%880)-440
+     if(z>24&&z<616)line(z,67,z,381,D,.8,.21,'2 7')
+   }
+   for(let r=52;r>21;r-=3)dot(X,Y,r,C,.039)
+   circle(X,Y,24,C,1.7,'#103751');mid(X,Y+7,'e−',22,W,true)
+   if(b){arrow(X+39*sign(b),Y,X+(50+122*abs(b))*sign(b),Y,G,3);mid(X+91*sign(b),Y-13,'v',18,G,true)}
+   mid(320,410,b?'Camera follows the charge   ·   Lab grid drifts past':'Arrows point inward   ·   Distance has no assigned scale',16,D)
+   finish('Charge field arrows converge on an electron marker. Motion crowds the arrows transverse to z.')
+   start('Spin and magnetic moment','REST FRAME')
+   for(let n=0;n<7;n++){
+    const A=34+n*16
+    for(let side of [-1,1]){
+     const pt=t=>[220+A*sin(t)**2*cos(t),187+side*A*sin(t)**3]
+     poly(Array.from({length:81},(_,j)=>pt(PI*j/80)),G,1.4,.33+.07*n)
+     const m=pt(PI/2);tip(m[0],m[1],s===1?0:PI,G,6)
+    }
+   }
+   dot(220,187,15,'#0a1421');bead(220,187,W,4)
+   for(let [v,c,t] of [[s,C,'Spin'],[-s,G,'Moment']]){
+     arrow(220+v*12,187,220+v*122,187,c,3);mid(220+v*149,167,t,16,c,true)
+   }
+   line(22,334,418,334);row(365,'E sideways / rest',g.toFixed(3)+' ×',C);row(402,'E along z / rest',(1-b*b).toFixed(4)+' ×',C)
+   finish('Rest-frame dipole field. The electron magnetic moment points against spin. Electric ratios compare equal distances in the lab.')
+  }else if(k===1){
+   start('One phase, two ways to sample it','FREE PLANE WAVE')
+   dial(165,194,91,-T*time*g,C);dial(475,194,91,-T*time/g,G)
+   mid(165,80,'At a fixed lab point',17,C,true);mid(475,80,'Along z = vt',17,G,true)
+   mid(165,324,g.toFixed(3)+' × fC',25,C,true);mid(475,324,(1/g).toFixed(3)+' × fC',25,G,true)
+   mid(165,355,'E / h',18,D);mid(475,355,'fC / γ',18,D)
+   mid(320,405,'Slow phase display   ·   One rest cycle in four screen seconds',16,D)
+   finish('Two quantum phase arrows sample the same plane wave at a fixed position and along the motion.')
+   start('Space and time','LAB FRAME')
+   row(92,'Lorentz factor γ',g.toFixed(4),W);row(134,'Kinetic energy',K.toFixed(2)+' keV',C);row(176,'Momentum pz',p.toFixed(2)+' keV/c',C)
+   row(218,'Wavelength h / |p|',b?lambda.toFixed(3)+' pm':'Infinite limit',C)
+   line(22,243,418,243)
+   text(23,280,'For 1 second in the lab',18,W,'start',true)
+   bar(28,311,380,1,C);bar(28,345,380,1/g,G)
+   row(396,'Elapsed proper time',(1/g).toFixed(4)+' s',G)
+   finish('Energy, signed momentum, de Broglie wavelength and proper time for the selected velocity.')
+  }else if(k===2){
+   start('Which result will the analyzer give?', 'REST SPIN')
+   const t=x.a*PI/180
+   circle(171,223,118,grid,1.5)
+   for(let i=0;i<72;i++){let u=i*T/72;line(171+110*cos(u),223-110*sin(u),171+118*cos(u),223-118*sin(u),D,1,.6)}
+   arrow(171,223,171+s*102,223,C,4)
+   arrow(171-93*cos(t),223+93*sin(t),171+119*cos(t),223-119*sin(t),G,2)
+   dot(171,223,5,W)
+   mid(171,83,'Analyzer at '+x.a+'°',19,G,true);mid(171,373,'Spin along '+pm(s)+'z',18,C,true)
+   text(340,131,'Up along analyzer',17,D);text(340,176,pc(plus),33,C,'start',true);bar(345,200,240,plus,C)
+   text(340,259,'Down along analyzer',17,D);text(340,304,pc(1-plus),33,G,'start',true);bar(345,328,240,1-plus,G)
+   mid(320,410,'Ideal probabilities for repeated preparations',16,D)
+   finish('The spin projection probabilities vary as the analyzer turns relative to the prepared spin.')
+   start('Rotate only one path','IDEAL TWO PATHS')
+   dial(220,175,82,-s*x.r*PI/360,P)
+   mid(220,78,'Rotation about z   '+x.r+'°',17,W)
+   mid(220,292,'Relative phase   '+(-s*x.r/2)+'°',20,P,true)
+   row(337,'Bright port probability',pc(port),M);bar(29,361,379,port,M)
+   mid(220,404,'Equal paths   ·   Other phases canceled',16,D)
+   finish('The spinor phase changes by half the angle. A full turn exchanges the ideal bright and dark output ports.')
+  }else if(k===3){
+   start('Left and right in one electron','FREE DIRAC STATE')
+   for(let [X,v,c,n] of [[165,L,P,'Left chiral'],[475,1-L,M,'Right chiral']]){
+    mid(X,88,n,19,c,true);dial(X,207,96,-T*time/g,c,sqrt(v));mid(X,347,pc(v),29,c,true)
+   }
+   mid(320,385,'Both components share one phase rate along the path.',17,D)
+   mid(320,410,'Arrow length shows amplitude. Its square gives the weight.',15,D)
+   finish('Left and right components rotate together at constant relative phase. Their weights vary with speed and spin.')
+   start('Weak scattering at HERA','ZEUS  /  DATA')
+   text(22,85,'Beam polarization',16,D);text(418,85,'Cross section',16,D,'end')
+   for(let [y,P0,V] of [[132,-27,83.1],[194,30,47.1]]){
+    text(24,y,pm(P0)+abs(P0)+'%',18,W);bar(94,y-6,207,V/92,C);text(418,y,V+' pb',18,C,'end',true)
+   }
+   line(22,230,418,230);row(271,'Electron helicity',h===null?'Undefined':pm(h)+'½ ħ',G)
+   row(313,'Chiral imbalance',(1-2*L).toFixed(2),W)
+   mid(220,366,'The two data points stay fixed.',16,D)
+   mid(220,392,'They describe different beam settings.',16,D)
+   finish('Two published electron proton charged-current cross sections and the selected free electron helicity and chirality imbalance.')
+  }else if(k===4){
+   start('Spatial phase around the beam axis','PREPARED MODE')
+   for(let i=0;i<180;i++){
+     const t=i*T/180,hue=(((l*t/T)%1+1)%1),n=hue*6,a=floor(n),c=['#fe9266','#ffd666','#65e4ad','#52ccff','#8e92ff','#f185dc','#fe9266']
+     let rgb=[1,3,5].map(k=>round(parseInt(c[a].slice(k,k+2),16)*(1-(n-a))+parseInt(c[a+1].slice(k,k+2),16)*(n-a)))
+     for(let m=0;m<10;m++){
+       const r=m*14+7,rr=abs(l)?r/97:r/100,o=abs(l)?(rr**2*exp(1-rr*rr))**abs(l):exp(-rr*rr)
+       path('M'+f(191+m*14*cos(t))+' '+f(222-m*14*sin(t))+'l'+f(15*cos(t))+' '+f(-15*sin(t)),'rgb('+rgb.join(',')+')',max(.7,r*.04),o*.89)
+     }
+   }
+   circle(191,222,98,W,1,'none',.75)
+   let t=T*(time%1);bead(191+98*cos(t),222-98*sin(t),W,4)
+   dial(486,212,88,l*t,P);mid(486,91,'Phase at probe',18,D)
+   mid(486,344,l+' turns per lap',20,P,true);mid(320,405,'A probe scans a fixed wave pattern in the transverse plane.',16,D)
+   finish('Illustrative transverse electron beam mode and its azimuthal phase at a scanning probe.')
+   start('Angular momentum','ABOUT z')
+   row(108,'Orbital projection',l+' ħ',P);row(165,'Spin projection',pm(s)+'½ ħ',C);line(22,197,418,197)
+   row(244,'Sum along z',j.toFixed(1)+' ħ',M)
+   mid(220,303,'Beam phase changes with azimuth.',17,W)
+   mid(220,344,'This extra spatial structure requires',16,D)
+   mid(220,368,'a prepared beam or bound state.',16,D)
+   mid(220,405,'Independent example at fixed beam energy',15,G)
+   finish('In a paraxial mode the orbital and spin projections along the axis add. This is not a change of intrinsic spin.')
+  }else{
+   start('How a scattering detector reads spin','TOP VIEW')
+   const X=293,Y=224
+   for(let r of [32,60,94,126])circle(X,Y,r,grid,1)
+   for(let n=0;n<12;n++){let t=T*n/12;arrow(X+41*cos(t),Y+41*sin(t),X+81*cos(t),Y+81*sin(t),grid)}
+   dot(X,Y,23,'#53412e');mid(X,Y+7,'+',25,G,true)
+   for(let side of [-1,1]){
+    const y=Y+side*127
+    path('M44 '+(Y-side*46)+'H260Q316 '+(Y-side*46)+' 366 '+(Y+side*3)+'L494 '+y,C,2,.94)
+    tip(465,y-side*28,side*.77,C)
+    line(497,y+side*20,516,y-side*19,G,7)
+    text(535,y+6,side<0?'A':'B',20,G,'start',true)
+    const t=(time*1.8)%1
+    if(t<.44)bead(44+216*t/.44,Y-side*46,C,4)
+    else if(t<.66){let q=(t-.44)/.22;bead(260+112*q-6*q*q,Y+side*(-46+49*q*q),C,4)}
+    else {let q=(t-.66)/.34;bead(366+128*q,Y+side*(3+124*q),C,4)}
+   }
+   arrow(41,Y,142,Y,C);text(41,141,'Electron beam',16,C)
+   mid(320,407,'Illustrative tracks   ·   The detector counts arrivals at A and B.',16,D)
+   finish('Schematic top view of electrons deflected by a positively charged nucleus into two detector channels.')
+   start('What the counts reveal','MOTT TEST')
+   mid(220,97,'Spin normal to the scattering plane',17,W)
+   circle(220,168,36,C,2)
+   if(s>0)dot(220,168,8,C);else for(let d of [-1,1])line(205,168+d*15,235,168-d*15,C,3)
+   mid(220,233,s>0?'Toward you':'Away from you',20,C,true)
+   mid(220,280,'Count asymmetry',17,D);mid(220,318,'(A − B) / (A + B)',25,W,true)
+   mid(220,368,'Flip the spin and its contribution',16,D);mid(220,393,'to the asymmetry reverses sign.',16,D)
+   finish('The spin-dependent contribution to the detector asymmetry reverses when the normal spin is flipped.')
+  }
+  return panels
+ }
+ return {draw,calc,base,names,slugs}
+})();
+if(typeof module!=='undefined')module.exports=MapArt
+
+'use strict'
+const refs={
+ family:['PDG · Lepton summary tables','https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf'],
+ exchange:['UCLA · Spin and statistics','https://www.pa.ucla.edu/faculty-websites/dhoker-lecture-notes/graduate-courses/qft-2016.pdf#page=71'],
+ orbitB:['Berkeley · Magnetic orbits','https://hitoshi.berkeley.edu/221A-F04/Landau.pdf'],
+ data:['NIST · CODATA 2022, constants and methods','https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=46'],
+ trap:['NIST · Finding the mass from frequencies','https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=27'],
+ pdg:['PDG · Electron measurements and limits','https://pdg.lbl.gov/2025/listings/rpp2025-list-electron.pdf'],
+ rel:['PDG · Relativistic kinematics','https://pdg.lbl.gov/2025/reviews/rpp2025-rev-kinematics.pdf'],
+ slit:['Bach et al. · Single electron diffraction','https://arxiv.org/abs/1210.6243'],
+ phase:['Hohensee & Müller · Matter-wave phase','https://arxiv.org/abs/1106.2241'],
+ dirac:['Thomson · Dirac equation and spin','https://www.phys.ufl.edu/courses/phz7357/fall17/Thomson-DiracEquation.pdf'],
+ helicity:['Berkeley · Helicity and chirality','https://hitoshi.berkeley.edu/129A/Dirac2.pdf'],
+ spin:['New Mexico · Spin projection probabilities','https://goldphysics.unm.edu/phys330/lec12.pdf#page=9'],
+ interf:['Rauch et al. · Neutron spinor interference','https://faculty.cst.temple.edu/~tuf43817/PHYS5701/S18/nPrecessRauchPL1975.pdf'],
+ beam:['Verbeeck et al. · Electron vortex beams','https://www.nature.com/articles/nature09366'],
+ pauli:['Oregon · Exclusion principle','https://pages.uoregon.edu/jschombe/glossary/pauli_exclusion_principle.html'],
+ magnet:['Fan et al. · One-electron magnetic moment','https://arxiv.org/abs/2209.13084'],
+ ed:['Roussy et al. · Electric dipole search','https://arxiv.org/abs/2212.11841'],
+ field:['Princeton · Fields of a moving charge','https://kirkmcd.princeton.edu/examples/ph501set9.pdf#page=11'],
+ dipole:['Princeton · Moving dipoles','https://kirkmcd.princeton.edu/examples/movingdipole.pdf'],
+ mott:['NIST · Spin and scattering geometry','https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=620338#page=3'],
+ rot:['Jefferson Lab · Crossed fields and electron polarimetry','https://www.jlab.org/accel/inj_group/docs/2001/ACC01-12.pdf'],
+ weak:['ZEUS · Polarized electron data, §8','https://arxiv.org/pdf/0812.4620#page=18'],
+ sm:['PDG · Electroweak theory and tests','https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf'],
+ yuk:['Kabat · Electron mass and Higgs coupling','https://www.lehman.edu/faculty/kabat/particles.pdf#page=142'],
+ higgs:['PDG · Higgs physics and electron limits','https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf#page=35'],
+ size:['PDG · Searches for substructure','https://pdg.lbl.gov/2025/reviews/rpp2025-rev-searches-quark-lep-compositeness.pdf'],
+ gravity:['Review · Gravity and charged probes','https://arxiv.org/pdf/2002.02907#page=59'],
+ rad:['Princeton · Synchrotron radiation','https://kirkmcd.princeton.edu/examples/synchrad.pdf'],
+ pair:['Portland State · Pair annihilation','https://web.pdx.edu/~pmoeck/lectures/modern/TRM-2-15.pdf#page=102'],
+ corr:['Lyuboshitz et al. · Spin correlations in two-photon production','https://agenda.infn.it/event/5428/contributions/58720/attachments/42299/50200/PHI_PSI_13--Valery_Lyuboshitz_3.pdf'],
+ light:['Harvard · Photon polarization','https://projects.iq.harvard.edu/files/dan/files/2015_ph_12b_class_notes.pdf#page=19'],
+ photons:['Photon beam helicities','https://arxiv.org/pdf/hep-ph/0211179#page=3']
+}
+const groups=['Space & time','Spin & rotation','Electromagnetism','Chirality & mass','Identity & limits']
+const status=['Measured','Derived','Theory','Bound']
+const entries=[]
+function entry(id,g,e,name,value,where,rest,move,test,meaning,limit,sources){
+ entries.push({id,g,e,name,value,where,rest,move,test,meaning,limit,sources:sources.split(' ')})
+}
+entry('position',0,0,'Position and time','Three spatial coordinates and a time reading','A detector event has coordinates x, y, z and t. The reference frame and time origin are choices.',
+'A packet can have zero mean momentum and still spread. A state with exactly zero momentum extends throughout space.',
+'Successive hits in tracking layers can reconstruct direction and speed. Quantum propagation can also be tested without recording a path.',
+'Change the slit mask or the fields guiding a beam. A sensor records discrete local events. Many electrons build a distribution. Timing requires clocked detectors.',
+'Each recorded position belongs to an interaction. A reconstructed track combines measurements, geometry and a propagation model.',
+'A detection event does not establish a tiny solid surface, a path between every pair of events or where the electron was inside an unmeasured interferometer.','slit rel')
+entry('momentum',0,1,'Momentum and energy','E² = p²c² + m²c⁴','Three independent momentum components on the free mass shell. Energy is fixed once momentum and mass are known.',
+'p = 0, kinetic energy K = 0 and total energy E = mc² ≈ 511 keV.',
+'In a chosen frame p = γmv and K = (γ − 1)mc². Mass stays the same. A change of frame alone supplies no energy to the electron.',
+'Use a calibrated magnetic field and measure track curvature. For motion perpendicular to the field, p = |q|Br. Compare with energy deposited in a calorimeter, correcting for losses.',
+'The relation links spatial motion and energy. A free particle’s group velocity is pc²/E.',
+'The equations constrain energy and momentum without assigning rest energy to a particular internal circulation.','rel data')
+entry('proper',0,1,'Proper time','dτ = dt / γ','Spacetime interval along a timelike path. A coordinate clock belongs to the chosen frame.',
+'For a stationary center in an inertial frame, lab time equals proper time.',
+'For uniform speed 0.8c, a one-second lab interval corresponds to 0.6 seconds along the path. Acceleration requires integrating over changing speed.',
+'Measure positions and lab times, or infer speed from momentum. Relativity computes the interval. Matter-wave experiments compare phases along alternatives.',
+'This is a statement about spacetime geometry shared by massive systems. An electron need not contain a readable clock.',
+'An isolated electron has no demonstrated internal counter that displays elapsed proper time. A delocalized quantum state need not have one classical worldline.','rel phase')
+entry('compton',0,1,'Compton frequency','fC = mc²/h ≈ 1.23559 × 10²⁰ Hz','Quantum phase versus proper time. One cycle corresponds to 2π radians. The angular frequency is mc²/ħ.',
+'One phase cycle takes about 8.09 × 10⁻²¹ s. The common factor exp(−imc²t/ħ) cancels from a single branch’s probabilities.',
+'For exp[i(pz − Et)/ħ] the frequency magnitude at fixed z is γfC. Along z = vt it is fC/γ per lab second, or fC per proper second.',
+'Find the mass from measured frequency ratios in a trap and the calculated magnetic response. Divide the rest energy by Planck’s constant. Interferometers can compare relative phases.',
+'This is a calculated matter-wave rate. It differs from a transition frequency ΔE/h between two levels, a magnetic precession rate and the frequency of scattered light.',
+'No detector has counted periodic internal revolutions or left–right switches at fC. A common phase alone produces no ticking signal. Geometric circulation would require a separate prediction.','trap data phase')
+entry('wave',0,1,'Wavelength and interference','λ = h/|p|   ·   λC = h/(mc)','The wave has a complex amplitude over space. Relative phases between alternatives affect the final probability.',
+'An exact zero-momentum plane wave has no spatial phase gradient. Its de Broglie wavelength diverges. The Compton wavelength remains 2.42631 pm.',
+'At 0.8c the de Broglie wavelength is about 1.820 pm. The reduced Compton length ħ/(mc) is about 386 fm, independent of beam speed.',
+'Vary an aperture or the electron energy. Accumulate detector positions one electron at a time. Fringe spacing tests the wavelength and relative phase.',
+'Superposed amplitudes interfere. A spread of momenta can localize a packet, with Δx Δpₓ ≥ ħ/2. Decoherence can wash out fringes.',
+'Packet width, interference spacing and both Compton lengths are distinct from a measured electron radius.','slit data rel')
+entry('spin-state',1,0,'Intrinsic angular momentum','s = ½   ·   projection ±ħ/2','A two-dimensional complex spin space at fixed momentum. Three spatial axes define possible measurements. Their spin components do not all commute.',
+'A pure spin state takes two real angles after normalization and removal of common phase. Its expectation value points along a chosen direction. S² = ¾ ħ².',
+'Spin can be transverse or longitudinal. Comparing directions between frames requires specifying the boost and measurement axes. Non-collinear boosts can rotate the spin basis.',
+'Prepare polarized electrons, change their orientation with fields and compare detector counts. Zeeman spectra and trapped-electron resonance frequencies supply separate checks.',
+'For spin prepared up, an ideal analyzer tilted by θ gives up with probability cos²(θ/2). Measurements of an ensemble along several axes reconstruct polarization.',
+'The state encodes angular momentum and its response to rotations. No physical axle, rotating surface or material rotation plane has been resolved.','spin dirac rot magnet')
+entry('sign',1,2,'Why 360° and 720° differ','U(θ) = exp(−i θ n·σ / 2)','A spatial rotation acts on a two-component spinor. Here σ denotes the Pauli matrices and n is the rotation axis.',
+'A 360° rotation multiplies the spinor by −1. All single-path spin probabilities are already unchanged. At 720° the amplitude itself is restored.',
+'The same rotation law applies to a moving electron in a specified spin basis. Translation through space is unnecessary for this sign.',
+'Use two coherent paths. Rotate the spin along one path and cancel other phase differences. Classic 4π interference tests used neutrons. The map shows the ideal spin-½ calculation.',
+'With equal path amplitudes, an initially bright output has probability [1 + cos(θ/2)]/2. The relative sign can exchange bright and dark ports.',
+'The factor ½ and the two-turn law express the same spin representation. A global sign on both paths is invisible. No second traversal of a hidden spatial loop is required by the observation.','interf spin')
+entry('helicity',1,1,'Helicity','Spin projected onto motion','For p ≠ 0, measure S·p/|p|. The momentum direction supplies the axis.',
+'Undefined at exactly zero momentum. A rest spin axis still exists.',
+'An observer overtaking a massive electron can reverse the momentum direction and helicity while keeping the axial spin orientation. A real photon cannot be overtaken.',
+'Combine a momentum measurement with longitudinal polarimetry. In practice a calibrated spin rotation can bring longitudinal polarization into the sensitivity axis of a detector.',
+'A free electron with definite helicity keeps it in a fixed inertial frame. Scattering or changing observer can change the comparison.',
+'Helicity, chirality and laboratory spin projection are distinct. At high positive energy helicity tracks the dominant chiral component for electrons.','helicity rot')
+entry('orbital',1,0,'Orbital angular momentum','Lz = ℓħ for a vortex mode','Spatial dependence relative to a chosen origin or beam axis. Intrinsic spin is an additional contribution.',
+'A stationary atom can have orbital angular momentum. Rest of the atom does not imply zero momentum for its bound electron.',
+'A structured free beam can have spatial phase exp(iℓφ). For the illustrated paraxial product state Jz = (ℓ + s_z)ħ, with s_z = ±½. Translational motion alone does not specify ℓ.',
+'Send a beam through a forked diffraction grating. Compare diffracted modes, phase winding and their responses to matter.',
+'Integer winding counts phase cycles around the beam. The illustration uses a chosen radial envelope and one angular harmonic.',
+'Beam winding does not explain the electron’s half-integer spin. The pattern may change while its intrinsic species remains the same.','beam spin')
+entry('total',1,2,'Total angular momentum and pairs','J includes spin, orbit and fields','Rotational symmetry of the whole experiment. One conserved projection requires a common axis and all participants.',
+'An electron and positron can couple to S = 0 or 1. The leading two-photon S-wave channel near threshold selects the singlet.',
+'For head-on plane-wave photons Jz/ħ = λ₁ − λ₂. Equal helicities give 0, opposite helicities ±2. In an isolated two-body final state orbital motion must contribute to ±2.',
+'Change incoming polarization and energy, measure angular distributions, and compare spin correlations. Positronium decay provides a reverse-channel check.',
+'Opposite outcomes on every common axis distinguish a singlet from a random pair opposite on one axis. Zero projection alone does not select total spin zero.',
+'No one-to-one transfer from a photon’s polarization to an individual lepton’s spin has been established. Two physical states on each side do not identify a shared mechanism.','corr photons pair light')
+entry('charge',2,0,'Electric charge','q = −e = −1.602176634 × 10⁻¹⁹ C','A conserved electromagnetic quantum number. The sign and magnitude belong to the species.',
+'In the localized point-source approximation the monopole field points inward and falls as 1/r². Reversing spin preserves its flux.',
+'The charge stays the same. At constant velocity its radial field at equal lab distance is stronger transverse to motion and weaker along it. Motion also contributes a magnetic field.',
+'Reverse calibrated electric or magnetic fields and measure deflection and curvature. Frequency and mass measurements separate charge-to-mass ratio from charge.',
+'The coulomb value of e is fixed by the SI definition. Identifying the electron’s charge, its sign and its universality is empirical.',
+'A field line is a drawing convention. Coulomb behavior does not image a physical boundary or a medium flowing into the electron.','data pdg field')
+entry('moment',2,0,'Magnetic moment and g − 2','|g| ≈ 2.00231930436','A magnetic dipole tied to spin. Using positive g, μ = −g e S/(2m). The electron moment points against its spin.',
+'Spin reversal reverses the magnetic dipole. The interaction energy is −μ·B. The maximal projection magnitude is about 1.00116 Bohr magnetons.',
+'Lab electric and magnetic fields mix under boosts. There is magnetic field from moving charge and a transformed dipole contribution. A moving magnetic dipole can contribute to the lab electric field.',
+'In a Penning trap, tune microwaves through spin and cyclotron resonances, then detect quantum jumps. Frequency ratios determine the magnetic moment.',
+'Dirac theory gives g = 2 at leading order. Quantum corrections shift it. The anomaly a = (g − 2)/2 is approximately 0.00115965.',
+'The moment tightly constrains a proposed internal current, but its value does not single out an orbit radius or a rotating charge distribution.','magnet data dipole')
+entry('force',2,1,'Forces and precession','F = −e(E + v × B)','External fields act on motion and spin through different couplings. This force law describes the charge contribution.',
+'At zero velocity the magnetic part of the charge force vanishes. A uniform B can rotate a transverse spin. Field gradients can act on a dipole.',
+'Perpendicular B bends a beam. In the nonrelativistic limit the orbital frequency is eB/(2πm). Rest spin precession has magnitude g eB/(4πm). At 1 T these are about 27.99 and 28.02 GHz.',
+'Vary field strength, track curvature, measure resonance frequencies or change crossed electric and magnetic fields so beam deflection cancels while spin rotates.',
+'The apparatus can distinguish translation, orbital response, spin precession and resonant transitions. Their periods depend on applied fields.',
+'None of these rates measures a universal internal circulation at the Compton frequency. Relativistic and bound systems require corrections.','rot magnet rel orbitB')
+entry('mott',2,0,'How spin changes detector counts','A normal to the scattering plane','Incoming and outgoing momenta define a plane. Their cross product selects the spin component a Mott polarimeter probes.',
+'The incoming scattering geometry does not exist for a stationary electron. A stationary spin still has a magnetic moment.',
+'In the electron rest frame the target’s electric field also appears as a magnetic field. Relativistic spin–orbit scattering makes the angular distribution sensitive to normal polarization.',
+'Adjust crossed fields in a spin rotator. Scatter electrons from heavy nuclei. Count hits in opposite detectors. Reverse the polarization and check the change in normalized asymmetry.',
+'After calibration the asymmetry gives the normal polarization times the analyzing power, which depends on material, energy and angle.',
+'One hit supplies a channel and location. It cannot specify the full spin state of one electron or reveal a hidden circulation plane.','mott rot')
+entry('edm',2,3,'Permanent electric dipole','No confirmed nonzero signal','A possible intrinsic spin-aligned electric dipole would couple to an electric field at rest.',
+'A permanent dipole adds a directional electric term distinct from the radial charge field. Its spin-correlated energy shift would reverse with the electric field.',
+'Motion-induced electric effects from a magnetic dipole must be separated from this intrinsic term.',
+'Prepare trapped molecular ions with large effective internal fields. Reverse experimental settings and look for a correlated change in spin precession frequency.',
+'Roussy et al. reported |dₑ| below 4.1 × 10⁻³⁰ e·cm at 90% confidence in 2023, under the electron-dipole interpretation.',
+'A limit from this experiment is neither an exact zero nor a measurement of the electron’s geometric diameter. Other symmetry-violating interactions can enter molecular signals.','ed pdg dipole')
+entry('radiation',2,0,'Light emission and recoil','Acceleration can radiate','The electromagnetic field has propagating modes that can exchange energy, momentum and angular momentum with matter.',
+'An isolated free electron at rest cannot emit a real photon and remain an on-shell electron. Bound excited states can radiate by dropping to lower energy.',
+'Uniform motion in vacuum does not radiate. A bending field in a storage ring produces synchrotron radiation. Scattering can produce bremsstrahlung.',
+'Change beam energy or the bending field. Measure photon energy, angular distribution and polarization together with electron recoil or beam energy loss.',
+'An applied field, material or another particle participates in the momentum balance. The electron’s static field and outgoing radiation are physically distinguishable.',
+'No observed steady radiation at the rest-energy phase frequency has to be hidden. A model with a periodically radiating source must account for that difference.','rad rel')
+entry('dirac',3,2,'Why a spinor has components','Two spin states at fixed electron momentum','The relativistic electron field is a four-component Dirac spinor. In a chiral basis it splits into two two-component objects, ψL and ψR.',
+'For a positive-energy electron at rest, the left and right spinors can be written as the same two-component spin state with equal norm.',
+'The Dirac equation relates the two parts at each momentum. A change of velocity changes their relative weights. There are still two independent positive-energy spin solutions.',
+'Test spin probabilities, propagation, magnetic response and weak scattering across many preparations. Different components of this description enter those experiments differently.',
+'The field also describes positrons. A two-amplitude spin state at fixed momentum, a four-component field and a spatial wave packet answer different questions.',
+'The four entries are complex amplitudes in a chosen mathematical basis. They are not four measured spatial directions or four independent electron spin states.','dirac helicity')
+entry('chiral',3,1,'Chirality and “flipping”','Left and right are coupled by mass','Chirality is a projection of the Dirac field, PL,R = (1 ∓ γ⁵)/2. It determines how parts of the field enter weak interactions.',
+'For a free positive-energy rest state the squared weights are ½ and ½. Both acquire the same time phase. There is no alternating occupancy in this state.',
+'For axial spin σ = ±1 and signed β = v/c, the normalized weights are L = (1 − σβ)/2 and R = (1 + σβ)/2. Chirality labels are preserved by proper boosts. The normalized weights of a massive spinor can change.',
+'Polarize a relativistic beam, change its longitudinal polarization and count weak scattering events. The experiment probes chiral couplings through cross sections.',
+'In the Dirac equations the mass term connects L to R and R to L. A chirality flip can mean this connection in an amplitude. In a specific interaction a transition probability depends on the prepared state and process.',
+'Mass coupling does not imply a universal stochastic flip rate, a measured inner clock, repeated spin reversals or transitions at fC. The displayed weights are calculations, not a direct chirality counter.','helicity dirac weak yuk')
+entry('higgs',3,2,'Higgs field and mass','mₑ = yₑ vH / √2 at tree level','A Yukawa coupling yₑ links left and right electron fields through the Higgs field. Here energies use c = 1.',
+'The Higgs vacuum value vH ≈ 246 GeV and the measured mass imply yₑ ≈ 2.94 × 10⁻⁶ at tree level. The background is present even without real Higgs particles.',
+'The same invariant mass enters E² − p²c² = m²c⁴. Faster motion does not require more Higgs collisions or a larger rest mass.',
+'Measure electron mass independently. Higgs searches look for an excess of electron–positron events at the Higgs mass. The PDG 2025 review reports limits above the predicted rate.',
+'The Standard Model links a mass term to a coupling to the physical Higgs boson. Direct limits and an inferred Yukawa value are different evidence. Precision predictions also specify a renormalization convention.',
+'The Standard Model takes yₑ as an input. It does not explain why the electron, muon and tau have these particular masses.','yuk higgs sm')
+entry('weak',3,0,'Weak interactions','W selects left chirality   ·   Z couples to both','The left electron and electron neutrino belong to a weak doublet. The right electron is a weak singlet under SU(2). Both electron parts carry charge −e.',
+'The chiral components coexist even when helicity is undefined. A reaction also requires suitable energy, momentum and partners.',
+'At high energy negative-helicity electrons interact more strongly through the charged current. A W vertex connects an electron with its neutrino. Z exchange can retain the electron and distinguish polarization.',
+'ZEUS measured e⁻p charged-current scattering for Q² > 200 GeV². At polarization −0.27 the cross section was 83.1 ± 1.2 ± 3.3 pb. At +0.30 it was 47.1 ± 1.1 ± 2.2 pb.',
+'The two uncertainties are statistical and systematic. A picobarn is a unit of cross section. Missing transverse momentum and hadronic activity help identify the events. Polarization is an ensemble property.',
+'These are corrected cross sections for two beam settings. They are not time samples of a single electron switching chirality. The speed control does not reproduce HERA beam energies.','weak sm')
+entry('mass',4,0,'Rest mass','9.10938 × 10⁻³¹ kg','A species parameter and invariant of the energy–momentum relation. Its rest-energy equivalent is 0.510999 MeV.',
+'A free electron has this rest energy regardless of spin projection. Bound-state and trap energies include interactions.',
+'Kinetic energy and momentum change with the observer. Their invariant mass combination stays fixed.',
+'Trap a hydrogenlike ion. Compare the bound electron’s spin-precession frequency with the ion cyclotron frequency. Use the calculated bound g factor, charge and ion mass to extract the electron mass.',
+'The reported mass is a precision inference from measured ratios and theory. CODATA combines measurements with common constants and correlations.',
+'A number inferred using a model can be very precise. Its precision does not identify a smaller object holding the rest energy.','trap data rel')
+entry('point',4,3,'Size and possible structure','No confirmed constituents','Resolution probes the momentum dependence of scattering or possible new interactions. An electron packet can be large even for a pointlike excitation.',
+'The Standard Model contains a local elementary electron field. An exact momentum eigenstate is spatially delocalized. The field marker in the map has arbitrary size.',
+'Increasing momentum transfer probes shorter length scales. It does not directly enlarge a photograph of the particle.',
+'Measure event rates and angular distributions at high momentum transfer. Search for anomalous contact interactions, altered form factors or excited electrons.',
+'Existing null results constrain specified composite models and energy scales. Quantum corrections to the electron’s electromagnetic response already occur in point-particle QED.',
+'There is no universal experimental ruler giving a hard surface. The classical electron radius 2.818 fm, reduced Compton length and packet width answer three different questions. None establishes a literal ring.','size data pdg')
+entry('statistics',4,2,'Fermi statistics','Exchange of identical electrons gives a minus sign','A property of a many-particle quantum state. It is distinct from rotating a single spinor.',
+'Identical electrons cannot occupy the same complete one-particle state. Two electrons in one spatial orbital can differ in spin.',
+'Overlapping indistinguishable alternatives interfere with an exchange sign. Separate tracks can make alternatives effectively distinguishable.',
+'Compare atomic shell occupancies, allowed spectral configurations and the scattering of identical particles with predictions for antisymmetric states.',
+'The spin–statistics connection follows under the assumptions of relativistic local quantum field theory. The observed exclusion rule constrains any alternate model.',
+'Two classical arrows with opposite orientations do not implement fermion exchange or the singlet’s correlations.','pauli exchange dirac')
+entry('anti',4,0,'Positron and annihilation','Same mass and spin   ·   opposite charge','The electron and positron are particle and antiparticle excitations of the same Dirac field. Charge and spin labels are independent.',
+'At the same spin orientation their magnetic moments have opposite signs. A slow pair can form positronium. Two-photon annihilation near rest gives about 511 keV per photon.',
+'Opposite charges curve oppositely in a magnetic field at the same momentum. Annihilation photons can have unequal energies in a boosted frame.',
+'Compare track curvature, rest-energy thresholds and photon energies and angles. Pair production in vacuum needs sufficient invariant mass. A lone real photon cannot produce the pair in empty space.',
+'Energy, momentum, angular momentum and electric charge constrain all participants. Pair creation carries zero net electric charge.',
+'An individual electron cannot become a positron by flipping its spin. The data do not trace a hidden trajectory through annihilation and re-creation.','pdg pair corr rel')
+entry('lifetime',4,3,'Stability and decay searches','Mean life > 6.6 × 10²⁸ years for e⁻ → νγ','A limit for one hypothetical charge-violating channel. Confidence level 90%, Borexino result listed by PDG.',
+'The electron is the lightest known charged particle. With exact electric charge conservation and no lighter charged final state it cannot decay in vacuum.',
+'Uniform motion does not open a forbidden decay. An electron may disappear in a reaction such as nuclear capture when other particles carry the conserved quantities.',
+'Look for the roughly 255.5 keV photon from the hypothetical two-body decay of an electron at rest. Compare the spectrum with modeled backgrounds and the exposure.',
+'Non-observation bounds this channel’s partial lifetime. No experiment watched one electron for that many years.',
+'The bound is not proof of eternity or of a mechanism that seals energy inside a surface.','pdg sm')
+entry('gravity',4,2,'Gravity and the strong force','Mass–energy gravitates   ·   no color charge','Gravity concerns spacetime geometry. Color is a separate gauge charge carried by quarks and gluons.',
+'The electron contributes to a system’s stress–energy. It has no direct gluon coupling in the Standard Model. It still interacts electromagnetically with a nucleus.',
+'Motion changes the measured energy and momentum. Electron scattering can probe quarks through photon and weak exchange without giving the electron color.',
+'Compare scattering data with electroweak predictions. In gravity tests with isolated charged particles, stray and induced electric fields can overwhelm the tiny gravitational signal.',
+'Standard gravitational coupling and the absence of direct color coupling are theoretical assignments tested in different settings. A charged-particle trajectory alone rarely isolates gravity.',
+'No separate microscopic geometry for the electron or quantum theory of gravity follows from those assignments.','sm weak gravity')
+entry('family',4,0,'Lepton family','Electron   ·   muon   ·   tau','Species labels are distinct from spin, position and chirality. All three charged leptons have charge −e and spin ½.',
+'Their rest masses differ. The heavier two can decay weakly. Mass sets each species’ own Compton scale.',
+'Energy and momentum determine which heavier species can be produced. Boosting a free electron preserves its identity.',
+'Compare production thresholds, decay products, lifetimes and weak currents. Neutrino mixing means separate family numbers are not exact universal conservation laws.',
+'In the Standard Model different charged-lepton Yukawa couplings accompany the mass differences. Neutrino mixing relates the charged-current flavor labels to neutrino mass states.',
+'The origin of the mass hierarchy and of the observed family pattern remains open. No experiment has identified the muon as a higher vibrating mode of the electron.','family sm yuk pdg')
+if(typeof module!=='undefined')module.exports={refs,entries,groups,status}
+
+const $=id=>document.getElementById(id),{base,calc,draw,names,slugs}=MapArt
+let x={...base},k=0,playing=false,sweep=false,last=0,elapsed=0
+const percent=t=>(100*t).toFixed(1)+'%',speed=b=>b===0?'0':(b<0?'−':'+')+Math.abs(b).toFixed(2)+'c'
+const related=[['charge','moment','force','edm'],['compton','proper','wave','momentum'],['spin-state','sign','total'],['chiral','higgs','weak','helicity'],['orbital','statistics','spin-state'],['mott','force','moment']]
+const presets=[['b','Velocity along z',-99,99],['a','Analyzer angle',0,180],['r','Path rotation',0,720],['l','Orbital ℓ',-3,3]]
+const controls=[[0],[0],[1,2],[0],[3],[]]
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches
+function magnetic(B){
+ const cyc=1.602176634e-19*B/(2*Math.PI*9.1093837139e-31),spin=cyc*1.00115965218046
+ return {cyc,spin,delta:spin-cyc}
+}
+function tune(){
+ const B=+$('tesla').value/100,{cyc,spin,delta}=magnetic(B)
+ $('fieldValue').textContent=B.toFixed(2)+' T'
+ $('cyc').textContent=(cyc/1e9).toFixed(4)+' GHz'
+ $('larmor').textContent=(spin/1e9).toFixed(4)+' GHz'
+ $('difference').textContent=(delta/1e6).toFixed(3)+' MHz'
+}
+$('tesla').oninput=tune;$('zeroB').onclick=()=>{$('tesla').value=0;tune()};$('oneB').onclick=()=>{$('tesla').value=100;tune()};tune()
+function routeTo(hash){
+ const n=slugs.indexOf(hash)
+ if(n!==-1){choose(n);$('demonstration').scrollIntoView();return}
+ const e=entries.find(v=>v.id===hash)
+ if(e){clearFilter();$('item-'+hash).open=true;$('item-'+hash).scrollIntoView()}
+}
+function selectScene(n){
+ const hash=slugs[n];try{history.replaceState(null,'','#'+hash)}catch{}choose(n)
+}
+$('tabs').innerHTML=names.map((n,i)=>'<button id="tab'+i+'">'+n+'</button>').join('')
+names.forEach((n,i)=>$('tab'+i).onclick=()=>selectScene(i))
+function choose(n){
+ k=n;playing=!reduce&&[1,3,4,5].includes(k);sweep=false;elapsed=0;last=0
+ names.forEach((_,i)=>$('tab'+i).setAttribute('aria-pressed',k===i))
+ for(const b of ['rest','fast','reverse'])$(b).hidden=!controls[k].includes(0)
+ $('adjust').hidden=!controls[k].length
+ $('adjust').innerHTML=controls[k].map(i=>{
+  const [id,title,min,max]=presets[i]
+  return '<label>'+title+'<input type="range" id="slide'+id+'" min="'+min+'" max="'+max+'" value="'+x[id]+'" step="1"><output id="val'+id+'"></output></label>'
+ }).join('')
+ for(const i of controls[k]){
+   const id=presets[i][0]
+   $('slide'+id).oninput=()=>{x[id]=+$('slide'+id).value;if(k===2||sweep){playing=false;sweep=false}refresh()}
+ }
+ $('related').innerHTML=related[k].map(id=>'<a href="#'+id+'">'+entries.find(e=>e.id===id).name+' ↗</a>').join('')
+ refresh()
+}
+function refresh(){
+ const {b,g,s,h,L,p,K,plus,port,j}=calc(x)
+ const v=speed(b),dir=s>0?'+z':'−z'
+ for(const i of controls[k]){
+   const id=presets[i][0];$('slide'+id).value=x[id];$('val'+id).textContent=id==='b'?v:id==='l'?x.l:x[id]+'°'
+ }
+ $('flip').textContent='Flip spin '+(k===5?(s>0?'⊙':'⊗'):k===4?dir:(s>0?'→':'←'))
+ $('flip').setAttribute('aria-label','Flip spin. Currently '+(k===5?(s>0?'toward you':'away from you'):dir))
+ $('reverse').disabled=b===0
+ $('play').textContent=playing?'Pause':k===0?'Sweep speed':k===2?'Rotate path':'Play'
+ $('rest').setAttribute('aria-pressed',b===0);$('fast').setAttribute('aria-pressed',x.b===80)
+ const reads=[
+  [b?'At '+v+', the electric field of the charge is '+g.toFixed(2)+' times as strong sideways as it was at rest.':'At rest, the charge field points inward. Flip spin to reverse the magnetic dipole while preserving the charge.',
+  'The axis +z points right. The left panel isolates the charge field at equal lab distances. The dipole at right stays in the electron rest frame. Field lines show direction. No physical fluid is assumed.'],
+  ['The rest phase runs at 1.23559 × 10²⁰ cycles per proper second. The two lab rates '+(b?'differ because one sampling point moves.':'coincide at rest.'),
+  'For a free plane wave, phase is (pz − Et)/ħ with p along z. A common phase cancels in single-path counts. Adjusting speed restarts the comparison conceptually at the same elapsed lab time.'],
+  ['The analyzer gives up with '+percent(plus)+' probability. The interferometer gives a bright-port hit with '+percent(port)+' probability.',
+  'Two separate ideal tests. The analyzer turns relative to +z. The path control rotates the spin about z on one branch, holding the other branch fixed. The classic interference experiment used neutrons.'],
+  [b?'At '+v+' with spin along '+dir+', the left-chiral weight is '+percent(L)+'. Reverse velocity or spin to exchange the weights.':'At rest, both chiral components have equal weight and the electron has no defined helicity.',
+  '“Flipping” refers here to the mass term coupling left and right. Their phases evolve together. The HERA bars are published cross sections in picobarns, not probabilities for this slider setting.'],
+  ['One lap of the probe gives '+x.l+' signed phase turns. The total projection in this mode is '+j.toFixed(1)+' ħ.',
+  'A separate paraxial beam viewed along its axis. Color encodes phase. Brightness shows an illustrative radial profile. The white dot samples the wave, independently of electron trajectories.'],
+  ['Spin points '+(s>0?'out of':'into')+' the screen. Flip it and the spin-dependent part of the detector imbalance changes sign.',
+  'This separate geometry uses a nucleus and an electron beam in the screen plane. The animated paths show possible directions. Neither their number nor their spacing represents measured rates.']
+ ]
+ $('read').textContent=reads[k][0];$('conditions').textContent=reads[k][1]
+ compare();paint()
+}
+function paint(){$('fig').innerHTML=draw(k,x).join('')}
+function motion(y){
+ x.b=y;sweep=false;if(k===0)playing=false;refresh()
+}
+$('fast').onclick=()=>motion(80);$('rest').onclick=()=>motion(0);$('reverse').onclick=()=>motion(-x.b)
+$('flip').onclick=()=>{x.s=-x.s;refresh()}
+$('reset').onclick=()=>{x={...base};playing=sweep=false;elapsed=0;refresh()}
+$('play').onclick=()=>{
+ playing=!playing;last=0
+ if(k===0){sweep=playing;elapsed=Math.asin(x.b/99)}
+ if(k===2&&playing&&x.r===720)x.r=0
+ refresh()
+}
+function tick(t){
+ if(playing&&!document.hidden&&t-last>=60){
+  const dt=last?Math.min(.14,(t-last)/1000):0;last=t
+  if(k===0){elapsed+=dt*.48;x.b=Math.round(99*Math.sin(elapsed));x.grid=((x.grid||0)+dt*x.b/100)%13.75;refresh()}
+  else if(k===2){x.r=Math.min(720,x.r+Math.round(dt*60));if(x.r===720)playing=false;refresh()}
+  else{x.u+=dt/4;paint()}
+ }
+ requestAnimationFrame(tick)
+}
+function compare(){
+ const b=x.b||80,{s,g,p,K,lambda,h,L}=calc({...x,b}),v=speed(b/100)
+ const same='Along '+(s>0?'+z':'−z')
+ $('speedhead').textContent='Moving at '+v
+ $('tablehelp').textContent=(x.b?'Moving column follows the last velocity setting.':'At zero speed the moving column uses +0.80c for comparison.')+' Change velocity in Fields, Motion & phase or Chirality. The spin axis here is always z, independent of the separate scattering diagram.'
+ const data=[
+ ['position','Position','Zero mean drift','Δz = vt','Direction in space, relative to the lab'],
+ ['momentum','Kinetic energy','0 keV',K.toFixed(3)+' keV','Energy above rest energy'],
+ ['momentum','Momentum along z','0',p.toFixed(3)+' keV/c','Direction and magnitude of motion'],
+ ['proper','Proper time per lab second','1 s',(1/g).toFixed(4)+' s','Time along the path'],
+ ['wave','de Broglie wavelength','Infinite limit',lambda.toFixed(4)+' pm','Spatial phase period'],
+ ['compton','Compton rate per proper second','1.23559 × 10²⁰ Hz','Same','Rest mass in frequency units'],
+ ['compton','Phase per lab second, along path','1 × fC',(1/g).toFixed(4)+' × fC','Phase along z = vt'],
+ ['compton','Phase per lab second, fixed point','1 × fC',g.toFixed(4)+' × fC','Time dependence at one location'],
+ ['spin-state','Prepared spin',same,same,'An axial boost preserves this orientation'],
+ ['helicity','Helicity','Undefined',(h<0?'−':'+')+'½ ħ','Projection onto momentum'],
+ ['chiral','Left / right chiral weights','50% / 50%',percent(L)+' / '+percent(1-L),'Squared projected amplitudes of a free spinor'],
+ ['charge','Charge field sideways','1 × reference',g.toFixed(3)+' × reference','At equal lab distance, monopole term only'],
+ ['charge','Charge, mass and spin label','−e, mₑ, ½','Same','Intrinsic properties']
+ ]
+ $('compare').innerHTML=data.map(([id,a,b,c,d])=>'<tr><th scope="row"><a href="#'+id+'">'+a+'</a></th><td>'+b+'</td><td>'+c+'</td><td>'+d+'</td></tr>').join('')
+}
+const options=(a,t)=>['<option value="">'+t+'</option>',...a.map((n,i)=>'<option value="'+i+'">'+n+'</option>')].join('')
+$('group').innerHTML=options(groups,'All topics');$('kind').innerHTML=options(status,'All evidence')
+$('entries').innerHTML=groups.map((title,g)=>'<h3 id="title'+g+'" class="group">'+title+'</h3>'+entries.map((v,i)=>v.g!==g?'':'<details id="item-'+v.id+'"><summary><span class="id">'+String(i+1).padStart(2,'0')+'</span><strong>'+v.name+'</strong><span class="tag">'+v.value+'</span><span data-type="'+v.e+'" class="typ">'+status[v.e]+'</span></summary><div class="body"><p class="where"><b>Where this lives</b>'+v.where+'</p><div class="pair">'+[['At rest',v.rest],['In motion',v.move],['What changes and what gets recorded',v.test],['How we interpret it',v.meaning]].map(([n,s])=>'<div><b>'+n+'</b><p>'+s+'</p></div>').join('')+'</div><div class="limit"><b>What remains open or conditional</b><p>'+v.limit+'</p></div><div class="tags">'+v.sources.map(id=>'<a href="'+refs[id][1]+'" target="_blank" rel="noopener">'+refs[id][0]+' ↗</a>').join('')+'</div></div></details>').join('')).join('')
+const record=v=>$('item-'+v.id)
+function filter(){
+ const q=$('query').value.toLowerCase().trim(),g=$('group').value,e=$('kind').value
+ let n=0;const showing=new Set()
+ for(let v of entries){
+  const words=[...Object.values(v),groups[v.g],status[v.e]].join(' ').toLowerCase()
+  record(v).hidden=!( (!g||+g===v.g)&&(!e||+e===v.e)&&q.split(/\s+/).every(w=>words.includes(w)))
+  if(!record(v).hidden){showing.add(v.g);n++}
+ }
+ groups.forEach((_,i)=>$('title'+i).hidden=!showing.has(i))
+ $('count').textContent=n+' of '+entries.length
+ $('all').disabled=!n;updateAll()
+}
+function clearFilter(){$('query').value=$('group').value=$('kind').value='';filter()}
+function updateAll(){$('all').textContent=entries.some(v=>!record(v).hidden&&!record(v).open)?'Expand all':'Collapse all'}
+$('clear').onclick=clearFilter;$('all').onclick=()=>{const yes=$('all').textContent==='Expand all';for(let v of entries)if(!record(v).hidden)record(v).open=yes;updateAll()}
+$('entries').addEventListener('toggle',updateAll,true)
+$('query').oninput=$('group').onchange=$('kind').onchange=filter
+let saved=[]
+window.addEventListener('beforeprint',()=>{saved=entries.map(v=>record(v).open);for(let v of entries)record(v).open=true})
+window.addEventListener('afterprint',()=>entries.forEach((v,i)=>record(v).open=saved[i]))
+document.addEventListener('click',e=>{
+ const link=e.target.closest('a[href^="#"]');if(!link)return
+ const h=link.getAttribute('href').slice(1)
+ if(slugs.includes(h)||entries.some(v=>v.id===h)){e.preventDefault();try{history.pushState(null,'','#'+h)}catch{}routeTo(h)}
+})
+window.addEventListener('hashchange',()=>routeTo(location.hash.slice(1)))
+filter();choose(0);if(location.hash)routeTo(location.hash.slice(1));requestAnimationFrame(tick)
+
+})();
+</script><script src="../frame.js"></script></body></html>

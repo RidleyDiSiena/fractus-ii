@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#0d0716">
-<title>Fractus-II · Guided Tour</title>
+<meta name="robots" content="noindex"><title>Fractus-II · Guided Tour · Version 9 draft</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -25,7 +25,7 @@
           <a class="pill p-green" aria-current="page" href="tour.html">Guided Tour</a>
           <a class="pill p-blue" href="atlas.html">Atlas</a>
 
-          <a class="pill p-green" href="fractus-ii.pdf">PDF</a>
+          <a class="pill p-green" href="fractus-ii.pdf">Version 8 PDF</a>
           <a class="pill p-orange" href="julia.html">Julia sets &amp; rotations</a>
           <a class="pill p-pink" href="NOTICE.html">Notice</a>
           <a class="pill p-blue" href="https://github.com/RidleyDiSiena/fractus-ii">GitHub</a>
@@ -43,16 +43,48 @@
       <main id="content" class="page">
         <div class="guided-tour">
   <header class="title" id="tour-start">
+    <p>Fractus-II · Version 9 working draft · <a href="whats-new.html">What’s new</a> · <a href="changes.html">Changes in Version 8</a></p>
     <h1>Guided Tour</h1>
-    <p>Follow a tau decay, move a neutrino mass hinge and see how a Julia model responds when one input changes.</p>
+    <p>Start with two beams of light. Follow the matter they can make, then change one thing at a time to see which parts of the picture hold up.</p>
   </header>
 
   <nav class="tour-jumps" aria-label="Tour stops">
+    <a href="#light-test">Two beams</a>
+    <a href="#pair-test">Positronium</a>
+    <a href="#muon-test">Muon decay</a>
+    <a href="#family-test">One charge</a>
     <a href="#tau-decay">Tau decay</a>
     <a href="#mirror-hinge">Mirror Fold</a>
     <a href="#julia-turns">Julia rotations</a>
     <a href="#basin-test">Basin test</a>
+    <a href="#geometry-test">Forces and loops</a>
   </nav>
+
+  <section class="tour-stop" id="light-test">
+    <h2 id="light-test-title">Can the same light make matter?</h2>
+    <p>Keep the energies fixed. Compare 90° and 120° between the beams. Which collision has enough energy available to create the pair? Then bring the beams head on and keep increasing the energy. Does the cross section keep rising?</p>
+    <div class="tour-links"><a class="tour-action" href="light-angle.html">Change the angle</a><a href="light-frequency.html">Increase the frequency</a><a href="light-turns.html">Explore the Julia picture</a></div>
+  </section>
+
+  <section class="tour-stop mirror-stop" id="pair-test">
+    <h2 id="pair-test-title">Give both particles a turn</h2>
+    <figure><a href="light-atom.html"><img src="assets/v9/light/orientation/pair.jpg" width="1440" height="840" alt="Gold and turquoise curls revolve around the center of mass in an imagined orbit."></a>
+      <figcaption>The orbit is a proposed picture to test. Compare it with possible positions in the 1s state.</figcaption></figure>
+    <p>Choose <strong>Revolve</strong> and tilt the view. Switch to <strong>Approach</strong>. Which picture gives the pair orbital angular momentum? Compare the <strong>1s cloud</strong>, then turn the common measurement axis on two fresh samples. Can you tell the spin states apart before you see the lifetimes?</p>
+    <div class="tour-links"><a class="tour-action" href="light-atom.html">Compare the pair</a><a href="light-return.html">Swap the two angles</a><a href="light-third.html">Hide the third photon</a><a href="assets/v9/light/orientation/states.mp4">Play the 72-second film</a></div>
+  </section>
+
+  <section class="tour-stop julia-stop" id="muon-test">
+    <h2 id="muon-test-title">What does the electron remember?</h2>
+    <p>Choose 80% of the maximum electron energy. Compare the two predicted directions. Erasing one angular relationship changes which hemisphere gets more electrons, even though the energy spectrum stays the same.</p>
+    <div class="tour-links"><a class="tour-action" href="read-w-orientation.html">Test the missing direction</a><a href="read-echoes-at-every-depth-the-leptons-and-their-shadows.html">Neutrino shadows</a><a href="read-two-routes.html">Follow two routes through the tau</a></div>
+  </section>
+
+  <section class="tour-stop basin-stop" id="family-test">
+    <h2 id="family-test-title">One charge, three depths?</h2>
+    <p>Try the middle winding and reverse its angular map. Which count changes? In the next experiment, compare the return of the shape with the energy gained or lost during that return.</p>
+    <div class="tour-links"><a class="tour-action" href="read-one-charge-three-depths.html">Reverse the map</a><a href="read-core-return.html">Track the energy</a><a href="read-three-generations-three-depths.html">Why three?</a></div>
+  </section>
 
   <section class="tour-stop tau-stop" id="tau-decay" aria-labelledby="tau-decay-title">
     <h2 id="tau-decay-title">Follow a tau decay</h2>
@@ -138,6 +170,12 @@
       <a href="charged-threshold.html#amplitude-title">Try the W threshold test</a>
       <a href="index.html#julia-generations-insert">Read “Three generations, three depths”</a>
     </div>
+  </section>
+
+  <section class="tour-stop" id="geometry-test">
+    <h2 id="geometry-test-title">Does going across mean going around?</h2>
+    <p>Follow each loop on the periodic grid until it returns. Both span the box. Only one winds. Now try the two circles in the force study. Can you tell the surviving symmetries apart by watching a single link?</p>
+    <div class="tour-links"><a class="tour-action" href="read-thermal-comparison-insert.html">Trace the loops</a><a href="read-who-chose-the-turn.html">Compare two circles</a><a href="read-hidden-flux.html">Reverse the hidden flux</a><a href="open-questions.html">Open questions</a></div>
   </section>
 
   <nav class="tour-links tour-end" aria-label="Continue exploring">

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-lab="current">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a stable curl give g = 2? · Fractus</title>
+<style>
+:root{color-scheme:dark;--bg:#06111c;--fg:#f4f8ff;--a:#64f0d6;--gold:#ffc275;--grey:#b1c6da;--border:#31475b;font:17px/1.48 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+*{box-sizing:border-box}
+body{max-width:1200px;margin:auto;padding:20px 24px 60px}
+a,summary{color:var(--a);text-underline-offset:4px}
+header,nav,.row{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+header{color:var(--grey);font-size:15px}
+header strong{margin-right:auto;letter-spacing:.1em}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.12;letter-spacing:-.03em;margin:14px 0 4px}
+p{color:var(--grey);max-width:990px;margin:.5em 0}
+button,select{font:inherit;font-size:16px;color:var(--fg);border-radius:7px;border:1px solid var(--border);background:#102130;cursor:pointer;padding:7px 13px}
+button:hover,button[aria-pressed=true]{background:#103239;color:var(--a);border-color:var(--a)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 12px}
+nav button{text-align:left}
+#panels{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+svg{display:block;width:100%;height:auto;border-radius:11px;font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#caption{font-weight:600;font-size:20px;line-height:1.35;color:var(--fg);margin:12px 0 8px}
+input{accent-color:var(--a);cursor:pointer;vertical-align:middle;margin:0 5px;max-width:145px}
+output{color:var(--fg);font-variant-numeric:tabular-nums}
+#play{background:var(--a);color:var(--bg);min-width:118px;font-weight:700}
+#seek{flex:1;max-width:none;min-width:90px}
+#clock{min-width:95px;text-align:center;font-size:16px}
+#controls{background:#0c1c2a;margin:12px 0 6px;border-radius:10px;padding:12px 15px;color:var(--grey);font-size:16px}
+#controls button,select{padding:5px 9px}
+label{white-space:nowrap}
+#numbers{font-size:16px;font-variant-numeric:tabular-nums;color:var(--gold)}
+[hidden]{display:none!important}
+details{margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--border)}
+summary{cursor:pointer;font-weight:600}
+h2{font-size:23px;margin:24px 0 6px}
+@media(max-width:900px){nav{grid-template-columns:repeat(3,1fr)}body{padding:14px}.row{gap:8px}nav button{padding:6px 8px}}
+@media(max-width:730px){#panels{grid-template-columns:1fr;gap:9px}nav{grid-template-columns:1fr 1fr}svg{max-width:540px;margin:auto}#transport{position:sticky;bottom:0;background:#06111cf7;padding:7px 0;justify-content:space-between}#seek{order:5;flex-basis:100%}button,#play{min-width:auto;padding:6px 8px;font-size:15px}#clock{min-width:72px;font-size:14px}#caption{font-size:17px}label{white-space:normal}}
+</style>
+<link rel="stylesheet" href="../frame.css"></head>
+<body>
+<header><strong>FRACTUS &nbsp; / &nbsp; MAGNETIC MOMENT</strong>
+<a href="current.mp4">91-second film</a><a href="overview.png">Stills</a>
+<a href="../../../../light.html">Light chapter</a></header>
+<h1 id="title">Can a stable curl give g = 2?</h1>
+<nav aria-label="Scenes">
+<button>01 &nbsp; Size</button><button>02 &nbsp; Flow</button><button>03 &nbsp; Radius</button><button>04 &nbsp; Moment</button><button>05 &nbsp; Signs</button>
+</nav>
+<div id="panels"><noscript>Enable JavaScript for adjustable views or follow the film link above.</noscript></div>
+<div id="caption"></div>
+<div id="transport" class="row">
+<button id="play">Play tour</button><input id="seek" type="range" aria-label="Scene time" min="0" max="1000" value="0">
+<output id="clock"></output><button id="reset">Restart</button><button id="next">Next →</button>
+</div>
+<div id="controls" class="row">
+<label data-show="0">Trial size <input id="z" type="range" min=".55" max="1.65" step=".001"><output id="zval"></output></label>
+<button data-show="0" id="min">Select minimum</button>
+<label data-show="1234">Support <select id="m"><option value="0">Scalar alone</option><option value="1">Coupling 0.05</option><option value="2">Coupling 0.10</option></select></label>
+<label data-show="1234">Extra mass δ <input id="d" type="range" min=".05" max="1.45" step=".0001"><output id="dval"></output></label>
+<label data-show="12">Radius <input id="radius" type="range" min="0" max="1000" step="1"><output id="rval"></output></label>
+<button data-show="134" id="target">Find g = 2</button>
+<button data-show="14" id="spin">Flip spin</button>
+<button data-show="1" id="zero">Align markers</button>
+</div>
+<p id="numbers"></p>
+<p id="note"></p>
+<h2>What did the curl predict?</h2>
+<p>The extra field holds the curl at one size when its internal charge is fixed. The magnetic factor still depends on the strength of the support. Getting two requires selecting that strength. Even then, charge and energy circulate at different ratios from one radius to another.</p>
+<details id="compact"><summary>What if the curl picks the smallest charge radius?</summary>
+<p>There is a coincidence worth testing. Measure the charge radius in reduced Compton wavelengths. Divide by the smallest possible value for that spin. This ratio depends only on δ, even as spin changes across the scan. This asks a different question from changing size at fixed field parameters in scene 01.</p>
+<div id="compactPlot" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));gap:16px"></div>
+<div class="row"><label>Extra mass δ <input type="range" id="compactD" min="0.5" max="1.45" step="0.0001" value="1"><output id="compactVal"></output></label>
+<button id="least">Smallest radius</button><button id="hit">Coupled g = 2</button></div>
+<p id="compactInfo"></p>
+<p>The smallest relative radius gives two in the scalar case. The second interaction keeps that same minimum but moves the magnetic factor. Neither theory contains a rule that minimizes this relative radius across different vacuum values.</p>
+</details>
+<details><summary>Reading the clocks and the plots</summary>
+<p>Mint tracks signed current divided by signed charge density. Gold tracks energy flux divided by all the energy density. The two lanes mark one equatorial radius. A marker traces the calculated angular rate at that radius. The clocks use the rotation phase of each model, with equal phase increments on each side. Markers are reset when the sample changes. No material orbit is assumed. In this topological model the ratio can exceed c without showing a particle or signal traveling faster than light.</p>
+<p>On the radius plot we divide the electric current by the momentum density and express it relative to the original proportion. The second plot includes the distance from the axis, the volume of each shell and the change to log radius. This is why the center contributes so little. Purple gives the original comparison.</p>
+<p>δ measures the added rest energy divided by the original static energy M₀. The mass scan compares stationary solutions with λ = 0.65, changing both the scalar vacuum value and the internal flux. Each solution has its own spin magnitude. The comparison divides out spin. “Find g = 2” deliberately solves for the required input.</p>
+</details>
+<details><summary>What is calculated and what moves?</summary>
+<p>The linked curves are contours of the Wilson loop in one gauge. In the first scene the camera turns as we sweep a family of constrained trial shapes at fixed flux. Only the minimum is stationary. In the last scene we rotate the view of both curls together. The arrows use the same laboratory direction. Positive spin points up. The dipole is given in units of e |J| / (2M).</p>
+<p>The remaining diagrams use spatial integrals of stationary field solutions, interpolated from a local table. The original is a slow-rotation calculation. No movie frame simulates formation or relaxation. An additional internal charge, the common probe coupling and the quantum sign convention remain independent inputs.</p>
+<p><a href="../curled/index.html#curls">Earlier curl</a></p>
+</details>
+<script src="../curled/views.js"></script><script src="table.js"></script><script src="views.js"></script><script src="story.js"></script><script src="app.js"></script><script src="compact.js"></script>
+<script src="../frame.js"></script></body></html>

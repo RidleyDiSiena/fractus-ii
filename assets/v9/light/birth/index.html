@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-lab="birth">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where does the turn begin? · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#060c14;color:#f3f7ff;font:17px/1.54 system-ui,sans-serif;--ice:#76e3fc;--sub:#afc4db;--rule:#24384f}
+body{margin:0}main{max-width:1360px;padding:16px 3vw 70px;margin:auto}h1,h2{line-height:1.14;letter-spacing:-.03em}h1{font-size:clamp(1.5rem,3.4vw,2.85rem);margin:0}h2{margin:1.6em 0 .45em}a{color:var(--ice);text-underline-offset:4px}p{color:var(--sub);max-width:82ch}strong{color:#fff}
+header,nav,.bar,.tools,footer{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}header{justify-content:space-between;padding:10px 0 20px}nav{gap:1em;font-size:.93rem}button,select,.save{font:inherit;font-size:.9rem;color:#d5e8ff;background:#101f32;border:1px solid #29415c;border-radius:8px;padding:.47rem .85rem;cursor:pointer;text-decoration:none}
+button:hover,.save:hover,button[aria-pressed=true]{border-color:var(--ice);color:#fff}button[aria-pressed=true],#play{background:#a7edff;color:#041729;font-weight:700}button:focus-visible,a:focus-visible{outline:3px solid #ffa64d}input{accent-color:var(--ice);cursor:pointer}
+#screen{width:min(100%,114vh);margin:auto;scroll-margin:10px}
+#stage{width:100%;display:block;touch-action:pan-y}#time{flex:1;min-width:125px}#play{width:6em}output{font-variant-numeric:tabular-nums;color:#fff}
+.bar{padding:.56rem 0}.tools{justify-content:space-between;border-block:1px solid var(--rule);padding:.7em 0}.tools,.hint,small{color:var(--sub);font-size:.9rem}#stops{display:flex;gap:6px;flex-wrap:wrap}#stops button{font-size:.82rem;padding:.35rem .6rem}#text{margin:.6em 0;font-size:1rem}#chapter{justify-content:center}
+article{max-width:1100px;margin:auto}#lab{padding:1em 0;border-block:1px solid var(--rule)}#probe{width:100%;margin:0}
+.case{display:grid;align-items:center;grid-template-columns:170px auto 195px;gap:16px;padding:9px 0;font-variant-numeric:tabular-nums}.case output{font-size:.9em}canvas.strip{width:100%;height:45px}
+.gallery{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}.gallery button{padding:0;overflow:hidden;text-align:left}.gallery span{display:block;padding:12px}.gallery img{width:100%;display:block}
+footer{gap:1em;border-top:1px solid var(--rule);margin-top:2em;padding-top:1.4em}summary{cursor:pointer;color:var(--ice)}details{margin:1.4em 0}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:10px 12px 44px}nav{font-size:.83em}.gallery{grid-template-columns:1fr}.case{grid-template-columns:1fr auto;gap:3px}.case canvas{grid-row:2;grid-column:1/-1}button,select,.save{font-size:.8rem;padding:.4em .5em}#chapter{gap:.3rem}.bar{gap:.4rem}#stage{min-width:680px}.scroll{overflow:auto}#time{order:5;flex-basis:100%}}
+</style><link rel="stylesheet" href="../frame.css">
+<section id="previewData"><img width="1440" height="810" loading="lazy" src="meet.png" alt="Paired scalar field sections with a comparison over model time"><button>Load interactive comparison · 25 MB</button><p>The first spin panel uses quantum amplitudes. Later panels use a separate scalar model with no electric charge or electron spin.</p></section><main hidden>
+<header><h1>Where does the turn begin?</h1><nav><a href="#gallery">Scenes</a></nav></header>
+<section id="screen">
+<div class="bar" id="chapter"><button id="c0">01 · Spin</button><button id="c1">02 · Pinch</button><button id="c2">03 · Overlap</button><button id="c3">04 · Carry</button></div>
+<div class="scroll"><canvas id="stage" width="1440" height="810" aria-label="Spin probabilities and synchronized field sections, complex probes and energy histories. Detailed interpretation follows."></canvas></div>
+<div class="bar">
+<button id="play">Pause</button><button id="prev" aria-label="Previous sample">−1</button><button id="next" aria-label="Next sample">+1</button>
+<input aria-label="Model time" id="time" type="range" min="0" max="120" value="0"><output id="clock"></output>
+<select aria-label="Playback speed" id="speed"><option value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+</div>
+<div class="tools"><div id="stops"></div><a class="save" id="save" href="#" download="birth-still.png">Save still</a></div>
+<div class="bar" id="options"><label>Compare <select id="variant"></select></label>
+<label>View <select id="layer"></select></label></div>
+<p id="text"></p><p class="insetNote">Only the spin panel uses quantum spin amplitudes. The field sections test a scalar model.</p>
+</section>
+<article>
+<h2>When does the turn first appear?</h2>
+<p>In <a href="#pinch">Pinch</a>, the white boundary splits and each side still has zero turn. In <a href="#meet">Overlap</a>, two approaching pulses point in different directions in the complex plane. Neither direction is rotating at first. By time 2, the two sides have opposite turns. The bright boundaries first meet around time 7.</p>
+<p><strong>Try reversing the offset.</strong> Stop at time 24 in Overlap. Choose “Reverse the offset” under Compare, then switch between energy and turn density. The energy patterns match while the signs swap. The initial angle sets a direction for transfer. The pinching shape alone cannot pick one.</p>
+<h2 id="gallery">Play a scene</h2>
+<div class="gallery">
+<button id="g0"><img loading="lazy" src="spin.png" alt="Singlet compared with a random mixture of opposite spins"><span>▶ 01 &nbsp; Rotate both spin analyzers</span></button>
+<button id="g1"><img loading="lazy" src="pinch.png" alt="A neck has split while the turn density remains zero"><span>▶ 02 &nbsp; Separate a bridge with no turn</span></button>
+<button id="g2"><img loading="lazy" src="meet.png" alt="Two collisions at equal energy with different phase offsets"><span>▶ 03 &nbsp; Change only the incoming angle</span></button>
+<button id="g3"><img loading="lazy" src="carry.png" alt="A rotating core compared with freely spreading waves"><span>▶ 04 &nbsp; Travel alongside the right core</span></button>
+</div>
+<p class="hint">Still frames for <a href="spin.png">spin</a>, <a href="pinch.png">pinch</a>, <a href="meet.png">overlap</a> and <a href="carry.png">carry</a>.</p>
+<h2>What does the spin comparison establish?</h2>
+<p>For equal helicities on opposite beams the two projections add to zero. Near threshold the leading two-photon channel produces a spin singlet. Spin ½ on each side fits that total. Two spins prepared randomly up and down along z can copy the singlet on that axis. Turn both analyzers sideways. The singlet still gives opposite results every time, while that mixture gives them half the time.</p>
+<p>The upper waves are schematic. The analyzer curves give quantum probabilities. The other three scenes evolve a classical scalar field. Its Q is a signed measure of internal rotation. The two signs have no demonstrated connection to half-integer spin or electric charge.</p>
+<h2>Reading the fields</h2>
+<p>Hue follows phase. Energy adds a glow on a logarithmic scale. The white contour marks amplitude 0.5. Overlap widens its field of view and switches to signed density at time 16.4. Choose “Phase throughout” to stay with the field. On the signed map cyan means positive, amber negative. The chart colors identify the two detectors regardless of sign.</p>
+<p>Dots below trace the complex field near each moving center. In Carry the camera follows each version of the right core independently. The dashed circle marks radius 7. The gold curve checks a smaller radius of 5. By time 88 about 78% of the initial local turn remains within 7 in the interacting copy, compared with 3% in the released copy. Both lose energy from the core.</p>
+<p>Turning off the self-interaction at time 24 changes the energy law and adds energy. The two copies have identical fields, velocities and Q at the switch. A finite run cannot establish permanent binding.</p>
+<footer><a href="../spin-lab.html">Pair spin lab</a><a href="../droplet/index.html">The closing droplet</a><a href="../loop-dynamics/index.html">After the waves</a><a href="../../../../light.html">Light chapter</a></footer>
+</article></main>
+<script src="../waves/fields.js"></script><script src="../turns/light.js"></script><script src="../one-loop/model.js"></script>
+
+<script src="../frame.js"></script></html>

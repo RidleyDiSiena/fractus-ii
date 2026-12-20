@@ -1,0 +1,56 @@
+:root{color-scheme:dark;--ink:#f1f1ea;--muted:#a3b4c4;--line:#293947;--gold:#f9d585;--cyan:#60dfce;--red:#ff9976;--lav:#bfadff;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:#09111a}
+*{box-sizing:border-box}
+main{margin:auto;max-width:1160px;padding:20px 30px 70px}
+nav,.bar,.heading,.caption,.metrics,#keys,#joins,.legend,.choices,.toggle{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav{font-size:14px;color:var(--muted);padding-bottom:16px;border-bottom:1px solid var(--line)}
+a{color:var(--cyan);text-underline-offset:4px}
+header{margin:24px 0}
+.eyebrow{font-size:12px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+h1,h2,p{margin:0}
+h1,.summary h2{font:normal clamp(2.3rem,5vw,3.6rem)/1.12 Georgia,serif;letter-spacing:-.035em;margin:6px 0 10px}
+header p,.summary p{max-width:850px;color:#c3d0dc;line-height:1.6}
+.bar{margin:15px 0;flex-wrap:wrap}
+button,.toggle,summary{cursor:pointer}
+button{font:inherit;font-size:14px;background:#13212e;border:1px solid #36495a;color:#d1deea;border-radius:6px;padding:7px 15px}
+button:hover{border-color:var(--cyan)}
+button[aria-pressed=true]{background:var(--cyan);color:#06171a;border-color:var(--cyan);font-weight:650}
+.choices{gap:6px}
+.toggle{font-size:14px;gap:6px}
+input{accent-color:var(--gold);cursor:pointer;margin:0}
+input[type=checkbox]{width:17px;height:17px}
+.lab{display:grid;grid-template-columns: .91fr 1.15fr;background:#0e1a26;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.lab section{padding:18px 24px;min-width:0}
+.ball{background:radial-gradient(ellipse at 52% 43%,#1c3042,#0c1621 66%);display:flex;flex-direction:column;border-right:1px solid var(--line)}
+h2,.heading{font-weight:560;font-size:17px}
+#reset,#joins button{font-size:13px;padding:4px 10px}
+canvas{width:100%;height:300px;flex:auto;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.legend{margin:0 auto;width:72%;position:relative;padding-top:10px;font-size:13px;color:#bcc9d3}
+.legend:before{content:"";position:absolute;top:1px;width:100%;height:5px;border-radius:5px;background:linear-gradient(90deg,#f2835b,#293851,#3cd5c3)}
+.neg,#tan{color:var(--red)}.pos,#rad,#acc{color:var(--cyan)}#pot,#angle{color:var(--lav)}
+.small{font-size:13px;color:var(--muted);margin:8px 0 14px}
+.metrics{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:13px}
+.metrics b{display:block;font-size:22px;color:var(--ink);font-weight:550}
+#charge,output{color:var(--gold)}
+output,.plots b,#keys,td{font-variant-numeric:tabular-nums;font-weight:500}
+#radius{width:100%;margin:10px 0 5px}
+.caption{font-size:14px;margin-top:5px}
+svg{display:block;width:100%;height:100px;cursor:crosshair;touch-action:pan-y}
+#energy{height:114px}
+#keys{font-size:12px;margin:2px 0 10px;gap:4px;flex-wrap:wrap}
+#joins{justify-content:flex-start;font-size:13px;color:var(--muted);min-height:31px;flex-wrap:wrap;gap:7px}
+#insight{margin:16px 0 38px;border-left:2px solid var(--gold);padding-left:14px;color:#e4e8eb}
+.summary{border-top:1px solid var(--line);padding-top:30px}
+.summary h2{font-size:36px}
+.summary p{margin:12px 0 20px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;margin-bottom:10px}
+td,th{padding:12px;text-align:right;border-bottom:1px solid var(--line)}
+td:first-child,td:last-child,th:first-child,th:last-child{text-align:left}
+th{color:var(--muted);font-size:13px;font-weight:500}
+tr.active{background:#142a33;color:var(--cyan)}
+details{border-top:1px solid var(--line);padding:16px 0}
+summary{color:var(--gold)}
+@media(max-width:850px){.lab{grid-template-columns:1fr}.ball{border-right:0;border-bottom:1px solid var(--line)}main{padding:16px}.lab section{padding:16px}canvas{height:270px}.choices button{font-size:13px;padding:8px 10px}nav{font-size:12px}nav span{text-align:right}.metrics{gap:5px}.legend{width:90%}}
+
+body{margin:0}.lab>*{min-width:0}.choices,.metrics,.heading,.caption{flex-wrap:wrap} @media(max-width:440px){.choices button{padding:7px;font-size:12px}.metrics{font-size:12px}.bar{gap:8px}main{padding:12px}.lab section{padding:10px}}

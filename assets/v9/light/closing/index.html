@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-lab="closing"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One closing shell · Fractus</title>
+<style>
+:root{color-scheme:dark;--mint:#5ae8cb;--edge:#304764;--muted:#b7c9dc}
+*{box-sizing:border-box}body{background:#071526;color:#f7f6f0;font:16px/1.52 system-ui,sans-serif;margin:auto;max-width:1114px;padding:24px 30px 52px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.14;letter-spacing:-.045em;margin:16px 0 8px}h2{font-size:21px;letter-spacing:-.01em;margin:0}
+header,nav,.controls,.inputs,.inputs div,footer{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+header{justify-content:space-between;color:var(--mint);letter-spacing:.1em;font-size:13px;font-weight:700}
+header a{font-weight:500;letter-spacing:0;font-size:15px}a,summary{color:var(--mint)}
+p{color:var(--muted);margin:6px 0 14px}strong{color:#f5f6ff}
+nav{margin:19px 0 13px}button,select{font:inherit;color:inherit;background:#11243a;border:1px solid var(--edge);border-radius:7px;padding:8px 12px;cursor:pointer}
+button:hover,select:hover,button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+nav button{flex:1 1 auto;text-align:left}nav button[aria-pressed=true]{background:#113538}
+.controls{padding:12px 0 9px}#play{width:99px;color:#071526;font-weight:700;background:var(--mint)}#track{accent-color:var(--mint);min-width:95px;flex:1;cursor:pointer}#pos{min-width:135px;font-variant-numeric:tabular-nums;text-align:center}
+#view{display:grid;grid-template-columns:584fr 414fr;gap:12px}svg{width:100%;height:auto;display:block;border-radius:12px}
+.inputs{padding:2px 0 16px;color:var(--muted)}.inputs [hidden]{display:none}.inputs button,.inputs select{font-size:15px;color:#e7f0ff;padding:5px 10px}
+article{border-left:3px solid #ffc16f;padding-left:16px;margin:7px 0 24px}article p{max-width:940px}
+details{border-top:1px solid var(--edge);padding:13px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:10px}
+footer{margin-top:14px;justify-content:space-between}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ffc16f;outline-offset:3px}
+@media(max-width:740px){body{padding:14px}#view{grid-template-columns:1fr}#view svg:nth-child(2){max-width:470px;margin:auto}nav button{flex:1 1 44%;font-size:14px;padding:7px}#track{order:4;flex-basis:100%}.controls{position:sticky;bottom:0;background:#071526;justify-content:space-between}.inputs{margin-top:10px}#play{width:90px}}
+</style><link rel="stylesheet" href="../frame.css"></head><body>
+<header><a class="full-only" href="../../../../light.html">Light chapter</a>FRACTUS &nbsp; / &nbsp; ELECTRON STUDIES <a href="../twos/index.html">Earlier comparison · Five twos</a></header>
+<h1>One closing shell</h1>
+<p>Can a single deformation explain a reversal, half a unit of spin and a two-to-one flow ratio? Follow a charged spinor on a neutral surface under tension. The first three views examine steady shapes. The fourth lets the fields move. The fifth tries a different loop without spinors.</p>
+<nav aria-label="Experiments">
+<button id="ch0">01 &nbsp; Find the balance</button><button id="ch1">02 &nbsp; Follow two laps</button><button id="ch2">03 &nbsp; Inside the wall</button><button id="ch3">04 &nbsp; Stretch and release</button>
+<button id="ch4">05 &nbsp; Ordinary loop</button></nav>
+<div id="view"></div>
+<div class="controls"><button id="play">Pause</button><input id="track" type="range" min="0" max="1400" step="1" value="0" aria-label="Position within the comparison"><output id="pos"></output><button id="again">Restart</button><button id="next">Next →</button></div>
+<div class="inputs">
+<div id="set0">Trial radius <button id="big">Large</button><button id="balance">Balanced</button><button id="small">Compressed</button></div>
+<div id="set1"><label>Latitude <select id="lat"><option value="0">Equator</option><option value="30">30° N</option><option value="45">45° N</option><option value="60">60° N</option></select></label><button id="once">One charge lap</button><button id="twice">Two charge laps</button></div>
+<div id="set2"><label>Nominal radius <select id="ri"><option value="0">8</option><option value="1">16</option><option value="2">32</option><option value="3">64</option></select></label><label>Width parameter a <select id="ai"><option value="0">1</option><option selected value="1">2</option><option value="2">4</option></select></label><button id="middle">Middle</button></div>
+<div id="set3"><label>Initial stretch <select id="stretch"><option value="0">1%</option><option value="1">0.1%</option><option value="2">None</option></select></label><button id="late">Time 13</button><button id="halfSpeed" aria-pressed="false">Half speed</button></div>
+<div id="set4"><label>Loop winding <select id="mode"><option value="0">Half twist</option><option value="1">No twist</option><option value="2">Half twist with extra phase turn</option></select></label><button id="lap">One lap</button><button id="lap2">Two laps</button></div>
+</div>
+<article><h2 id="headline"></h2><p id="copy"></p></article>
+<details><summary>What is reversing?</summary>
+<p>At the equator a phase reference transported along the local mode comes back with the opposite sign. Compare it to the same starting reference. The purple dial removes the ordinary time phase. The stationary field itself is single-valued, and a full rotation of the entire spinor in space is a separate test. Spin ½ is built into the field. A different latitude changes the phase of the selected ray while leaving the whole-body rotation law intact.</p></details>
+<details><summary>What do the green and gold dots measure?</summary>
+<p>Green follows electric current divided by signed charge density. Gold follows momentum density times c² divided by the total energy density, including the stationary wall. The dots trace velocities of currents. No individual grain of matter or electron has been tracked. The ideal two-to-one relationship holds on the balanced surface away from the poles. At the poles both speeds vanish.</p>
+<p>Inside a thicker wall the speeds differ by depth. “Across the layer” divides each integrated current by its own integrated density, with radial volume weights. The magnetic factor also weights the distance to the axis. The last view plots charge per unit radius divided by the total charge, and uses units with ℏ, c and the exterior mass set to one.</p></details>
+<details><summary>What fails for an electron?</summary>
+<p>The finite model has a growing radial disturbance. The literal charge shell would also be much too large. At the observed electron mass it would add about 65 GHz to the hydrogen 2S–2P interval under a rigid electrostatic interpretation. The measured interval is about 1.06 GHz. An internal geometry would need to predict how a probe couples to it.</p>
+<p><a href="https://arxiv.org/pdf/2203.03782#page=17">Curved walls</a> · <a href="https://arxiv.org/pdf/hep-ph/0212332#page=4">Coupled field equations</a> · <a href="https://doi.org/10.1103/PhysRevLett.46.232">Hydrogen measurement</a></p></details>
+<details><summary>Can an ordinary loop do the same thing?</summary>
+<p>In 05 the two components share a phase and a real orientation. A half twist makes the orientation reverse. The phase must also change sign for the full wave to close. The green marker scans positions at a fixed time. A stationary tension balances the moving wave and halves the speed of energy flow. The pattern contains equal amounts of the zero-turn and one-turn angular modes. Their average is half, but rotating the whole wave by 360° gives +1. The choice of a twisted sector is an assumption.</p></details>
+<footer><a href="shell.mp4">Play the film</a><a href="overview.png">Four stills</a></footer>
+<script src="data.js"></script><script src="views.js"></script><script src="app.js"></script><script src="../frame.js"></script></body></html>

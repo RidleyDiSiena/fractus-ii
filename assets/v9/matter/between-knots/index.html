@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script defer src="../embed.js"></script>
+<title>The Geometry Between the Knots · Fractus II · Version 9 draft</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="sheet.js"></script>
+<script defer src="flux.js"></script>
+</head>
+<body>
+<main>
+<nav><span>Fractus II &nbsp; / &nbsp; Version 9 draft</span></nav>
+<h1>The Geometry Between the Knots</h1>
+<p class="lead">Two paths pass through a region with zero magnetic field. Can the wave still register the flux hidden between them?</p>
+<section class="lab">
+<div class="instrument">
+<header><h2>The hidden flux</h2><button id="trace">Trace paths</button></header>
+<canvas id="paths" width="1440" height="570" role="img" aria-label="Two paths outside the magnetic flux tube, from beam splitter to recombination"></canvas>
+<div class="measures">
+<div>Magnetic phase<strong id="phase"></strong></div>
+<div>Fringe shift<strong id="shift"></strong></div>
+<div>Charge<strong id="charge"></strong></div>
+</div>
+<div class="fringes">
+<canvas id="bands" width="1400" height="196" role="img" aria-label="Zero flux interference compared with the selected flux"></canvas>
+</div>
+<p id="insight" aria-live="polite"></p>
+</div>
+<aside>
+<header><h2>Compare paths</h2><button id="reset">Reset</button></header>
+<fieldset><legend>Particle</legend><div class="choices" id="particles">
+<button>Electron</button><button>Muon</button><button>Tau</button><button>Positron</button>
+</div></fieldset>
+<p class="note" id="particleInfo"></p>
+<label for="flux">Flux in units of h/e <output id="fluxValue"></output></label>
+<input id="flux" type="range" min="-2" max="2" value=".25" step=".01">
+<div class="choices"><button id="zero">Zero</button><button id="reverse">Reverse</button><button id="period">+ h/e</button></div>
+<fieldset><legend>Signed winding</legend><div id="wind" class="choices">
+<button>−2</button><button>−1</button><button>0</button><button>+1</button><button>+2</button>
+</div></fieldset>
+<label for="radius">Tube radius <output id="radiusValue"></output></label>
+<input id="radius" type="range" min="1" max="2" value="1" step=".01">
+<div class="choices"><button id="narrow">1 µm</button><button id="wide">2 µm</button></div>
+<p class="note">Each setting is a static experiment. Changing flux in real time would induce an electric field.</p>
+</aside>
+</section>
+<section class="energy">
+<div>
+<p class="kicker">Fixed flux · Two ideal solenoids</p>
+<h2>Same return, different energy</h2>
+<p>Double the radius. The field spreads over four times the area. The magnetic energy per metre falls to a quarter, while the fringe pattern holds still.</p>
+<p id="energyText"></p>
+</div>
+<div class="compare">
+<div class="cols"><span>Radius</span><span>Field</span><span>Energy per metre</span></div>
+<div class="cols" id="reference"></div>
+<div class="cols" id="selected"></div>
+<p class="note">Uniform interior field in an ideal long vacuum solenoid. Both paths stay outside the larger tube.</p>
+</div>
+</section>
+<section id="depth">
+<div>
+<p class="kicker">Fractus wall model · Separate calculation</p>
+<h2>Can a loop detect depth?</h2>
+<p>Imagine stacking identical circular paths through the depth of a wall. The massless photon reaches all three lepton profiles equally. In 180 numerical cases their phases agreed to within 1.26 × 10⁻⁹ radians.</p>
+<p>Now let the current vary across the depth of the wall. This excites additional modes. Move the loop away from the tube and watch the responses converge as the exterior field fades.</p>
+<p class="note">One turn, quarter flux period, tube radius one wall width. Each dot shows a left or right component of a lepton profile. The chart gives the change from −π/2 in milliradians. These are computed couplings in a toy model.</p>
+</div>
+<div class="compare">
+<fieldset><legend>Current across depth</legend>
+<div class="choices" id="source"><button>Photon only</button><button>Vary current</button></div>
+</fieldset>
+<fieldset><legend>Loop radius in tube radii</legend>
+<div class="choices" id="probe"><button>1.5</button><button>2</button><button>4</button><button>8</button></div>
+</fieldset>
+<div class="axis"><span>−55</span><span>0</span><span>+55 mrad</span></div>
+<div id="profiles"></div>
+<p class="note"><span class="left">●</span> Left &nbsp; <span class="right">●</span> Right &nbsp; · &nbsp; Fixed scale</p>
+<p id="spread" aria-live="polite"></p>
+<p class="note" id="leak"></p>
+</div>
+</section>
+<section class="reading">
+<h2>What does the loop measure?</h2>
+<p>In 1986 Tonomura and colleagues sent electron waves through the hole of a shielded magnetic ring and around its outside. The waves returned with a relative phase even though the magnetic field was shielded from them. This diagram replaces the ring with a long tube viewed end-on. <a href="https://doi.org/10.1103/PhysRevLett.56.792">Read the experiment</a></p>
+<p>Compare each particle with itself at zero flux. Mass and speed affect the travel phase and fringe spacing. The strips use each particle’s own fringe spacing, with ideal coherence and equal beam strengths. The muon and especially the tau can decay before recombination. Their comparisons here are thought experiments.</p>
+<details><summary>Phase, energy and sign conventions</summary>
+<p>For the cyan path followed by the reverse of the violet path, counterclockwise winding n is positive. A dot means outward flux and a cross means inward flux. The magnetic phase is n q Φ / ℏ, wrapped to [−π, π). The display uses I(x) = [1 + cos(2πx + phase)] / 2 with x in fringe spacings. A shift by a whole fringe repeats the pattern. Path tracing shows route order only. <a href="https://www.damtp.cam.ac.uk/user/tong/aqm/justaqm.pdf">Aharonov–Bohm phase</a></p>
+<p>For cross section A = πR², B = Φ/A. The magnetic energy density is B²/(2μ₀), giving U/L = Φ²/(2μ₀ A). Here h/e ≈ 4.136 × 10⁻¹⁵ Wb and μ₀ ≈ 1.257 × 10⁻⁶ H/m. The energy counts the interior field alone. <a href="https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/14%253A_Inductance/14.04%253A_Energy_in_a_Magnetic_Field">Field energy</a></p>
+</details>
+<details><summary>Where do virtual photons enter?</summary>
+<p>In quantum electrodynamics, a virtual photon is an internal line used to calculate how one current interacts with another. A steady magnetic field can store energy and exert stress without radiating. A freely propagating photon is a quantum of radiation. Counting internal lines cannot tell us how much energy the coil stores. <a href="https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S6.html">Quantum electrodynamics</a></p>
+<p>Fractus asks whether the same underlying weave could support both the steady field and the traveling disturbance. The measured phase already follows from electromagnetism. The depth test asks what the proposed geometry adds.</p>
+</details>
+</section>
+</main>
+</body>
+</html>

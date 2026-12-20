@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en" data-lab="spin"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The spin of a pair · Fractus</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1350px;background:#080f19;color:#f7f5ef;font:16px/1.45 system-ui,sans-serif;padding:20px clamp(14px,4vw,55px) 55px;--s:#ffbf80;--t:#67e9d3;--soft:#b3c4d5;--line:#293b4d}
+header,nav,.line,.key,.stat{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{padding:6px 0 18px;border-bottom:1px solid var(--line)}
+a{color:var(--t);text-underline-offset:4px}h1,h2{font:normal clamp(34px,4.5vw,60px)/1.1 Georgia;margin:18px 0 8px}
+h2{font-size:28px;margin:0 0 10px}p{color:var(--soft);margin:6px 0 12px}small,.tag{color:var(--soft);font:600 12px/1.45 system-ui;letter-spacing:.11em;text-transform:uppercase}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(345px,1fr);gap:clamp(18px,3vw,45px);margin:24px 0}
+.figure{align-self:start;background:radial-gradient(ellipse at 48% 42%,#142339,#09111c 72%);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}
+canvas{width:100%;display:block;cursor:grab;touch-action:none;aspect-ratio:1.32}
+canvas:active{cursor:grabbing}button{background:#101e2c;color:inherit;font:500 15px/1.2 system-ui;padding:10px 13px;border:1px solid #3c5064;border-radius:9px;cursor:pointer}
+button:hover{background:#24384c}button.active,button[aria-pressed=true]{color:#061b19;background:var(--t);border-color:var(--t)}
+nav{gap:8px;justify-content:flex-start}nav button{flex:1}
+[hidden]{display:none!important}input[type=range]{width:100%;accent-color:var(--t);margin:12px 0;cursor:pointer}
+b,output,.number{font-variant-numeric:tabular-nums}output{color:#fff;font-weight:600}
+.key{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:15px}
+.gradient{height:8px;border-radius:10px;width:130px;background:linear-gradient(90deg,#5beed7,#a58aff,#ff87ad,#ffbf75,#5beed7)}
+.s{color:var(--s)}.t{color:var(--t)}.stat{align-items:start;font-weight:600}.stat b{font:normal clamp(31px,4vw,50px)/1.2 Georgia;font-variant-numeric:tabular-nums;display:block}
+.stats{margin:14px 0;padding:16px 0 8px;border-block:1px solid var(--line)}.bar{border-radius:6px;overflow:hidden;height:9px;background:var(--t);margin:12px 0 16px}.bar div{height:100%;background:var(--s)}
+.row{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.row button{font-size:14px;flex:1;padding:9px 6px;white-space:nowrap}
+.panel{padding-top:17px}.hint{font-size:14px;color:var(--soft)}#caption{margin:12px 0 4px;min-height:42px}
+#dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-top:12px}
+#dots i{border-radius:50%;aspect-ratio:1;background:var(--line)}#dots .s{background:var(--s)}#dots .t{background:var(--t)}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-size:18px}details p{max-width:78ch}
+#ledger{background:#142130;padding:12px;border-radius:8px}#ledger .line{margin:5px 0}
+@media(max-width:840px){main{grid-template-columns:1fr;gap:16px}.figure{padding:12px}canvas{max-height:48vh;object-fit:contain}.stat b{font-size:37px}header{font-size:14px}.key{font-size:12px}.row button{font-size:13px}main{margin:14px 0}.panel{padding-top:12px}}
+@media(min-width:841px){.figure{position:sticky;top:12px}}
+#axes{padding:6px 0 10px;margin:10px 0 18px;border-bottom:1px solid var(--line)}
+</style><link rel="stylesheet" href="frame.css">
+<header><span class="tag">Fractus &nbsp; / &nbsp; Positronium</span><a href="spin.png">See the arrow diagram ↗</a></header>
+<h1>The spin of a pair</h1>
+<p>Both particles keep their spin ½. Change the phase between two possibilities and watch the pair’s total spin probabilities change.</p>
+<main>
+<section class="figure">
+<div class="line"><small>Joint spin amplitude</small><button id="camera">Reset view</button></div>
+<canvas id="scene" tabindex="0" aria-label="Drag or use the arrow keys to rotate the map of joint spin amplitude"></canvas>
+<div class="key"><span>Tube thickness above its base follows the amplitude magnitude</span><div class="line"><span>Phase 0°</span><span class="gradient"></span><span>360°</span></div></div>
+<p id="caption"></p>
+<div class="hint">Drag to rotate the view. This surface maps possible measurements. Its shape is a drawing choice, not the shape of an atom.</div>
+</section>
+<section>
+<nav><button id="hand" aria-pressed="true">Turn the phase</button><button id="field" aria-pressed="false">Microwave drive</button></nav>
+<div class="panel" id="manual">
+<div class="line"><label for="phi">Relative phase</label><output id="angle" for="phi"></output></div>
+<input id="phi" type="range" min="0" max="360" step="1" value="90">
+<div class="row"><button id="trip">0° · Spin 1</button><button id="half">90° · Equal</button><button id="sing">180° · Spin 0</button><button id="sweep">▶ Sweep</button></div>
+<p class="hint">The two alternatives are ↑↓ and ↓↑, with the electron first. Up and down are readings along the vertical axis.</p>
+</div>
+<div class="panel" id="driven" hidden>
+<div class="line"><label for="strength">Resonant drive · Ω/2π</label><output id="power" for="strength"></output></div>
+<input id="strength" type="range" min="0" max="100" value="30">
+<div class="line"><label for="ns">Exposure</label><output id="time" for="ns"></output></div>
+<input id="ns" type="range" min="0" max="300" step=".1" value="50">
+<div class="row"><button id="run">▶ Run</button><button id="off">Field off</button><button id="on">Field on</button><button id="zero">Start over</button></div>
+<p class="hint">Start with the zero-projection triplet. The wave stays near 203 GHz. The dial changes the coupling strength. Time is slowed for inspection.</p>
+<div id="ledger">
+<small>Of every 100 prepared pairs · expected</small>
+<p class="hint">Counts include annihilation photons only. The microwave from the spin transition is separate.</p>
+<div style="display:flex;height:12px;margin:12px 0;background:#526579;border-radius:5px;overflow:hidden"><div id="twoBar" style="background:var(--s)"></div><div id="threeBar" style="background:var(--t)"></div></div>
+<div class="line s">Two-photon decays <b id="two"></b></div>
+<div class="line t">Three-photon decays <b id="three"></b></div>
+<div class="line">Still bound <b id="alive"></b></div>
+</div>
+</div>
+<div class="stats">
+<div class="tag" id="tag"></div>
+<div class="stat"><div class="s"><b id="ps"></b>Spin 0 · Singlet</div><div class="t" style="text-align:right"><b id="pt"></b>Spin 1 · Triplet</div></div>
+<div class="bar"><div id="fill"></div></div>
+<p class="hint" id="reading"></p>
+</div>
+<section id="axes">
+<div class="tag">Two independent axes</div>
+<p class="hint">Choose directions in one plane. Each tilt starts at vertical. Try both sideways, then turn just one back up.</p>
+<div class="line"><label for="eAxis">Electron axis</label><output id="eTilt" for="eAxis"></output></div>
+<input id="eAxis" type="range" min="-180" max="180" value="0">
+<div class="line"><label for="pAxis">Positron axis</label><output id="pTilt" for="pAxis"></output></div>
+<input id="pAxis" type="range" min="-180" max="180" value="0">
+<div class="row"><button id="vertical">Both vertical</button><button id="sideways">Both sideways</button></div>
+<div class="line"><span>Matching readings</span><output id="same" for="eAxis pAxis phi"></output></div>
+<div class="line"><span>Both up</span><output id="upup" for="eAxis pAxis phi"></output></div>
+<p class="hint">Probabilities for fresh pairs in this preparation. The surface shows the amplitude for both up at every choice of the two axes.</p>
+</section>
+<div id="sample"><div class="tag">Return to total spin</div>
+<div class="line"><b>One reading at a time</b><button id="measure">Measure 100</button></div>
+<div id="dots"></div><p class="hint" id="sampletext" aria-live="polite">Try equal chances. Every dot represents a fresh pair.</p>
+</div>
+<p class="hint" id="survive" hidden>The spin bars describe only the surviving pairs. Spin zero disappears so quickly that very few survivors have spin zero, even when many two-photon decays have accumulated.</p>
+</section>
+</main>
+<details open><summary>How to read the shape</summary>
+<p>Imagine two independent measurement axes swinging in the same vertical plane. Walk around the big ring to change the electron’s axis. Walk around the tube to change the positron’s. The surface bulges where two “up” readings are more likely. A narrow seam means this result is unlikely. At a node it is impossible.</p>
+<p>Spin zero pinches where the two axes agree. The selected spin-one state pinches where the two angles are mirror images. Try the two endpoints, then turn the phase through 90°. The seams change even though the particles and orbital state stay the same.</p>
+<p>The hue encodes the phase of the joint amplitude in a fixed spinor convention. It is distinct from the gold and mint outcome colors. Each axis runs through 720° per loop, so the probabilities repeat twice while the spinor sign can change. At zero amplitude the hue is undefined. Compare the dial at 0° and 360°. The colors shift together by half a cycle, but every probability is unchanged. This common sign has no observable effect in isolation.</p></details>
+<details><summary>Why only zero or one?</summary>
+<p>Two spin-½ particles allow one spin-zero state and three spin-one states. This sketch selects the spin-one state with zero vertical projection. The orbital angular momentum is zero. The two possible vertical results ↑↓ and ↓↑ have equal weight throughout. Their sum is the triplet T and their difference the singlet S, each normalized.</p>
+<p>In this convention ψ = cos(φ/2) T + i sin(φ/2) S. The two spin probabilities are cos²(φ/2) and sin²(φ/2). The sign of φ sets the relative phase of ↑↓ compared with ↓↑. For analyzer half-angles u and v, the plotted amplitude times √2 is cos(φ/2) sin(u+v) + i sin(φ/2) sin(v−u). Its squared magnitude divided by two is the probability of two up readings. This is a slice of the possible states, not every positronium state.</p></details>
+<details><summary>What the microwave experiment measured</summary>
+<p>The <a href="https://arxiv.org/pdf/1204.1129">2012 experiment</a> found extra delayed pairs of gamma rays with the beam on. This sketch uses a simplified resonant two-state calculation in the rotating frame. It removes the rapid oscillation, keeps the two vacuum lifetimes (0.125 and 142 ns) and counts their dominant annihilation channels. The microwave photon from the stimulated transition is excluded from those counts.</p>
+<p>The strength values are illustrative. The model omits gas collisions, excited states, detector effects, detuning and rare channels. Manual sweep is an ideal preparation, not a simulation of a surviving atom through that sweep.</p></details>
+<p><a href="index.html">Explore the inverse reaction</a> · <a href="../../../light.html">Light chapter</a></p>
+<script>
+'use strict'
+const PI=Math.PI, tau=2*PI, {sin,cos,sqrt,hypot,exp}=Math
+function evolution(mhz,time){
+ const a=.5/142,b=.5/.125,k=PI*mhz/1000,d=(b-a)/2,w=sqrt(d*d-k*k)
+ const l=-(a+b)/2+w,h=l-2*w,A=(1+d/w)/2,B=1-A,C=k/(2*w)
+ const x=exp(l*time),y=exp(h*time),t=A*x+B*y,s=C*(x-y)
+ const integral=r=>Math.expm1(r*time)/r
+ return {t,s,alive:t*t+s*s,two:2*b*C*C*(integral(2*l)-2*integral(l+h)+integral(2*h)),
+ three:2*a*(A*A*integral(2*l)+2*A*B*integral(l+h)+B*B*integral(2*h))}
+}
+const palette=[[91,238,215],[165,138,255],[255,135,173],[255,191,117],[91,238,215]]
+const colors=Array.from({length:1024},(_,i)=>{
+ let k=i/256,f=k%1
+ return palette[Math.floor(k)].map((x,j)=>x+(palette[Math.floor(k)+1][j]-x)*f)
+})
+// Two families of fine wire contours. Spins are chart coordinates, never worldlines.
+function mesh(density){
+ let n=Math.round(144*density),m=Math.round(580*density),p=new Float32Array(n*m*2*7),i=0
+ for(let q=0;q<2;q++)for(let l=0;l<n;l++)for(let j=0;j<m;j++){
+  let u=tau*(q?j/m:l/n),v=tau*(q?l/n:j/m)
+  p[i++]=cos(u);p[i++]=sin(u);p[i++]=cos(v);p[i++]=sin(v)
+  p[i++]=sin(u+v);p[i++]=sin(v-u);p[i++]=q?.45:1
+ }
+ return p
+}
+function render(data,W,H,grid,t,s,az,inc){
+ data.fill(0)
+ const ca=cos(az),sa=sin(az),ci=cos(inc),si=sin(inc),scale=H*Math.min(.39,.47/(Math.abs(si)+.605))
+ function dot(i,f,col){
+  let g=1-data[i+3]/310
+  data[i]+=col[0]*f*g;data[i+1]+=col[1]*f*g;data[i+2]+=col[2]*f*g
+  data[i+3]+=340*f*g
+ }
+ for(let i=0;i<grid.length;i+=7){
+  let re=t*grid[i+4],im=s*grid[i+5],r=sqrt(re*re+im*im),R=.115+.49*r
+  let a=1+R*grid[i+2],b=R*grid[i+3]
+  let x=a*(grid[i]*ca-grid[i+1]*sa),y=a*(grid[i]*sa+grid[i+1]*ca)
+  let z=y*ci+b*si
+  let X=W*.5+x*scale,Y=H*.5+(y*si-b*ci)*scale
+  let ix=Math.floor(X),iy=Math.floor(Y)
+  if(ix<0||iy<0||ix>=W-1||iy>=H-1)continue
+  let dx=X-ix,dy=Y-iy,index=4*(ix+W*iy)
+  let col=colors[(1024+Math.round(Math.atan2(im,re)*1024/tau))&1023]
+  let f=(.075+.68*r)*grid[i+6]*(.85+.35*z)
+  dot(index,f*(1-dx)*(1-dy),col);dot(index+4,f*dx*(1-dy),col)
+  dot(index+4*W,f*(1-dx)*dy,col);dot(index+4*W+4,f*dx*dy,col)
+ }
+ // Premultiplied light on an ink-blue ground
+ for(let i=0;i<data.length;i+=4){
+  let f=1-data[i+3]/255
+  data[i]+=10*f;data[i+1]+=19*f;data[i+2]+=31*f;data[i+3]=255
+ }
+}
+// UI
+const $=id=>document.getElementById(id),cv=$('scene'),ctx=cv.getContext('2d')
+let az=.65,inc=.68,T=1,S=0,drive=false,running=false,last=0,raf=0,drag=null
+const grids=[mesh(.64),mesh(1.6)],buffers=[ctx.createImageData(660,500),ctx.createImageData(1320,1000)]
+function paint(){
+ let k=drag||running?0:1,buf=buffers[k]
+ if(cv.width!==buf.width){cv.width=buf.width;cv.height=buf.height}
+ render(buf.data,buf.width,buf.height,grids[k],T,S,az,inc)
+ ctx.putImageData(buf,0,0)
+}
+function axisChance(t,s,e,p){
+ const u=e*PI/360,v=p*PI/360
+ return (t*sin(u+v))**2+(s*sin(v-u))**2
+}
+function axes(){
+ const e=Number($('eAxis').value),p=Number($('pAxis').value)
+ const value=axisChance(T,S,e,p)
+ $('eTilt').textContent=e+'°'
+ $('pTilt').textContent=p+'°'
+ $('same').textContent=(100*value).toFixed(1)+'%'
+ $('upup').textContent=(50*value).toFixed(1)+'%'
+}
+$('eAxis').oninput=$('pAxis').oninput=axes
+$('vertical').onclick=()=>{$('eAxis').value=$('pAxis').value=0;axes()}
+$('sideways').onclick=()=>{$('eAxis').value=$('pAxis').value=90;axes()}
+function display(){
+ let a=+$('phi').value
+ if(drive){
+  let ns=+$('ns').value,mhz=+$('strength').value,e=evolution(mhz,ns)
+  T=e.t/sqrt(e.alive);S=e.s/sqrt(e.alive)
+  $('power').textContent=mhz+' MHz';$('time').textContent=ns.toFixed(1)+' ns'
+  for(let key of ['two','three','alive'])$(key).textContent=(100*e[key]).toFixed(2)
+  for(let key of ['two','three'])$(key+'Bar').style.width=(100*e[key])+'%'
+ }else{
+  T=cos(a*PI/360);S=sin(a*PI/360);axes()
+  $('angle').textContent=Math.round(a)+'°'
+  for(let [id,val] of [['trip',0],['half',90],['sing',180]])$(id).classList.toggle('active',a===val)
+ }
+ let p=S*S*100
+ $('tag').textContent=drive?'Spin among surviving pairs':'Chance of each total-spin reading'
+ $('ps').textContent=p.toFixed(drive?3:1)+'%'
+ $('pt').textContent=(100-p).toFixed(drive?3:1)+'%'
+ $('fill').style.width=p+'%'
+ $('reading').textContent=drive?'Annihilation is counted separately above.':
+ 'Measure both spins vertically and they always disagree. Measure sideways on fresh pairs and they agree '+(100-p).toFixed(1)+'% of the time.'
+ $('caption').textContent=drive?'The surface follows the spin of the surviving ensemble in the rotating frame.':
+ p<.00001?'Spin 1. The two alternatives add. A sideways measurement finds matching spins.':
+ p>99.99999?'Spin 0. The alternatives subtract. Along any shared axis the results are opposite.':
+ 'Both spins are possible for the pair. A single total-spin reading is always 0 or 1.'
+ paint()
+}
+function stop(){
+ cancelAnimationFrame(raf);running=false;$('run').textContent='▶ Run';$('sweep').textContent='▶ Sweep'
+}
+function clearSample(){
+ $('dots').textContent='';$('sampletext').textContent='Each dot will represent a fresh pair.'
+}
+function mode(flag){
+ stop();drive=flag
+ for(let el of ['manual','sample','axes'])$(el).hidden=flag
+ for(let el of ['driven','survive'])$(el).hidden=!flag
+ $('field').setAttribute('aria-pressed',flag);$('hand').setAttribute('aria-pressed',!flag)
+ display()
+}
+function step(now){
+ const dt=Math.min(.1,(now-last)/1000);last=now
+ if(drive){
+  $('ns').value=Math.min(300,+$('ns').value+dt*20)
+  if(+$('ns').value>=300)stop()
+ }else{
+ phase=(phase+dt*30)%720;$('phi').value=Math.round(360-Math.abs(360-phase))
+ }
+ display();if(running)raf=requestAnimationFrame(step)
+}
+let phase=90
+function play(){
+ if(running){stop();display();return}
+ if(drive&&+$('ns').value===300)$('ns').value=0
+ if(!drive)clearSample()
+ phase=+$('phi').value;running=true;last=performance.now()
+ $(drive?'run':'sweep').textContent='Pause';raf=requestAnimationFrame(step)
+}
+$('sweep').onclick=$('run').onclick=play
+$('field').onclick=()=>mode(true);$('hand').onclick=()=>mode(false)
+for(let [id,val] of [['trip',0],['half',90],['sing',180]])$(id).onclick=()=>{
+ $('phi').value=val;stop();clearSample();display()
+}
+for(let id of ['phi','ns','strength'])$(id).oninput=()=>{stop();clearSample();display()}
+$('on').onclick=()=>{$('strength').value=30;stop();display()}
+$('off').onclick=()=>{$('strength').value=0;stop();display()}
+$('zero').onclick=()=>{$('ns').value=0;stop();display()}
+$('measure').onclick=()=>{
+ stop();display();let n=0;clearSample()
+ for(let i=0;i<100;i++){
+  let dot=document.createElement('i'),singlet=Math.random()<S*S
+  if(singlet)n++
+  dot.className=singlet?'s':'t';$('dots').append(dot)
+ }
+ $('sampletext').textContent='Simulated · Spin 0 appeared '+n+' times. Spin 1 appeared '+(100-n)+' times.'
+}
+$('camera').onclick=()=>{az=.65;inc=.68;paint()}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,az,inc]}
+cv.onpointermove=e=>{if(drag){az=drag[2]+(e.clientX-drag[0])*.012;inc=drag[3]+(e.clientY-drag[1])*.012;paint()}}
+cv.onlostpointercapture=cv.onpointercancel=cv.onpointerup=()=>{drag=null;paint()}
+cv.onkeydown=e=>{
+ if(!e.key.startsWith('Arrow'))return
+ e.preventDefault()
+ if(e.key==='ArrowLeft')az-=.1;if(e.key==='ArrowRight')az+=.1
+ if(e.key==='ArrowUp')inc+=.1;if(e.key==='ArrowDown')inc-=.1
+ paint()
+}
+display()
+</script><script src="frame.js"></script></html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-lab="waves"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When two light waves meet · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#07111e;color:#f4f4e7;font:17px/1.55 system-ui,sans-serif;--blue:#45ddff;--gold:#ffab51;--soft:#acc3d9;--border:#2d4559}
+*{box-sizing:border-box}body{max-width:1200px;margin:0 auto;padding:24px 28px 52px}
+header,nav,section,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between}
+a{color:var(--blue);text-underline-offset:4px}header a,small{font-size:13px;text-transform:uppercase;letter-spacing:1.7px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;margin:20px 0 12px}h1{font-size:clamp(35px,5vw,57px)}h2{font-size:33px}
+p{color:var(--soft);max-width:79ch;margin:8px 0 16px}nav{margin:20px 0 8px}
+button,select{border:1px solid #58718b;background:none;color:inherit;cursor:pointer;padding:8px 14px;font:inherit;border-radius:7px}button:hover,button:focus-visible{border-color:var(--blue)}
+button[aria-pressed=true],#play{background:var(--blue);border-color:var(--blue);color:#07111e;font-weight:600}
+figure{margin:0;border:1px solid var(--border);border-radius:12px;overflow:hidden}canvas{width:100%;height:auto;display:block}
+[hidden]{display:none!important}.controls{padding:12px 18px;border-top:1px solid var(--border);background:#0c1b2a;font-size:15px}
+#seek{accent-color:var(--blue);flex:1;min-width:135px}#play{min-width:94px}#phase{font-variant-numeric:tabular-nums;color:var(--soft);min-width:95px}
+#info{max-width:none;margin:14px 0 25px}section{border-block:1px solid var(--border);padding:5px 0;gap:0 40px;align-items:start}section>div{flex:1;min-width:min(310px,100%)}
+b{color:var(--blue)}em{font-style:normal;color:var(--gold)}small{color:var(--soft)}#stills{display:flex;gap:8px;padding:0 0 18px}#stills a{flex:1}#stills img{display:block;width:100%;border:1px solid var(--border);border-radius:7px}
+@media(max-width:640px){body{padding:16px 10px}button,select{font-size:14px;padding:6px 10px}.controls{padding:9px;gap:7px}#stills{display:grid}header a,small{font-size:11px}#phase{min-width:70px}h2{font-size:27px}p{font-size:16px}}
+#layers{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;padding:10px 18px;background:#0c1b2a;border-bottom:1px solid var(--border)}
+#layers label{display:flex;gap:9px;align-items:center;font-weight:600;font-size:16px;cursor:pointer;min-height:32px}
+#layers label:first-child{color:var(--blue)}
+#layers label:nth-child(2){color:var(--gold)}
+#layers input{appearance:none;margin:0;width:40px;height:23px;border-radius:15px;background:#344759;cursor:pointer}
+#layers input:before{content:"";display:block;width:17px;height:17px;border-radius:50%;background:#eef3fa;transform:translate(3px,3px)}
+#electric:checked{background:var(--blue)}#magnetic:checked{background:var(--gold)}
+#layers input:checked:before{transform:translate(20px,3px);background:#07111e}
+#layers input:focus-visible{outline:2px solid white;outline-offset:3px}
+#layerNote{margin-left:auto;color:var(--soft);font-size:14px}
+#mode{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}#mode button{padding-inline:6px}@media(max-width:930px){#mode{grid-template-columns:repeat(2,minmax(0,1fr))}}#guide{max-width:100%}#stills canvas{cursor:zoom-in}
+#stills a{border:1px solid var(--border);border-radius:8px;overflow:hidden;color:var(--soft);text-align:center;font-size:15px;text-decoration:none;padding-bottom:5px}
+#stills a:hover{border-color:var(--blue)}
+@media(max-width:640px){#layers{gap:6px 14px;padding:8px}#layers label{font-size:14px}#layerNote{margin-left:0}#speed{padding-inline:4px}}
+#mix{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;background:#0c1b2a;padding:10px 18px;border-bottom:1px solid var(--border);font-size:15px}
+#mix>div{display:flex;align-items:center;flex:1 1 330px;gap:10px}#mix label{display:flex;align-items:center;gap:6px;font-weight:600}
+#mix input[type=checkbox]{width:19px;height:19px;margin:0}#mix input{accent-color:var(--blue)}#mix input[type=range]{min-width:65px;flex:1;width:80px}
+#mix output{min-width:44px;text-align:right;font-variant-numeric:tabular-nums}#balance{padding:5px 10px}
+details{border-bottom:1px solid var(--border);padding:12px 0}summary{cursor:pointer;color:var(--blue)}
+table{border-collapse:collapse;font-size:15px;width:min(100%,740px)}td,th{border-bottom:1px solid var(--border);padding:6px;text-align:right}td:first-child,th:first-child{text-align:left}
+#chances{scroll-margin-top:12px;margin:28px 0 36px;font-variant-numeric:tabular-nums}
+#chances h2{margin-top:7px}#chances h3{margin:0 0 2px;font-size:19px}
+#chances p{max-width:90ch}#chances .rate-controls{background:#0c1b2a;border:1px solid var(--border);border-radius:12px;padding:18px}
+.rate-presets,.rate-slider,.angle-slider{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+#chances input{flex:1;min-width:100px;accent-color:var(--blue);cursor:pointer;margin:0}
+.rate-presets{margin:12px 0 20px;gap:7px}.rate-presets button{font-size:14px;padding:5px 10px}
+#energyKeV{font-size:22px;color:var(--blue);font-weight:650}
+#chances dl{display:flex;flex-wrap:wrap;gap:14px 28px;margin:0;border-top:1px solid var(--border);padding-top:14px}
+#chances dl div{flex:1 1 auto}#chances dt{color:var(--soft);font-size:14px}#chances dd{margin:0;font-weight:600}
+#chances #rateSummary{margin:14px 0 0;max-width:none}
+.rate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:20px 0 0}
+.rate-grid>div{border:1px solid var(--border);border-radius:12px;padding:16px;min-width:0}
+#chances .result{color:var(--blue);margin:0 0 8px;font-size:16px}
+.rate-grid svg{display:block;width:100%;height:auto;overflow:visible}
+#chances table{width:100%;font-size:14px;line-height:1.4}#chances th,#chances td{padding:8px 3px}
+#chances th{font-weight:450}#chances thead{color:var(--soft)}#chances td{white-space:nowrap}
+#chances .curve0{stroke:#71ebc5;color:#71ebc5;stroke-width:3}
+#chances .curve1{stroke:#c7a0ff;color:#c7a0ff;stroke-width:3;stroke-dasharray:9 4}
+#chances circle.curve1{stroke-dasharray:none}
+#chances .curve2{stroke:#b3c9db;color:#b3c9db;stroke-width:1.7;stroke-dasharray:2 5}
+.swatch{width:21px;border-top:3px solid;display:inline-block;margin-right:8px;vertical-align:middle}
+.swatch.curve1{border-top-style:dashed}.swatch.curve2{border-top-style:dotted}
+#chances .rate-grid p:not(.result),#chances .angle-slider{font-size:15px;margin:14px 0 0}
+#linearRate{font-weight:600}#linearDegrees{color:var(--blue);min-width:33px}
+#chances .rate-note{font-size:15px;max-width:none;margin:16px 0 0}
+@media(max-width:940px){.rate-grid{grid-template-columns:1fr}.rate-grid svg{max-width:600px;margin:auto}}
+@media(max-width:560px){#chances .rate-controls,.rate-grid>div{padding:10px}.rate-slider input{flex-basis:100%!important}.rate-slider{justify-content:space-between}#chances table{font-size:13px}.swatch{width:14px;margin-right:4px}#chances dl{gap:9px 18px}}
+</style><link rel="stylesheet" href="../frame.css"></head><body>
+<header><small>Fractus &nbsp; / &nbsp; Light and matter</small><a href="#chances">Compare pair rates ↓</a><a href="../../../../light.html">Light chapter</a></header>
+<h1>When two light waves meet</h1>
+<p id="guide">Follow the electric and magnetic fields as two light waves approach one another.</p>
+<nav aria-label="Choose a geometry" id="mode"><button aria-pressed="true">Watch the rotation</button><button aria-pressed="false">1 · Perpendicular fields</button><button aria-pressed="false">2 · Circular polarization</button><button aria-pressed="false">3 · Perpendicular paths</button><button aria-pressed="false">4 · From waves to a pair</button><button aria-pressed="false">5 · Pair with rotation</button><button aria-pressed="false">6 · Keep 90° apart</button><button aria-pressed="false">7 · Two rotations, one wave</button></nav>
+<figure>
+<div role="group" id="layers" aria-label="Visible fields">
+<label><input id="electric" type="checkbox" role="switch" checked>Electric field</label>
+<label><input id="magnetic" type="checkbox" role="switch" checked>Magnetic field</label>
+<span id="layerNote" aria-live="polite">Showing E and cB</span></div>
+<div id="mix" role="group" aria-label="Circular component amplitudes" hidden>
+<div><label><input id="cw" type="checkbox" checked>Clockwise</label><input id="cwLevel" type="range" min="0" max="100" value="100" aria-label="Clockwise amplitude"><output id="cwValue" for="cwLevel">100%</output></div>
+<div><label><input id="ccw" type="checkbox" checked>Counterclockwise</label><input id="ccwLevel" type="range" min="0" max="100" value="100" aria-label="Counterclockwise amplitude"><output id="ccwValue" for="ccwLevel">100%</output></div>
+<button id="balance">Restore equal</button></div>
+<p id="scope">Classical wave diagram</p><canvas id="plot" width="1800" height="900" role="img" aria-label="Electric and magnetic fields in two colliding light waves">Enable JavaScript for the wave drawings.</canvas>
+<div class="controls">
+<button id="play">Play</button><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="0.5">½×</option><option value="0.25">¼×</option></select><input id="seek" aria-label="Time before centers meet" type="range" min="0" max="120" value="0"><output id="phase">−15.51 zs</output>
+<button data-frame="0">Approach</button><button data-frame="60">Overlap</button><button data-frame="120">Meet</button>
+</div></figure>
+<p id="info" aria-live="polite"></p>
+<section><div><h2>One cycle in the animations</h2>
+<p>Each photon has a nominal energy of 800 keV. Its frequency is <b>1.934 × 10²⁰ Hz</b>. In one cycle light travels <b>1.550 picometers</b> in 5.17 zeptoseconds (zs). One zeptosecond is 10⁻²¹ seconds. The rotation view and Scene 7 stretch one turn to three seconds. The packet views stretch three turns to five seconds.</p></div>
+<div><h2 id="question">Can a pair form?</h2>
+<p id="threshold"></p>
+<p><a href="#chances">Compare polarization and frequency</a> · <a href="../index.html">Change crossing angle</a></p></div></section>
+<article id="chances" aria-labelledby="rateTitle">
+<small>Two photons &nbsp; / &nbsp; Equal energy &nbsp; / &nbsp; Head-on</small>
+<h2 id="rateTitle">When is a pair more likely?</h2>
+<p><strong>Polarization matters most just above the threshold.</strong> At 520 keV per photon, leading-order QED gives about 22 times the cross section for equal helicities (Scene 5) as for opposite helicities (Scene 6). At 800 keV the advantage falls to about 40%, even as the cross section for equal helicities grows. Try both energies below.</p>
+<p>Energy rises in direct proportion to frequency, <b>E = hν</b>. Each head-on photon needs about <strong>511 keV</strong> (1.236 × 10²⁰ Hz) to make a free pair possible. The energy slider changes this comparison only. The wave animations stay at 800 keV.</p>
+<div class="rate-controls">
+<div class="rate-slider"><label for="rateEnergy">Energy per photon</label>
+<input type="range" id="rateEnergy" min="450" max="1600" step="1" value="800">
+<output id="energyKeV" for="rateEnergy">800 keV</output></div>
+<div class="rate-presets" id="ratePresets" role="group" aria-label="Energy presets in keV per photon">
+<button value="500">500 · Below threshold</button><button value="520">520 · Just above</button><button value="600">600</button><button value="717">717 · Peak average</button><button value="800">800 · Guide</button><button value="997">997 · Crossover</button><button value="1500">1,500</button>
+</div>
+<dl>
+<div><dt>Frequency per photon</dt><dd id="energyHz"></dd></div>
+<div><dt>Combined energy relative to threshold</dt><dd id="energyBudget"></dd></div>
+<div><dt><span class="swatch curve2"></span>Unpolarized cross section</dt><dd id="unpolarized"></dd></div>
+</dl>
+<p id="rateSummary" aria-live="polite"></p>
+</div>
+<p class="rate-note">The white line marks your energy. Higher curves mean more pairs at the same photon flux and beam overlap. Cross section measures the effective area for the reaction in millibarns (mb). A value of 1× matches the unpolarized rate at that energy.</p>
+<div class="rate-grid">
+<div>
+<h3>Circular polarization</h3>
+<p class="result" id="circularResult"></p>
+<svg id="circularChart" viewBox="0 0 516 265" role="img" aria-label="Equal helicities lead near threshold. Opposite helicities lead above about 997 keV."></svg>
+<table aria-label="Rates by photon helicity"><thead><tr><th>Incident photons</th><th>mb</th><th>vs. average</th></tr></thead><tbody id="circularRows"></tbody></table>
+<p>Helicity describes spin along each photon’s own direction of travel. In <strong>Scene 5</strong>, you see opposite rotations from one viewpoint. The beams travel in opposite directions, so equal helicities give zero total spin projection along the beam.</p>
+<p>In <strong>Scene 6</strong>, the spins add to 2ℏ in magnitude. The pair’s spins can supply at most ℏ, so its relative motion must carry the rest. This suppresses pair creation near threshold, when little kinetic energy is available.</p>
+</div>
+<div>
+<h3>Linear polarization</h3>
+<p class="result" id="linearResult"></p>
+<svg id="linearChart" viewBox="0 0 516 265" role="img" aria-label="Perpendicular linear polarization gives a higher rate than parallel axes. Their advantage decreases with energy."></svg>
+<table aria-label="Rates by linear polarization"><thead><tr><th>Electric field axes</th><th>mb</th><th>vs. average</th></tr></thead><tbody id="linearRows"></tbody></table>
+<div class="angle-slider"><label for="linearAngle">Axis angle</label><input id="linearAngle" type="range" min="0" max="90" value="90"><output id="linearDegrees" for="linearAngle"></output><output id="linearRate" for="linearAngle rateEnergy"></output></div>
+<p>Rotate one polarization axis while the beams stay head-on. Parallel axes give the lowest linear rate. At 45° the rate equals the unpolarized average. At 90° it reaches the perpendicular rate in <strong>Scene 1</strong>.</p>
+<p>The distinction is between fixed axes and rotating arrows. Keeping the arrows 90° apart in Scene 6 does not give the same result as the fixed perpendicular axes in Scene 1. Scene 7 shows two components of a single beam.</p>
+</div>
+</div>
+<details><summary>How these estimates work</summary>
+<p>These are leading-order QED cross sections for free electron–positron production, summed over outgoing directions and spins. The dotted curve is the unpolarized average. Ratios are undefined below threshold. Absolute probabilities for a particular experiment also depend on how many photons meet, where and for how long. Very close to threshold, interactions between the outgoing charges can change the estimates.</p>
+<p>The post-contact shapes in Scenes 4–6 are conjectural. The rates use the incoming polarizations alone at the selected energy. See the <a href="https://arxiv.org/pdf/1409.1674#page=3">linear cross sections</a>, <a href="https://arxiv.org/pdf/1008.1088#page=3">helicity difference, Eq. 16</a>, <a href="https://physics.nist.gov/cuu/Constants/Table/allascii.txt">NIST constants</a> and the assumptions above.</p>
+</details>
+</article>
+<h2>Compare three moments</h2>
+<div id="stills" aria-label="Download a still with the selected fields"></div>
+<p>These are field diagrams of idealized wave packets with a chosen relative phase. The incoming magnetic arrows show cB so the two fields can share a scale. The field switches change the display only. The Scene 7 rotation controls change the sum. The carrier frequency sets the quoted energy. Short packets have a frequency spread. The packets exaggerate field amplitude. Scenes 1–3 stop when the centers meet. The rotation view isolates a single cycle at the meeting point.</p>
+<p><strong>What rotates?</strong> A circularly polarized wave’s fields turn at a fixed point. Equal left and right circular components traveling together with a fixed phase relationship give a linearly polarized wave. Its field swings along a line. A single photon has measurable polarization, but the animation’s clock position belongs to the classical drawing.</p>
+<p>Light can also pass through light. Scenes 4–6 extend the linear and circular views with a conjecture about how a pair might form. The contraction, separation and field shapes illustrate that idea. Quantum electrodynamics does not predict this sequence of shapes.</p>
+<a id="download" href="#" download="wave.png">Save this frame</a>
+<script src="fields.js"></script>
+<script src="guide.js"></script>
+<script src="rates.js"></script><script src="../frame.js"></script></body></html>

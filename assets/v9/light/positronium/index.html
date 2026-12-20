@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-lab="positronium">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two readings, three rays · Fractus</title>
+<style>
+:root{color-scheme:dark;background:#091420;color:#fbf7eb;font:16px/1.55 system-ui,sans-serif;--mint:#78ead7;--dim:#bfd1e0;--gold:#ffcb72;--line:#2a4357}
+*{box-sizing:border-box}body{max-width:1060px;margin:auto;padding:clamp(14px,3vw,32px);font-variant-numeric:tabular-nums}
+h1,h2{font:normal clamp(27px,4.5vw,43px)/1.14 Georgia,serif;margin:.42em 0}h3{font:600 16px system-ui;margin:0}p{max-width:70ch;color:var(--dim);margin:8px 0 15px}
+a,summary,output,small{color:var(--mint)}summary{cursor:pointer}small{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:650}
+button{border:1px solid #446077;background:#112437;color:inherit;padding:8px 13px;min-height:42px;cursor:pointer;font:500 15px system-ui;border-radius:7px}
+button[aria-pressed=true],button:hover{background:var(--mint);border-color:var(--mint);color:#061c22}button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.controls,label{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 15px}
+label{font-weight:600;justify-content:space-between}input{flex:1;accent-color:var(--gold);min-width:96px;width:100%;cursor:pointer}output{min-width:3ch;text-align:right}
+.flow{display:grid;grid-template-columns:1fr 1.6fr;align-items:center;gap:4%}
+svg{display:block;width:100%;max-width:280px;margin:auto}
+.bar{background:#324b67;height:14px;border-radius:5px;margin:8px 0}.bar span{display:block;background:var(--mint);height:100%;border-radius:inherit}
+.result{font-size:16px;display:flex;justify-content:space-between;gap:8px;margin:0 0 20px;color:var(--dim);flex-wrap:wrap}strong{color:var(--mint)}
+[hidden]{display:none!important}#lives{padding:14px 18px;background:#122639;border-left:3px solid var(--gold);margin-top:12px}
+section+section,footer{margin-top:25px;padding-top:18px;border-top:1px solid var(--line)}
+.events{display:grid;grid-template-columns:repeat(2,1fr);text-align:center;background:#101f30;border-radius:10px;gap:8px;padding:14px}
+.events svg{max-width:330px}figure{margin:0}#energies{display:flex;justify-content:center;gap:10px 20px;flex-wrap:wrap;font-weight:600;margin:14px auto}
+video{display:block;width:100%;margin:16px auto 0}
+@media(max-width:530px){.flow{grid-template-columns:1fr;gap:6px}svg{max-width:175px}.events{padding:10px 4px}.events h3{font-size:14px}.result{font-size:14px}}
+.embedded #triangle,.embedded.triangle #axis{display:none}
+.embedded.triangle #triangle{display:block;border:none;padding-top:0;margin-top:0}
+</style>
+<script>if(window!==parent)document.documentElement.classList.add('embedded',location.hash==='#triangle'?'triangle':'axis')</script>
+<link rel="stylesheet" href="../frame.css">
+</head>
+<body>
+<header><a href="../../../../light.html">Fractus · What's the Matter with Light?</a></header>
+<section id="axis">
+<small>Positronium · Spin predictions</small>
+<h1>When do both readings agree?</h1>
+<p>Use a fresh pair for every test. Keep each state fixed. Turn both measuring devices together, starting from vertical.</p>
+<div class="flow">
+<svg viewBox="-120 -120 240 240" role="img" aria-label="Common measurement axis">
+<circle r="103" stroke="#466481" fill="#101f30" stroke-width="2"/>
+<path d="M0 -100V100 M-100 0H100 M-70 70L70 -70" stroke="#466481" stroke-dasharray="4 3"/>
+<g id="dial" fill="#ffcb72"><path d="M0 -103V103" stroke="#ffcb72" stroke-width="5"/><circle r="8" cy="-103"/><circle r="8" cy="103"/><circle r="7" fill="#fff"/></g>
+</svg>
+<div>
+<h3>Singlet · Spin 0</h3>
+<div class="bar"></div><div class="result"><strong>0% match</strong>100% opposite</div>
+<h3>Triplet · Spin 1, vertical projection 0</h3>
+<div class="bar"><span id="matches"></span></div><div class="result" aria-live="polite"><strong id="agree"></strong><span id="opposite"></span></div>
+<label for="angle">Axis tilt <input type="range" id="angle" min="0" max="90" value="0"><output id="read" for="angle">0°</output></label>
+<div class="controls" id="angles"><button value="0">Vertical</button><button value="45">45°</button><button value="90">Sideways</button></div>
+</div>
+</div>
+<button id="reveal" aria-controls="lives" aria-expanded="false">Reveal the lifetimes</button>
+<div id="lives" hidden><strong>Singlet</strong> · about 0.125 ns · usually two photons<br>
+<strong>Triplet</strong> · about 142 ns · usually three photons
+<p>These are <a href="https://arxiv.org/pdf/1204.1129#page=1">ground-state mean lifetimes in vacuum</a>. The dial predicts ideal spin measurements. The lifetimes come from separate experiments on undisturbed atoms.</p></div>
+</section>
+<section id="triangle">
+<small>Triplet decay · Examples at rest</small>
+<h2>Where does the third photon fit?</h2>
+<p>Pick an event. Arrow length gives energy. Move the same three momentum arrows tip to tail and they close. Now hide the gold one.</p>
+<div class="controls" id="choices"><button value="0">Equal</button><button value="1">Unequal</button><button value="2">Nearly back to back · 175°</button></div>
+<div class="events">
+<figure><h3>From the atom</h3><svg viewBox="-150 -150 300 300" id="rays" role="img" aria-label="Momentum arrows with a shared origin"></svg></figure>
+<figure><h3>Tip to tail</h3><svg viewBox="-150 -150 300 300" id="sum" role="img" aria-label="The momentum triangle"></svg></figure>
+</div>
+<div id="energies" aria-live="polite"></div>
+<button id="hide" aria-pressed="false">Hide gold photon</button>
+<p id="note"></p>
+<p>Each choice represents a different possible event. The atom starts at rest with about 1,022 keV of energy. We use its ground-state binding energy of about 6.8 eV and neglect the much smaller spin splitting. These shapes show what fits. <a href="https://doi.org/10.1103/PhysRev.75.1696">Ore and Powell</a> calculated how often different energies occur.</p>
+<details><summary>Watch two photons beside three · 18 seconds</summary>
+<video playsinline controls preload="none" src="photons.mp4" width="1200" height="680" aria-label="At rest, two opposite photons have equal energies. Three photons share the energy in different ways, with a closed triangle of momenta."></video></details>
+</section>
+<footer><a href="../spin-lab.html">Explore the spin amplitudes and a microwave drive</a></footer>
+<script src="pair.js"></script>
+<script src="../frame.js"></script>
+</body>
+</html>

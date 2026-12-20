@@ -31,6 +31,10 @@ Fractus-II draws throughout on established physics. Every established result, th
 
 ## How this work was written
 
+For the Version 9 working draft, Ridley DiSiena set the direction and chose which questions to pursue. Further proposals emerged in dialogue. Codex suggested questions, chose specific trial models, searched the literature, worked through calculations, wrote code, built illustrations and drafted prose for author review. Related earlier work is credited in the text. No priority is claimed for a mechanism of the electron.
+
+**Version 8**
+
 The ideas in Fractus-II began as the author's own thought experiments. They were developed in writing through extended dialogue with Claude, an AI model made by Anthropic, used as reviewer, technical translator, and co-editor, and with OpenAI's GPT models through Codex, used for calculations and checks that ruled out, constrained, and shaped candidate readings. Final editing and proofreading drew on both. The conceptual proposals originate with the author. The AI tools helped name, test, and articulate them.
 
 ## Terms of use

@@ -1,3 +1,17 @@
+# Fractus-II Version 9 · Working draft
+
+20 December 2026 · For review
+
+- [What’s new in Version 9](whats-new.html) and five new [guided tour stops](tour.html) join the original four. The [Version 8 change page](changes.html) stays available.
+- Revised spin, neutrino, muon and generation passages ask what continues through a transformation. The interlocking well remains an open conjecture.
+- [Positronium](light-atom.html) compares two imagined motions with a sampled 1s cloud and a separate relative-orientation study. [Watch the film](assets/v9/light/orientation/states.mp4).
+- A paginated reader with chapter and subsection links, embedded figures and compatibility links for the Version 8 manuscript.
+- [What’s the Matter with Light?](light.html) follows pair creation, persistence, the two positronium channels and the microwave transition. [Appendix L](light-notes.html) compares the mathematical assumptions and precedents.
+- [Thin and rich](read-thin-and-rich.html) now includes excited and molecular positronium. The spin, light and recoil discussions distinguish the predictions from their geometric interpretation.
+- New studies cover force selection, shared charge, the muon and W, neutrino mixing, field persistence and the difference between extent and winding. [Open questions](open-questions.html) follows D.49.
+
+The published PDF, release checksums and archival metadata remain at Version 8.
+
 # Fractus-II Version 8
 
 Prepared 6 December 2026 for local release review.

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script defer src="../embed.js"></script>
+<title>One charge, three depths? · Faber’s radial profiles · Version 9 draft</title>
+<link rel="stylesheet" href="review.css">
+<script defer src="fields.js"></script>
+<script defer src="review.js"></script>
+<main>
+<nav><span>Fractus II &nbsp; / &nbsp; Version 9 draft</span></nav>
+<header><div class="eyebrow">The persistence test &nbsp; · &nbsp; Faber’s radial profiles</div>
+<h1>One charge, three depths?</h1>
+<p>At power three all three energies agree at the published precision. The three fields have different bulk windings. With the same angular map, winding 3 carries the opposite charge under the surface convention used here.</p></header>
+<div class="bar">
+<div class="choices" aria-label="Radial winding" role="group"><button data-n="1">Winding 1</button><button data-n="3">Winding 3</button><button data-n="5">Winding 5</button></div>
+<label class="toggle"><input type="checkbox" id="reverse"> Reverse angular map</label>
+</div>
+<div class="lab">
+<section class="ball">
+<div class="heading"><h2>Inside the field</h2><button id="reset">Reset view</button></div>
+<canvas id="sphere" tabindex="0" aria-label="Spherical cutaway. Rotate by dragging or with arrow keys."></canvas>
+<div class="legend"><span class="neg">Inward</span><span>Zero</span><span class="pos">Outward</span></div>
+<p class="small">Drag to rotate. Color shows the signed radial component of the internal vector, s sin α. The cut stops at 6 r₀.</p>
+<div class="metrics" aria-live="polite"><div>Bulk winding<b id="bulk"></b></div><div>Degree Z<b id="degree"></b></div><div>Charge at ∞<b id="charge"></b></div></div>
+</section>
+<section class="plots">
+<div class="heading"><label for="radius">Radius &nbsp; ρ = r/r₀</label><output id="rho"></output></div>
+<input type="range" min="0" max="6" step=".0001" id="radius" value="2">
+<div class="caption">Unwrapped angle <b id="angle"></b></div>
+<svg id="alpha" role="img" aria-label="Unwrapped angle in units of pi"></svg>
+<div class="caption">Energy per unit ρ <b id="density"></b></div>
+<svg id="energy" role="img" aria-label="Radial, tangential and potential energy per radius"></svg>
+<div id="keys"><span id="rad"></span><span id="tan"></span><span id="pot"></span></div>
+<div class="caption">Energy inside radius <b id="acc"></b></div>
+<svg id="total" role="img" aria-label="Accumulated energy"></svg>
+<div id="joins"></div>
+</section>
+</div>
+<p id="insight" aria-live="polite"></p>
+<section class="summary">
+<div class="eyebrow">Same potential &nbsp; · &nbsp; m = 3</div>
+<h2>Which numbers agree?</h2>
+<p>Ratios use the exact winding 1 energy, π/4. The table keeps the original outward angular map for every row. The switch above changes only the selected field.</p>
+<div class="scroll"><table><thead><tr><th>Winding</th><th>Computed</th><th>Faber (47)</th><th>Difference</th><th>Charge</th><th>At the crossings</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p>Winding 1 is smooth. In windings 3 and 5, cos α turns sharply at ±1. The angle stays continuous there, but its slope diverges. The energy remains finite. These two results reproduce the numbers as weak radial profiles. They do not establish smooth stationary fields or stability.</p>
+<details><summary>How the surface sign and the bulk count differ</summary>
+<p>Write the field as (cos α, s r̂ sin α), with s = +1 before reversal. Follow the vector to infinity. At π/2, 3π/2 and 5π/2 it points out, in and out. Its normalized direction covers the sphere with degree Z = +1, −1 and +1. The charge is −Z e₀ and the electric flux is −Z e₀/ε₀. The radial energy contains a fourth power of the sine, so its sign information is gone.</p>
+<p>Reversing winding 3 makes all three charges negative. The signed bulk counts then read +1, −3 and +5 in hemisphere units. A smooth deformation preserving the boundary and bulk topology cannot join them. A fixed-sector test would need to keep the same boundary map, orientation convention, signed charge and bulk count.</p></details>
+<details><summary>Numerical checks and source equations</summary>
+<p>The solver integrates to ρ = 64 and continues the decaying tail. The charts show the core on a shared radius axis, with vertical scales adjusted for each winding. Energy is in α<sub>f</sub> ℏ c/r₀. At winding 1 the tangential and potential curves coincide to plotting accuracy. The computed total differs from π/4 by less than one part in ten million. Halving the final mesh changes the higher ratios by less than 0.000023.</p>
+<p>See <a href="https://arxiv.org/pdf/hep-th/9910221v4">Faber, equations 27–28, 36, 41–48, 95–101 and Figure 1</a> and <a href="https://arxiv.org/pdf/hep-th/0207167v4">Faber and Kobushkin, equations 40–43</a>. Faber also explored other powers in Figure 2. Our calculation stays at power three. We project onto the actual equatorial vector. The coefficient along the original radial basis in (36) alone cannot distinguish the signs.</p>
+</details>
+</section>
+</main>
+</html>

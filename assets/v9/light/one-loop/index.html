@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-lab="one-loop">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One loop, two crossings · Fractus</title>
+<link rel="stylesheet" href="loop.css">
+<link rel="stylesheet" href="../frame.css"></head>
+<body>
+<header>
+<a class="brand" href="../../../../light.html"><svg viewBox="0 0 50 36" aria-hidden="true"><ellipse cx="25" cy="18" rx="20" ry="13" stroke="#7fe4ff" stroke-width="1.8" transform="rotate(-19 25 18)"/><path d="M1 18H49" stroke="#92a9cc"/><circle cx="6" cy="18" r="3" fill="#ffb663"/><circle cx="44" cy="18" r="3" fill="#54e6ff"/></svg> Fractus <span>/</span> Light &amp; matter</a>
+<div><a href="../turns/index.html#interference">Earlier interference</a></div>
+</header>
+<main>
+<section id="theatre" aria-label="One loop, two crossings">
+<nav id="chapters" aria-label="Chapters"></nav>
+<div class="stage">
+<div class="volume">
+<div class="heading"><div><span id="type" class="eyebrow"></span><h1 id="title">One loop, two crossings</h1></div><button id="home" title="Reset camera angle and magnification">Reset view</button></div>
+<div class="drawing"><canvas width="842" height="600" id="world" tabindex="0" aria-label="Drag to rotate the geometry. Use arrow keys to rotate from the keyboard."></canvas>
+<span class="tag" id="topology"></span><span class="drag">⤢ &nbsp; Drag to rotate</span></div>
+</div>
+<div class="slice">
+<div class="heading"><div><span class="eyebrow">View in the plane</span><h2 id="count">Two crossings</h2></div><output id="coord"></output></div>
+<canvas width="598" height="600" id="plane" aria-label="Field within the observation plane and signed readings"></canvas>
+</div>
+</div>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+<div class="player">
+<button id="play" class="hot">▶ Play</button>
+<button id="reverse" aria-pressed="false" title="Reverse the direction of playback">↶ Reverse</button>
+<input id="progress" type="range" min="0" max="10000" value="0" aria-label="Time in this chapter">
+<output id="time" for="progress"></output>
+<select id="speed" aria-label="Playback speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option></select>
+<select id="ending" aria-label="When playback ends"><option value="all">Play all</option><option value="loop">Loop scene</option><option value="stop">Play once</option></select>
+<button id="expand" aria-label="Full screen" title="Full screen">⛶</button>
+</div>
+<div class="stops" id="stops" aria-label="Pause at a named moment"></div>
+<div class="stops" id="compare" hidden><span>Compare slices</span><button id="front">Front · 0°</button><button id="tilt">Nearby · 10°</button><button id="back">Far side · 180°</button><label>Midpoint change from front <output id="difference"></output></label></div>
+<div class="caption"><strong id="message"></strong><span id="explanation"></span></div>
+<div class="controls">
+<label><span id="axis">Time slice</span><input id="slice" type="range" min="-1000" max="1000"><output for="slice" id="position"></output></label>
+<label id="variation"><span>Variation b</span><input id="b" type="range" min="48" max="113" value="113"><output for="b" id="bVal"></output></label>
+<label><span>Julia layer</span><input id="julia" type="range" min="0" max="100" value="59"><output for="julia" id="juliaVal"></output></label>
+<label id="rotation"><span>Turn arrows</span><input id="turn" type="range" min="0" max="90" value="0"><output for="turn" id="turnVal"></output></label>
+<label><span>Zoom</span><input id="zoom" type="range" min="55" max="210" value="100"><output for="zoom" id="zoomVal"></output></label>
+</div>
+<div class="switches">
+<label><input type="checkbox" checked id="threads">Spectral threads</label>
+<label><input type="checkbox" checked id="grid">Guide frame</label>
+<label><input type="checkbox" id="arrows">Phase arrows</label>
+<button id="orbit" aria-pressed="false">Orbit camera</button>
+<button id="reset">Reset scene</button>
+</div>
+</section>
+<section class="essay">
+<div><span class="eyebrow">What to watch</span><h2 id="look"></h2><p id="tip"></p></div>
+<div><span class="eyebrow">What the cut can tell us</span><h2 id="ask"></h2><p id="why"></p></div>
+</section>
+<section class="films">
+<h2>Replay a chapter</h2>
+<p>Each picture starts an animation. You can also <a id="save" href="#" download="crossings.png">save the current view as a still</a>.</p>
+<div id="gallery"></div>
+</section>
+<details id="math"><summary>How the curve, the colors and the arrows are calculated</summary>
+<div>
+<h3>1 &nbsp; The time stack</h3>
+<p>The moving plane is a frame of the <a href="../turns/index.html#interference">earlier scalar interference model</a>. Each point has a complex field value ψ. Follow the points where both parts vanish. In arbitrary units,</p>
+<pre>ψ(x,y,t) = 2 sech(0.75) − sech(x−t) − sech(x+t) + 0.58 i y.</pre>
+<p>Here sech is the reciprocal of the hyperbolic cosine. Each pulse solves the scalar wave equation. At a zero, y = 0. A pair appears at t = −0.75, reaches x = ±0.75 at t = 0 and meets again at t = 0.75. The white curve is the set of zeros across time. Its moving highlights trace an orientation. They do not trace the motion of a particle. The colored threads around it make the shape easier to see.</p>
+<h3>2 &nbsp; A periodic direction</h3>
+<p>Start a new geometric model. Replace t in that formula by b sin(θ/2), with θ an angle around the ring. Since the field is even in its last argument, the two ends agree smoothly. This is a proposed spatial arrangement. We have given it no time evolution. Each observing plane is a radial half-plane at one angle. Its outward coordinate is x and its vertical coordinate is y. The viewer on the right sees x increasing to the right even if the camera on the left is turned upside down.</p>
+<h3>3 &nbsp; An invisible change</h3>
+<p>At the front, θ = 0, so the field is exactly independent of b. At the far side, θ = π, its last argument is b. For b above 0.75 there is a gap with no zeros. At 0.75 the branches touch across the gap. Below 0.75 each branch closes around the whole circle. The two loops then wind around the extra direction in opposite senses. This is a comparison of static shapes. Persistence in time would require dynamics.</p>
+<p><b>A nearby slice gives a clue.</b> Compare the real part of the field at x = y = 0 to its value on the front plane. Its change is 2[1 − sech(b sin(θ/2))]. For a small angle in radians this starts as b²θ²/4. At 10° the default single loop changes by 0.009660 and the two-loop case by 0.001749. This test distinguishes these particular fields because we chose how they vary around the circle. It cannot determine arbitrary hidden connections.</p>
+<p>Hue follows the phase. The optional Julia layer uses w₀ = 1.6 ψ and w → w² + i. The viewer estimates how close this starting point is to the fractal boundary. This adds detail without altering the zeros. At full layer strength some of the phase color remains for orientation. Changing the strength cannot create another crossing.</p>
+<h3>4 &nbsp; A flux test in two dimensions</h3>
+<p>Walk counterclockwise along each dotted circle. The total change in phase divided by 2π gives the signed winding. The initial arrows are the gradient of phase. For these circles the net flux is zero by reflection in y. Rotating all the arrows clockwise by α gives circulation ±cos α and outward flux ±sin α after division by 2π. The readouts sum the phase changes along each circle and apply that rotation. At contact the phase fails at the zero, but a circle enclosing the contact has zero total winding.</p>
+<p>The imposed quarter-turn creates a planar source and sink. It supplies no three-dimensional electric charge, spin ½ or stability law. The electron and positron are charged excitations in quantum electrodynamics. This geometric experiment asks what else an observer could infer from two signs alone.</p>
+</div></details>
+<footer><a href="../storyboard/index.html#6">The missing transition</a><a href="../turns/index.html#flux">Earlier flux experiment</a><a href="../../../../light.html">Light chapter</a></footer>
+</main>
+<script src="../waves/fields.js"></script><script src="../turns/light.js"></script>
+<script src="model.js"></script><script src="prism.js"></script><script src="titles.js"></script><script src="viewer.js"></script>
+<script src="../frame.js"></script></body></html>
