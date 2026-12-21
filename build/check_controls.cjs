@@ -62,8 +62,19 @@ for (const matches of [false,true]){
   doc.querySelectorAll=()=>[frame];
   doc.getElementById=()=>note;
   wide.matches=matches;
-  vm.runInNewContext(source('reader.js'),{window,document:doc,matchMedia:()=>wide,location});
+  vm.runInNewContext(source('reader.js'),{window,document:doc,matchMedia:query=>{
+    assert.equal(query,'(min-width:1100px)');
+    return wide;
+  },location});
   assert.equal(toc.open,matches);assert.equal(note.open,true);
+  toc.contains=()=>true;
+  toc.open=true;
+  menu.scrollTop=0;
+  menu.querySelector=()=>({getBoundingClientRect:()=>({top:800})});
+  toc.listeners.toggle();
+  assert.equal(menu.scrollTop,370);
+  doc.listeners.click({target:{closest:()=>true}});
+  assert.equal(toc.open,matches);
   const receive=window.listeners.message;
   receive({data:{fractusHeight:723},source:{}});
   assert.equal(frame.style.height,undefined);

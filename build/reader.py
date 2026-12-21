@@ -1,7 +1,7 @@
 """Build the local Version 9 draft with Python 3 and Pandoc 3. No remote APIs."""
 from pathlib import Path
 import html, json, re, subprocess
-from collections import Counter
+from string import Template
 root = Path(__file__).resolve().parents[1]
 assets = root / 'assets/v9'
 plates = json.loads((root/'build/plates.json').read_text())
@@ -80,12 +80,17 @@ def convert():
 def plate(m):
     url,title=m.groups()
     label=esc(plain(title))
-    return (f'<figure class="experiment"><figcaption><span>{title}</span><a href="{url}" target="_blank" rel="noopener">Open separately ↗</a></figcaption>'
+    return (f'<figure class="experiment"><figcaption><span class="byline">{title}</span><a href="{url}" target="_blank" rel="noopener">Open separately ↗</a></figcaption>'
             f'<iframe title="{label}" src="{url}" loading="lazy" allowfullscreen></iframe></figure>')
 
 def paginate(s):
     s=re.sub(r'<p><a href="(assets/v9/[^"]+)">(Try [^<]+)</a></p>',plate,s)
-    s=s[s.index('<h2 id="preface">'):]
+    title,s=s.split('<hr />',1)
+    title=title.replace('<blockquote>', '''<p class="title-by"><a href="whats-new.html">What’s new in Version 9</a> · <a href="tour.html">Start the Guided Tour</a> · <a href="changes.html">Changes in Version 8</a></p>
+<blockquote>''')
+    title+='''<p class="title-by">Licensed <a href="https://github.com/RidleyDiSiena/fractus-ii/blob/main/LICENSE">CC BY-NC 4.0</a>. See the <a href="NOTICE.html">Notice of Authorship</a>. <a href="fractus-ii.pdf">Download the Version 8 PDF</a>.</p>
+<hr />
+'''
     # Separate the substantive inserts from surrounding text. K is one section.
     marks=list(re.finditer(r'^<section [^>]*draft-insert[^>]*>|^<h[23] [^>]*id="[^"]+"[^>]*>.*?</h[23]>',s,re.M))
     starts=[]
@@ -102,10 +107,7 @@ def paginate(s):
         slug=slug[1]
         page='index' if slug=='preface' else (slug if slug=='light' or slug.startswith('light-') or slug=='open-questions' else 'read-'+slug)
         if slug=='preface':
-            body=body.replace('<h2 id="preface">Preface</h2>', '''<div id="preface" class="cover"><span class="micro" id="fractus-ii">Ridley DiSiena · Fractus-II</span>
-            <h1 id="one-shape-folded-at-every-depth">One Shape, Folded<br>at Every Depth</h1>
-            <p>A thought experiment on how a single folded geometry might give rise to forces, matter, spin, light, gravity, and the dark universe</p>
-            <div class="read-next"><a class="start" href="read-a-shape-instead-of-a-stage.html">Begin the essay <b>→</b></a><a href="whats-new.html">What’s new in Version 9</a><a href="tour.html">Guided tour</a><a href="changes.html">Changes in Version 8</a></div></div>''')
+            body=title+body
             body=body.replace('<p id="how-written">','<details class="evidence" id="how-written"><summary>How much of this am I making up?</summary><p>').replace('<p><strong>How much of this am I making up?</strong> ','<p>')
             body=body.replace('<p>One habit of this document','</details><p>One habit of this document')
             name='One Shape, Folded at Every Depth'
@@ -122,20 +124,31 @@ def paginate(s):
         story.append(dict(slug=slug,file=page+'.html',name=name,body=body,main=heading[1]=='2'))
     return story
 
-def menu(story,cur):
-    parts=[]
-    for j,item in enumerate(story):
-        if item['main']:
-            if j:parts.append('</div></details>')
-            selected=item['group']==cur['group']
-            parts.append('<details'+(' open' if selected else '')+'><summary>'+esc(item['name'])+'</summary><div>')
-        aria=' aria-current="page"' if item==cur else ''
-        label='Opening' if item['main'] else item['name']
-        parts.append(f'<a{aria} href="{item["file"]}">{esc(label)}</a>')
+template=Template((root/'build/reader.html').read_text())
+
+def menu(story,current):
+    # The original rail is a flat, scrollable list. Indent the individual leaves.
+    links=[]
+    def entry(file,label,sub=False):
+        classes=['draft-toc'] if sub else []
+        if file==current:classes.append('here')
+        attrs=' class="'+' '.join(classes)+'"' if classes else ''
+        if file==current:attrs+=' aria-current="page"'
+        links.append(f'            <li><a{attrs} href="{file}">{esc(label)}</a></li>')
+    entry('whats-new.html','What’s new in Version 9')
+    for item in story:
+        entry(item['file'],'Preface' if item['slug']=='preface' else item['name'],not item['main'])
         for anchor,label in re.findall(r'<h[34][^>]* id="([^"]+)"[^>]*>([^<]+)</h[34]>',item['body']):
-            if anchor not in ('node-title','top-fold','direct-mirror'):
-                parts.append(f'<a class="sub" href="{item["file"]}#{anchor}">{label}</a>')
-    return ''.join(parts)+'</div></details>'
+            if anchor not in ('one-shape-folded-at-every-depth','node-title','top-fold','direct-mirror'):
+                entry(item['file']+'#'+anchor,html.unescape(label),True)
+    return '\n'.join(links)
+
+def turn(previous,following,back='← Previous',ahead='Next →'):
+    def link(item,label,color):
+        if not item:return '<span></span>'
+        return f'<a href="{item["file"]}"><span class="pill {color}">{label}</span>{esc(item["name"])}</a>'
+    return ('<nav class="turn" aria-label="Turn the page">'+link(previous,back,'p-blue')+
+            link(following,ahead,'p-cyan')+'</nav>')
 
 def render(story):
     owners={}
@@ -156,6 +169,7 @@ def render(story):
 followLegacyLink();
 addEventListener('hashchange',followLegacyLink);
 ''')
+    chapter=0  # The preface starts the five-color sequence.
     for i,item in enumerate(story):
         file=item['file']
         def rel(m):
@@ -164,19 +178,15 @@ addEventListener('hashchange',followLegacyLink);
             return 'href="'+('' if target==file else target)+'#'+key+'"'
         body=re.sub(r'href="(?:index.html)?#([^"]+)"',rel,item['body'])
         parent=story[item['group']]
-        def step(k,word):
-            if not 0<=k<len(story):return '<span></span>'
-            return f'<a href="{story[k]["file"]}"><small>{word}</small>{esc(story[k]["name"])}</a>'
         linkstyle='<link rel="stylesheet" href="assets/css/fractal-3d.css">' if 'fractal-lab' in body else ''
         scripts=[]
         for marker,js in [('id="node-plot"','reactor-node'),('data-cone=','visual-round'),('data-pole-plot','charged-threshold'),
                           ('id="neutral-still"','fourth-neutral'),('fractal-lab','fractal-3d/julia-orbit-data'),('fractal-lab','fractal-3d')]:
             if marker in body:scripts.append(js)
         if not i:scripts.append('v9/routes')
-        scripts.append('v9/reader')
         js=''.join(f'<script defer src="assets/{name}.js"></script>' for name in scripts)
         name=esc(item['name'])
-        side=menu(story,item)
+        side=menu(story,file)
         groupname=esc(parent['name']) if parent!=item else ('Preface' if not i else 'The essay' if i<next(j for j,p in enumerate(story) if p['slug']=='part-ii-technical-appendices') else 'Technical appendices')
         parts=[x for x in story if x['group']==item['group']]
         if len(parts)>1:
@@ -186,27 +196,30 @@ addEventListener('hashchange',followLegacyLink);
         if item==parent and len(parts)>1:
             entries=''.join('<li><a href="'+x['file']+'">'+esc(x['name'])+'</a></li>' for x in parts[1:])
             body+='<nav class="subtopics" aria-label="In this section"><h2>In this section</h2><ol>'+entries+'</ol></nav>'
-        nav=f'<nav class="turn" aria-label="Turn the page">{step(i-1,"← Previous")}{step(i+1,"Next →")}</nav>'
+        nav=turn(story[i-1] if i else None, story[i+1] if i+1<len(story) else None)
         quick=(f'<a href="{story[i-1]["file"]}" aria-label="Previous page">←</a>' if i else '')+ (f'<a href="{story[i+1]["file"]}" aria-label="Next page">→</a>' if i+1<len(story) else '')
-        page=f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0f19">
-<title>{name} · Fractus-II · Version 9 draft</title>
-<link rel="stylesheet" href="assets/css/manuscript-insert.css"><link rel="stylesheet" href="assets/css/visual-round.css">{linkstyle}
-<link rel="stylesheet" href="assets/v9/reader.css">{js}</head>
-<body><a href="#content" class="skip">Skip to the text</a>
-<header class="bar"><a class="logo" href="index.html">Fractus<span> II</span></a><span class="edition">V9 · Draft</span>
-<details id="toc"><summary>Contents</summary><nav id="toc-list" aria-label="Book sections">
-<p><a href="whats-new.html">What’s new in Version 9</a><a href="tour.html">Guided tour</a><a href="open-questions.html">Open questions</a><a href="atlas.html">Atlas ↗</a></p>{side}</nav></details>
-<nav class="arrows" aria-label="Reading progress">{quick}</nav></header>
-<main id="content"><div class="folio"><a href="{parent['file']}">{groupname}</a><span>{i+1:02d} / {len(story)}</span></div>
-<article>{body}</article>{nav}
-<footer><p>Ridley DiSiena · Fractus-II · Version 9 public draft · 21 December 2026</p>
-<p><a href="index.html#how-written">How we made this</a> · <a href="open-questions.html">Open questions</a> · <a href="fractus-ii.md">Source Markdown</a> · <a href="fractus-ii-text-only.md" download>Text-only Markdown</a> · <a href="NOTICE.html">Notice</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">Text CC BY-NC 4.0</a></p>
-<p><a href="whats-new.html">What’s new in Version 9</a> · <a href="tour.html">Guided tour</a> · <a href="changes.html">Changes in Version 8</a> · <a href="fractus-ii.pdf">Version 8 PDF</a> · <a href="julia.html">Julia sets</a> · <a href="atlas.html">Atlas</a></p></footer></main>
-</body></html>
-'''
+        folio=(f'<nav class="folio" aria-label="Reading progress"><a class="byline" href="{parent["file"]}">{groupname}</a>'
+               f'<span>{i+1:02d} / {len(story)} {quick}</span></nav>')
+        if i:
+            kind='subsection'
+            if item['slug']=='part-ii-technical-appendices':
+                kind='part'
+            elif item['main']:
+                chapter+=1
+                kind=f'chapter tone-{chapter%5}'
+            body=folio+f'\n<article class="{kind}">'+body+'</article>'
+        else:
+            body=body.replace('>Start the Guided Tour</a>', '>Start the Guided Tour</a> · <a href="'+story[1]['file']+'">Begin the essay →</a>')
+            body=body.replace('<hr />',folio+'\n<hr />',1)
+        page=template.substitute(title=name+' · Fractus-II · Version 9 draft',extra=linkstyle,
+                                 scripts=js,contents=side,body=body,nav=nav)
         (root/file).write_text(page)
+
+    news='whats-new.html'
+    page=template.substitute(title='What’s new in Version 9 · Fractus-II draft',extra='',scripts='',
+                             contents=menu(story,news),body=(root/'build'/news).read_text(),
+                             nav=turn(story[0],next(x for x in story if x['slug']=='light'),'← Preface','New chapter →'))
+    (root/news).write_text(page)
     print(f'{len(story)} reading pages, {len(owners)} anchors, {sum(p["body"].count("<iframe") for p in story)} embedded experiments')
     return story
 

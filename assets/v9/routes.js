@@ -1,7 +1,7 @@
 const routes={
- "preface": "index.html",
  "fractus-ii": "index.html",
  "one-shape-folded-at-every-depth": "index.html",
+ "preface": "index.html",
  "how-written": "index.html",
  "a-shape-instead-of-a-stage": "read-a-shape-instead-of-a-stage.html",
  "part-i-the-essay": "read-a-shape-instead-of-a-stage.html",

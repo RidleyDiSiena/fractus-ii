@@ -66,6 +66,24 @@ for i,p in enumerate(pages+labs+[root/'whats-new.html',root/'tour.html']):
         assert not v.duplicates,(name,v.duplicates)
         assert not v.errors and not v.stack,(name,v.errors,v.stack)
         assert set(v.aria)<=v.anchors, (name, set(v.aria)-v.anchors)
+    if p in pages or p==root/'whats-new.html':
+        data=p.read_text()
+        assert 'content="#0d0716"' in data
+        assert all(font in data for font in ('Antonio:wght','Figtree:ital','JetBrains+Mono:wght'))
+        assert data.index('assets/css/style.css') < data.index('assets/v9/reader.css')
+        assert 'assets/figures/v7/frames.css' in v.refs
+        assert all(data.count(tag)==1 for tag in (
+            '<div class="frame">','<aside class="rail">','<div class="elbow">',
+            '<nav class="pills"','<details class="toc" id="toc">','<ol id="toc-list">',
+            '<div class="rail-foot">','<main id="content" class="page">','<footer class="foot">'))
+        assert 'class="bar"' not in data
+        contents=data.split('<ol id="toc-list">')[1].split('</ol>')[0]
+        assert contents.count('aria-current="page"')==1
+        assert 'here" aria-current="page" href="'+p.name+'"' in contents
+        assert re.findall(r'href="([^"#]+)"',contents)==['whats-new.html']+[q.name for q in pages]
+        if p==pages[0]:
+            assert '<main id="content" class="page">\n<h1 id="fractus-ii">Fractus-II</h1>\n<h3' in data
+            assert '<h2 id="preface">Preface</h2>' in data
     if p in pages:
         assert not v.duplicates,(name,v.duplicates)
         if v.errors or v.stack:issues.add((str(name),'structure',str((v.errors[:3],v.stack[-6:]))))

@@ -2,7 +2,7 @@
   'use strict';
   const toc = document.querySelector('#toc');
   const menu = document.querySelector('#toc-list');
-  const wide = matchMedia('(min-width:1250px)');
+  const wide = matchMedia('(min-width:1100px)');
   function showPosition() {
     if (!toc.open) return;
     const selected = menu.querySelector('[aria-current]');
@@ -25,7 +25,7 @@
     if (!dest) return;
     const disclosure = dest.closest('details.evidence');
     if (disclosure) disclosure.open = true;
-    if (dest.id==='toc') toc.open=true;
+    if (dest===toc || dest===menu) toc.open=true;
   }
   reveal();
   window.addEventListener('hashchange',reveal);
@@ -37,12 +37,12 @@
     if (frame) frame.style.height = Math.ceil(height + 3) + 'px';
   });
   // A static parametric illustration. No sampling of a physical electron.
-  const cover=document.querySelector('.cover');
+  const cover=document.querySelector('#one-shape-folded-at-every-depth');
   const canvas=cover ? document.createElement('canvas') : document.querySelector('.wave');
   if (!canvas) return;
   if (cover) {
     canvas.width=1040; canvas.height=820; canvas.setAttribute('aria-hidden','true');
-    cover.querySelector('h1').after(canvas);
+    cover.after(canvas);
   }
   const w=canvas.width,h=canvas.height,ctx=canvas.getContext('2d');
   ctx.globalCompositeOperation='lighter';
