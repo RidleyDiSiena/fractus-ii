@@ -190,7 +190,7 @@ addEventListener('hashchange',followLegacyLink);
         quick=(f'<a href="{story[i-1]["file"]}" aria-label="Previous page">←</a>' if i else '')+ (f'<a href="{story[i+1]["file"]}" aria-label="Next page">→</a>' if i+1<len(story) else '')
         page=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><meta name="theme-color" content="#0b0f19">
+<meta name="theme-color" content="#0b0f19">
 <title>{name} · Fractus-II · Version 9 draft</title>
 <link rel="stylesheet" href="assets/css/manuscript-insert.css"><link rel="stylesheet" href="assets/css/visual-round.css">{linkstyle}
 <link rel="stylesheet" href="assets/v9/reader.css">{js}</head>
@@ -201,8 +201,8 @@ addEventListener('hashchange',followLegacyLink);
 <nav class="arrows" aria-label="Reading progress">{quick}</nav></header>
 <main id="content"><div class="folio"><a href="{parent['file']}">{groupname}</a><span>{i+1:02d} / {len(story)}</span></div>
 <article>{body}</article>{nav}
-<footer><p>Ridley DiSiena · Fractus-II · Version 9 working draft · 20 December 2026</p>
-<p><a href="index.html#how-written">How we made this</a> · <a href="open-questions.html">Open questions</a> · <a href="fractus-ii.md">Draft text</a> · <a href="NOTICE.html">Notice</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">Text CC BY-NC 4.0</a></p>
+<footer><p>Ridley DiSiena · Fractus-II · Version 9 public draft · 21 December 2026</p>
+<p><a href="index.html#how-written">How we made this</a> · <a href="open-questions.html">Open questions</a> · <a href="fractus-ii.md">Source Markdown</a> · <a href="fractus-ii-text-only.md" download>Text-only Markdown</a> · <a href="NOTICE.html">Notice</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">Text CC BY-NC 4.0</a></p>
 <p><a href="whats-new.html">What’s new in Version 9</a> · <a href="tour.html">Guided tour</a> · <a href="changes.html">Changes in Version 8</a> · <a href="fractus-ii.pdf">Version 8 PDF</a> · <a href="julia.html">Julia sets</a> · <a href="atlas.html">Atlas</a></p></footer></main>
 </body></html>
 '''

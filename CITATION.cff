@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use or discuss this work, please cite it as below."
+message: "Cite the Version 9 public draft by URL and date. The concept DOI points to the latest archived edition."
 title: "Fractus-II: One Shape, Folded at Every Depth"
 type: dataset
 authors:
@@ -23,8 +23,8 @@ identifiers:
 license: CC-BY-NC-4.0
 repository: "https://github.com/RidleyDiSiena/fractus-ii"
 url: "https://ridleydisiena.github.io/fractus-ii/"
-version: 8.0.0
-date-released: 2026-12-06
+version: 9.0.0
+date-released: 2026-12-21
 keywords:
   - physics
   - theoretical-physics

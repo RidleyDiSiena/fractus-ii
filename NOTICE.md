@@ -31,7 +31,7 @@ Fractus-II draws throughout on established physics. Every established result, th
 
 ## How this work was written
 
-For the Version 9 working draft, Ridley DiSiena set the direction and chose which questions to pursue. Further proposals emerged in dialogue. Codex suggested questions, chose specific trial models, searched the literature, worked through calculations, wrote code, built illustrations and drafted prose for author review. Related earlier work is credited in the text. No priority is claimed for a mechanism of the electron.
+For the Version 9 public draft, Ridley DiSiena set the direction and chose which questions to pursue. Further proposals emerged in dialogue. Codex suggested questions, chose specific trial models, searched the literature, worked through calculations, wrote code, built illustrations and drafted prose for author review. Related earlier work is credited in the text. No priority is claimed for a mechanism of the electron.
 
 **Version 8**
 

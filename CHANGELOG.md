@@ -1,6 +1,6 @@
-# Fractus-II Version 9 · Working draft
+# Fractus-II Version 9 · Public draft
 
-20 December 2026 · For review
+21 December 2026
 
 - [What’s new in Version 9](whats-new.html) and five new [guided tour stops](tour.html) join the original four. The [Version 8 change page](changes.html) stays available.
 - Revised spin, neutrino, muon and generation passages ask what continues through a transformation. The interlocking well remains an open conjecture.
@@ -9,8 +9,8 @@
 - [What’s the Matter with Light?](light.html) follows pair creation, persistence, the two positronium channels and the microwave transition. [Appendix L](light-notes.html) compares the mathematical assumptions and precedents.
 - [Thin and rich](read-thin-and-rich.html) now includes excited and molecular positronium. The spin, light and recoil discussions distinguish the predictions from their geometric interpretation.
 - New studies cover force selection, shared charge, the muon and W, neutrino mixing, field persistence and the difference between extent and winding. [Open questions](open-questions.html) follows D.49.
-
-The published PDF, release checksums and archival metadata remain at Version 8.
+- Revised attributions and evidence notes clarify the limits of the models. [Grip and drag](read-gravity-the-broadest-ripple.html#grip-and-drag) returns as a conjecture with an [open question](open-questions.html#open-grip-drag).
+- The [text-only edition](fractus-ii-text-only.md) includes the equations, tables and references. The illustrated PDF remains at Version 8.
 
 # Fractus-II Version 8
 
