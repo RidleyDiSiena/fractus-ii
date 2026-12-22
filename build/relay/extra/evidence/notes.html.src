@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FASTSUM vortex melting source audit · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="fastsum-vortex-melting-source-audit">FASTSUM vortex melting source audit</h1>
+<h2 id="2a-source-and-resource-gate">2A source and resource gate</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>measured</th>
+<th>interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gen2L Zenodo v1, 8 February 2024, labels the record CC BY 4.0 and lists non-competing research use for the ensembles. It asks users to contact FASTSUM and cite the record and two companion papers. The file pane has two papers totaling 3.0 MB.</td>
+<td>Access terms and a configuration manifest should come from FASTSUM. The open record exposes documentation. Its file total describes the papers.</td>
+</tr>
+<tr>
+<td>Gen2 Zenodo v1, 3 October 2023, lists CC BY 4.0 and permits all uses with citation of the record and two companion papers. The Zenodo file pane contains two papers totaling 2.0 MB. The record points to separate Storj storage, whose public browser listing returned Access denied.</td>
+<td>The Zenodo license and citation terms are verified. Per-file sizes and checksums require a working listing or a manifest from FASTSUM.</td>
+</tr>
+<tr>
+<td>The two records list the sizes, temperatures and configuration counts in the table below. The Gen2 record lists ILDG (Chroma) and openQCD delivery formats, logs and Chroma inputs. The Gen2L record does not name its gauge-file format. The collaboration’s data-management sources describe openQCD storage and some Gen2 fields in SciDAC/LIME.</td>
+<td>Exact Gen2L layout, precision, checksum, plaquette reference and format assignment by stream require the configuration manifest or a sample file. The Zenodo parameter tables alone cannot determine those fields.</td>
+</tr>
+<tr>
+<td>Using the record counts, the full scope is about 13.55 TB of uncompressed FP64 gauge links. About 73 GiB was available locally. No gauge files were transferred.</td>
+<td><strong>Stopped at 2A.</strong> Full scope exceeds the 200 GB download ceiling and available disk under the stated storage convention. Transfer bytes remain unverified. Sample validation, anisotropic projection, reproduction and new midpoint estimates are pending access and a subset forecast.</td>
+</tr>
+<tr>
+<td>Mickley et al. measure the Gen2L lower inflections at approximately 0.98 T/Tpc. Their spatial-slice extent starts to decline at 304 MeV (1.82 T/Tpc before rounding uncertainty). Their combined higher inflection is 321.1 MeV (1.921 T/Tpc).</td>
+<td>The published density and branching curves have two features. The comparison figure uses the lower local inflections and a published extent marker. The marker measures periodic physical cluster extent. Winding in the heavy-field analysis measures a related but distinct feature, and Gen2 has no result in that paper.</td>
+</tr>
+</tbody>
+</table>
+<p>Sources for terms and formats. <a href="https://zenodo.org/records/10636046">Gen2L Zenodo v1</a>, <a href="https://zenodo.org/records/8403827">Gen2 Zenodo v1</a>, <a href="https://conference.ippp.dur.ac.uk/event/1265/contributions/7710/attachments/6052/8085/04-FASTSUM_RyanBignell.pdf#page=7">FASTSUM Gen2 record screenshot</a>, <a href="https://indico.hiskp.uni-bonn.de/event/40/contributions/855/attachments/348/584/example.pdf#page=9">FASTSUM format presentation</a>, <a href="https://juser.fz-juelich.de/record/1049490/files/LATTICE2024_412.pdf?version=1#page=6">data-management proceedings, section 2.4</a>, <a href="https://arxiv.org/html/2411.19446v2">Mickley et al., sections VII and IX</a>.</p>
+<h2 id="record-parameters-and-size-forecast">Record parameters and size forecast</h2>
+<p>Both ensembles use a fixed anisotropic scale and 2+1 Wilson-clover sea quarks. Gen2L has a pion mass of about 239 MeV, nominal aₛ = 0.112 fm, aₜ = 0.033 fm, ξ = 3.453 and chiral Tpc = 167(3) MeV. Its spatial box is normally 32³ (3.58 fm per side), plus selected 48³ boxes (5.38 fm). Gen2 has a pion mass of about 384 MeV, nominal aₛ = 0.12 fm, aₜ = 0.035 fm, ξ = 3.444 and chiral Tpc = 181(1) MeV. Its listed boxes are 24³ and 32³ (2.88 and 3.84 fm per side). The 1.265 ratio in the action tables is a ratio of bare parameters. The density conversions use the physical anisotropy. <a href="https://zenodo.org/records/10636046">Gen2L record</a>, <a href="https://zenodo.org/records/8403827">Gen2 record</a></p>
+<p>Temperatures and counts come from the records. Ratios use the stated chiral Tpc. Gen2’s separately printed normalized table gives values consistent with about 185 MeV, so the column below is recomputed from the MeV values and the quoted 181 MeV. The GB column is a forecast, using 4 links × 18 real values × 8 bytes per lattice site. It excludes headers and compression. The 48³ Gen2L counts are approximate.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 13%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr>
+<th>Ensemble</th>
+<th style="text-align: right;">Nt</th>
+<th style="text-align: right;">T (MeV)</th>
+<th style="text-align: right;">T/Tpc</th>
+<th>Ns³ and configurations</th>
+<th style="text-align: right;">FP64 payload (GB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">0.281</td>
+<td>32³ × 1,024</td>
+<td style="text-align: right;">2,473.90</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">0.569</td>
+<td>32³ × 1,041</td>
+<td style="text-align: right;">1,257.49</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">0.653</td>
+<td>32³ × 1,042</td>
+<td style="text-align: right;">1,101.36</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">0.760</td>
+<td>32³ × 1,123</td>
+<td style="text-align: right;">1,017.40</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">0.910</td>
+<td>32³ × 1,102</td>
+<td style="text-align: right;">831.98</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">1.012</td>
+<td>32³ × 1,119</td>
+<td style="text-align: right;">760.34</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">1.138</td>
+<td>32³ × 1,090</td>
+<td style="text-align: right;">658.34</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">1.299</td>
+<td>32³ × 1,031</td>
+<td style="text-align: right;">544.87</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">1.515</td>
+<td>32³ × 1,016 + 48³ × ~100</td>
+<td style="text-align: right;">613.11</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">304</td>
+<td style="text-align: right;">1.820</td>
+<td>32³ × 1,030 + 48³ × ~100</td>
+<td style="text-align: right;">516.21</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;">2.275</td>
+<td>32³ × 1,102 + 48³ × ~100</td>
+<td style="text-align: right;">434.71</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">507</td>
+<td style="text-align: right;">3.036</td>
+<td>32³ × 1,267</td>
+<td style="text-align: right;">286.97</td>
+</tr>
+<tr>
+<td>Gen2L</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">760</td>
+<td style="text-align: right;">4.551</td>
+<td>32³ × 1,048</td>
+<td style="text-align: right;">158.24</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">1.945</td>
+<td>24³ × 1,009 + 32³ × 1,172</td>
+<td style="text-align: right;">482.48</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">281</td>
+<td style="text-align: right;">1.552</td>
+<td>24³ × 1,000</td>
+<td style="text-align: right;">159.25</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">1.298</td>
+<td>24³ × 1,001 + 32³ × 502</td>
+<td style="text-align: right;">418.69</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">201</td>
+<td style="text-align: right;">1.110</td>
+<td>24³ × 1,100 + 32³ × 502</td>
+<td style="text-align: right;">510.55</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">176</td>
+<td style="text-align: right;">0.972</td>
+<td>24³ × 1,000 + 32³ × 501</td>
+<td style="text-align: right;">557.40</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">0.862</td>
+<td>24³ × 501</td>
+<td style="text-align: right;">143.61</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">0.779</td>
+<td>24³ × 523</td>
+<td style="text-align: right;">166.58</td>
+</tr>
+<tr>
+<td>Gen2</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">0.646</td>
+<td>32³ × 501</td>
+<td style="text-align: right;">453.89</td>
+</tr>
+</tbody>
+</table>
+<p>Gen2’s record gives partial openQCD coverage. It lists 1,000 of the 1,009 fields at (24³, 16), 591 of 1,172 at (32³, 16), 1,001 of 1,100 at (24³, 28), and 502 of 523 at (24³, 40). The forecast counts each configuration once and excludes any redundant encodings.</p>
+<p>The estimates total 10.65 TB for Gen2L including its 48³ volumes, and 2.89 TB for Gen2. Even a fourfold reduction from the FP64 model would leave ~3.39 TB to transfer.</p>
+<h2 id="proposed-subset-and-compute-forecast">Proposed subset and compute forecast</h2>
+<p>Request a per-configuration manifest and one field per listed (Ns, Nt), including examples of both formats if available. All 28 sample fields together are approximately <strong>17.84 GB</strong> of FP64 payload. Allow 30 GB for transferred files, sequential decoding and temporary buffers. A sequential reader budget of five minutes per file leaves 2.4 hours for this validation phase. The actual transfer sizes, checksums, file identities and elapsed time would be recorded before moving beyond this gate.</p>
+<p>For a first projection timing check, use one Gen2L 32³ field each at Nt = 36, 20 and 16, and one Gen2 24³ field each at Nt = 32, 20 and 16. The six fields occupy about 1.90 GB. Scaling the prior 97.8 seconds per three-copy field at 16³ × 6 by site count and doubling for the two-stage gauge fix gives about 7.3 core-hours, or 2.3 hours with a 25% planning margin on four concurrent workers. This is an extrapolation from the archived heavy-field benchmark. Reforecast with measured convergence and memory before production. The pilot cannot resolve midpoints or test agreement within statistical errors. Gen2 stops at 352 MeV, so its hot-side baseline may be too short to resolve the higher-temperature geometry feature even with more fields.</p>
+<p>For replication, use the isotropic mesonic maximal-centre gauge as a preconditioner, then the ξ²-weighted temporal functional. Keep the two slice orientations separate. Normalize the pierced fractions by aₛ² or aₛaₜ and the branch counts by aₛ³ or aₛ²aₜ for the corresponding slice volumes. The largest-cluster diameter uses the minimum-image metric with the physical spacings. Verify header or companion plaquettes and report orientation-separated plaquettes before gauge fixing. A low-loop threshold on the bare Polyakov loop needs a recorded scale and threshold sensitivity across the two actions. Compare the two-feature local curves with the published density and branching trends before interpreting a single shared-width fit. <a href="https://arxiv.org/html/2411.19446v2">Mickley et al., sections V, VII and VIII</a></p>
+<h2 id="citations">Citations</h2>
+<ul>
+<li>G. Aarts et al. (FASTSUM), <em>FASTSUM Generation 2L Anisotropic Thermal Lattice QCD Gauge Ensembles</em>, v1, Zenodo (2024). <a href="https://doi.org/10.5281/zenodo.10636046">DOI 10.5281/zenodo.10636046</a></li>
+<li>G. Aarts et al. (FASTSUM), <em>FASTSUM Generation 2 Anisotropic Thermal Lattice QCD Gauge Ensembles</em>, v1, Zenodo (2023). <a href="https://doi.org/10.5281/zenodo.8403827">DOI 10.5281/zenodo.8403827</a></li>
+<li>G. Aarts et al., <em>Properties of the QCD thermal transition with Nf = 2+1 flavors of Wilson quark</em>, Phys. Rev. D <strong>105</strong>, 034504 (2022). Cited for both ensembles. <a href="https://doi.org/10.1103/PhysRevD.105.034504">DOI 10.1103/PhysRevD.105.034504</a></li>
+<li>G. Aarts et al., <em>Open charm mesons at nonzero temperature: results in the hadronic phase from lattice QCD</em>. Cited for Gen2L. <a href="https://arxiv.org/abs/2209.14681">arXiv:2209.14681</a></li>
+<li>G. Aarts et al., <em>Electrical conductivity and charge diffusion in thermal QCD from the lattice</em>, JHEP <strong>02</strong>, 186 (2015). Cited for Gen2. <a href="https://doi.org/10.1007/JHEP02(2015)186">DOI 10.1007/JHEP02(2015)186</a></li>
+<li>J. A. Mickley, C. Allton, R. Bignell and D. B. Leinweber, <em>Centre vortex evidence for a second finite-temperature QCD transition</em>, Phys. Rev. D <strong>111</strong>, 034508 (2025). <a href="https://doi.org/10.1103/PhysRevD.111.034508">DOI 10.1103/PhysRevD.111.034508</a>, <a href="https://arxiv.org/abs/2411.19446v2">arXiv:2411.19446v2</a></li>
+</ul>
+
+</main>
+</html>

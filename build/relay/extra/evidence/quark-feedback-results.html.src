@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light-quark feedback and spatial vortex winding · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="light-quark-feedback-and-spatial-vortex-winding">Light-quark feedback and spatial vortex winding</h1>
+<p>The comparison uses 672 saved pure Wilson SU(3) configurations at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>t</mi></msub><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">N_t=6</annotation></semantics></math>, with 50 positive valence staggered eigenvalues per field. Density and plaquette matching weakens the association between the mass-derivative score and the presence of spatial winding. The matched analysis leaves a winding-specific preference unresolved, and the low-mode midpoint shifts do not resolve a change in the threshold gap. <a href="../availability.html#research-archive">Predictions and scope</a></p>
+<h2 id="joined-fields-and-observables">Joined fields and observables</h2>
+<p>All 672 field keys and 33,600 mode keys matched the frozen selections and spectrum records, including the 96 Stage 1 fields. Per-field observables were joined on run and sample. The checks used Monte Carlo cycle, seed, geometry, coupling, plaquette, complex Polyakov loop and projected winding and density, with rank-by-rank spectrum validation. The archived auxiliary observables came from the saved winding audit. Fresh and warm configurations were reduced again from their saved center projections and winning gauge-copy records. The audit checked the link file and byte range of each field. The 64 trace fields also passed reconstruction of the plaquette and complex Polyakov loop from the full links.</p>
+<p>Winding, density, branching density, extent, plaquette, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|P|</annotation></semantics></math>, Z₃ label and lowest-mode IPR are complete across 38 runs. 272 spectral fields have paired gradient-flow <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mi>/</mi><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t/a^2=1</annotation></semantics></math>, joined using their full-link path and flow-zero plaquette and loop. All 400 fresh and warm spectral fields lack paired <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>. The flow charge is included in the joined archive for provenance. The winding fraction counts spatially winding time-containing slices, branching counts odd-degree vertices, and extent is the mean normalized extent of the largest cluster on those slices. <a href="staggered-spectrum-stage2-results.html">Stage 2 source data</a> · <a href="../availability.html#research-archive">Paired topology validation</a></p>
+<h2 id="scores-and-full-trace-check">Scores and full trace check</h2>
+<p>Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>m</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">x=m/T</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ℓ</mi><mi>k</mi></msub><mo>=</mo><msub><mi>λ</mi><mi>k</mi></msub><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\ell_k=\lambda_k/T</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>D</mi><mo accent="true">̂</mo></mover><mo>=</mo><msub><mi>N</mi><mi>t</mi></msub><mi>a</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\widehat D=N_t aD</annotation></semantics></math>. Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mn>50</mn></msubsup><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>ℓ</mi><mi>k</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">L_\mathrm{low}=\sum_{k=1}^{50}\log(\ell_k^2+x^2)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo>=</mo><msub><mi>∂</mi><mi>x</mi></msub><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mn>50</mn></msubsup><mn>2</mn><mi>x</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msubsup><mi>ℓ</mi><mi>k</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_\mathrm{low}=\partial_x L_\mathrm{low}=\sum_{k=1}^{50} 2x/(\ell_k^2+x^2)</annotation></semantics></math>. A configuration-independent change in eigenvalue units leaves the covariance with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><annotation encoding="application/x-tex">L_\mathrm{low}</annotation></semantics></math> unchanged. A single staggered field has four continuum tastes. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>f</mi></msub><annotation encoding="application/x-tex">N_f</annotation></semantics></math> degenerate rooted flavors multiply these scores, covariances and linear-response slopes by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>f</mi></msub><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">N_f/4</annotation></semantics></math>. This positive scalar leaves the reported correlations and explained fractions unchanged. The tables give the single unrooted field.</p>
+<p>The full check estimates <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Tr</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>D</mi><mo accent="true">̂</mo></mover><mo>+</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\operatorname{Tr}(\widehat D+x)^{-1}</annotation></semantics></math>, equivalent to the lattice trace of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>D</mi><mo>+</mo><mi>x</mi><mi>/</mi><msub><mi>N</mi><mi>t</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">(aD+x/N_t)^{-1}</annotation></semantics></math> divided by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>t</mi></msub><annotation encoding="application/x-tex">N_t</annotation></semantics></math>. Antihermiticity and even–odd symmetry reduce the trace to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mi>/</mi><msub><mi>N</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msub><mi>N</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">2(x/N_t)/N_t</annotation></semantics></math> times the trace of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mi>/</mi><msub><mi>N</mi><mi>t</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>D</mi><msubsup><mo stretchy="false" form="postfix">)</mo><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">v</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">n</mi></mrow><mn>2</mn></msubsup><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">((x/N_t)^2-(aD)^2_\mathrm{even})^{-1}</annotation></semantics></math>. Eight independent unit-modulus complex Z₄ probes per field use the same vectors at each mass. The CG residual tolerance was <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math>, with a separate recomputation of the final residual. The free-link trace was checked against the full analytic momentum sum. The 64 fields span 13 volume–coupling points and all 38 starts, chosen by fixed positions along each chain without using winding, eigenvalues or score.</p>
+<p>Pooled correlations compare both scores per four-volume. The within-point results remove volume–coupling fixed effects and then plaquette. The reliability flag requires the within-point plaquette-adjusted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> to reach 0.25 and the 95% interval for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> to be positive. The trace intervals resample starts within each volume–coupling point, keeping paired trace fields together in the primary draw. Independent donor fields provide a sensitivity check. The cross-covariance of two four-probe means diagnoses attenuation from stochastic trace noise. The corrected fraction can be unstable when the estimated field variance is near zero.</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>m/T</th>
+<th>Raw pooled r</th>
+<th>Raw pooled R²</th>
+<th>Plaquette-adjusted pooled r</th>
+<th>Plaquette-adjusted pooled R²</th>
+<th>Within-point adjusted r</th>
+<th>Within-point adjusted R²</th>
+<th>Mass flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.05</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Unchecked</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>0.837 [0.778, 0.887]</td>
+<td>0.701 [0.606, 0.786]</td>
+<td>0.587 [0.372, 0.733]</td>
+<td>0.344 [0.138, 0.537]</td>
+<td>0.899 [0.799, 0.935]</td>
+<td>0.808 [0.638, 0.873]</td>
+<td>Tracks the mass derivative</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Unchecked</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>0.437 [0.339, 0.509]</td>
+<td>0.191 [0.115, 0.259]</td>
+<td>0.139 [-0.264, 0.418]</td>
+<td>0.019 [0.000, 0.179]</td>
+<td>0.757 [0.367, 0.851]</td>
+<td>0.574 [0.135, 0.724]</td>
+<td>Weak pooled, tracks within points</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.387 [0.287, 0.471]</td>
+<td>0.150 [0.082, 0.222]</td>
+<td>0.103 [-0.354, 0.457]</td>
+<td>0.011 [0.000, 0.227]</td>
+<td>0.572 [0.078, 0.744]</td>
+<td>0.327 [0.012, 0.554]</td>
+<td>Weak pooled, tracks within points</td>
+</tr>
+</tbody>
+</table>
+<p>The 1,536 CG solves finished in <strong>9 minutes 22 seconds</strong> at six-way concurrency. The largest relative CG residual was <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.00</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.00\times 10^{-8}</annotation></semantics></math> and the largest plaquette or complex-loop discrepancy was <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.72</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>13</mn></mrow></msup></mrow><annotation encoding="application/x-tex">4.72\times10^{-13}</annotation></semantics></math>. The within-point adjusted agreement at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>T</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">m/T=0.1</annotation></semantics></math> is positive on all three volumes. At 0.5 and 1.0, the pooled plaquette-only fit explains under 2% of the variance. The higher within-point correlations at those masses are conditional on controlling both coupling and volume, and the 16³ intervals include zero. The higher-mass results therefore carry a pooled and volume-specific reliability qualification.</p>
+<p>This calculation checks how well <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><annotation encoding="application/x-tex">S_\mathrm{low}</annotation></semantics></math> tracks the full mass derivative at selected masses. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><annotation encoding="application/x-tex">L_\mathrm{low}</annotation></semantics></math> remains exploratory at each mass because the unmeasured spectrum can contribute an independent configuration-dependent log weight.</p>
+<h2 id="winding-at-fixed-local-density">Winding at fixed local density</h2>
+<p>Below the volume-specific <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>c</mi></msub><annotation encoding="application/x-tex">T_c</annotation></semantics></math>, the unmatched comparison pools within-volume, within-coupling mean differences with overlap weights <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><msub><mi>n</mi><mn>1</mn></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>n</mi><mn>0</mn></msub><mo>+</mo><msub><mi>n</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">n_0n_1/(n_0+n_1)</annotation></semantics></math>. The matched version uses those weights within strata defined by joint density and plaquette bins at each volume and coupling. The primary split uses the two medians. The four-bin sensitivity uses quartiles of each control, reducing the within-bin covariate imbalance at the cost of overlap. The winding indicator is any positive winding fraction. A majority-winding threshold compares fractions above 0.5 with the rest.</p>
+<p>The intervals use 3,500 circular within-chain block resamples at block lengths 2, 4 and 8 retained fields. Fields carry their score, covariates, winding and sector together. The intervals condition on the available independent starts, and a retained-field block spans different cycle lengths where selections differ. The approximate 80% minimum detectable effect uses 2.8 times the primary bootstrap standard error for a two-sided 5% test. Values are in units of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo>=</mo><msub><mi>∂</mi><mi>x</mi></msub><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub></mrow><annotation encoding="application/x-tex">S_\mathrm{low}=\partial_x L_\mathrm{low}</annotation></semantics></math>.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>m/T</th>
+<th>Unmatched difference</th>
+<th>Median-bin matched difference</th>
+<th>Quartile-bin matched difference</th>
+<th>Matched MDE, median bins</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.05</td>
+<td>48.85 [27.76, 70.12]</td>
+<td>25.11 [-3.08, 50.44]</td>
+<td>21.65 [-4.34, 51.67]</td>
+<td>38.26</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>36.68 [20.24, 53.05]</td>
+<td>17.52 [-4.51, 37.79]</td>
+<td>15.76 [-5.30, 40.26]</td>
+<td>30.00</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>23.13 [12.98, 33.37]</td>
+<td>10.05 [-3.52, 22.87]</td>
+<td>9.12 [-4.37, 24.83]</td>
+<td>18.67</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>7.46 [4.38, 10.70]</td>
+<td>2.91 [-1.01, 6.88]</td>
+<td>2.62 [-1.11, 7.25]</td>
+<td>5.59</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1.76 [1.03, 2.54]</td>
+<td>0.66 [-0.25, 1.60]</td>
+<td>0.59 [-0.25, 1.63]</td>
+<td>1.31</td>
+</tr>
+</tbody>
+</table>
+<p>The positive-winding group has higher average density by 0.0519 before matching, 0.0298 with median bins and 0.0154 with quartile bins. Matching on quartiles leaves 17 zero-winding and 33 positive-winding fields in cells containing both. In the majority comparison the density difference falls from 0.0250 before matching to 0.0118 with medians and 0.00376 with quartiles. The majority-winding signal in the coarse bins loses its resolved contrast in the finer bins. This is compatible with local geometry explaining part of the score association. The sparse matched support limits the size of residual selection this study can rule out.</p>
+<h2 id="field-level-response-and-sector-symmetry">Field-level response and sector symmetry</h2>
+<p>For every volume and coupling the complete tables report raw <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>O</mi><mo>,</mo><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(O,L_\mathrm{low})</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>O</mi><mo>,</mo><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(O,S_\mathrm{low})</annotation></semantics></math> alongside covariances and Pearson correlations after residualizing both variables on plaquette and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|P|</annotation></semantics></math>. Fits with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|P|</annotation></semantics></math> as the outcome control for plaquette only. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>20</mn><mn>3</mn></msup><mo>,</mo><mspace width="0.222em"></mspace><mi>β</mi><mo>=</mo><mn>5.849</mn></mrow><annotation encoding="application/x-tex">20^3,\ \beta=5.849</annotation></semantics></math>, the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>T</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">m/T=0.1</annotation></semantics></math> partial correlations with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><annotation encoding="application/x-tex">S_\mathrm{low}</annotation></semantics></math> are approximately 0.11 for winding, 0.27 for density and −0.53 for lowest-mode IPR. The strongest of these three is a valence association measured on the same spectra. All six mass curves, 2/4/8-field intervals, and the range from omitting each contiguous eight-field block are in the full tables. We use site density and branching in their raw lattice units within each coupling.</p>
+<p>Below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>c</mi></msub><annotation encoding="application/x-tex">T_c</annotation></semantics></math> the field-level fits pool sectors. At and above it they condition on the saved Z₃ sector labels. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>5.894</mn></mrow><annotation encoding="application/x-tex">\beta=5.894</annotation></semantics></math> there are 8 negative-complex and 24 positive-complex fields, with zero real fields. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>5.905</mn></mrow><annotation encoding="application/x-tex">\beta=5.905</annotation></semantics></math>, the real and positive-complex samples each consist of a single 32-field start. The warm sector contrast is confounded with start. Its intervals describe within-start variation. Winding variance in the real start is too sparse for a stable conditional bootstrap interval.</p>
+<p>In an exactly center-invariant finite-volume glue ensemble, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>O</mi><mi>q</mi></msub><msub><mi>L</mi><mi>k</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\langle O_q L_k\rangle=0</annotation></semantics></math> for center charges <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>+</mo><mi>k</mi><mo>≠</mo><mn>0</mn><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>&#8289;</mo></mrow><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">q+k\ne 0\pmod 3</annotation></semantics></math>. Therefore the center-breaking terms of a determinant perturbation give zero pooled linear response for center-neutral winding, density, branching, extent, plaquette, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|P|</annotation></semantics></math>. Their covariance with the center-invariant part of the determinant can survive. For the complex Polyakov loop only the oppositely charged component contributes. With charge conjugation as an additional ensemble symmetry, the response of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Im</mi><mo>&#8289;</mo></mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">\operatorname{Im}P</annotation></semantics></math> to the real zero-chemical-potential determinant also vanishes. The fixed-boundary valence IPR can change under center rotation. These selection rules apply to symmetry-complete ensemble averages. The warm samples have uneven sector coverage and the individual-sector fits condition on a fixed label.</p>
+<h2 id="winding-and-density-midpoint-shifts">Winding and density midpoint shifts</h2>
+<p>For the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>20</mn><mn>3</mn></msup><annotation encoding="application/x-tex">20^3</annotation></semantics></math> Stage 2 curve selection, the target is the mean of the curve’s cold and warm endpoint values. Winding uses the selected slice fraction. Density uses common lattice-spacing units through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>β</mi><mi>c</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>a</mi><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">]</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">[a(\beta_c)/a(\beta)]^2</annotation></semantics></math>. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mo>*</mo></msub><annotation encoding="application/x-tex">T_*</annotation></semantics></math> denote the unique interpolated midpoint in units of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>c</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_c(20)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>O</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mo>*</mo></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O&#39;(T_*)</annotation></semantics></math> the local interpolation slope and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>O</mi><mo>,</mo><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(T)=\mathrm{Cov}(O,L_\mathrm{low})(T)</annotation></semantics></math>. Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><msub><mi>T</mi><mo>*</mo></msub></mrow><mrow><mi>d</mi><mi>s</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">[</mo><mi>c</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">d</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>c</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">w</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">m</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mi>/</mi><mn>2</mn><mo>−</mo><mi>c</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mo>*</mo></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msup><mi>O</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mo>*</mo></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{dT_*}{ds}
+=\frac{[c(T_\mathrm{cold})+c(T_\mathrm{warm})]/2-c(T_*)}{O&#39;(T_*)}.
+</annotation></semantics></math></p>
+<p>This propagates the change in the endpoint target as well as the curve. The raw covariance gives the response of the model weighted by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><msub><mi>L</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\exp(s L_\mathrm{low})</annotation></semantics></math>. Using the adjusted covariance shows dependence on holding the gauge covariates fixed. The gap is density midpoint minus winding midpoint, with uncertainty obtained from the paired shifts.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>m/T</th>
+<th>Winding shift</th>
+<th>Density shift</th>
+<th>Gap shift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.05</td>
+<td>0.1117 [-0.3024, 0.5106]</td>
+<td>0.2010 [-0.4313, 0.4362]</td>
+<td>0.0892 [-0.7223, 0.4077]</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>0.0762 [-0.2126, 0.3657]</td>
+<td>0.1305 [-0.3180, 0.3089]</td>
+<td>0.0544 [-0.5153, 0.2840]</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>0.0408 [-0.1143, 0.1989]</td>
+<td>0.0653 [-0.1744, 0.1708]</td>
+<td>0.0245 [-0.2823, 0.1559]</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>0.0111 [-0.0281, 0.0534]</td>
+<td>0.0170 [-0.0460, 0.0470]</td>
+<td>0.0059 [-0.0767, 0.0400]</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.0031 [-0.0076, 0.0150]</td>
+<td>0.0048 [-0.0128, 0.0133]</td>
+<td>0.0017 [-0.0217, 0.0111]</td>
+</tr>
+</tbody>
+</table>
+<p>The central subcritical midpoints are 0.9215 and 0.9342 for winding and density. The table shows raw slopes per unit <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> and 95% intervals conditional on unique crossings for the indicated observables. Both crossings were unique in 1,817 of 3,500 draws (52%) with four-field blocks. The gap is unresolved.</p>
+<p>At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>T</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">m/T=0.1</annotation></semantics></math>, the real and complex warm extensions give raw gap slopes of 0.0536 [-0.0009, 0.1321] and -0.0424 [-0.1644, 0.1685]. Plaquette and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|P|</annotation></semantics></math> adjustment gives 0.0002 [-0.0189, 0.0263] and 0.0049 [-0.0257, 0.0404].</p>
+<p>The real and complex warm extensions keep the pooled subcritical data and use the observed sectors at the warm end. The real extension skips <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>5.894</mn></mrow><annotation encoding="application/x-tex">\beta=5.894</annotation></semantics></math> because no real fields were saved there. The complex extension combines the conjugate complex signs at that point. Both are endpoint sensitivity checks with a single start per available warm sector at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>5.905</mn></mrow><annotation encoding="application/x-tex">\beta=5.905</annotation></semantics></math>. The 12³ and 16³ spectra each cover two subcritical temperatures, which leaves the crossover shape and displacement unidentified.</p>
+<h2 id="verdict">Verdict</h2>
+<ul>
+<li><strong>Selection beyond density is unresolved.</strong> The matched positive-winding contrast shrinks and has intervals spanning zero at the primary block length. Omitting any single eight-field block leaves positive point estimates, but tightened matching reduces overlap and weakens the evidence.</li>
+<li><strong>Selection through local density is compatible with the attenuation.</strong> The stronger coarse majority-winding contrast loses resolution under the better-balanced quartile matching. The remaining density imbalance and imprecise matched contrasts leave the contribution of local geometry unresolved.</li>
+<li><strong>The threshold gap is unresolved under light-quark feedback.</strong> The subcritical midpoint pair is unstable under resampling. The warm extensions give different central raw gap shifts and overlapping intervals, and their adjusted intervals span zero.</li>
+<li><strong>Full-determinant inference depends on the trace check.</strong> The mass-derivative check applies at three masses. The full log-determinant covariance remains unmeasured.</li>
+</ul>
+<h2 id="deliverables">Deliverables</h2>
+<p>The local review, full JSON tables, archive coverage, trace selection, per-field trace estimates and solver logs are in [local workspace path] The full tables preserve the individual couplings, available sectors, raw and adjusted estimates, influence ranges and all block lengths. <a href="../availability.html#research-archive">Archive and full-trace calculation</a> · <a href="../availability.html#research-archive">Paired reduction</a> · <a href="../availability.html#research-archive">Review builder</a></p>
+<p>The <a href="../availability.html#research-archive">Part 2 plan</a> proposes five fields through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.012</mn></mrow><annotation encoding="application/x-tex">h=0.012</annotation></semantics></math>, a temporal-link update and a <strong>13–24 hour</strong> baseline for the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>16</mn><mn>3</mn></msup><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">16^3\times6</annotation></semantics></math> run. Production requires Ridley’s explicit approval.</p>
+
+</main>
+</html>

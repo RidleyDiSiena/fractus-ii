@@ -16,6 +16,7 @@ Picture spacetime not as an empty stage that things happen on top of, and not as
 
 - Read it on the website: https://ridleydisiena.github.io/fractus-ii/
 - Download the [Version 9 text-only Markdown](fractus-ii-text-only.md).
+- Download the [Version 9 illustrated PDF](fractus-ii-v9.pdf) or browse the [Visual Atlas](https://ridleydisiena.github.io/fractus-ii/atlas.html).
 - Download the [Version 8 illustrated PDF](fractus-ii.pdf).
 - Follow the [Guided Tour](https://ridleydisiena.github.io/fractus-ii/tour.html).
 - Explore the [full Julia atlas](https://ridleydisiena.github.io/fractus-ii/assets/julia/index.html) and the [original Quaternion Lab](https://ridleydisiena.github.io/fractus-ii/assets/julia/experiments/volume-lab/index.html).
@@ -37,6 +38,6 @@ The concept DOI for the series of Fractus-II editions is [10.5281/zenodo.2412927
 
 ## Website files
 
-GitHub Pages serves the checked-in static Version 9 public draft. Both Markdown editions, the Guided Tour, supporting data and Version 8 PDF ship together. See the [change log](CHANGELOG.md) and [site checksums](SHA256SUMS). For the draft, run `python3 build/reader.py` with Pandoc 3 on PATH. It turns the manuscript into static HTML with MathML. The original canvas controls and link inventory are in `build/plates.json`. Open `index.html` directly. No server is required.
+GitHub Pages serves the checked-in static Version 9 public draft. Both Markdown editions, the Guided Tour, supporting data and the Version 9 and Version 8 PDFs ship together. See the [change log](CHANGELOG.md) and [site checksums](SHA256SUMS). For the draft, run `python3 build/reader.py` with Pandoc 3 on PATH. It turns the manuscript into static HTML with MathML. The original canvas controls and link inventory are in `build/plates.json`. Open `index.html` directly. No server is required.
 
 For offline validation run `python3 build/check_reader.py` and `node build/check_controls.cjs` from the repository root. These check static links and selected control logic. Run `node build/check_positronium.cjs` with FFmpeg and ffprobe available to check both films, the position samples and scene controls. The experiments include ideal comparisons and conjectural paths. Three larger sets of field samples load on request in the embedded views.

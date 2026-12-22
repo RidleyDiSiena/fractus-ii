@@ -1,31 +1,11 @@
 (() => {
   'use strict';
-  const toc = document.querySelector('#toc');
-  const menu = document.querySelector('#toc-list');
-  const wide = matchMedia('(min-width:1100px)');
-  function showPosition() {
-    if (!toc.open) return;
-    const selected = menu.querySelector('[aria-current]');
-    menu.scrollTop += selected.getBoundingClientRect().top - menu.getBoundingClientRect().top - menu.clientHeight * .4;
-  }
-  toc.open = wide.matches;
-  toc.addEventListener('toggle', showPosition);
-  wide.addEventListener('change', () => {toc.open = wide.matches});
-  document.addEventListener('click', event => {
-    if (!wide.matches && (!toc.contains(event.target) || event.target.closest('#toc-list a'))) toc.open = false;
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && toc.open) {
-      toc.open = false;
-      toc.querySelector('summary').focus();
-    }
-  });
   function reveal() {
     const dest = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (!dest) return;
     const disclosure = dest.closest('details.evidence');
     if (disclosure) disclosure.open = true;
-    if (dest===toc || dest===menu) toc.open=true;
+
   }
   reveal();
   window.addEventListener('hashchange',reveal);
@@ -37,7 +17,7 @@
     if (frame) frame.style.height = Math.ceil(height + 3) + 'px';
   });
   // A static parametric illustration. No sampling of a physical electron.
-  const cover=document.querySelector('#one-shape-folded-at-every-depth');
+  const cover=null;
   const canvas=cover ? document.createElement('canvas') : document.querySelector('.wave');
   if (!canvas) return;
   if (cover) {

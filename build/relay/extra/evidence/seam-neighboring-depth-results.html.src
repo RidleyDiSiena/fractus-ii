@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neighboring depths and the atmospheric octant · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="neighboring-depths-and-the-atmospheric-octant">Neighboring depths and the atmospheric octant</h1>
+<p>5 December 2026 · Fractus 3 · Section 3 of the <a href="../availability.html#research-archive">fourth-state plan</a></p>
+<p><strong>Verdict. [Codex]</strong> In normal ordering the lower octant has no intersection with the released NuFIT 6.1 profiles at level 9 under linear interpolation. The upper octant passes the projection check, including when the Dirac phase is retained and the two Majorana phases must realize the exact light-matrix zero. The public profiles leave the joint fit penalty and exclusion significance undetermined. This tests the simultaneous solar mass rule and full light-matrix texture. A zero confined to the elementary triplet belongs to a different test because the other mass terms can fill the effective electron–tau entry.</p>
+<h2 id="data-audit">Data audit</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Input</th>
+<th>Coverage and use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NuFIT 6.1, November 2025, IC24 with SK atmospheric data, normal ordering</td>
+<td>Primary baseline. Solar includes chlorine, gallium, solar Super-K, SNO and Borexino. Reactor includes KamLAND, SNO+, JUNO’s first 59.1-day spectrum, Double Chooz, the 3158-day Daya Bay spectra and 3800-day RENO. Accelerator includes MINOS, T2K and NOvA appearance and disappearance. The atmospheric options share data. The chosen tabulated IC24 and SK1–5 inputs are used through the single TByes release.</td>
+</tr>
+<tr>
+<td>NuFIT 6.1, IC23 without SK atmospheric data</td>
+<td>Separate alternative product with a shared solar, reactor and accelerator baseline and an overlapping IceCube exposure. The archived solar calculation used IC24 with SK, so that branch defines this test.</td>
+</tr>
+<tr>
+<td>Daya Bay 2024 combined capture result</td>
+<td>Reference-point reproduction only. The quoted amplitude combines the 1958-day hydrogen-capture and full 3158-day gadolinium-capture results. NuFIT already uses the latter exposure in its oscillation fit.</td>
+</tr>
+<tr>
+<td>JUNO 207.2-day September 2026 update</td>
+<td>Central-value sensitivity check. It is a successor to the first JUNO sample. The updated fit uses TAO and Daya Bay near-detector spectra and a Daya Bay splitting pull to select the physical minimum. The ordering comparison also uses an external NuFIT long-baseline pull.</td>
+</tr>
+<tr>
+<td>Bari release 2026.a</td>
+<td>Independent analysis of overlapping experiments, including the 207.2-day JUNO data. Its public page was preliminary and stated that the full six-dimensional table would accompany the paper.</td>
+</tr>
+</tbody>
+</table>
+<p>The release documentation gives the experiment lists and external constraints. <a href="https://www.nu-fit.org/node/309">NuFIT v6.1 release and conventions</a> · <a href="https://www.nu-fit.org/sites/default/files/v61.release-notes.pdf#page=2">NuFIT input list</a> · <a href="https://arxiv.org/html/2601.09791">NuFIT implementation of first JUNO data</a> · <a href="https://arxiv.org/abs/2406.01007">Daya Bay combined amplitude</a> · <a href="https://arxiv.org/html/2609.37895">JUNO updated fit and external pulls</a> · <a href="https://global-nu.org/data.html">Bari data availability</a> · <a href="https://global-nu.org/results.html">Bari preliminary release</a></p>
+<p>The input was <code>v61.release-TByes-NO.txt</code> from the authors’ correlation archive. The official host failed to resolve locally. The fetched archive matched Git blob <code>368d41a39d608cb8c4abade994f663eb3789f3aa</code>. The extracted table has SHA-256 <code>c57ed8cce57477b3728a73251b216b6f5c017c32aa983e8dcded1226b53087d7</code>. <a href="https://github.com/szieba/correlations/blob/main/correlationsv61.tar.gz">Correlation archive</a></p>
+<p>The file has zero minima on all 22 sections, consistent with the TByes normal-ordering global minimum. The release convention is (m<sup>2_{ij}=m_i</sup>2-m_j^2). Its atmospheric coordinate is (m<sup>2_{31}/(10</sup>{-3},^2)) in normal ordering and would be (m<sup>2_{32}/(10</sup>{-3},^2)) in inverted ordering. The solar splitting coordinate is (_{10}(m<sup>2_{21}/</sup>2)). Angles enter as sine squared and the phase enters in degrees. The endpoint values at −180° and +180° agree.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Released projections</th>
+<th>Shape and what is minimized out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Six 1D profiles</td>
+<td>Each minimizes over the other five oscillation parameters. The solar and atmospheric splitting profiles have 172 and 165 nodes on [−5, −3.5] and [0.2, 7.0], respectively.</td>
+</tr>
+<tr>
+<td>All 15 2D parameter pairs</td>
+<td>Each minimizes over the other four. The <code>T13/T23</code> grid is 102 × 101 over (z=^2<em>{13}) and (b=^2</em>{23}). The grid has a node at (b=0.5).</td>
+</tr>
+<tr>
+<td>One 3D profile, <code>T23/DMA/DCP</code></td>
+<td>101 × 165 × 73, retaining (b,m^2_{31},<em>), with the phase running from −180° to +180° in 5° steps. It minimizes over (z,^2</em>{12},m^2_{21}).</td>
+</tr>
+</tbody>
+</table>
+<p>Experiment-level systematics and fit nuisance variables are already absorbed in the global profiles. The first JUNO contribution was profiled over the atmospheric splitting before incorporation into NuFIT. The published sections have no nuisance axes or likelihood factors that could be removed and replaced. In particular the pair containing the two mixing angles does not preserve their joint dependence on the solar parameters, atmospheric splitting and Dirac phase. The 3D section preserves some atmospheric and CP dependence while leaving the reactor angle and solar sector free. Majorana phases never enter the oscillation likelihood. <a href="https://www.nu-fit.org/sites/default/files/v61.release-notes.pdf#page=3">NuFIT table definitions</a> · <a href="https://arxiv.org/html/2610.27270#S2">Discussion of missing dimensions and projection method</a></p>
+<h2 id="frozen-relation-and-the-4828-reference">Frozen relation and the 48.28° reference</h2>
+<p>Let (s=^2<em>{12}), (d=m^2</em>{21}) and (D=m^2_{31}). The solar rule sets (r=s/(1-s)), (m_2=), (m_1=r m_2) and (m_3=). The <a href="seam-contact-results.html#a-phase-independent-test-of-neighboring-depths">archived arbitrary-phase bound</a> is [ zK, K= =. ] Thus (_{23,}=). The Daya Bay amplitude (0.0833) gives (z=(1-)/2=0.02127774). The archived (s,d,D) give masses (4.3353, 9.7038, 50.2971) meV and a floor of <strong>48.2833°</strong>. Using NuFIT’s own reactor center raises it to <strong>49.0641°</strong>.</p>
+<table>
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr>
+<th>Input choice</th>
+<th style="text-align: right;">Minimum atmospheric angle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daya Bay reactor center, NuFIT solar and splittings varied across their 3σ marginal ranges</td>
+<td style="text-align: right;">45.25°–51.14°</td>
+</tr>
+<tr>
+<td>All four inputs across their NuFIT 1σ marginal ranges</td>
+<td style="text-align: right;">47.72°–50.37°</td>
+</tr>
+<tr>
+<td>All four inputs across their NuFIT 3σ marginal ranges</td>
+<td style="text-align: right;">44.82°–52.91°</td>
+</tr>
+<tr>
+<td>JUNO 207.2-day solar and splitting central values with NuFIT reactor center</td>
+<td style="text-align: right;">49.85°</td>
+</tr>
+</tbody>
+</table>
+<p>The boxes are sensitivity checks using separately profiled bounds. Their corners can combine values that the likelihood disfavors together. The smallest angle in the 3σ box therefore leaves the lower octant open at the level of individual input ranges. <a href="step-angle-check.html#1b1c-normal-ordering-and-variants">Archived NuFIT marginal inputs</a> · <a href="https://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf">NuFIT parameter table</a> · <a href="https://arxiv.org/html/2609.37895">Updated JUNO central values</a></p>
+<h2 id="the-two-angle-projection">The two-angle projection</h2>
+<p>The unrestricted minima of <code>T13/T23</code> are 0 at ((b,z)=(0.470,0.02250)) and 0.75555 at the upper-octant node ((0.550,0.02230)). The table intersects the texture envelope with contour levels of the released plane. Each pair of ranges gives coordinate extrema of the intersection. The intersection itself is curved. The row using the level-9 solar and splitting ranges takes the largest (K) permitted by those three 1D profiles on the same normal-ordering baseline.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th>Solar inputs and splittings</th>
+<th style="text-align: right;">Plane level</th>
+<th>Lower octant intersection</th>
+<th style="text-align: right;">Upper octant (b) range</th>
+<th style="text-align: right;">Upper octant (z) range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed at central values in the texture</td>
+<td style="text-align: right;">2.30</td>
+<td>None</td>
+<td style="text-align: right;">0.5625–0.5671</td>
+<td style="text-align: right;">0.02174–0.02215</td>
+</tr>
+<tr>
+<td>Fixed at central values in the texture</td>
+<td style="text-align: right;">6.18</td>
+<td>None</td>
+<td style="text-align: right;">0.5535–0.5788</td>
+<td style="text-align: right;">0.02095–0.02292</td>
+</tr>
+<tr>
+<td>Fixed at central values in the texture</td>
+<td style="text-align: right;">11.83</td>
+<td>None</td>
+<td style="text-align: right;">0.5469–0.5885</td>
+<td style="text-align: right;">0.02038–0.02345</td>
+</tr>
+<tr>
+<td>Level-9 solar and splitting envelope</td>
+<td style="text-align: right;">9.00</td>
+<td>None, including at 0.5</td>
+<td style="text-align: right;">0.5002–0.5842</td>
+<td style="text-align: right;">0.02064–0.02393</td>
+</tr>
+<tr>
+<td>Level-9 solar and splitting envelope</td>
+<td style="text-align: right;">11.83</td>
+<td>A thin overlap within (0.4967b&lt;0.5) and (0.02063z)</td>
+<td style="text-align: right;">&gt;0.5000–0.5885</td>
+<td style="text-align: right;">0.02038–0.02420</td>
+</tr>
+</tbody>
+</table>
+<p>The last row deliberately holds the variation of the other parameters at their level-9 ranges. The fixed-input rows fix the inputs in the texture while the likelihood still profiles them. For the lower-octant check at level 9, the same-release 1D intervals imply (K). On every bilinearly interpolated cell that the resulting texture envelope touches, the minimum of the four corners bounds the cell from below. With 24 subdivisions per native interval, the minimum over all touched lower-octant cells is <strong>at least 9.0771</strong>. The 8-subdivision check also gives a bound above 9 (9.0506). Any point with full likelihood cost at most 9 must have all its projected costs at most 9. This is a direct necessary-condition test on the interpolated releases. The 9.00 level is distinct from the 2D contour at 11.83 and from a calibrated test of the texture.</p>
+<h2 id="common-point-check-with-the-dirac-phase-retained">Common-point check with the Dirac phase retained</h2>
+<p>In the standard PMNS phase convention let (L=) and (R=e^{i_}). Up to an overall factor and complex conjugation, the electron–tau entry is the sum of three terms with magnitudes [ m_1|L-(1-s)R|,m_2|L+sR|,m_3|R|. ] The two free Majorana phases close the complex sum precisely when each length is at most the sum of the other two. The calculation enforces these three conditions at every accepted point and reconstructs the two phases at the reported solutions to check the complex residual.</p>
+<p>At each common six-coordinate point, take the <strong>maximum</strong> of the 22 interpolated profiles. Each profile is a minimum over missing coordinates, so the maximum is a pointwise lower envelope for the underlying full likelihood cost, up to interpolation. Taking the maximum checks whether the released profiles can all accommodate the same point at a given level. The repeated views of the same fit are never summed. An acceptable point still leaves open whether the different projections’ hidden minimizers can coincide in the underlying likelihood. <a href="https://arxiv.org/html/2610.27270#S2">Published maximum-of-projections method</a></p>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Octant</th>
+<th style="text-align: right;">Smallest maximum found, multilinear (PCHIP sensitivity)</th>
+<th style="text-align: right;">(^2_{23})</th>
+<th style="text-align: right;">(^2_{13})</th>
+<th style="text-align: right;">(^2_{12})</th>
+<th style="text-align: right;">(d) in (10<sup>{-5},</sup>2)</th>
+<th style="text-align: right;">(D) in (10<sup>{-3},</sup>2)</th>
+<th style="text-align: right;">(_)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lower, approached at maximal mixing</td>
+<td style="text-align: right;">17.43 (17.42)</td>
+<td style="text-align: right;">0.50000</td>
+<td style="text-align: right;">0.020736</td>
+<td style="text-align: right;">0.330223</td>
+<td style="text-align: right;">7.731</td>
+<td style="text-align: right;">2.45413</td>
+<td style="text-align: right;">−87.0°</td>
+</tr>
+<tr>
+<td>Upper</td>
+<td style="text-align: right;">1.43 (1.38)</td>
+<td style="text-align: right;">0.55768</td>
+<td style="text-align: right;">0.021890</td>
+<td style="text-align: right;">0.313258</td>
+<td style="text-align: right;">7.600</td>
+<td style="text-align: right;">2.50174</td>
+<td style="text-align: right;">−175.0°</td>
+</tr>
+</tbody>
+</table>
+<p>The lower-octant cost rises as the solution approaches the required reactor and solar overlap. The trial optimum is on the shared boundary (b=0.5) and is an infimum for the strict lower octant in this numerical search. The solar-angle correlations with the reactor angle and both splittings help limit this end of the envelope. The separate level-9 cell bound supplies the no-overlap result without relying on a global optimization claim about 17.43.</p>
+<p>The upper-octant witness has (_{23}^). Its largest costs include the atmosphere–splitting–phase profile, the two-angle profile and the solar-splitting–atmospheric-angle pair. It passes the exact complex-zero test and all released projections below level 2.30. The phase value reports one minimizing witness. The reconstruction cannot assign a joint confidence region, a full fit penalty, or a texture exclusion significance to either octant.</p>
+<h2 id="reproduction">Reproduction</h2>
+<p>Run the <a href="seam_neighboring_depth.py">Python calculation</a> with NumPy and SciPy. It accepts the extracted text or official XZ file. The local archive and detailed scan log are under [local workspace path]</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> research/fractus3/seam_neighboring_depth.py /path/to/v61.release-TByes-NO.txt</span></code></pre></div>
+<p>The two-angle calculation subdivides every native interval by 8 and 24 and uses the extrema of the sampled intersections for the reported coordinates. The level-9 result bounds the entire interpolated cells. The common-point calculation uses two seeded differential-evolution searches per octant, refines with constrained minimization and repeats the refinement with piecewise cubic interpolation. The phase endpoints of every phase-bearing section agree. Each exact-zero witness has a complex residual below (10^{-9}) eV. Draft 2.5 matches its dated release snapshot, and tasks 16 and 29 remain open. This phenomenological test gives no dynamical origin for the texture or the charged and neutral alignment.</p>
+
+</main>
+</html>

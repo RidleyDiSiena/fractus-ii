@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase check: the light-sector seam, leptogenesis, and the middle path · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="phase-check-the-light-sector-seam-leptogenesis-and-the-middle-path">Phase check: the light-sector seam, leptogenesis, and the middle path</h1>
+<p>4 December 2026. Follows <a href="leptogenesis-chooser.html">leptogenesis-chooser.md</a>. [Ridley] decisions in force: exact P mirror, elementary triplet seam, two-term fold, ‘-++’ as working reading with ‘+++’ live, seam sign <strong>light-sector only</strong>, aiming at the middle path (CP exact at first, broken spontaneously when the right side breaks away). Tags: [Established], [Model], [Ridley], [Claude]. Numbers not checked against a primary source are marked <strong>unverified</strong>. No computation in this step.</p>
+<p><strong>Status:</strong> written 4 December 2026. Paper reading plus counting arguments.</p>
+<h2 id="three-line-summary">Three-line summary</h2>
+<ol type="1">
+<li>[Model, paper read plus derived] <strong>The light-sector seam is compatible with leptogenesis.</strong> The direct-image source needs a relative phase between the Dirac matrix and the light mass matrix. Fixing phi_2 at 0 or pi does not remove it: delta (now measurable, since theta_13 is nonzero), phi_3 and up to three high-energy phases remain.</li>
+<li>[Model, derived] <strong>Under P there are only 3 high-energy phases, not 6.</strong> The 2007 paper used a symmetric Dirac matrix (the C mirror), so its 4-of-8 result is not yet established for P. The mechanism carries over, the numbers need redoing. If the lepton and quark bases are aligned, leptogenesis under P runs <strong>only on low-energy phases</strong> (delta, phi_3, with phi_2 fixed by the seam). That is a testable tie.</li>
+<li>[Model, sources checked] <strong>The middle path fails in the minimal model.</strong> Under strict P the spontaneous phase alpha feeds the strong-CP angle directly, and neutron EDM searches force it small (Maiezza and Nemevšek 2014). Minimal models where alpha is the only CP source also need W_R below about 10 to 20 TeV, far from the fold scale. Two routes remain: <strong>CP explicit in the Yukawas, with the “one unfolding” being the parity breaking</strong>, or a non-minimal spontaneous-CP sector.</li>
+</ol>
+<h2 id="1-which-phases-leptogenesis-needs">1. Which phases leptogenesis needs</h2>
+<p>[Established, paper text read: Akhmedov et al., <a href="https://arxiv.org/abs/hep-ph/0612194">hep-ph/0612194</a>, section 4]</p>
+<ul>
+<li>One flavor: epsilon = (3 / 32 pi) Im[y-hat*^2 m-hat_nu] / m-tilde, in the basis where g = v_L f is real and positive (their eq. 4.15). “The type I contribution to y-hat*^2 m-hat_nu is real and cannot generate any CP asymmetry” (their text after eq. 4.15). So <strong>the CP source in the two-term seesaw is the type-II (direct) part</strong>, and it needs a <strong>relative phase between the Dirac Yukawa y and the light mass matrix m_nu</strong>. That is why only images with a direct N1 work.</li>
+<li>Several flavors: a second source comes from mixing (level crossing, the Dirac phase delta once theta_13 is nonzero, their fig. 10). “The Dirac-type phase constitutes an additional source of CP violation in the case of non-vanishing theta_13.”</li>
+<li>Their working example puts an extra phase kappa on the electron neutrino in the charged-lepton phase matrix P_l, moved into y by rephasing (eq. 4.22). <strong>Such a phase is not one of the low-energy Majorana phases</strong>: it can be removed from m_nu alone by rephasing the charged leptons. It is a relative phase between y and m_nu.</li>
+</ul>
+<p><strong>Consequence for the seam.</strong> The seam sign fixes phi_2 (sign of cos phi_2, discrete limit 0 or pi). It does not fix delta, phi_3, or the y to m_nu relative phases. <strong>No conflict in principle.</strong> theta_13 is measured nonzero (about 8.6 degrees, <strong>unverified</strong> value), so the delta source the paper treats as optional is now present in nature.</p>
+<h2 id="2-p-is-not-the-papers-setup">2. P is not the paper’s setup</h2>
+<p>[Model, derived by counting]</p>
+<p>The paper assumes a <strong>symmetric</strong> Dirac matrix, y = P_d U_CKM P_u y_diag P_u U_CKM^T P_d (their eq. 2.4). A symmetric Dirac matrix is the <strong>C</strong> version of the mirror. Ridley chose <strong>P</strong>, which makes the Dirac matrix <strong>Hermitian</strong> (exactly so when the spontaneous phase alpha is zero, see section 3).</p>
+<p>Phase count, after rephasing the lepton doublets (P requires the left and right rephasings to match):</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Phases in m_nu</th>
+<th>Phases in y</th>
+<th>Removable</th>
+<th>Physical</th>
+<th>Low energy</th>
+<th>High energy only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C (symmetric y, the paper)</td>
+<td>6</td>
+<td>6</td>
+<td>3</td>
+<td>9</td>
+<td>3 (delta, phi_2, phi_3)</td>
+<td><strong>6</strong> (the paper: “five additional Majorana phases and one Dirac phase”)</td>
+</tr>
+<tr>
+<td>P (Hermitian y, Fractus)</td>
+<td>6</td>
+<td>3</td>
+<td>3</td>
+<td>6</td>
+<td>3</td>
+<td><strong>3</strong></td>
+</tr>
+</tbody>
+</table>
+<p>For Hermitian y = W y_diag W^dagger, the right-hand phases of W commute with y_diag and drop out, which is why y carries only 3 phases under P. The paper’s P_u phases vanish for the same reason.</p>
+<ul>
+<li><strong>The mechanism carries over:</strong> the type-I part is still real, and N1 must still be a direct image. The survivor structure (‘-++’, ‘+++’) does not depend on the phase count.</li>
+<li><strong>The numbers do not carry over automatically.</strong> With half as many free high-energy phases, whether 4 of 8 images still reproduce the matter excess under P is <strong>not established</strong>. It needs a redo with Hermitian y (or a P-case paper, not found yet).</li>
+<li><strong>Aligned limit.</strong> If y is diagonal in the charged-lepton basis (no lepton-quark mismatch), all 3 high-energy phases vanish under P. Then <strong>leptogenesis depends only on delta, phi_2 and phi_3</strong>, all low-energy. With the seam fixing phi_2 at 0 or pi, the matter excess would be set by delta and phi_3. delta is being measured (long-baseline experiments), and phi_3 enters neutrinoless double beta decay. Chen and Mahanthappa (<a href="https://arxiv.org/abs/hep-ph/0610373">hep-ph/0610373</a>, abstract checked) make the same kind of point for the minimal model with spontaneous CP: few phases, “correlations among the CP violation in leptogenesis, neutrino oscillation and neutrinoless double beta decay”.</li>
+<li>With a CKM-sized mismatch (the usual assumption, also in Di Bari’s work), the 3 high-energy phases come in at the size of the mismatch angles, so the low-energy tie is approximate.</li>
+</ul>
+<h2 id="3-the-middle-path-spontaneous-cp-under-p">3. The middle path: spontaneous CP under P</h2>
+<p>[Ridley’s target] CP exact at first, broken spontaneously when the right side breaks away, so one event sets the low-energy seam sign and produces the high-energy phase.</p>
+<p>In the minimal left-right model the spontaneous CP phase is alpha, the relative phase of the two bidoublet vevs. Then M_u = Y k1 + Y-tilde k2 e^(-i alpha) and similarly for the down quarks (standard form, <strong>unverified</strong> here).</p>
+<p><strong>Problem 1: strong CP.</strong> [Checked, abstract of Maiezza and Nemevšek, <a href="https://arxiv.org/abs/1407.3678">arXiv:1407.3678</a>, PRD 90, 095002 (2014)] “In the minimal model with spontaneously broken strict P, a large tree-level contribution to strong CP violation can be computed in terms of the spontaneous phase alpha. Searches for the neutron electric dipole moments then constrain the size of alpha.” [Model, derived] The reason: with alpha = 0 the quark mass matrices are Hermitian, their determinants are real, and theta-bar = 0. That is the P benefit Ridley chose. alpha different from zero spoils it. <strong>So the P strong-CP benefit and alpha as the source of CP violation pull in opposite directions.</strong> This constraint is about vev ratios, not the W_R mass, so it holds in the fold branch.</p>
+<p><strong>Problem 2: scale.</strong> [Checked, abstracts] In minimal models where alpha is the <strong>only</strong> CP source, kaon CP violation forces W_R low: below about 10 TeV unless finely tuned (Barenboim, Bernabeu, Raidal, <a href="https://arxiv.org/abs/hep-ph/9608450">hep-ph/9608450</a>, NPB 478 (1996)), or 2.75 to 13 TeV (Ball, <a href="https://arxiv.org/abs/hep-ph/0004245">hep-ph/0004245</a>, 2000). The fold branch puts W_R near 10^13 to 10^14 GeV, nine orders higher. Ball also found the model “cannot accommodate the SM prediction of large CP violation” in B to J/psi K_S. B factories later measured that asymmetry close to the SM value (recalled, <strong>unverified</strong>), which disfavours that version further.</p>
+<p><strong>Verdict on the middle path in the minimal model:</strong> it fails at the fold scale. The seam cannot get its high-energy phase from the minimal spontaneous phase.</p>
+<p><strong>Routes that remain:</strong></p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Route</th>
+<th>What breaks spontaneously</th>
+<th>Where CP comes from</th>
+<th>Cost</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(a) Explicit CP, exact P</td>
+<td><strong>Parity</strong> (at v_R, by the seam)</td>
+<td>Complex Hermitian Yukawas, present from the start</td>
+<td>CP is not “exact at first”. alpha must stay small (strong CP)</td>
+<td>Standard minimal LRSM with P. Compatible with everything in this file</td>
+</tr>
+<tr>
+<td>(b) Non-minimal spontaneous CP</td>
+<td>CP, by a complex vev of an extra right-handed field</td>
+<td>That vev, passed to the quarks through heavy vector-like quarks (a Nelson-Barr variant, Ohmer, <a href="https://arxiv.org/abs/1808.02075">arXiv:1808.02075</a>, abstract checked)</td>
+<td>Extra fields, and a doublet-type vev next to the triplet seam. Its compatibility with the fold scale is <strong>unverified</strong></td>
+<td>Investigation only</td>
+</tr>
+<tr>
+<td>(c) Spontaneous CP from the triplet vevs’ relative phase</td>
+<td>CP, at v_R</td>
+<td>The phase between Delta_L and Delta_R vevs (enters the two-term fold directly)</td>
+<td>Not checked whether it is physical under P or reaches the quarks</td>
+<td><strong>Open</strong>, possibly the most Fractus-like, untested</td>
+</tr>
+</tbody>
+</table>
+<p>[Claude] Route (a) reinterprets “scars of one unfolding”: the one event is the <strong>parity breaking</strong> that separates left from right. The CP phases are already in the Yukawas, and the breaking is what makes them visible in two places at once (the quark mixing and the heavy neutrino sector). Route (c) would keep the literal middle path if a phase between the two seams is physical. It is worth a short check because the two-term fold already contains both triplet vevs.</p>
+<h2 id="4-does-this-separate---from-">4. Does this separate ‘-++’ from ‘+++’?</h2>
+<p>[Model] No. In both, N1 is a direct image, and the CP source is the same type-II term. The heaviest state differs (fold image or direct), but N1 decays dominate thermal leptogenesis. The phase check does not distinguish them. Kept in the backlog item on separating them.</p>
+<h2 id="5-what-would-change-the-conclusions">5. What would change the conclusions</h2>
+<ul>
+<li>A P-case leptogenesis analysis (Hermitian y) showing fewer than 4 viable images, or none, with 3 high-energy phases.</li>
+<li>A bound on alpha weaker than the abstract suggests (the value was not read).</li>
+<li>Route (c) turning out physical: then the middle path could survive with the seams as the CP source.</li>
+</ul>
+<h2 id="open-questions-for-ridley">Open questions for Ridley</h2>
+<ol type="1">
+<li><strong>How to read “one unfolding”?</strong> Route (a): the unfolding is the parity breaking, and CP is in the Yukawas from the start (standard, safe). Route (c): the unfolding breaks CP too, through the phase between the two seams (Fractus-like, unchecked). Route (b): extra fields, non-minimal. Suggestion: adopt (a) as the working reading, investigate (c) next, and keep (b) as a fallback. <strong>[Ridley, 4 December 2026] (a) as the working reading, because it keeps the spirit (one event, the parity breaking, separates left from right and makes the twists visible in quarks and neutrinos together). Open-minded: (c) and (b) stay live, and the reading can change if (c) works.</strong></li>
+<li>Should the aligned limit (no lepton-quark mismatch) be a Fractus assumption? It would make the matter excess a function of the measurable delta and phi_3, with phi_2 fixed by the seam. That is the strongest testable tie found so far, but it is an assumption about flavor structure. Suggestion: carry it as a named hypothesis, not a claim. <strong>[Ridley, 4 December 2026] Named hypothesis: “the aligned Fractus hypothesis”.</strong> Stated and tested, not a core claim. Under P with no lepton-quark mismatch, leptogenesis depends only on phi_2 (fixed by the seam), delta and phi_3, linking the matter excess to oscillation and 0nbb measurements. Test it in the P-case leptogenesis redo. Promote it only if a Fractus mechanism (mirror, hinge) is found to force alignment.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Akhmedov, Blennow, Hallgren, Konstandin, Ohlsson, <a href="https://arxiv.org/abs/hep-ph/0612194">hep-ph/0612194</a>, JHEP 0704:022 (2007), paper text read (sections 2 and 4).</li>
+<li>Maiezza, Nemevšek, <a href="https://arxiv.org/abs/1407.3678">arXiv:1407.3678</a>, PRD 90, 095002 (2014), abstract.</li>
+<li>Chen, Mahanthappa, <a href="https://arxiv.org/abs/hep-ph/0610373">hep-ph/0610373</a>, AIP Conf. Proc. 903 (2007), abstract.</li>
+<li>Barenboim, Bernabeu, Raidal, <a href="https://arxiv.org/abs/hep-ph/9608450">hep-ph/9608450</a>, NPB 478 (1996), abstract.</li>
+<li>Ball, <a href="https://arxiv.org/abs/hep-ph/0004245">hep-ph/0004245</a> (2000), abstract.</li>
+<li>Ohmer, <a href="https://arxiv.org/abs/1808.02075">arXiv:1808.02075</a>, PRD 99, 115031 (2019), abstract.</li>
+</ul>
+
+</main>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractus-II V7 seam and clock benchmarks · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="fractus-ii-v7-seam-and-clock-benchmarks">Fractus-II V7 seam and clock benchmarks</h1>
+<p>Two completed calculations address V7’s seam question and its regional clock question. The inputs come from <a href="../availability.html#research-archive">V7 Appendix I and task 36</a>, the <a href="../availability.html#research-archive">ChatGPT research map</a>, and the <a href="../availability.html#research-archive">Claude research map</a>. The <a href="../availability.html#research-archive">composite backlog</a> ranks these projects first and second.</p>
+<h2 id="1-how-much-phase-restriction-would-remove-cancellation">1. How much phase restriction would remove cancellation?</h2>
+<h3 id="the-stable-seam-reproduces-both-relative-signs">The stable seam reproduces both relative signs</h3>
+<p>Minimizing the forced quadratic functional in the ChatGPT map gives <code>F = a + b*cos(2x)/(1+4*ell²)</code>. Every Hessian eigenvalue <code>1+ell²*n²</code> is positive. The two projected masses are <code>a ± b/[2*(1+4*ell²)]</code>. For <code>a &gt; 0</code>, the overlap is positive definite if <code>|b| &lt; 2*a*(1+4*ell²)</code>. A strictly positive profile requires <code>|b| &lt; a*(1+4*ell²)</code>. These thresholds differ because the coupled modes average the profile.</p>
+<p>For <code>a = 1, b = 4</code>, the second overlap crosses zero at <code>ell = 0.5</code>. The centered periodic finite-difference operator was inverted in Fourier space and the result projected by periodic quadrature. Its minimum Hessian eigenvalue was 1 throughout.</p>
+<table>
+<thead>
+<tr>
+<th>Smoothing length</th>
+<th>Exact signed overlaps</th>
+<th>128-point overlaps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.25</td>
+<td>2.6, −0.6</td>
+<td>2.600257, −0.600257</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td>2, 0</td>
+<td>2.000402, −0.000402</td>
+</tr>
+<tr>
+<td>1.00</td>
+<td>1.4, 0.6</td>
+<td>1.400257, 0.599743</td>
+</tr>
+</tbody>
+</table>
+<p>The residual at the crossing decreases by about four when the resolution doubles, reaching about −0.0000251 at 512 points. The sign at the exact crossing is zero. Thus stability and periodic return leave the physical sign-selection question open. The source in this example is prescribed.</p>
+<h3 id="the-phase-threshold-can-be-weaker-than-a-same-sign-rule">The phase threshold can be weaker than a same-sign rule</h3>
+<p>Let <code>a, b, c</code> be the three positive electron-flavor contributions from V7 I.1, and suppose an independent model proves <code>cos(phi2) &gt;= q</code>. The magnitude of the first two contributions ranges from <code>sqrt(a²+b²+2abq)</code> to <code>a+b</code>. The freely oriented third contribution gives a minimum equal to the distance from <code>c</code> to that interval. The maximum is always <code>a+b+c</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Normal ordering, lightest mass 3 meV</th>
+<th>Effective-mass range (meV)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free phases</td>
+<td>0 to 5.883887</td>
+</tr>
+<tr>
+<td><code>cos(phi2) &gt;= 0</code></td>
+<td>2.316816 to 5.883887</td>
+</tr>
+<tr>
+<td>First two contributions aligned</td>
+<td>3.679930 to 5.883887</td>
+</tr>
+</tbody>
+</table>
+<p>With V7’s rounded inputs, free phases permit complete cancellation between <strong>2.343079 and 6.397833 meV</strong> in lightest mass. Within that interval the cancellation phase satisfies <code>cos(phi2) = (c²−a²−b²)/(2ab)</code>. At 3 meV its value is <strong>−0.936960101</strong>. The largest cancellation-compatible value anywhere is <strong>−0.921125801</strong>, at <strong>3.711537 meV</strong>. For the maximum, set <code>x=m0²</code>. The cosine has a numerator <code>A+B*x</code> and a denominator proportional to <code>sqrt(x*(x+74.9))</code>. The derivative has sign given by <code>(74.9*B−2*A)*x−74.9*A</code>. The unique interior stationary point is a maximum and agrees with bounded numerical optimization. A uniform lower bound strictly above −0.921125801, to the precision shown, would remove exact cancellation with these inputs. The resulting positive floor can still be small.</p>
+<p><strong>What would advance the seam.</strong> Seek a bound on the physical relative phase after including charged-lepton orientation, rather than requiring an everywhere-positive profile. As a check on the logical gap, two equal positive masses with electron row <code>(1,i)/sqrt(2)</code> give a zero sum of squared couplings. The real overlap sign argument needs the manuscript’s CP-conserving and real-coupling assumptions to identify the sign in the amplitude. A prediction for a physical system needs an action or symmetry fixing the flavor projection, plus uncertainty propagation and a decay mechanism. The CSV uses fixed rounded V7 inputs and neither performs a new oscillation fit nor establishes a half-life exclusion.</p>
+<h2 id="2-what-do-light-links-and-calibrated-clocks-determine">2. What do light links and calibrated clocks determine?</h2>
+<h3 id="regional-clock-reconstruction">Regional clock reconstruction</h3>
+<p>Four stationary emitters at tetrahedral vertices <code>2*(±1,±1,±1)</code> with an even number of minus signs broadcast their own proper times. The moving receiver follows <code>(0.3*t, 0.2, 0)</code> from <code>t=-4</code> to <code>t=4</code>. A fifth stationary clock at the origin is held out of the reconstruction. Units set <code>c=1</code>.</p>
+<p>Compare Minkowski space with <code>g' = Omega² eta</code>, where <code>Omega = 1 + 0.02*B(r)</code> and <code>B = exp(-r²/(1−r²))</code> inside the unit ball and zero outside. This is a smooth, spatially localized conformal perturbation. The detector paths are prescribed in both models. Null paths in these coordinates agree and <code>Omega=1</code> on every reference emitter worldline, so each emitter’s reported timestamp at a receiver event is exactly <code>t−distance</code> in both models. The numerical inverse solves those four equations from the timestamps alone, using the known emitter coordinates and a near-center initial guess. The good conditioning measured on this trajectory establishes a local reconstruction check. It makes no claim of global uniqueness for arbitrary emitter configurations.</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Flat</th>
+<th style="text-align: right;">Conformal deformation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference timestamps for all 41 events</td>
+<td style="text-align: right;">Same in both models</td>
+<td style="text-align: right;">Same in both models</td>
+</tr>
+<tr>
+<td>Largest coordinate recovery error, Euclidean norm</td>
+<td style="text-align: right;">2.2 × 10⁻¹⁰</td>
+<td style="text-align: right;">Same calculation</td>
+</tr>
+<tr>
+<td>Largest local Jacobian condition number</td>
+<td style="text-align: right;">2.255</td>
+<td style="text-align: right;">Same calculation</td>
+</tr>
+<tr>
+<td>Receiver proper age</td>
+<td style="text-align: right;">7.631513611</td>
+<td style="text-align: right;">7.702872310</td>
+</tr>
+<tr>
+<td>Withheld clock proper age</td>
+<td style="text-align: right;">8.000000000</td>
+<td style="text-align: right;">8.160000000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What would advance the clock model.</strong> With coordinate units calibrated by the emitters, the same link record leaves a 2% difference on the withheld stationary clock. Operationally, its emitted proper timestamps could be compared at the endpoint events using the original links. One additional clock fixes the particular scale sampled by its path. Another bump supported away from all sampled paths would leave those ages and the link timestamps unchanged. An action, further locally calibrated probes, or observations sensitive to the deformation are needed to recover the regional scale. The benchmark uses one ideal conformal weak perturbation and controlled clock paths. It does not model general gravitational fields, freely falling paths, light intensity, or clock-species couplings.</p>
+<h3 id="claudes-causal-chain-comparator">Claude’s causal-chain comparator</h3>
+<p>A seeded Poisson sprinkling samples a flat 1+1 Minkowski diamond with endpoints <code>(u,v)=(0,0),(1,1)</code>. Its volume is <code>1/2</code>, and its direct proper time is 1. The constrained route passes through <code>(0.25,0.75)</code>, so its two timelike segment ages sum to <code>sqrt(3)/2 = 0.86603</code>. For the same sprinkling, the algorithm counts the longest chain with neither endpoint included, then compares it with the sum of the longest chains on the two segments plus the imposed waypoint. Each density uses 160 trials.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Density</th>
+<th style="text-align: right;">Mean direct ticks</th>
+<th style="text-align: right;">Mean detour ticks</th>
+<th style="text-align: right;">Mean detour/direct ratio ± sampling SE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">16.77</td>
+<td style="text-align: right;">13.69</td>
+<td style="text-align: right;">0.81955 ± 0.00817</td>
+</tr>
+<tr>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">35.78</td>
+<td style="text-align: right;">29.52</td>
+<td style="text-align: right;">0.82665 ± 0.00528</td>
+</tr>
+<tr>
+<td style="text-align: right;">3,200</td>
+<td style="text-align: right;">74.54</td>
+<td style="text-align: right;">61.83</td>
+<td style="text-align: right;">0.83057 ± 0.00396</td>
+</tr>
+<tr>
+<td style="text-align: right;">12,800</td>
+<td style="text-align: right;">152.77</td>
+<td style="text-align: right;">129.32</td>
+<td style="text-align: right;">0.84686 ± 0.00244</td>
+</tr>
+<tr>
+<td style="text-align: right;">51,200</td>
+<td style="text-align: right;">311.29</td>
+<td style="text-align: right;">264.41</td>
+<td style="text-align: right;">0.84953 ± 0.00150</td>
+</tr>
+</tbody>
+</table>
+<p>The mean ratio moves toward the continuum comparator with density. At the largest density it still falls short by about <strong>0.0165</strong>, much larger than its sampling standard error. The direct count grows toward the flat scaling comparator <code>sqrt(2*rho)</code>; it is 311.29 versus 320 at the largest density. Splitting the detour into two smaller intervals makes short-chain effects especially relevant. The sprinkling uses the flat metric’s volume measure as an input, so it illustrates why volume or calibration adds information to order.</p>
+<h2 id="reproduce-locally">Reproduce locally</h2>
+<p>From this directory, run the scripts with Python, NumPy and SciPy. The recorded run used NumPy 2.5.4 and SciPy 1.18.1. Both scripts regenerate the CSVs in this directory and check their respective invariants.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> seam.py</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> clocks.py</span></code></pre></div>
+<ul>
+<li><a href="../availability.html#research-archive">Seam solver and phase scan</a>, <a href="../availability.html#research-archive">grid convergence</a>, and <a href="../availability.html#research-archive">phase bands</a></li>
+<li><a href="../availability.html#research-archive">Clock and chain simulation</a>, <a href="../availability.html#research-archive">clock-link results</a>, and <a href="../availability.html#research-archive">seeded chain trials</a></li>
+</ul>
+
+</main>
+</html>

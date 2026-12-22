@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gauge coupling and tau decay on the same wall · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="gauge-coupling-and-tau-decay-on-the-same-wall">Gauge coupling and tau decay on the same wall</h1>
+<p>The wall gives a second observable once a gauge-sector prescription is specified. With the singlet-shaped symmetry-breaking profile, the light W couples slightly more weakly to the muon than the electron. In low-energy tau decay, exchange of the rest of the gauge spectrum cancels much of that difference. The sign of the calculated suppression persists for both chiral coupling signs and the zero-chirality control.</p>
+<h2 id="model-and-controls">Model and controls</h2>
+<p>The scalar and fermion backgrounds are the archived <a href="../availability.html#research-archive">independent-band wall</a>. The <code>g=8</code> case gave the held-out muon mass 104.969 MeV. No masses, chiral couplings or gauge-sector parameters were updated using tau decay data. The <a href="../availability.html#research-archive">protocol</a> added these gauge-sector assumptions:</p>
+<ul>
+<li>A common positive gauge kinetic weight <code>K=exp(−2∫phi dx)</code>. In the unbroken theory the constant gauge amplitude is normalizable with this weight. It couples equally to normalized electron, muon and tau doublets. Gauge localization by a field-dependent kinetic function has prior art. <a href="https://arxiv.org/abs/1802.06649">Arai et al.</a></li>
+<li>An electroweak doublet amplitude proportional to the singlet profile <code>S</code>. The singlet itself is uncharged. This assignment gives a physical W mass density proportional to <code>S²</code> and needs a dynamical derivation in a fuller model. The dimensionless parameter <code>eta</code> sets the strength and is approximately <code>(M_W*w)²</code> for small eta.</li>
+<li>An angularly uniform charged gauge exchange with common left doublet profiles. In the reduced model, the observable sums over light neutrino daughters with negligible masses. Separate right-handed charged currents, the neutral electroweak sector, loops and nonzero external momenta are outside this test.</li>
+</ul>
+<p>Writing <code>u=sqrt(K)*W</code> converts the weighted wave equation to an ordinary spectral problem. Its kinetic potential is <code>(sqrt(K))''/sqrt(K)=phi²−phi'</code>, which approaches 1 on both sides. The localized deformation is proportional to <code>S²/K</code> and vanishes at infinity for these profiles, leaving the continuum threshold at inverse wall width. The numerical eigenmode yields <code>g_mu/g_e</code> for the light W. The inverse of the same operator at zero momentum sums light-mode and heavier-mode exchange. For the tau source the ratio <code>C_tau,mu/C_tau,e</code> is the quantity multiplying the universal tree-level amplitude ratio. In a pole-only approximation those two calculated ratios would coincide.</p>
+<h2 id="independent-gauge-observable">Independent gauge observable</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Localized gauge mass, g_left=+8</th>
+<th style="text-align: right;">Light W coupling g_mu/g_e</th>
+<th style="text-align: right;">Full tau amplitude C_tau,mu/C_tau,e</th>
+<th style="text-align: right;">Change in tau width ratio relative to universal case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">eta = 0.0001</td>
+<td style="text-align: right;">0.999907912</td>
+<td style="text-align: right;">0.999987943</td>
+<td style="text-align: right;">−0.00241%</td>
+</tr>
+<tr>
+<td style="text-align: right;">eta = 0.001</td>
+<td style="text-align: right;">0.999082994</td>
+<td style="text-align: right;">0.999879762</td>
+<td style="text-align: right;">−0.02405%</td>
+</tr>
+<tr>
+<td style="text-align: right;">eta = 0.01</td>
+<td style="text-align: right;">0.991201724</td>
+<td style="text-align: right;">0.998829474</td>
+<td style="text-align: right;">−0.23397%</td>
+</tr>
+</tbody>
+</table>
+<p>The lowest eigenvalue at eta=0.01 is <code>(M_W*w)²=0.0095546</code>. The next finite-box eigenvalue lies just above the analytic continuum edge. Across the sampled eta values, the full amplitude difference is about <strong>7.5 times smaller</strong> than the light-W coupling difference. The absence of a nonuniversal light pole alone also would not ensure universal tau decay. The control with a <strong>flat mass deformation</strong> leaves the light-mode coupling ratio exactly 1, while its heavier modes give <strong>C_tau,mu/C_tau,e = 1.0079996</strong> at eta=0.01. For these two different mass profiles the full effects even have opposite signs.</p>
+<p>The reversed sign of the localized chiral coupling keeps the charged mass predictions fixed and changes the left current profile. At eta=0.01 the low-energy amplitude ratio changes from <strong>0.9988295</strong> at <code>g_left=+8</code> to <strong>0.9990410</strong> at <code>g_left=−8</code>, with the zero-chirality branch at <strong>0.9989182</strong>. The gauge prediction is thus a genuinely different probe of the mass-degenerate choices in this benchmark. The separation is small at the scales tested.</p>
+<p>The decay comparison uses the <strong>measured masses</strong> to remove the earlier muon mass residual. The universal tree-level ratio is 0.972563, becoming about <strong>0.97029</strong> at eta=0.01 for <code>g_left=+8</code>. Belle II reports a width ratio of <strong>0.9675 ± 0.0007 ± 0.0036</strong> and an effective coupling ratio <strong>0.9974 ± 0.0019</strong> under its universality extraction. The calculated contact effect is the relevant benchmark for that extraction, with ordinary precision corrections still needed. The light-W pole alone would overstate the effect relevant to this decay. No scale or chirality sign was inferred from the measurement. <a href="https://arxiv.org/abs/2405.14625">Belle II</a></p>
+<h2 id="what-the-calculation-establishes">What the calculation establishes</h2>
+<p>This geometry can link a mass ladder to a measurable difference in weak amplitudes. Its clearest new prediction is the <strong>difference between an on-shell W coupling and a low-energy exchange amplitude</strong>. The sizeable cancellation depends on the assigned gauge profiles and scale. It is not a universal result of wall localization. A useful follow-up is to derive the gauge kinetic and symmetry-breaking profiles together, fix the wall scale with an independent observable, and test the combined set of pole and low-energy couplings. The reduction also leaves the behavior of the gauge theory where its kinetic weight becomes small to a future completion.</p>
+<p>The scan reproduces the universal massless mode and universal flat-mass pole. The two discretizations use boxes ±20 and ±26 with spacings 0.025 and 0.0125. The localized coupling and contact ratios agree within <code>2e−6</code> in absolute value. <a href="../availability.html#research-archive">Reproduction script</a> · <a href="../availability.html#research-archive">Results data</a></p>
+<h2 id="fixed-w-mass-profile-sensitivity">Fixed-W-mass profile sensitivity</h2>
+<p>As a diagnostic, keep the same g=+8 wall and interpolate the transformed mass term between the constant control and the localized S²/K term. Let f be the weight of the localized term, with f=0 constant and f=1 fully localized. At each f solve for eta so the light W eigenvalue remains 0.00955460113. No decay data enter this interpolation.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Localized weight f</th>
+<th style="text-align: right;">Light W coupling ratio</th>
+<th style="text-align: right;">Tau amplitude ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.000000</td>
+<td style="text-align: right;">1.007644</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">0.997818</td>
+<td style="text-align: right;">1.005458</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">0.995649</td>
+<td style="text-align: right;">1.003285</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">0.993456</td>
+<td style="text-align: right;">1.001088</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.991202</td>
+<td style="text-align: right;">0.998829</td>
+</tr>
+</tbody>
+</table>
+<p>At f≈0.87162 the tau amplitude ratio crosses one while the pole ratio is about 0.99237. Thus the low-energy effect can disappear or reverse sign at fixed W mass. The interpolation is a sensitivity test. Its weights do not represent a derived electroweak profile. The next discriminating tests are to derive the symmetry-breaking profile from a specified doublet equation, then compute the muon decay and both tau channels from the same operator using a common normalization.</p>
+
+</main>
+</html>

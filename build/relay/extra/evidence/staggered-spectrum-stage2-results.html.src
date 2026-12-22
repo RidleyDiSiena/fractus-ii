@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage 2 SU(3) localization and spatial vortex winding · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="stage-2-su3-localization-and-spatial-vortex-winding">Stage 2 SU(3) localization and spatial vortex winding</h1>
+<p>The <a href="../availability.html#research-archive">adjusted study brief</a> records the three predictions. Draft 2.5 matches the dated private snapshot. The published Fractus-II matches the private V7 publication copy, which expands the strong-grip discussion. Stage 2 tests the association of spatial center-vortex winding with valence spectra on finite pure-gauge lattices. This is a QCD benchmark for the manuscript’s proposed connection between winding and near-zero modes. The projected winding observable is distinct from the integer gluonic charge discussed in the published text. The <a href="../availability.html#research-archive">V7 research map</a> and <a href="../availability.html#research-archive">Stage 1 results</a> retain the manuscript and measurement context.</p>
+<h2 id="part-a--saved-spectra">Part A · Saved spectra</h2>
+<p>The reduction reused 4,800 positive modes on 96 fields. The common λ/T cuts 0.040 and 0.060 were chosen by inspecting the saved low ranks to obtain median counts near 5 to 20 at all three couplings. The measured spectra reach both cuts on all 96 fields. The table gives medians for counts, means for ranked eigenvalues, and pooled folded spacing ratios using 1,536 resolved ratios per temperature. Each 95% interval resamples fields in circular blocks of two separately within each of the two chains at its temperature. Each block contains consecutive retained fields sampled 72 Wilson cycles apart. The archived JSON includes mean counts and sensitivity to block lengths one and four.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 8%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">T/Tc(20)</th>
+<th style="text-align: right;">β</th>
+<th style="text-align: right;">Median count &lt; 0.040</th>
+<th style="text-align: right;">Median count &lt; 0.060</th>
+<th style="text-align: right;">Mean λ₁/T</th>
+<th style="text-align: right;">Mean λ₅/T</th>
+<th style="text-align: right;">Mean λ₁₀/T</th>
+<th style="text-align: right;">Pooled r</th>
+<th>Z₃ counts (−1, 0, +1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0.851</td>
+<td style="text-align: right;">5.8126</td>
+<td style="text-align: right;">10 [10, 11]</td>
+<td style="text-align: right;">16 [15, 17]</td>
+<td style="text-align: right;">0.0024 [0.0020, 0.0029]</td>
+<td style="text-align: right;">0.0182 [0.0171, 0.0195]</td>
+<td style="text-align: right;">0.0372 [0.0356, 0.0388]</td>
+<td style="text-align: right;">0.5858 [0.5774, 0.5938]</td>
+<td>6, 14, 12</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.916</td>
+<td style="text-align: right;">5.8490</td>
+<td style="text-align: right;">8 [7, 8]</td>
+<td style="text-align: right;">12 [11, 12]</td>
+<td style="text-align: right;">0.0028 [0.0022, 0.0034]</td>
+<td style="text-align: right;">0.0246 [0.0233, 0.0261]</td>
+<td style="text-align: right;">0.0498 [0.0476, 0.0522]</td>
+<td style="text-align: right;">0.6000 [0.5866, 0.6133]</td>
+<td>9, 11, 12</td>
+</tr>
+<tr>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">5.8940</td>
+<td style="text-align: right;">6 [5.5, 6]</td>
+<td style="text-align: right;">8 [8, 9]</td>
+<td style="text-align: right;">0.0079 [0.0063, 0.0094]</td>
+<td style="text-align: right;">0.0397 [0.0366, 0.0427]</td>
+<td style="text-align: right;">0.0740 [0.0705, 0.0775]</td>
+<td style="text-align: right;">0.5801 [0.5658, 0.5926]</td>
+<td>8, 0, 24</td>
+</tr>
+</tbody>
+</table>
+<p>Like the count medians, the fifth and tenth eigenvalues show a shift away from zero with warming. The lowest eigenvalue changes most between the middle and warm samples. The pooled spacing ratio is highest at the middle point. The warm comparison also changes sector composition, with zero real-sector fields near Tc.</p>
+<p>Part A data are in <code>[local workspace path]</code>.</p>
+<h2 id="production-estimate">Production estimate</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Work</th>
+<th style="text-align: right;">Wall time</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B, 20³ temperature curves</td>
+<td style="text-align: right;">40–45 min</td>
+<td>Eight archived couplings with 32 fields each. Reuse 96 Stage 1 spectra, solve 160 more.</td>
+</tr>
+<tr>
+<td>C, midpoint correlation</td>
+<td style="text-align: right;">110–140 min</td>
+<td>The 64 same-coupling archive fields yield at most 48 at the screened spacing, using 36 and 72 cycles on the two starts. Four fresh starts at 72-cycle spacing add up to 80 fields. New solves total 96.</td>
+</tr>
+<tr>
+<td>D, center sectors</td>
+<td style="text-align: right;">10–15 min</td>
+<td>Reuse B, C and E spectra and keep sectors in the archived gauge convention.</td>
+</tr>
+<tr>
+<td>E, matched volumes</td>
+<td style="text-align: right;">105–140 min</td>
+<td>Four starts of 16 fields with 700 burn cycles at each smaller-volume point, 72 cycles between saved fields. Small-volume gauge and projection estimates use the prior 11–12 min per 12³ chain and 36–38 min per 16³ chain at four-way concurrency, adjusted for the new schedule. The 20³ endpoints reuse Stage 1.</td>
+</tr>
+<tr>
+<td>Shared reduction and Chrome review</td>
+<td style="text-align: right;">10 min</td>
+<td>Tables, figures and review checks.</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">275–350 min</td>
+<td>Includes sampler, three center-gauge copies, projection and spectral analysis.</td>
+</tr>
+</tbody>
+</table>
+<p>The initial estimate left the optional β = 5.905 point outside the planned window. After the 20³ midpoint and 16³ production finished, measured timings brought the revised estimate to 280–315 minutes for the study with the extension. Two warm starts began at 22:19 ET. The revised estimate includes full-link generation, three center-gauge copies and projection, 64 warm eigensolves, sector reduction and review.</p>
+<h2 id="reduction-rules">Reduction rules</h2>
+<p>The temperature curves use the same fields for winding and spectra. The midpoint is the unique crossing of the mean of the two endpoint values under piecewise-linear interpolation. Multiple crossings leave it undefined. The steepest point maximizes absolute slope of the shape-preserving cubic interpolation over the measured range. Report the fraction of draws with an interior steepest point, the fraction with a unique midpoint and the paired differences from the winding midpoint. Endpoint normalization ensures a crossing when the endpoints differ. A resolved interior slope maximum provides an additional check for a feature. For spectral and winding features to coincide, their difference should be constrained to the local measured grid resolution. The susceptibility peak spans β = 5.87975 to 5.90201 at its reported 95% level.</p>
+<p>The primary B–E intervals use four-field circular blocks conditional on the observed starts, with two- and eight-field sensitivity runs. The midpoint fit first adjusts for |P| and plaquette, then adds projected vortex density. Approximate effective counts use autocorrelation of the product of the two residuals within each start. The original archive spacing screen uses the saved 36-cycle histories. Fresh chain coverage is checked with the longest estimated integrated autocorrelation among winding, density, |P| and plaquette. The analysis retains the first field and every eligible stride thereafter for the midpoint and volume comparisons. The sector summary uses every solved field and resamples the field records together with their sector labels.</p>
+<p>The matched volume contrasts use 0.851 and 0.916 on each volume’s own central susceptibility scale. Near-zero densities are the integrated counts per Euclidean four-volume in units of T⁻⁴. For participation, form 1/IPR for each mode before summarizing rank 1 and ranks 1–10. The main localization contrast is the change in the 20³ minus 12³ participation fraction between the control and midpoint temperatures. A positive change for the lowest mode favors the winding prediction when the midpoint winding separation is present.</p>
+<h2 id="part-b--20³-temperature-scan">Part B · 20³ temperature scan</h2>
+<p>The eight-point scan uses 32 fields per temperature. All 176 additional archive solves passed validation, including 16 used to extend the midpoint coverage in Part C.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Midpoint T/Tc(20)</th>
+<th style="text-align: right;">Midpoint minus winding midpoint</th>
+<th style="text-align: right;">Unique midpoint in resamples</th>
+<th style="text-align: right;">Steepest point T/Tc(20)</th>
+<th style="text-align: right;">Interior steepest point in resamples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spatial winding</td>
+<td style="text-align: right;">0.9544 [0.9442, 0.9649]</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">99%</td>
+<td style="text-align: right;">0.9525 [0.8902, 1.0005]</td>
+<td style="text-align: right;">84%</td>
+</tr>
+<tr>
+<td>Lowest-mode IPR</td>
+<td style="text-align: right;">0.9115 [0.8615, 0.9381]</td>
+<td style="text-align: right;">−0.0428 [−0.0954, −0.0124]</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">0.9513 [0.8507, 1.0005]</td>
+<td style="text-align: right;">93%</td>
+</tr>
+<tr>
+<td>λ₁/T</td>
+<td style="text-align: right;">0.9674 [0.9398, 0.9768]</td>
+<td style="text-align: right;">0.0130 [−0.0134, 0.0234]</td>
+<td style="text-align: right;">73%</td>
+<td style="text-align: right;">1.0005 [0.9389, 1.0005]</td>
+<td style="text-align: right;">41%</td>
+</tr>
+<tr>
+<td>Pooled r</td>
+<td style="text-align: right;">0.9903 [0.8511, 0.9990]</td>
+<td style="text-align: right;">0.0359 [−0.1085, 0.0469]</td>
+<td style="text-align: right;">80%</td>
+<td style="text-align: right;">0.9079 [0.8507, 0.9518]</td>
+<td style="text-align: right;">86%</td>
+</tr>
+</tbody>
+</table>
+<p>The intervals for midpoints condition on draws with a unique crossing. The midpoint and winding midpoint of λ₁/T are compatible, with a confidence interval wide enough to allow a displacement on the order of the local grid spacing. The λ₁/T slope peaks at the warm scan edge in the central curve and in most resamples. The lowest-mode IPR slope peak is close to the winding midpoint in the central curves, with broad location uncertainty. Its midpoint is unstable under resampling, and the four-field midpoint difference excludes zero only among identified draws. The two-field interval spans zero. The folded spacing ratio is nonmonotonic and has a wide midpoint interval.</p>
+<p>The two warm starts alone give winding midpoints of 0.9164 and 0.9661 with all cooler points held fixed. The corresponding λ₁/T midpoints are 0.9220 and 0.9734. The near-transition sector sample contains both complex orientations and zero real-sector fields. Across the full scan, the measured curves leave a common winding and spectral feature unresolved. The data also leave the location of the steepest λ₁/T rise beyond the warm edge unresolved.</p>
+<h2 id="part-c--field-level-midpoint-test">Part C · Field-level midpoint test</h2>
+<p>At β = 5.849, the full-link archive supplied 48 eligible fields in two starts. The four fresh starts supplied 80 solved fields. One fresh start had an estimated longest gauge autocorrelation of 87 cycles, so the primary analysis kept every second field there. The other three fresh starts all passed the 72-cycle screen. The primary total is 118 fields in six starts, with selected gaps of 36, 72, 144, 72, 72 and 72 Wilson cycles by chain.</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Controls</th>
+<th style="text-align: right;">Partial r with winding [95% interval]</th>
+<th style="text-align: right;">Approximate effective fields</th>
+<th style="text-align: right;">Point-estimate range omitting one start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lowest-mode IPR</td>
+<td>|P|, plaquette</td>
+<td style="text-align: right;">−0.060 [−0.241, 0.094]</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">−0.120 to 0.001</td>
+</tr>
+<tr>
+<td>Lowest-mode IPR</td>
+<td>|P|, plaquette, vortex density</td>
+<td style="text-align: right;">0.002 [−0.161, 0.133]</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">−0.059 to 0.053</td>
+</tr>
+<tr>
+<td>λ₁/T</td>
+<td>|P|, plaquette</td>
+<td style="text-align: right;">0.084 [−0.068, 0.226]</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">0.046 to 0.139</td>
+</tr>
+<tr>
+<td>λ₁/T</td>
+<td>|P|, plaquette, vortex density</td>
+<td style="text-align: right;">0.145 [0.002, 0.271]</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">0.117 to 0.187</td>
+</tr>
+</tbody>
+</table>
+<p>With density included, the λ₁/T interval is [−0.037, 0.305] for two-field blocks and [0.034, 0.238] for eight-field blocks. The first fit includes zero at all three block lengths. The IPR interval with density is near the proposed equivalence bounds, with the four-field interval extending below −0.15. The preset field-level test remains inconclusive.</p>
+<h2 id="part-d--center-sectors">Part D · Center sectors</h2>
+<p>The spectral split is in the local review and JSON, with −1, real and +1 counts at each coupling. The two complex signs share the complex-sector summary. At β = 5.849 on 20³, 39 of 128 solved fields are real and 89 are complex. The lowest-mode IPR is 2.760 [2.632, 2.904] in the real sector and 2.365 [2.291, 2.450] in the complex sectors. The corresponding λ₁/T means are 0.00310 [0.00255, 0.00365] and 0.00300 [0.00273, 0.00328]. At β = 5.865, a point with 19 real and 13 complex fields, the corresponding IPR means are 3.539 and 2.326 and the λ₁/T means are 0.00623 and 0.00297. At β = 5.894 the real sector is absent. Changing mixtures matter when interpreting the pooled temperature curves. Sector conditioning here is observational and retains the antiperiodic valence boundary condition on each original field.</p>
+<h2 id="part-e--matched-volumes">Part E · Matched volumes</h2>
+<p>Production saved 64 new full-link fields at each smaller-volume temperature. One 16³ start at each temperature required a stride of two, leaving 56 primary fields per point. The 12³ points retained 64 per point and the matched 20³ points reused 32 per point. The sector split uses all 256 new solved fields.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Spatial extent</th>
+<th style="text-align: right;">T/Tc(L)</th>
+<th style="text-align: right;">β</th>
+<th style="text-align: right;">Primary fields</th>
+<th style="text-align: right;">Winding</th>
+<th style="text-align: right;">Lowest-mode participation</th>
+<th style="text-align: right;">Mean participation over ranks 1–10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0.851</td>
+<td style="text-align: right;">5.8162484</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">0.5061 [0.4453, 0.5638]</td>
+<td style="text-align: right;">0.4992 [0.4837, 0.5134]</td>
+<td style="text-align: right;">0.5170 [0.5089, 0.5242]</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0.851</td>
+<td style="text-align: right;">5.8148633</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0.6767 [0.6261, 0.7228]</td>
+<td style="text-align: right;">0.4603 [0.4478, 0.4722]</td>
+<td style="text-align: right;">0.4744 [0.4640, 0.4841]</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0.851</td>
+<td style="text-align: right;">5.8126</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0.8297 [0.7979, 0.8625]</td>
+<td style="text-align: right;">0.4425 [0.4327, 0.4527]</td>
+<td style="text-align: right;">0.4445 [0.4387, 0.4512]</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0.916</td>
+<td style="text-align: right;">5.8525125</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">0.3381 [0.2721, 0.4019]</td>
+<td style="text-align: right;">0.4462 [0.4034, 0.4860]</td>
+<td style="text-align: right;">0.4912 [0.4679, 0.5139]</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0.916</td>
+<td style="text-align: right;">5.8510768</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0.5086 [0.4382, 0.5804]</td>
+<td style="text-align: right;">0.4101 [0.3737, 0.4411]</td>
+<td style="text-align: right;">0.4336 [0.4095, 0.4550]</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0.916</td>
+<td style="text-align: right;">5.8490</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0.6870 [0.6182, 0.7479]</td>
+<td style="text-align: right;">0.3963 [0.3813, 0.4121]</td>
+<td style="text-align: right;">0.4166 [0.4054, 0.4278]</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>20³ minus 12³ contrast</th>
+<th style="text-align: right;">At 0.851</th>
+<th style="text-align: right;">At 0.916</th>
+<th style="text-align: right;">Change from control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winding</td>
+<td style="text-align: right;">0.3236 [0.2558, 0.3937]</td>
+<td style="text-align: right;">0.3489 [0.2565, 0.4409]</td>
+<td style="text-align: right;">0.0253 [−0.0879, 0.1464]</td>
+</tr>
+<tr>
+<td>Lowest-mode participation</td>
+<td style="text-align: right;">−0.0566 [−0.0741, −0.0382]</td>
+<td style="text-align: right;">−0.0499 [−0.0930, −0.0050]</td>
+<td style="text-align: right;">0.0068 [−0.0411, 0.0547]</td>
+</tr>
+<tr>
+<td>Mean participation over ranks 1–10</td>
+<td style="text-align: right;">−0.0724 [−0.0819, −0.0617]</td>
+<td style="text-align: right;">−0.0746 [−0.0998, −0.0492]</td>
+<td style="text-align: right;">−0.0022 [−0.0297, 0.0248]</td>
+</tr>
+<tr>
+<td>λ₁/T</td>
+<td style="text-align: right;">−0.01005 [−0.01194, −0.00820]</td>
+<td style="text-align: right;">−0.01908 [−0.02495, −0.01370]</td>
+<td style="text-align: right;">−0.00903 [−0.01527, −0.00315]</td>
+</tr>
+<tr>
+<td>λ₅/T</td>
+<td style="text-align: right;">−0.06516 [−0.06938, −0.06119]</td>
+<td style="text-align: right;">−0.08980 [−0.10251, −0.07770]</td>
+<td style="text-align: right;">−0.02464 [−0.03808, −0.01178]</td>
+</tr>
+<tr>
+<td>λ₁₀/T</td>
+<td style="text-align: right;">−0.12353 [−0.12917, −0.11843]</td>
+<td style="text-align: right;">−0.15696 [−0.17181, −0.14249]</td>
+<td style="text-align: right;">−0.03343 [−0.04923, −0.01783]</td>
+</tr>
+<tr>
+<td>Pooled r</td>
+<td style="text-align: right;">−0.0141 [−0.0253, −0.0030]</td>
+<td style="text-align: right;">0.0032 [−0.0090, 0.0149]</td>
+<td style="text-align: right;">0.0174 [0.0009, 0.0337]</td>
+</tr>
+<tr>
+<td>Mode density below 0.040 in units of T⁴</td>
+<td style="text-align: right;">0.0237 [0.0033, 0.0437]</td>
+<td style="text-align: right;">0.0103 [−0.0154, 0.0363]</td>
+<td style="text-align: right;">−0.0134 [−0.0463, 0.0192]</td>
+</tr>
+<tr>
+<td>Mode density below 0.060 in units of T⁴</td>
+<td style="text-align: right;">0.0099 [−0.0183, 0.0386]</td>
+<td style="text-align: right;">0.0326 [0.0003, 0.0659]</td>
+<td style="text-align: right;">0.0228 [−0.0217, 0.0686]</td>
+</tr>
+</tbody>
+</table>
+<p>The larger volume has lower participation at both temperatures. The change from the control is within uncertainty for both participation summaries at all three block lengths. Winding separates the volumes at 0.916, with comparably clear separation at the cooler control. The first, fifth and tenth eigenvalues are all lower on 20³ and show stronger volume dependence at 0.916 across the block lengths. The integrated near-zero density differences are less resolved, and the change in pooled r includes zero for two-field blocks. The rank shifts and participation therefore give distinct volume results.</p>
+<h2 id="above-tc--β--5905">Above Tc · β = 5.905</h2>
+<p>Two starts contributed 64 spectra at 1.022 Tc(20). The cold start remained in the real sector for all 32 fields. The hot start remained in the positive complex sector for all 32 fields. The intervals describe fluctuations within those starts. The sector difference is fully confounded with start, and two starts give limited coverage of the warm ensemble.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Pooled [95% interval]</th>
+<th style="text-align: right;">Real start [95% interval]</th>
+<th style="text-align: right;">Complex start [95% interval]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spatial winding</td>
+<td style="text-align: right;">0.0073 [0.0003, 0.0182]</td>
+<td style="text-align: right;">0.0005 [0, 0.0016]</td>
+<td style="text-align: right;">0.0141 [0, 0.0349]</td>
+</tr>
+<tr>
+<td>Lowest-mode IPR</td>
+<td style="text-align: right;">13.70 [11.59, 16.11]</td>
+<td style="text-align: right;">24.48 [20.26, 29.36]</td>
+<td style="text-align: right;">2.92 [2.54, 3.31]</td>
+</tr>
+<tr>
+<td>λ₁/T</td>
+<td style="text-align: right;">0.03095 [0.02537, 0.03720]</td>
+<td style="text-align: right;">0.05410 [0.04321, 0.06650]</td>
+<td style="text-align: right;">0.00780 [0.00605, 0.00955]</td>
+</tr>
+<tr>
+<td>Pooled folded r</td>
+<td style="text-align: right;">0.5864 [0.5763, 0.5966]</td>
+<td style="text-align: right;">0.5824 [0.5705, 0.5935]</td>
+<td style="text-align: right;">0.5904 [0.5743, 0.6070]</td>
+</tr>
+</tbody>
+</table>
+<p>Both starts show little spatial winding. The complex start has a much smaller λ₁/T and lower IPR, close to their pooled values at β = 5.894 where every field was complex. The warm extension leaves the predefined eight-point curve analysis intact.</p>
+<h2 id="verdict-against-the-three-predictions">Verdict against the three predictions</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Prediction</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperature curves</td>
+<td><strong>Unresolved.</strong> The λ₁/T midpoint can align with winding, but its steepest rise lies at the warm boundary and the pooled spectral features supply no stable common interior location.</td>
+</tr>
+<tr>
+<td>Field-level association</td>
+<td><strong>Unresolved.</strong> The λ₁/T association depends on adjustment and block length. The primary lowest-mode IPR interval falls just outside the proposed equivalence band.</td>
+</tr>
+<tr>
+<td>Volume comparison</td>
+<td><strong>Weighs against the winding-specific localization prediction.</strong> Higher winding on 20³ came with smaller participation fractions. The temperature-specific change in participation is within uncertainty.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="archive-and-review">Archive and review</h2>
+<p>Production and reduction took approximately 4 hours 12 minutes including the warm extension. The final archive contains 672 configurations, 33,600 positive eigenvalues with their per-mode IPRs, and full links for all 400 new fields in 22 independent chains. Every mode passed the residual bound, with maximum full Dirac residual 9.57 × 10⁻¹¹ in lattice units. The final <code>fields.csv</code>, <code>modes.csv</code>, <code>stage2.json</code>, selections and production logs are under <code>[local workspace path]</code>. The completed local HTML review was opened and verified in Chrome. It is indexed from <a href="../availability.html#research-archive">Fractus computational visuals</a>.</p>
+
+</main>
+</html>

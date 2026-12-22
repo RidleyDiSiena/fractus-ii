@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diffusion crossover and ribbon closure · Experiments 43–45 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="diffusion-crossover-and-ribbon-closure--experiments-4345">Diffusion crossover and ribbon closure · Experiments 43–45</h1>
+<p>These tests complete the diffusion and ribbon controls listed alongside the <a href="../availability.html#research-archive">inverse-square and linewidth experiments</a>. They use independent comparison models for the spectral-dimension and closure questions.</p>
+<h2 id="43--smooth-cylinder-crossover">43 · Smooth-cylinder crossover</h2>
+<p>Use the nearest-neighbor Laplacian on a circle of circumference one with an infinite lattice axis. The physical lattice spacings in both directions are equal. The normalized heat trace factorizes into the circle trace and the infinite-line return factor <code>exp(−z) I₀(z)</code> with <code>z=2t/h²</code>. The fit uses 100 log-spaced times and reports minus twice the coefficient of log time. Increasing the number of sites around the circle from 24 to 48 to 96 checks spacing. Periodic axial lengths 8 and 16 check finite-size effects separately.</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr>
+<th>Time window</th>
+<th style="text-align: right;">Infinite axis, 96 circle sites</th>
+<th style="text-align: right;">Periodic axis of length 16</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.002–0.01</td>
+<td style="text-align: right;">2.0066</td>
+<td style="text-align: right;">2.0066</td>
+</tr>
+<tr>
+<td>0.05–0.15</td>
+<td style="text-align: right;">1.4320</td>
+<td style="text-align: right;">1.4320</td>
+</tr>
+<tr>
+<td>0.15–0.8</td>
+<td style="text-align: right;">1.0030</td>
+<td style="text-align: right;">1.0030</td>
+</tr>
+<tr>
+<td>40–200</td>
+<td style="text-align: right;">1.0000</td>
+<td style="text-align: right;">0.0024</td>
+</tr>
+</tbody>
+</table>
+<p>The initial crossover window 0.02–0.08 yielded 1.9064, outside the predeclared interior demonstration band of 1.1–1.9. Moving it later produces the displayed fractional value. Choosing a factor-three window by solving for the comparison value gives <strong>0.05443–0.16330</strong>, where the smooth cylinder reproduces the gasket’s theoretical dimension to 1e-9. This match uses the window as a fitted parameter. The progression from 2 toward 1 is present under grid refinement. The later approach to 0 occurs only in the finite axial boxes.</p>
+<h2 id="44--sierpiński-gasket-control">44 · Sierpiński gasket control</h2>
+<p>Construct the ordinary triangle-gasket graphs explicitly at levels 4–7. Diagonalize the graph Laplacian with counting measure, keep the constant mode in the primary heat trace, and use time in graph-rate units. The same windows therefore probe farther from the finite-size saturation regime as the level grows. The gasket’s theoretical comparison value is <code>2 log(3)/log(5)=1.36521</code>. <a href="https://www-an.acs.i.kyoto-u.ac.jp/~kigami/vdrfmemo.pdf">Kigami’s diffusion discussion</a>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Gasket level</th>
+<th style="text-align: right;">Sites</th>
+<th style="text-align: right;">Slope 5–25</th>
+<th style="text-align: right;">Slope 25–125</th>
+<th style="text-align: right;">Slope 125–625</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">1.1864</td>
+<td style="text-align: right;">0.8776</td>
+<td style="text-align: right;">0.0469</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">366</td>
+<td style="text-align: right;">1.3124</td>
+<td style="text-align: right;">1.1770</td>
+<td style="text-align: right;">0.8662</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1,095</td>
+<td style="text-align: right;">1.3614</td>
+<td style="text-align: right;">1.3029</td>
+<td style="text-align: right;">1.1720</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3,282</td>
+<td style="text-align: right;">1.3772</td>
+<td style="text-align: right;">1.3533</td>
+<td style="text-align: right;">1.3016</td>
+</tr>
+</tbody>
+</table>
+<p>The saved data also log slopes after subtracting the constant mode. At late times that subtraction changes the observable into a decaying finite-volume contribution and can greatly increase its fitted slope. Agreement at a single time window does not distinguish fractal diffusion from crossover. Evidence would need a stable scaling regime under window and size variation and a specified kinetic operator. The Fractus depth-to-observable mapping remains unspecified.</p>
+<h2 id="45--twist-and-writhe-can-exchange-at-fixed-link">45 · Twist and writhe can exchange at fixed link</h2>
+<p>Deform a planar circle into a smooth nonplanar curve of azimuth t, radius <code>1+0.35 a cos(3t)</code>, and height <code>0.35 a sin(3t)</code>. Project the radial vector into the normal plane and rotate the ribbon director once around the tangent over each loop. Independently compute twist from the local derivative of the director, writhe from the curve’s Gauss self-integral, and linking from the Gauss integral with an offset edge. <a href="https://doi.org/10.1073/pnas.68.4.815">Fuller’s original writhe calculation</a>.</p>
+<p>Over five deformation amplitudes from 0 to 1, the direct link stays <strong>1</strong> numerically, with positive sampled edge separation. Twist rises from <strong>1.00000 to 1.91928</strong>, while writhe falls from <strong>0 to −0.91928</strong>. The raw 768-node writhe missed the initial 1e-6 sum tolerance at large deformation. Two-grid extrapolation with 384 and 768 nodes reduces the twist-plus-writhe residual below 1e-8. Changing ribbon width from 0.075 to 0.050 preserves the direct linking result. This path demonstrates an invariant and a geometry-dependent partition. It supplies no energy, stability or depth-selection law.</p>
+<p>Run <code>python3 diffusion.py</code> and <code>python3 ribbon-closure.py</code> with NumPy and SciPy. <a href="../availability.html#research-archive">Diffusion data</a> · <a href="../availability.html#research-archive">Ribbon data</a>.</p>
+<p>Next use the queued return-map controls to check whether a trace or a repeated word can distinguish bounded generators, path-dependent branching and genuinely self-supported localization.</p>
+
+</main>
+</html>

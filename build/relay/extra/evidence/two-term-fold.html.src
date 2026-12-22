@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The two-term fold: type I plus type II under an exact P mirror · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="the-two-term-fold-type-i-plus-type-ii-under-an-exact-p-mirror">The two-term fold: type I plus type II under an exact P mirror</h1>
+<p>3 December 2026. Follows <a href="triplet-seam-statement.html">triplet-seam-statement.md</a>, open question 3. [Ridley] chose: derive both terms, aiming at the two-term relation; mirror is P; seam is an elementary triplet; fold scale is the real W_R scale. Tags: [Established], [Model], [Ridley], [Claude]. Numbers not checked against a primary source are marked <strong>unverified</strong>. Script: <a href="../availability.html#research-archive">two_term_fold.py</a> (runs in under a second, single core).</p>
+<p><strong>Status:</strong> written 3 December 2026. Paper derivation plus one small numerical check. Nothing here is a simulation. 4 December: [Ridley] adopted the two-term fold as the working Fractus statement (open question 1).</p>
+<h2 id="three-line-summary">Three-line summary</h2>
+<ol type="1">
+<li>[Model, derived] Under exact P both terms scale as k^2 / v_R, so <strong>the fold survives as a scaling for any beta</strong>: M_N m_nu = k^2 |f^2 beta - y_D^2|. The pivot becomes an <strong>effective hinge</strong> h_eff = k |f^2 beta - y_D<sup>2|</sup>(1/2), which equals the top-scale Dirac mass only when beta is small.</li>
+<li>[Established, checked] Each light neutrino has <strong>two heavy images</strong>, one fold-like (type I) and one direct-mirror (type II). That gives 2^3 = 8 solutions for three generations (Akhmedov and Frigerio).</li>
+<li>[Model, numerical] With the Pati-Salam Dirac mass (M_D = up-quark masses) the pure fold puts the heaviest N at about 10^15 GeV, inside the fold window, but its lightest N near 10^4 to 10^5 GeV. With beta about 1 the spectrum compresses to 10^10 to 10^13 GeV and v_R can drop to 10^13 to 10^14 GeV. <strong>The baryon asymmetry may be what chooses between the images.</strong></li>
+</ol>
+<h2 id="1-the-relation">1. The relation</h2>
+<p>[Established, checked] Minimal left-right model with exact P. The triplets Delta_L and Delta_R share one Yukawa matrix f. Then M_N = f v_R, the left triplet gives f v_L, and</p>
+<p>m_nu = f v_L - M_D^T (f v_R)^-1 M_D.</p>
+<p>Akhmedov and Frigerio (<a href="https://arxiv.org/abs/hep-ph/0509299">hep-ph/0509299</a>, abstract read through the arXiv API) give this form. They prove that for any solution f, f-hat = m_nu / v_L - f is also a solution, with 2^n solutions for n generations. <strong>Checked.</strong></p>
+<p>[Model, form standard, coefficients <strong>unverified</strong>] The left vev is induced by the bidoublet: v_L = beta k^2 / v_R. Here k (about 174 GeV in this convention) is the bidoublet scale and beta is a combination of quartic couplings, order one unless something suppresses it. Convention factors are absorbed into beta.</p>
+<p><strong>Size at the fold scale.</strong> v_L = beta (174 GeV)^2 / 10^15 GeV = 0.03 beta eV (arithmetic). <strong>The left seam’s own vev is neutrino-sized.</strong> At the fold scale the type-II term is naturally of the observed light mass with beta about 1. No tuning is needed to make it matter, and tuning is needed to make it vanish.</p>
+<h2 id="2-one-generation-the-effective-hinge">2. One generation: the effective hinge</h2>
+<p>[Model, derived] Write y_D = m_D / k. Substituting v_L and M_N = f v_R:</p>
+<p>m_nu = (1/v_R) (f beta k^2 - m_D^2 / f), so M_N m_nu = k^2 (f^2 beta - y_D^2) (up to sign convention).</p>
+<ul>
+<li><strong>beta to 0 (pure fold):</strong> M_N = m_D^2 / m_nu. log M_N and log m_nu are symmetric about log m_D. This is the fold as written in the synopsis.</li>
+<li><strong>Any beta:</strong> M_N = h_eff^2 / m_nu with h_eff^2 = k^2 |f^2 beta - y_D^2|. The fold’s geometry survives: the heavy state is still the mirror image of the light one, with the pivot at h_eff instead of m_D.</li>
+<li><strong>Top pivot.</strong> With y_D about 1 (m_D near the top) and f, beta of order one, the two terms are <strong>generically comparable</strong>, so h_eff is of order k but not equal to m_t. They can also cancel (f^2 beta near y_D^2), which pushes M_N down for a given m_nu.</li>
+</ul>
+<p><strong>The two images.</strong> For fixed m_nu, m_D and r = v_L / v_R, the equation r M^2 - m_nu M - m_D^2 = 0 has two roots:</p>
+<p>M_N = [m_nu +- sqrt(m_nu^2 + 4 r m_D^2)] / (2r).</p>
+<p>When 4 r m_D^2 is much less than m_nu^2, one root is the fold, |M_N| = m_D^2 / m_nu. The other is the <strong>direct mirror</strong>, M_N = m_nu (v_R / v_L): the heavy mass is the light mass scaled by the ratio of the two seams. With v_L = beta k^2 / v_R the direct mirror gives v_R = f beta k^2 / m_nu, which is again a fold-type scaling. <strong>Both images put v_R at (hinge-scale)^2 / m_nu.</strong> They differ only in which hinge.</p>
+<p>[Claude] Reading for Fractus: the right seam folds the light neutrino through the Dirac mass (the top hinge). The left seam reflects it directly, through the ratio of the two seams. The exact mirror makes both reflections happen at once.</p>
+<h2 id="3-three-generations-with-the-pati-salam-dirac-mass">3. Three generations with the Pati-Salam Dirac mass</h2>
+<h3 id="inputs">Inputs</h3>
+<ul>
+<li>M_D = up-quark masses (lepton as the fourth color, minimal Pati-Salam with only the bidoublet). Hermitian, consistent with P. Taken diagonal in the charged-lepton basis (CKM mixing ignored). Two choices: running masses near 10^14 GeV (0.0005, 0.25, 80 GeV, <strong>unverified</strong>) and low-scale masses (0.0022, 1.27, 173 GeV).</li>
+<li>M_nu from oscillation data: Delta m^2_21 = 7.4 x 10^-5 eV^2, Delta m^2_31 = 2.5 x 10^-3 eV^2, angles 33.4, 49.0, 8.6 degrees (<strong>unverified</strong>, NuFIT-like), normal ordering, CP-conserving, all Majorana parities equal, lightest mass 0.001 eV unless stated.</li>
+<li>Method: with D = M_D, substitute X = M_N = D^(1/2) W D^(1/2). The equation becomes r W - W^-1 = A, with A = D^(-1/2) M_nu D^(-1/2). Diagonalize A and solve r w^2 - a w - 1 = 0 per eigenvalue: two roots each, 8 solutions. Perturbativity: all eigenvalues of f = M_N / v_R at most 1.</li>
+</ul>
+<h3 id="pure-fold-beta--0">Pure fold (beta = 0)</h3>
+<table>
+<thead>
+<tr>
+<th>M_D</th>
+<th>Heavy masses M_N (GeV)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High-scale up masses</td>
+<td>5.7 x 10^4, 3.6 x 10^9, <strong>1.1 x 10^15</strong></td>
+</tr>
+<tr>
+<td>Low-scale up masses</td>
+<td>1.1 x 10^6, 9.4 x 10^10, <strong>5.2 x 10^15</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The heaviest N lands at the fold scale. It needs v_R of at least about 10^15 GeV for f at most 1, consistent with the fold window (3 x 10^14 to 1.2 x 10^15 GeV) for high-scale masses.</p>
+<p><strong>The heaviest N is controlled by the lightest neutrino</strong>, not by m_3. M_N = D M_nu^-1 D, and the inverse is dominated by the smallest light mass:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Lightest mass</th>
+<th>10^-4 eV</th>
+<th>10^-3 eV</th>
+<th>10^-2 eV</th>
+<th>0.05 eV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heaviest N (GeV)</td>
+<td>7.5 x 10^15</td>
+<td>1.1 x 10^15</td>
+<td>3.5 x 10^14</td>
+<td>1.1 x 10^14</td>
+</tr>
+</tbody>
+</table>
+<p>[Claude] This is the fold in its literal form: the order reverses, so the heaviest heavy state is the image of the lightest light state, through the top. The earlier one-line fold (W_R = hinge^2 / m_nu with m_nu = 0.05 to 0.1 eV) used the heaviest light neutrino. <strong>The correct pairing uses the lightest</strong>, so the fold scale depends on the unmeasured lightest mass. A lighter lightest neutrino pushes W_R up.</p>
+<h3 id="two-terms-beta--01-and-1">Two terms (beta = 0.1 and 1)</h3>
+<p>High-scale up masses. “Perturbative” = solutions out of 8 with all f eigenvalues at most 1. The spectrum shown is the solution with the smallest largest f.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>v_R (GeV)</th>
+<th>beta = 0.1: perturbative</th>
+<th>beta = 1: perturbative</th>
+<th>beta = 1: spectrum (GeV)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10^13</td>
+<td>0</td>
+<td>8</td>
+<td>8.0 x 10^9, 1.1 x 10^11, 4.5 x 10^12</td>
+</tr>
+<tr>
+<td>10^14</td>
+<td>1</td>
+<td>8</td>
+<td>8.1 x 10^11, 1.2 x 10^13, 4.0 x 10^13</td>
+</tr>
+<tr>
+<td>10^15</td>
+<td>1</td>
+<td>4</td>
+<td>5.7 x 10^4, 3.6 x 10^9, 3.7 x 10^14</td>
+</tr>
+<tr>
+<td>10^16</td>
+<td>1</td>
+<td>1</td>
+<td>5.7 x 10^4, 3.6 x 10^9, 1.1 x 10^15</td>
+</tr>
+</tbody>
+</table>
+<p>Low-scale up masses: beta = 0.1 gives no perturbative solution below v_R = 10^16 GeV. beta = 1 gives 8, 6, 3 and 1 perturbative solutions at 10^13, 10^14, 10^15 and 10^16 GeV.</p>
+<p><strong>Reading.</strong> - Small beta reduces to the pure fold: one surviving image, v_R at least about 10^15 GeV. - beta about 1 opens v_R down to 10^13 to 10^14 GeV and <strong>compresses the heavy spectrum</strong> (all three heavy states within about four orders of magnitude, instead of eleven). - At very large v_R all solutions collapse onto the fold, because r goes as 1 / v_R^2.</p>
+<h2 id="4-what-the-two-term-fold-buys-and-the-counting">4. What the two-term fold buys, and the counting</h2>
+<p>[Model] Unknowns with P and M_D fixed by Pati-Salam: f (12 real parameters), beta, v_R. Given M_nu, f is fixed up to the 8-fold choice once r = v_L / v_R is fixed. So <strong>the heavy sector is determined by r, the lightest mass, the light phases and the choice of image.</strong> The light pattern is still an input, not a prediction. The earlier hope that the two-term relation “fixes the light pattern with fewer inputs” is true for the heavy side only.</p>
+<p><strong>Leptogenesis as the chooser.</strong> [Model, bound <strong>unverified</strong>] Thermal leptogenesis from the lightest heavy neutrino needs M_N1 of at least about 10^9 GeV (the Davidson-Ibarra bound, value recalled). The pure fold with M_D = M_u gives M_N1 near 10^4 to 10^6 GeV, far below. This is a known difficulty of type I with up-quark Dirac masses (<strong>unverified</strong> as a literature statement). The beta about 1 images have M_N1 of 10^10 GeV or more. So the baryon asymmetry of the universe, which is measured, may select the two-term fold over the pure one and pick among the 8 images. That would be the one observable in the fold branch beyond 0nbb.</p>
+<p><strong>Correction (4 December):</strong> see <a href="leptogenesis-chooser.html">leptogenesis-chooser.md</a>. The pure fold does not strictly fail leptogenesis in pure type I (N2-leptogenesis can work). In the type I+II setting the literature finds leptogenesis for 4 of the 8 images, those whose lightest heavy neutrino is a direct image. Stability leaves ‘+++’ and ‘-++’ in the fold branch.</p>
+<h2 id="5-answer-to-open-question-3">5. Answer to open question 3</h2>
+<p>[Claude] The fold survives either way as a scaling: v_R about (hinge)^2 / m_nu. The exact mirror changes which hinge and how many images:</p>
+<ul>
+<li><strong>Pure fold (beta small)</strong> keeps the top as the pivot exactly. It needs a reason for beta to be small, has one heavy image per light state, puts v_R at about 10^15 GeV or above, and gives a lightest heavy neutrino too light for standard leptogenesis.</li>
+<li><strong>Two-term fold (beta about 1)</strong> is natural at the fold scale (the left seam’s vev is automatically neutrino-sized). The pivot is the effective hinge, of order k but not exactly m_t. Each light state has two images, v_R can be 10^13 to 10^15 GeV, and the heavy spectrum is compressed and leptogenesis-friendly.</li>
+</ul>
+<p><strong>Suggested Fractus wording, for review:</strong> “The heavy neutrinos are mirror images of the light ones, made by two reflections at once: through the hinge by the right seam, and directly by the left seam. Each light neutrino has two possible images, and the heaviest image belongs to the lightest neutrino.”</p>
+<h2 id="6-caveats">6. Caveats</h2>
+<ul>
+<li>M_D = M_u is an assumption. Minimal Pati-Salam also gives m_e = m_d at the unification scale, which fails for the first two generations (standard, <strong>unverified</strong> here), so corrections are expected. CKM mixing in M_D was ignored.</li>
+<li>M_nu was taken CP-conserving with equal parities. Majorana phases and the seam sign (phi_2 = 0 or pi) change the spectra, not the structure.</li>
+<li>Under P, M_D is Hermitian only up to the spontaneous phase of the bidoublet (standard, <strong>unverified</strong> size).</li>
+<li>Quark running masses, oscillation inputs and the leptogenesis bound are <strong>unverified</strong>.</li>
+<li>beta and the k normalization absorb convention factors. Only orders of magnitude in beta are meaningful here.</li>
+</ul>
+<h2 id="open-questions-for-ridley">Open questions for Ridley</h2>
+<ol type="1">
+<li>Pure fold or two-term fold as the Fractus statement? <strong>[Ridley, 4 December 2026] Two-term fold, as the place to start.</strong> Reasons accepted: it is what the exact mirror implies (both halves act), it needs no tuning at the fold scale (beta about 1), and it may connect to a measured quantity (the baryon asymmetry). The pure fold is kept as its special case (weak left seam). Costs accepted: no exact top pivot (effective hinge instead), one more parameter (beta), and an 8-way choice of images. <strong>Next open question: the selection rule among the 8 images, with leptogenesis as the first test.</strong></li>
+<li>Is the pairing “heaviest heavy with lightest light” the intended fold? If yes, the fold scale depends on the lightest neutrino mass, which is a measurable input (cosmology, KATRIN-type experiments).</li>
+<li>Should leptogenesis be the next check (does the measured baryon asymmetry select an image)?</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Akhmedov and Frigerio, “Duality in Left-Right Symmetric Seesaw Mechanism”, <a href="https://arxiv.org/abs/hep-ph/0509299">hep-ph/0509299</a> (abstract via arXiv API).</li>
+<li>Nemevšek, Senjanović, Tello, “Left-Right Symmetry: from Majorana to Dirac”, <a href="https://arxiv.org/abs/1211.2837">arXiv:1211.2837</a> (abstract via arXiv API): with known light and heavy masses and mixings, the Dirac Yukawas follow. Used here for the P reconstruction statement.</li>
+</ul>
+
+</main>
+</html>

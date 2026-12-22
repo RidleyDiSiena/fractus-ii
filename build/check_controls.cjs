@@ -53,28 +53,17 @@ actions.hashchange();
 assert.equal(redirect,'light-atom.html#light-atom');
 location.hash='#how-written';
 redirect=null;actions.hashchange();assert.equal(redirect,null);
-for (const matches of [false,true]){
-  const toc=element(), menu=element(), window=element(), frame=element(), wide=element(), note=element();
+{
+  const window=element(),frame=element(),note=element();
   note.closest=()=>note;
   frame.contentWindow={};
   const doc=element();
-  doc.querySelector=s=>({'#toc':toc,'#toc-list':menu}[s]);
+  doc.querySelector=()=>null;
   doc.querySelectorAll=()=>[frame];
   doc.getElementById=()=>note;
-  wide.matches=matches;
-  vm.runInNewContext(source('reader.js'),{window,document:doc,matchMedia:query=>{
-    assert.equal(query,'(min-width:1100px)');
-    return wide;
-  },location});
-  assert.equal(toc.open,matches);assert.equal(note.open,true);
-  toc.contains=()=>true;
-  toc.open=true;
-  menu.scrollTop=0;
-  menu.querySelector=()=>({getBoundingClientRect:()=>({top:800})});
-  toc.listeners.toggle();
-  assert.equal(menu.scrollTop,370);
-  doc.listeners.click({target:{closest:()=>true}});
-  assert.equal(toc.open,matches);
+  vm.runInNewContext(source('reader.js'),{window,document:doc,location});
+  assert.equal(note.open,true);
+  note.open=false;window.listeners.hashchange();assert.equal(note.open,true);
   const receive=window.listeners.message;
   receive({data:{fractusHeight:723},source:{}});
   assert.equal(frame.style.height,undefined);
@@ -82,9 +71,5 @@ for (const matches of [false,true]){
   assert.equal(frame.style.height,'726px');
   receive({data:{fractusHeight:-1},source:frame.contentWindow});
   assert.equal(frame.style.height,'726px');
-  toc.open=true;doc.listeners.keydown({key:'Escape'});
-  assert.equal(toc.open,false);
-  wide.matches=!matches;wide.listeners.change();
-  assert.equal(toc.open,!matches);
 }
-console.log('Legacy route, evidence disclosure, menu breakpoints, Escape and frame height checks passed');
+console.log('Legacy routes, evidence disclosure and frame height checks passed. See test_relay.cjs for the new menu.');

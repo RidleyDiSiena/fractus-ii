@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setting the wall width with the Higgs mass · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="setting-the-wall-width-with-the-higgs-mass">Setting the wall width with the Higgs mass</h1>
+<p><strong>Result.</strong> Identifying the lightest radial doublet fluctuation with the observed Higgs fixes the inverse wall width at <strong>728 GeV</strong> on the localized-chirality branch of the earlier doublet model. At that width the model predicts too little electronic tau decay after normalization to muon decay. Removing the singlet-dependent term in the doublet potential gives a narrower wall, with inverse width <strong>1.685 TeV</strong>, and brings the prediction substantially closer. This sets a physical width <em>conditional on the doublet model</em>.</p>
+<h2 id="independent-scale-match">Independent scale match</h2>
+<p>The <a href="../availability.html#research-archive">protocol</a> retained the prior flavor and gauge profiles. Its scale input was the PDG Higgs mass benchmark <code>125.20 GeV</code>. If the lowest eigenvalue λH of the dimensionless radial doublet amplitude Hessian represents that mass, then <code>w = sqrt(λH)/mH</code>. This gives a target <code>(M_W*w)²</code> for the existing W operator. Set its common mass normalization from the W pole and its low-energy exchange normalization from muon decay, as in the <a href="../availability.html#research-archive">joint weak-decay calculation</a>. Neither tau width nor the W flavor ratio enters calibration. The two chiral signs have identical scalar backgrounds and hence identical Higgs-matched widths. <a href="https://pdg.lbl.gov/2025/web/viewer.html?file=..%2Flistings%2Frpp2025-list-higgs-boson.pdf">2025 PDG Higgs listing</a></p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Doublet model and chiral sign</th>
+<th style="text-align: right;">λH</th>
+<th style="text-align: right;">Inverse width (GeV)</th>
+<th style="text-align: right;">Electronic tau amplitude vs muon decay</th>
+<th style="text-align: right;">Tau muonic/electronic width</th>
+<th style="text-align: right;">W muonic/electronic width</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original, +8</td>
+<td style="text-align: right;">0.029614</td>
+<td style="text-align: right;">728</td>
+<td style="text-align: right;">0.990176</td>
+<td style="text-align: right;">0.990985</td>
+<td style="text-align: right;">0.999316</td>
+</tr>
+<tr>
+<td>Original, −8</td>
+<td style="text-align: right;">0.029614</td>
+<td style="text-align: right;">728</td>
+<td style="text-align: right;">0.988056</td>
+<td style="text-align: right;">0.992107</td>
+<td style="text-align: right;">0.999305</td>
+</tr>
+<tr>
+<td>Singlet term removed, +8</td>
+<td style="text-align: right;">0.005522</td>
+<td style="text-align: right;">1,685</td>
+<td style="text-align: right;">0.998249</td>
+<td style="text-align: right;">0.976088</td>
+<td style="text-align: right;">0.999974</td>
+</tr>
+<tr>
+<td>Singlet term removed, −8</td>
+<td style="text-align: right;">0.005522</td>
+<td style="text-align: right;">1,685</td>
+<td style="text-align: right;">0.997888</td>
+<td style="text-align: right;">0.976297</td>
+<td style="text-align: right;">0.999973</td>
+</tr>
+</tbody>
+</table>
+<p>The corresponding physical widths are about <strong>2.71×10⁻⁴ fm</strong> and <strong>1.17×10⁻⁴ fm</strong>. In the original branch the matched W parameter is <code>(M_W*w)²=0.0122124</code>, above the largest earlier benchmark. The electronic tau amplitude falls about <strong>0.98%</strong> below universality for +8, while HFLAV’s electronic-tau versus muon comparison gives <strong>1.0016 ± 0.0014</strong> after electroweak and radiative corrections. The W width ratio remains close to ATLAS’s <strong>0.9995 ± 0.0045</strong>. These are comparisons of the tree-level benchmark to the scale of measured deviations, without a precision fit. <a href="https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html">HFLAV</a> · <a href="https://arxiv.org/abs/2403.02133">ATLAS</a></p>
+<p>In the weaker doublet well, the wall is narrower <em>because the dimensionless radial eigenvalue is lower</em>. Keeping the observed Higgs mass fixed then requires a larger inverse width. Its electronic tau amplitude is closer to unity, though it still shifts below unity while the HFLAV central value is above. Removing the singlet term changes both the width and doublet shape. This control demonstrates model dependence in the scale matching and does not isolate a pure width effect.</p>
+<h2 id="what-would-test-the-scale-assignment">What would test the scale assignment</h2>
+<p>The scalar fluctuation calculation holds the two wall fields fixed. The true scalar eigenstate could mix with them, altering both its mass and its couplings. An independent check is to obtain the lightest massive eigenstate of the joint wall–singlet–doublet fluctuation operator and calculate its normalized coupling to the W. Another is to use the same electroweak doublet in the charged Yukawa operator and check that it preserves the successful mass ladder. The earlier overlap calculation used a singlet-shaped effective Yukawa band separately from the derived doublet profile. A completed electroweak model needs to derive that relation.</p>
+<p>All six rows were checked at boxes ±20 and ±26 and spacings 0.0125 and 0.00625. <a href="../availability.html#research-archive">Script</a> · <a href="../availability.html#research-archive">Data including zero-chirality controls</a></p>
+
+</main>
+</html>

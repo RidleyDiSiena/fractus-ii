@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="920" viewBox="0 0 1120 920" role="img" aria-label="Fractus 3 benchmark comparisons">
+<rect width="1120" height="920" fill="#f3f6fa"/>
+<text x="30" y="45" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="30" font-weight="700">Fractus 3 · What moves flavor predictions?</text>
+<text x="31" y="72" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="15" font-weight="400">Charged-lepton benchmarks share an electron/tau calibration. Quark tests use separate CKM holdouts.</text>
+<rect x="30" y="91" width="516" height="376" rx="13" fill="white"/>
+<text x="50" y="126" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="20" font-weight="700">Narrower interaction bands lift the muon mass</text>
+<text x="50" y="151" text-anchor="start" fill="#445b71" font-family="Arial, sans-serif" font-size="14" font-weight="400">Same wall and trapping strength. Opposite chiral offsets are varied.</text>
+<line x1="97" y1="381.0" x2="510" y2="381.0" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="385.0" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">0</text>
+<line x1="97" y1="343.07547169811323" x2="510" y2="343.07547169811323" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="347.07547169811323" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">50</text>
+<line x1="97" y1="305.1509433962264" x2="510" y2="305.1509433962264" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="309.1509433962264" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">100</text>
+<line x1="97" y1="267.22641509433964" x2="510" y2="267.22641509433964" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="271.22641509433964" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">150</text>
+<line x1="97" y1="229.30188679245282" x2="510" y2="229.30188679245282" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="233.30188679245282" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">200</text>
+<line x1="97" y1="191.37735849056602" x2="510" y2="191.37735849056602" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="89" y="195.37735849056602" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">250</text>
+<text x="103.0" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">2</text>
+<text x="204.75" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">4</text>
+<text x="306.5" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">8</text>
+<text x="408.25" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">16</text>
+<text x="509.99999999999994" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">32</text>
+<line x1="97" y1="300.85910037735846" x2="510" y2="300.85910037735846" stroke="#a02d42" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="476" y="292.85910037735846" text-anchor="end" fill="#a02d42" font-family="Arial, sans-serif" font-size="12" font-weight="400">Measured</text>
+<polyline fill="none" stroke="#24639b" stroke-width="2" points="103.0,378.44191990651535 204.75,365.4350708038666 306.5,331.85375960726884 408.25,309.1974170170927 509.99999999999994,297.30287582137356"/>
+<circle cx="103.0" cy="378.44191990651535" r="4" fill="#24639b" opacity="1"/>
+<circle cx="204.75" cy="365.4350708038666" r="4" fill="#24639b" opacity="1"/>
+<circle cx="306.5" cy="331.85375960726884" r="4" fill="#24639b" opacity="1"/>
+<circle cx="408.25" cy="309.1974170170927" r="4" fill="#24639b" opacity="1"/>
+<circle cx="509.99999999999994" cy="297.30287582137356" r="4" fill="#24639b" opacity="1"/>
+<polyline fill="none" stroke="#178269" stroke-width="2" points="103.0,378.0550282240724 204.75,363.08098437039826 306.5,324.4207352544666 408.25,298.3377796645476 509.99999999999994,284.64427249164123"/>
+<circle cx="103.0" cy="378.0550282240724" r="4" fill="#178269" opacity="1"/>
+<circle cx="204.75" cy="363.08098437039826" r="4" fill="#178269" opacity="1"/>
+<circle cx="306.5" cy="324.4207352544666" r="4" fill="#178269" opacity="1"/>
+<circle cx="408.25" cy="298.3377796645476" r="4" fill="#178269" opacity="1"/>
+<circle cx="509.99999999999994" cy="284.64427249164123" r="4" fill="#178269" opacity="1"/>
+<polyline fill="none" stroke="#8a51a1" stroke-width="2" points="103.0,375.17890634628066 204.75,345.5808937746042 306.5,269.1642256695001 408.25,217.60810262078394 509.99999999999994,190.54122600317763"/>
+<circle cx="103.0" cy="375.17890634628066" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="204.75" cy="345.5808937746042" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="306.5" cy="269.1642256695001" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="408.25" cy="217.60810262078394" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="509.99999999999994" cy="190.54122600317763" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="112" cy="446" r="4" fill="#24639b" opacity="1"/>
+<text x="122" y="451" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Offset 0</text>
+<circle cx="242" cy="446" r="4" fill="#178269" opacity="1"/>
+<text x="252" y="451" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Offset 0.25</text>
+<circle cx="372" cy="446" r="4" fill="#8a51a1" opacity="1"/>
+<text x="382" y="451" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Offset 0.45</text>
+<text x="305" y="424" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Band exponent p (higher = narrower)</text>
+<rect x="574" y="91" width="516" height="376" rx="13" fill="white"/>
+<text x="594" y="126" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="20" font-weight="700">A close muon mass can come with a small gap</text>
+<text x="594" y="151" text-anchor="start" fill="#445b71" font-family="Arial, sans-serif" font-size="14" font-weight="400">121 calibrated cases. Horizontal position measures the continuum threshold.</text>
+<line x1="636" y1="381.0" x2="1060" y2="381.0" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="630" y="385.0" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">1</text>
+<line x1="636" y1="320.10991409832064" x2="1060" y2="320.10991409832064" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="630" y="324.10991409832064" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">10</text>
+<line x1="636" y1="259.2198281966413" x2="1060" y2="259.2198281966413" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="630" y="263.2198281966413" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">100</text>
+<line x1="636" y1="198.32974229496196" x2="1060" y2="198.32974229496196" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="630" y="202.32974229496196" text-anchor="end" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">1000</text>
+<text x="639.0" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">0</text>
+<text x="718.8076923076923" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">0.5</text>
+<text x="798.6153846153846" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">1</text>
+<text x="878.4230769230769" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">1.5</text>
+<text x="958.2307692307693" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">2</text>
+<text x="1038.0384615384614" y="403" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">2.5</text>
+<line x1="636" y1="257.76430976760616" x2="1060" y2="257.76430976760616" stroke="#a02d42" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="678.9038461538462" cy="356.19398505292264" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="317.73092622361077" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="271.80222055273146" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="256.54892079069566" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="251.95345367757045" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="250.08745059913105" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="340.7712976883301" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="288.8158010567984" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="270.39882314133274" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="265.4921925482216" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="263.59836026113123" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="337.3400110371628" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="285.3845144056312" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="266.96753649016557" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="262.0609058970544" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="260.16707360996406" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="646.9807692307693" cy="320.0599066611914" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="646.9807692307693" cy="268.1044100296598" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="646.9807692307693" cy="249.68743211419417" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="646.9807692307693" cy="244.78080152108296" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="646.9807692307693" cy="242.8869692339926" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="353.9420700906591" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="300.3251269341021" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="277.48633218844867" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="272.1762469422448" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="270.24752579507225" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="639.0" cy="352.65735991689127" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="299.0404167603341" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="276.2016220146807" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="270.8915367684769" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="268.96281562130434" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="360.6676645102519" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="329.8519837845189" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="280.59341265283047" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="254.62745414936757" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="245.1923348774603" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="241.18396804162546" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="758.7115384615385" cy="348.8522294494953" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="758.7115384615385" cy="301.10021402267836" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="758.7115384615385" cy="270.6951666532932" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="758.7115384615385" cy="260.66962819985474" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="758.7115384615385" cy="256.6161466616278" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="345.1277656364654" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="297.37575020964846" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="266.9707028402633" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="256.9451643868248" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="252.89168284859784" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="650.9711538461538" cy="327.10896136862726" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="650.9711538461538" cy="279.35694594181035" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="650.9711538461538" cy="248.95189857242516" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="650.9711538461538" cy="238.9263601189867" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="650.9711538461538" cy="234.87287858075976" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="316.00590954899565" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="279.5682551409341" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="268.7242345078138" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="264.6025610418716" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="639.0" cy="314.5453644814579" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="278.1077100733964" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="267.26368944027615" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="263.1420159743339" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="333.79219413117124" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="285.5691468148756" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="252.94736601503345" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="238.94633008271856" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="232.45510969523144" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="798.6153846153846" cy="307.58182358119353" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="798.6153846153846" cy="270.98138407981173" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="798.6153846153846" cy="256.4634230039412" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="798.6153846153846" cy="249.99347934636148" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="303.5054278097438" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="266.9049883083621" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="252.38702723249153" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="245.91708357491183" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="654.9615384615385" cy="284.56552665877456" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="654.9615384615385" cy="247.96508715739276" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="654.9615384615385" cy="233.4471260815222" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="654.9615384615385" cy="226.97718242394248" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="323.0811718808449" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="281.2658263602789" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="265.8806246898029" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="259.3866352922096" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="639.0" cy="321.4209606130131" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="279.605615092447" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="264.2204134219711" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="257.7264240243778" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="290.07622752108006" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="242.3399014887611" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="208.29410969959252" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="184.83905743405703" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="1051.3108047884616" cy="267.93068025889346" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="1051.3108047884616" cy="237.24051832222972" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="1051.3108047884616" cy="216.0359101295317" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="261.14918287905067" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="230.45902094238699" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="209.25441274968892" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="680.2310804788461" cy="234.52217052185702" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="680.2310804788461" cy="203.83200858519334" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="680.2310804788461" cy="182.62740039249525" r="4" fill="#8a51a1" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="282.10412237624894" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="253.32206713277247" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="233.84744823963243" r="4" fill="#24639b" opacity="0.68"/>
+<circle cx="639.0" cy="279.02052948486994" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="250.23847424139345" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="230.76385534825343" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="337.6601568702394" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="287.14657017062933" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="268.6885477361643" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="263.7709923287587" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="678.9038461538462" cy="261.8799856375586" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="343.9167265873313" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="297.69731479929305" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="268.30880300094077" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="258.6807323516357" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="698.8557692307693" cy="254.72132560928844" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="302.59688296090235" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="267.6352332656165" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="254.0547462923755" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="718.8076923076923" cy="247.85519523838474" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="260.0983162830524" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="231.8082659461969" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="845.1554023942308" cy="211.86874391360578" r="4" fill="#178269" opacity="0.68"/>
+<circle cx="639.0" cy="257.72642444135766" r="6" fill="#a02d42" opacity="1"/>
+<text x="651" y="247.72642444135766" text-anchor="start" fill="#a02d42" font-family="Arial, sans-serif" font-size="12" font-weight="400">Closest grid point</text>
+<text x="850" y="427" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Full transverse continuum threshold × wall width</text>
+<text x="850" y="449" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Muon masses in MeV, log scale</text>
+<rect x="30" y="485" width="516" height="376" rx="13" fill="white"/>
+<text x="50" y="520" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="20" font-weight="700">Earlier and current lepton benchmarks</text>
+<text x="50" y="545" text-anchor="start" fill="#445b71" font-family="Arial, sans-serif" font-size="14" font-weight="400">Held-out muon mass in MeV. Bands and offsets are model inputs.</text>
+<line x1="266.0" y1="566" x2="266.0" y2="806" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="266.0" y="829" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">3</text>
+<line x1="340.17798897093957" y1="566" x2="340.17798897093957" y2="806" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="340.17798897093957" y="829" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">10</text>
+<line x1="407.8646094156487" y1="566" x2="407.8646094156487" y2="806" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="407.8646094156487" y="829" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">30</text>
+<line x1="482.0425983865882" y1="566" x2="482.0425983865882" y2="806" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="482.0425983865882" y="829" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">100</text>
+<line x1="485.4337342402273" y1="568" x2="485.4337342402273" y2="806" stroke="#a02d42" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="50" y="595" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Radial vortex trials</text>
+<line x1="310.3269388886268" y1="590" x2="381.0386190505427" y2="590" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="310.3269388886268" cy="590" r="4" fill="#24639b" opacity="1"/>
+<circle cx="381.0386190505427" cy="590" r="4" fill="#24639b" opacity="1"/>
+<text x="50" y="635" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Gaussian, unit spacing</text>
+<line x1="423.53745325597527" y1="630" x2="423.53745325597527" y2="630" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="423.53745325597527" cy="630" r="4" fill="#24639b" opacity="1"/>
+<text x="50" y="675" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Cylinder, broad band</text>
+<line x1="292.0668024685957" y1="670" x2="292.0668024685957" y2="670" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="292.0668024685957" cy="670" r="4" fill="#24639b" opacity="1"/>
+<text x="50" y="715" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Narrow band only</text>
+<line x1="478.6679765574182" y1="710" x2="478.6679765574182" y2="710" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="478.6679765574182" cy="710" r="4" fill="#24639b" opacity="1"/>
+<text x="50" y="755" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Same band + opposite offsets</text>
+<line x1="487.34078808769823" y1="750" x2="487.34078808769823" y2="750" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="487.34078808769823" cy="750" r="4" fill="#24639b" opacity="1"/>
+<text x="50" y="795" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Closest grid case, zero threshold</text>
+<line x1="485.52207114337074" y1="790" x2="485.52207114337074" y2="790" stroke="#24639b" stroke-width="1.5"/>
+<circle cx="485.52207114337074" cy="790" r="4" fill="#24639b" opacity="1"/>
+<text x="479.4337342402273" y="847" text-anchor="end" fill="#a02d42" font-family="Arial, sans-serif" font-size="12" font-weight="400">Measured</text>
+<rect x="574" y="485" width="516" height="376" rx="13" fill="white"/>
+<text x="594" y="520" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="20" font-weight="700">Quark CP close by itself can mislead</text>
+<text x="594" y="545" text-anchor="start" fill="#445b71" font-family="Arial, sans-serif" font-size="14" font-weight="400">Every dot is a model output divided by its observed reference.</text>
+<line x1="800.0" y1="566" x2="800.0" y2="805" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="800.0" y="823" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">0.01</text>
+<line x1="859.7531289619209" y1="566" x2="859.7531289619209" y2="805" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="859.7531289619209" y="823" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">0.1</text>
+<line x1="919.5062579238419" y1="566" x2="919.5062579238419" y2="805" stroke="#a02d42" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="919.5062579238419" y="823" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">1</text>
+<line x1="979.2593868857628" y1="566" x2="979.2593868857628" y2="805" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="979.2593868857628" y="823" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">10</text>
+<line x1="1039.0125158476837" y1="566" x2="1039.0125158476837" y2="805" stroke="#dae3ed" stroke-width="1.5"/>
+<text x="1039.0125158476837" y="823" text-anchor="middle" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">100</text>
+<text x="594" y="595" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">One active down sector</text>
+<circle cx="980.0896768968962" cy="583" r="4" fill="#24639b" opacity="1"/>
+<circle cx="810.4011956492301" cy="590" r="4" fill="#178269" opacity="1"/>
+<text x="594" y="638" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">One active up sector</text>
+<circle cx="981.3022448534706" cy="626" r="4" fill="#24639b" opacity="1"/>
+<circle cx="1008.9558540382634" cy="633" r="4" fill="#178269" opacity="1"/>
+<text x="594" y="681" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Displaced band example</text>
+<circle cx="935.9406600946832" cy="669" r="4" fill="#24639b" opacity="1"/>
+<circle cx="948.5978964354805" cy="676" r="4" fill="#178269" opacity="1"/>
+<circle cx="922.0105832918827" cy="683" r="4" fill="#8a51a1" opacity="1"/>
+<text x="594" y="724" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Shared potential root 1</text>
+<circle cx="963.5687974231432" cy="712" r="4" fill="#24639b" opacity="1"/>
+<circle cx="994.4291413894134" cy="719" r="4" fill="#178269" opacity="1"/>
+<circle cx="1037.106009888699" cy="726" r="4" fill="#8a51a1" opacity="1"/>
+<text x="594" y="767" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="13" font-weight="400">Shared potential root 2</text>
+<circle cx="963.7051716167296" cy="755" r="4" fill="#24639b" opacity="1"/>
+<circle cx="1006.6172276607106" cy="762" r="4" fill="#178269" opacity="1"/>
+<circle cx="1042.5306858015185" cy="769" r="4" fill="#8a51a1" opacity="1"/>
+<circle cx="850" cy="844" r="4" fill="#24639b" opacity="1"/>
+<text x="859" y="849" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="12" font-weight="400">s23</text>
+<circle cx="910" cy="844" r="4" fill="#178269" opacity="1"/>
+<text x="919" y="849" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="12" font-weight="400">s13</text>
+<circle cx="970" cy="844" r="4" fill="#8a51a1" opacity="1"/>
+<text x="979" y="849" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="12" font-weight="400">|J|</text>
+<text x="594" y="848" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="12" font-weight="400">Exact J=0 omitted from log axis</text>
+<text x="31" y="895" text-anchor="start" fill="#162945" font-family="Arial, sans-serif" font-size="14" font-weight="400">Scan points and historical benchmarks are conditional model calculations, with no statistical fit weights.</text>
+</svg>

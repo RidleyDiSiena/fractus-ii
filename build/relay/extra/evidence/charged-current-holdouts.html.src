@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrected charged-current holdouts and the bulk parity check · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="corrected-charged-current-holdouts-and-the-bulk-parity-check">Corrected charged-current holdouts and the bulk parity check</h1>
+<p>The frozen Higgs-matched wall fails the joint leptonic comparison even after standard corrections. Reversing or removing its chiral localization offset leaves the misplaced tau ratio. The decay catalog gives a separate test through pion and kaon decays, where crossing the same meson current cancels its leading hadronic normalization.</p>
+<h2 id="tau-widths-with-shared-normalization">Tau widths with shared normalization</h2>
+<p>The calculation uses measured lepton masses, fixes the W pole and uses the muon lifetime as normalization. It multiplies the zero-momentum contact widths by the HFLAV inclusive QED factors, 0.99568 for tau and 0.99576 for muon, and the leading finite-W factor <code>1 + (0.6 m_parent² + 1.8 m_daughter²)/M_W²</code>. Applying the SM factors to the wall is an approximation. The derivative corrections specific to the wall’s heavy vector modes, the heavy scalar’s exchange and backreaction were not calculated. The W correction used here expands in the daughter mass. <a href="https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html">HFLAV formulas and covariance</a> · <a href="https://arxiv.org/abs/1307.6900">Finite-W calculation</a></p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Case</th>
+<th style="text-align: right;">Electronic width (ps⁻¹)</th>
+<th style="text-align: right;">Muonic width (ps⁻¹)</th>
+<th style="text-align: right;">μ/e width ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Universal SM screen</td>
+<td style="text-align: right;">0.61260</td>
+<td style="text-align: right;">0.59580</td>
+<td style="text-align: right;">0.97257</td>
+</tr>
+<tr>
+<td>Wall with original chiral sign</td>
+<td style="text-align: right;">0.60065</td>
+<td style="text-align: right;">0.59520</td>
+<td style="text-align: right;">0.99093</td>
+</tr>
+<tr>
+<td>Wall with reversed chiral sign</td>
+<td style="text-align: right;">0.59805</td>
+<td style="text-align: right;">0.59330</td>
+<td style="text-align: right;">0.99206</td>
+</tr>
+<tr>
+<td>Wall with chiral term removed, gauge-only control</td>
+<td style="text-align: right;">0.59947</td>
+<td style="text-align: right;">0.59432</td>
+<td style="text-align: right;">0.99140</td>
+</tr>
+<tr>
+<td>2026 PDG centers from branching fractions and lifetime</td>
+<td style="text-align: right;">0.61488</td>
+<td style="text-align: right;">0.59835</td>
+<td style="text-align: right;">0.97311</td>
+</tr>
+</tbody>
+</table>
+<p>The chiral sign reversal exchanges the two normalization integrals in the mass overlap, so the preceding charged-mass calculation is invariant under reversal. Weak currents instead see the left density. The zero-offset row changes that density and is a gauge-only diagnostic with no Yukawa recalibration. The corrected universal and wall ratios differ by <strong>1.84 percentage points</strong> with the original sign. <a href="standard-model-decay-catalog.html">Decay catalog</a> · <a href="https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf">PDG leptons</a></p>
+<p>For a joint score, use HFLAV’s two independent leptonic amplitude ratios, (gτ/gμ) and (gτ/ge), with correlation +0.67. In the frozen contact model they correspond to C(τe)/C(μe) and C(τμ)/C(μe). The experimental-covariance-only χ² is <strong>1.80</strong> for universality, <strong>92.78</strong> for the original wall, <strong>118.50</strong> for reversed chirality and <strong>103.64</strong> at zero offset. The μ/e ratio and PDG width centers above are diagnostic views of overlapping measurements and are excluded from that score. These χ² values compare fixed benchmarks, with no model theory errors or further parameter fit. Two box and mesh settings agreed within 3×10⁻⁵ in each amplitude. <a href="https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html">HFLAV Table 5</a> · <a href="../availability.html#research-archive">Script</a></p>
+<h2 id="what-the-bulk-parity-can-protect">What the bulk parity can protect</h2>
+<p>The preceding matching assigned S odd and used different parities for the lepton doublet L and the charged singlet E. In a minimal lift with one bulk multiplet of each electroweak representation, a unitary internal Z₂ commuting with the gauge group acts as a sign on each multiplet. The diagonal bilinears <code>bar(Psi_L) Psi_L</code> and <code>bar(Psi_E) Psi_E</code> are even under those signs. Consequently the two nonzero terms <code>+g S bar(Psi_L) Psi_L</code> and <code>−g S bar(Psi_E) Psi_E</code> are each odd. Opposite coefficients do not help. An internal exchange of those two fields would mix inequivalent gauge representations. Thus this direct lift breaks the very parity that was meant to protect the constant Yukawa. This conclusion is conditional on the minimal internal symmetry and diagonal bulk bilinears.</p>
+<p>Same-representation replicas offer an algebraic escape. In each gauge sector let parity act by σ₁ on two bulk copies and take the localization coupling proportional to Sσ₃. Since σ₁σ₃σ₁=−σ₃, the combined term is even. An even bulk mass proportional to the identity or σ₁ is allowed. Before boundary projections a replica construction introduces more fermion modes. Count the zero modes and check whether the boundary conditions preserve parity before using the original mass result. A reflection of the extra coordinate would require separate checks of the kinetic and kink terms and the boundary conditions.</p>
+<p>The heavy-doublet matching also generates a four-lepton operator through exchange between two Yukawa sources, of schematic form <code>(bar L E)(bar E L)/M_D²</code> with coefficients proportional to y_D². Track its flavor and chirality before using a precision weak likelihood. The mass overlap fixed a product involving μy_D, so it did not independently constrain that correction. <a href="yukawa-mediator-results.html">Mediator calculation</a></p>
+<h2 id="catalog-pull-in--crossed-pion-and-kaon-decays">Catalog pull-in · Crossed pion and kaon decays</h2>
+<p>Compare τ→Pν with P→μν for P=π or K. The leading shared decay constant and CKM element cancel. After dividing by the lifetime, mass, phase-space and radiative factors, the catalog gives effective amplitude ratios <strong>0.99638</strong> (π) and <strong>0.98633</strong> (K). Use the published HFLAV uncertainties of approximately <strong>0.004</strong> and <strong>0.008</strong> to gauge their precision. These are separate channels with some shared tau inputs. The script uses the catalog’s rounded branching fractions and standard lifetime values, so its centers differ slightly from the HFLAV fit. The radiative factors are +0.18% and +0.97%, with about 0.6 percentage point theory uncertainty each. <a href="standard-model-decay-catalog.html">Catalog</a> · <a href="https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html">HFLAV crossed ratios</a> · <a href="https://arxiv.org/abs/2112.01859">Radiative calculation</a></p>
+<p>If a single factorized vector current mediates every channel, these two effective amplitudes should equal C(τe)/C(μe). With full wall exchange each probes a different quark source in the Green function. Substituting the leptonic contact ratio for both would assume the effect this comparison is meant to test. This makes the crossed rates a useful next constraint once the u–d and u–s current profiles are specified. Give each current one independently selected source profile, use its crossed partner and the same Green function, and hold out both π and K ratios. Treat π→eν and K→eν as additional helicity controls if a charged scalar or pseudoscalar operator is added.</p>
+<p>The next structural decision is whether to supply a parity-compatible localization sector with the right mode count or to treat the direct Yukawa as symmetry-breaking and calculate its size. A precision scan of the original frozen benchmark is low priority after the joint weak result.</p>
+
+</main>
+</html>

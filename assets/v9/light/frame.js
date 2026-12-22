@@ -27,9 +27,9 @@
      }
    }
    load.onclick=launch
-   if(window===parent)launch()
+   if(window===parent||window.name==='fractus-reading-pane')launch()
  }
- if(parent===window)return
+ if(parent===window||window.name==='fractus-reading-pane')return
  root.classList.add('embedded')
  const lab=root.dataset.lab
  if(lab==='waves'&&location.hash==='#chances')root.classList.add('rates')

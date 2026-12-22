@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quark orientation experiments 13–14 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="quark-orientation-experiments-1314">Quark orientation experiments 13–14</h1>
+<p>These tests use the continuing <a href="../availability.html#research-archive">mass-geometry inputs</a> and the fixed, shared left suppression from experiment 6. They address the orientation gap left by the <a href="common-background-report.html">common-background tests</a>. The effective three-site textures below are fixed controls. They have yet to be derived from a wall action.</p>
+<h2 id="13--mass-calibration-with-a-noncommuting-interaction">13 · Mass calibration with a noncommuting interaction</h2>
+<p>Use Yukawa matrices <code>Y_f = L T_f R_f</code>, where <code>L = diag(exp(-3), exp(-1.5), 1)</code> is shared and each positive diagonal <code>R_f</code> has three fitted entries. Let <code>A</code> be the adjacency matrix for the open chain of three sites and <code>X = diag(-1,0,1)</code>. Compare three prescriptions for the up and down textures:</p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Texture</th>
+<th>Prescription</th>
+<th>MZ angles of the closest branch, 12/23/13</th>
+<th style="text-align: right;">Best maximum marginal pull</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diagonal</td>
+<td>Both identity</td>
+<td>0 / 0 / 0 degrees</td>
+<td style="text-align: right;">283.75</td>
+</tr>
+<tr>
+<td>Shared hopping</td>
+<td>Both I + A/4</td>
+<td>0.288 / 0.00094 / 0.00007 degrees</td>
+<td style="text-align: right;">277.47</td>
+</tr>
+<tr>
+<td>Opposite position tilt</td>
+<td>I + A/4 ± X/4</td>
+<td>14.694 / 0.00981 / 0.00282 degrees</td>
+<td style="text-align: right;">101.88</td>
+</tr>
+</tbody>
+</table>
+<p>Each fit starts once per permutation of the three target singular values. The reported branches fit the respective three masses to a maximum log residual of 1e-8. Six distinct solutions per sector were found at each scale and texture, giving 36 branch pairs in each comparison. This is a deterministic multistart search with no proof of global completeness. The closest branch is selected for diagnosis after the fit. No branch passed the three angle checks individually within three published marginal errors. The real textures all give zero Jarlskog invariant. The scripts retain the normalized commutators of both the interaction textures and the fitted mass-squared matrices. Marginal pulls use sines of the angles and omit joint covariance and RG uncertainties. Each scale was separately calibrated.</p>
+<p>The relative tilt restores a Cabibbo-sized angle in one mass-compatible branch while leaving both other angles far too small. Thus a nonzero commutator and a shared left kinetic profile are insufficient in this prescription. The diagonal case also shows why the commutator alone cannot score mixing: differing mass-to-site assignments give CKM permutations even for commuting mass matrices.</p>
+<h2 id="14--common-phase-versus-a-closed-texture-loop">14 · Common phase versus a closed texture loop</h2>
+<p>At MZ, use the tilted control. A common site phase on both left singular-vector matrices cancels from CKM exactly. Across the 36 branch pairs its largest numerical absolute J is 2.75e-17. This verifies the phase cancellation independently of the chosen mass-to-site assignment.</p>
+<p>Next add a Hermitian 13 entry only to the down texture, with modulus 1/8 and phase ±π/3. The 12–23–31 product then has a nontrivial rephasing-invariant phase. The third link and phase are imposed. Refit only the masses. The best angle branch for the positive input phase has angles 16.495°, 1.578°, 0.820° and signed J of −3.312e-5. The largest marginal angle pull is 132.56. Conjugating the input phase leaves every mass and CKM magnitude unchanged and reverses the sign of J on every corresponding branch. The benchmark supplies a CP source while missing the joint mixing target. A mechanism that predicts signed CP needs an independent rule selecting between the conjugate backgrounds.</p>
+<p>Run <code>python3 quark-orientation.py</code> and <code>python3 quark-loop-phase.py</code> with NumPy and SciPy from this directory. <a href="../availability.html#research-archive">Real texture branches</a> · <a href="../availability.html#research-archive">Complex loop branches</a>.</p>
+<p>Next test the neutral-mixing branch independently of the failed charged textures. Freeze the candidate neutrino textures, use a single charged-lepton rotation to calibrate the solar angle, and test the reactor and atmospheric angles and signed oscillation invariant across both orderings. Keep the missing physical phase and orientation selection explicit.</p>
+
+</main>
+</html>

@@ -10,7 +10,8 @@
 - [Thin and rich](read-thin-and-rich.html) now includes excited and molecular positronium. The spin, light and recoil discussions distinguish the predictions from their geometric interpretation.
 - New studies cover force selection, shared charge, the muon and W, neutrino mixing, field persistence and the difference between extent and winding. [Open questions](open-questions.html) follows D.49.
 - Revised attributions and evidence notes clarify the limits of the models. [Grip and drag](read-gravity-the-broadest-ripple.html#grip-and-drag) returns as a conjecture with an [open question](open-questions.html#open-grip-drag).
-- The [text-only edition](fractus-ii-text-only.md) includes the equations, tables and references. The illustrated PDF remains at Version 8.
+- The [text-only edition](fractus-ii-text-only.md) includes the equations, tables and references. The [Version 9 illustrated PDF](fractus-ii-v9.pdf) accompanies the edited reader. The [Version 8 PDF](fractus-ii.pdf) remains available.
+- The LCARS reader opens on the manuscript. The [Visual Atlas](atlas.html) includes previews of all 28 experiments and 51 numbered illustrations.
 
 # Fractus-II Version 8
 

@@ -59,36 +59,31 @@ states={'electron-map':['chiral','chirality','spin','fields','moment','force'],'
 'birth':['meet','carry','pinch','spin'],'droplet':['escape','bridge','turn','ring'],
 'curled':['curls','pair'],'orientation':['orbit','radial','cloud','survival','exchange','flip','loss','transfer','signs','momentum'],
 'current':['flow'],'compactness':['balance']}
-for i,p in enumerate(pages+labs+[root/'whats-new.html',root/'tour.html']):
+for i,p in enumerate(pages+labs+sorted(set(root.glob('*.html'))-set(pages))+sorted((root/'evidence').rglob('*.html'))):
     v=parse(p)
     name=p.relative_to(root)
+    if p not in labs:
+        assert not v.duplicates,(name,v.duplicates)
+        if v.errors or v.stack:issues.add((str(name),'structure',str((v.errors[:2],v.stack[-4:]))))
+        for target in set(v.aria)-v.anchors:issues.add((str(name),'label',target))
     if p in (root/'tour.html',root/'whats-new.html') or p.parent==root/'assets/v9/light/orientation':
         assert not v.duplicates,(name,v.duplicates)
         assert not v.errors and not v.stack,(name,v.errors,v.stack)
         assert set(v.aria)<=v.anchors, (name, set(v.aria)-v.anchors)
     if p in pages or p==root/'whats-new.html':
         data=p.read_text()
-        assert 'content="#0d0716"' in data
-        assert all(font in data for font in ('Antonio:wght','Figtree:ital','JetBrains+Mono:wght'))
-        assert data.index('assets/css/style.css') < data.index('assets/v9/reader.css')
+        assert 'data-skin="relay"' in data
+        assert 'assets/relay/reader.js' in v.refs
         assert 'assets/figures/v7/frames.css' in v.refs
-        assert all(data.count(tag)==1 for tag in (
-            '<div class="frame">','<aside class="rail">','<div class="elbow">',
-            '<nav class="pills"','<details class="toc" id="toc">','<ol id="toc-list">',
-            '<div class="rail-foot">','<main id="content" class="page">','<footer class="foot">'))
-        assert 'class="bar"' not in data
-        contents=data.split('<ol id="toc-list">')[1].split('</ol>')[0]
-        assert contents.count('aria-current="page"')==1
-        assert 'here" aria-current="page" href="'+p.name+'"' in contents
-        assert re.findall(r'href="([^"#]+)"',contents)==['whats-new.html']+[q.name for q in pages]
-        if p==pages[0]:
-            assert '<main id="content" class="page">\n<h1 id="fractus-ii">Fractus-II</h1>\n<h3' in data
-            assert '<h2 id="preface">Preface</h2>' in data
+        contents=data.split('<div id="toc-list">')[1].split('</div>')[0]
+        assert contents.count('aria-current="page"')==int(p in pages)
+        assert re.findall(r'href="([^"#]+)(?:#preface)?"',contents)==[q.name for q in pages]
+        if p==pages[0]:assert '<h2 id="preface">Preface</h2>' in data
     if p in pages:
         assert not v.duplicates,(name,v.duplicates)
         if v.errors or v.stack:issues.add((str(name),'structure',str((v.errors[:3],v.stack[-6:]))))
         data=p.read_text()
-        assert '<meta name="viewport"' in data and 'aria-current="page" href="'+p.name+'"' in data
+        assert '<meta name="viewport"' in data and 'aria-current="page" href="'+p.name in data
         turn=data.split('<nav class="turn"')[1].split('</nav>')[0]
         if i:assert pages[i-1].name in turn
         if i<len(pages)-1:assert pages[i+1].name in turn

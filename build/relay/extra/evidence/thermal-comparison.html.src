@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarkonium binding and thermal scales · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="quarkonium-binding-and-thermal-scales">Quarkonium binding and thermal scales</h1>
+<p><a href="../availability.html#research-archive">Chrome review</a> · <a href="thermal-data.json">Source values</a> · <a href="build-thermal-comparison.py">Rebuild script</a></p>
+<p>Run <code>python3 research/qcd-boundry/build-thermal-comparison.py</code> from the checkout. The standalone review contains the source-linked evidence tables, bounds and plot marks. It uses the standard library and consumes the preserved MT/QC zero-momentum CSV rows for the dressing comparison.</p>
+<h2 id="b1--vacuum-binding-proxy">B1 · Vacuum binding proxy</h2>
+<p>Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mover><mi>M</mi><mo accent="true">¯</mo></mover><mi>D</mi></msub><mo>−</mo><msub><mi>M</mi><mrow><mi>c</mi><mover><mi>c</mi><mo accent="true">‾</mo></mover></mrow></msub></mrow><annotation encoding="application/x-tex">2\overline M_D-M_{c\bar c}</annotation></semantics></math> or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mover><mi>M</mi><mo accent="true">¯</mo></mover><mi>B</mi></msub><mo>−</mo><msub><mi>M</mi><mrow><mi>b</mi><mover><mi>b</mi><mo accent="true">‾</mo></mover></mrow></msub></mrow><annotation encoding="application/x-tex">2\overline M_B-M_{b\bar b}</annotation></semantics></math>, with charged and neutral pseudoscalar mesons averaged within each flavour. This benchmark is a mass gap to a common two-meson scale. The actual lowest coupled continuum can change with spin, parity and charge conjugation. The gap supplies no independent radius measurement. <a href="https://pdg.lbl.gov/2026/tables/rpp2026-sum-mesons.pdf">PDG meson summary tables</a></p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Cross-flavour comparison</th>
+<th style="text-align: right;">Vacuum gap (MeV)</th>
+<th style="text-align: right;">Jamal, thermal criterion</th>
+<th style="text-align: right;">Jamal, width criterion</th>
+<th style="text-align: right;">Digal, screening</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Υ(2S)</td>
+<td style="text-align: right;">535.7</td>
+<td style="text-align: right;">1.10</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">1.10</td>
+</tr>
+<tr>
+<td>J/ψ</td>
+<td style="text-align: right;">637.6</td>
+<td style="text-align: right;">1.13</td>
+<td style="text-align: right;">1.30</td>
+<td style="text-align: right;">1.10</td>
+</tr>
+<tr>
+<td>Difference J/ψ minus Υ(2S)</td>
+<td style="text-align: right;">101.9</td>
+<td style="text-align: right;">0.03</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+</tbody>
+</table>
+<p>Temperature columns are multiples of each paper’s own crossover scale. The two models agree on the near coincidence of J/ψ and Υ(2S), and both place Υ(1S), with a 1098.7 MeV gap, higher. The closely spaced cross-flavour pair is compatible with a common monotone relation. A separate curve for each flavour is also compatible because neither model samples a range of closely matched gaps in both flavours. A common mass-gap relationship in these outputs would still permit different radius and heavy-mass dependence. An independent equal-gap or equal-radius comparison with one medium and one thermal criterion would distinguish these hypotheses more directly. <a href="https://arxiv.org/html/2509.14970v2">Jamal et al., Table 1</a> · <a href="https://arxiv.org/pdf/hep-ph/0106017">Digal et al., Table 3</a></p>
+<p>The lattice BR points include upper bounds, survival to the highest sampled temperature, and possible remnants. The 2018 Kim analysis shows that reconstruction methods and Euclidean coverage can move apparent survival or disappearance. In particular, the approximately 245 MeV J/ψ remnant and the approximately 270 MeV χb disappearance near a similar vacuum gap do not give a measured cross-flavour difference in melting temperatures. No pooled curve is fitted to these endpoints. <a href="https://arxiv.org/abs/1704.05221">Kim et al., 2017</a> · <a href="https://arxiv.org/abs/1808.08781">Kim et al., 2018</a></p>
+<h2 id="b2--ratio-depends-on-the-observable">B2 · Ratio depends on the observable</h2>
+<p>The strongest mass comparison in this survey is Aarts et al.’s Table 4. At its 236 and 384 MeV pion masses, the static entropy peak gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">s</mi></mrow></msub><mi>/</mi><msub><mi>T</mi><mi>χ</mi></msub><mo>=</mo><mn>0.878</mn><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_\mathrm{obs}/T_\chi=0.878(50)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.928</mn><mo stretchy="false" form="prefix">(</mo><mn>29</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.928(29)</annotation></semantics></math>. The Scheme A Polyakov loop inflection gives approximately 1.116 and 1.011. The loop errors in that paper quantify bootstrap statistics, and the inflection depends on its renormalization scheme. The entries use the same table’s condensate values of 164(2) and 181(2) MeV and the same temperature conventions. Correlations between observables within an ensemble are unavailable in the source values used here. <a href="https://arxiv.org/html/2007.04188">Aarts et al., §§III and VII</a></p>
+<p>On the updated Gen2L scale, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>π</mi></msub><mo>=</mo><mn>239</mn><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m_\pi=239(1)</annotation></semantics></math> MeV, FASTSUM chiral and vortex benchmarks give <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>321.1</mn><mi>/</mi><mn>167</mn><mo>=</mo><mn>1.923</mn><mo stretchy="false" form="prefix">(</mo><mn>49</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">321.1/167=1.923(49)</annotation></semantics></math> under independent propagation. Using the two inflections from the vortex paper instead gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>321.1</mn><mi>/</mi><mn>164.2</mn><mo>=</mo><mn>1.956</mn></mrow><annotation encoding="application/x-tex">321.1/164.2=1.956</annotation></semantics></math> with central values. Those ratios are alternative normalizations of the same upper observation. Static entropy, Polyakov response and vortex geometry on this ensemble family span a wider range than the change in either conventional proxy from 236 to 384 MeV. There is only one vortex-family pion mass with an upper fit in this source set. <a href="https://arxiv.org/html/2411.19446v2">Mickley et al., Eqs. 28–29</a></p>
+<p>At the physical mass point the plotted cross-study ratios are about 0.98 for the static entropy peak and 1.76 for monopole wrapping. The entropy and chiral scales broadly agree, as also seen in a direct finite-volume comparison at zero baryon density. The monopole estimate comes from an Abelian-projected wrapping observable with an approximate numerator. Their difference establishes the importance of the observable definition in this collection. <a href="https://arxiv.org/html/1603.06637">Static entropy</a> · <a href="https://arxiv.org/abs/1812.08235">HotQCD chiral scale</a> · <a href="https://arxiv.org/abs/2107.02745">Monopole study</a> · <a href="https://doi.org/10.1103/PhysRevD.111.014506">Finite-volume comparison</a></p>
+<p>The 2006 physical-point comparison gives 176 MeV from the renormalized Polyakov loop and 151 MeV from the chiral susceptibility, a ratio of 1.17 in that analysis. Burger et al. provide a wider, matched two-plus-one-plus-one-flavour sample spanning 213–466 MeV. All eight of their points for the renormalized Polyakov loop and seven for static entropy enter the plot, with the subtracted-condensate inflection as the common denominator. The raw table also preserves both alternative chiral estimators and separately quoted statistical and systematic errors. The Polyakov ratios span 1.04–1.07 across their larger masses, versus roughly 1.07–1.09 at 213–261 MeV. Several static-entropy intervals are wide, and both the cutoff and the chiral estimator affect any inferred slope. <a href="https://arxiv.org/pdf/hep-lat/0609068">Aoki et al., Eqs. 11–13</a> · <a href="https://arxiv.org/pdf/1805.06001">Burger et al., Table II</a></p>
+<p>The search covered the Goal 1 references, FASTSUM and twisted-mass scans, physical-point crossover and monopole studies, and the main high-temperature proposals cited in Mickley et al. §II. The exclusion ledger explains where a distinct ratio cannot be assigned from these sources.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Result</th>
+<th>Why it stays outside the finite-mass ratio series</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chiral limit at 132 MeV</td>
+<td>The extrapolation uses chiral observables. There is no matched second scale.</td>
+</tr>
+<tr>
+<td>Pure SU(3) near 290 MeV</td>
+<td>There is one center transition and no sea pion or chiral denominator. A reference ratio of one can describe the proposed merger convention.</td>
+</tr>
+<tr>
+<td>WHOT-QCD partial deconfinement</td>
+<td>It reports sampled brackets at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>π</mi></msub><mi>/</mi><msub><mi>m</mi><mi>ρ</mi></msub><mo>≃</mo><mn>0.63</mn></mrow><annotation encoding="application/x-tex">m_\pi/m_\rho\simeq0.63</annotation></semantics></math>, using Polyakov eigenvalue distributions and topology. The denominator used in the guide’s contextual bracket does not come from a matched chiral determination in this study.</td>
+</tr>
+<tr>
+<td>DIGA, chiral-spin and infrared/bulk markers</td>
+<td>Topological susceptibility scaling, degeneracy of mesonic correlators and the overlap spectrum test different conditions. Treat them as observable-specific results until their fit definitions and matching chiral ensembles are established.</td>
+</tr>
+<tr>
+<td>Bornyakov et al. two-flavour Wilson scan</td>
+<td>The primary table reports a common temperature with estimates of the pion mass at different peaks. The temperature estimates agree at the paper’s resolution.</td>
+</tr>
+<tr>
+<td>HotQCD domain-wall ensembles near 300 MeV pion mass</td>
+<td>The study reports a common 155–185 MeV crossover interval and a chiral peak at 171 MeV. The abstract gives no separately fitted Polyakov endpoint.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://arxiv.org/abs/1903.04801">Chiral extrapolation</a> · <a href="https://arxiv.org/html/2411.19446v2">High-temperature survey and pure-glue proposal</a> · <a href="https://arxiv.org/html/2310.07533">Partial deconfinement source</a> · <a href="https://arxiv.org/pdf/1102.4461">Two-flavour scan</a> · <a href="https://arxiv.org/abs/0911.3450">Domain-wall study</a></p>
+<h2 id="b3--static-dressing-alongside-measured-thermal-anchors">B3 · Static dressing alongside measured thermal anchors</h2>
+<p>The review places the existing p=0 dressing values beside the lattice temperatures. In the matched and ultraviolet-trend conventions, the chiral-limit and light-u/d model anchors differ by only 5–6 MeV within each kernel, while the associated temperatures differ by 24.5 MeV. These are descriptive comparisons across different calculations. Strange, charm and bottom have no matched thermal disappearance measurement here. For bottom the old reference even reverses the sign of Δ(0). A transfer law would require a finite-temperature propagator measured with the same gauge, matching and mass definition, and a test against an independent thermal observable. <a href="../availability.html#research-archive">Run 2 source and conventions</a> · <a href="https://arxiv.org/abs/1903.04801">Chiral limit</a> · <a href="https://arxiv.org/abs/1812.08235">Physical crossover</a></p>
+<h2 id="b4--what-changes-in-the-vortex-network">B4 · What changes in the vortex network?</h2>
+<p>Mickley et al. give a lower density/branching inflection at 164.2(1.4) MeV. Spatial cluster extent remains close to one through the crossover and at roughly 1.52 times the chiral reference on both tested volumes. Geometry and connectivity can therefore change on different scales in the same projected ensemble. Ding et al.’s bottomonium discussion cites this vortex paper directly. Its thermal widths supply a separate spectral observation, without a configuration-by-configuration test of vortex geometry. <a href="https://arxiv.org/html/2411.19446v2">Vortex analysis, Table 4 and Figs. 10 and 17</a> · <a href="https://arxiv.org/html/2501.11257v2">Ding et al., discussion and ref. 65</a></p>
+<p>A test would jointly measure the density of near-zero Dirac modes, a condensate proxy, projected density and branching, and spatial wrapping on the same ensembles with fixed lattice and projection choices. The competing outcomes are a near-zero-mode change that tracks local vortex reorganisation while wrapping persists, or a near-zero-mode change with no predictive gain from those local geometry statistics. Gauge-copy variation and a gauge-invariant screening or free-energy comparison would constrain interpretation.</p>
+<h2 id="implications-for-the-fractus-comparisons">Implications for the Fractus comparisons</h2>
+<p>For C1 the Higgs-generated current light-quark mass is an explicit chiral symmetry breaking parameter in low-temperature QCD. The quark condensate supplies spontaneous order in the chiral limit. A scalar susceptibility probes the response to the mass source as thermal order weakens. The electroweak crossover from the Higgs-condensate susceptibility is about 159.5 GeV, roughly 1,020 times the physical QCD chiral scale of 156.5 MeV. A functional-renormalization-group study with a reduced Higgs–quark sector also varies the Higgs mass parameter to interpolate between Higgs-like and QCD-like regimes. That is a model of changing couplings. The physical-temperature comparisons here leave the Fractus common-mechanism conjecture open. <a href="https://arxiv.org/abs/1508.07161">Electroweak lattice crossover</a> · <a href="https://arxiv.org/abs/1812.08235">HotQCD chiral crossover</a> · <a href="https://doi.org/10.1140/epjc/s10052-024-13689-3">Coupled chiral model</a></p>
+<p>For C4, the binding gap already accounts for the observed ordering in the comparison with no extra parameter. A proposed fold-depth variable must be specified using an independent observable or equation, then tested on states with overlapping gaps or radii at the same thermal criterion. Rearranging the measured ladder to define depths would make the proposed test circular.</p>
+<h2 id="desktop-follow-through">Desktop follow-through</h2>
+<p>The <a href="../availability.html#research-archive">vortex run record</a> follows the Wilson SU(2) baseline through the larger fine-spacing lattice and the SU(3) branching comparison. The <a href="../availability.html#research-archive">classical double copy</a> reconstructs the Schwarzschild metric and checks the curvature symbolically.</p>
+
+</main>
+</html>

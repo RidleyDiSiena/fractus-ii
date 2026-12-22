@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leptogenesis as the chooser among the eight images of the two-term fold · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="leptogenesis-as-the-chooser-among-the-eight-images-of-the-two-term-fold">Leptogenesis as the chooser among the eight images of the two-term fold</h1>
+<p>4 December 2026. Follows <a href="two-term-fold.html">two-term-fold.md</a>. [Ridley] adopted the two-term fold as the working statement (4 December). Tags: [Established], [Model], [Ridley], [Claude]. Numbers not checked against a primary source are marked <strong>unverified</strong>. Script: <a href="../availability.html#research-archive">leptogenesis_images.py</a> (under a second, single core, reuses the inputs of <a href="../availability.html#research-archive">two_term_fold.py</a>).</p>
+<p><strong>Status:</strong> written 4 December 2026. Mostly literature reconciliation plus one small numerical check in our own inputs.</p>
+<h2 id="three-line-summary">Three-line summary</h2>
+<ol type="1">
+<li>[Established, checked in the paper text] The question was answered in the literature: with M_D = up-quark Yukawas, <strong>leptogenesis works for 4 of the 8 images</strong>, those whose lightest heavy neutrino is a <strong>direct image</strong> (Akhmedov, Blennow, Hallgren, Konstandin, Ohlsson, JHEP 0704:022, 2007; Abada et al. 2007 independently, including N2 and flavour effects). Their stability criterion then leaves <strong>2</strong>. Our own inputs reproduce the split exactly.</li>
+<li>[Model] Fractus reading: <strong>the two lighter heavy neutrinos must be direct images (left-seam reflections). Only the heaviest may be a fold image through the top hinge.</strong> The last open choice is whether the top fold exists at all (‘-++’) or every image is direct (‘+++’).</li>
+<li>[Correction] The earlier note’s claim that the pure fold “fails leptogenesis” was too strong. In pure type I with up-like Dirac masses, the second-lightest heavy neutrino can make the asymmetry (N2-leptogenesis, Di Bari and collaborators, most recently Nov 2026). It does not matter for Fractus now, because under exact P with beta about 1 the pure fold is not one of the solutions.</li>
+</ol>
+<h2 id="1-what-the-literature-already-settled">1. What the literature already settled</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Source</th>
+<th>Setup</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Akhmedov, Blennow, Hallgren, Konstandin, Ohlsson, <a href="https://arxiv.org/abs/hep-ph/0612194">hep-ph/0612194</a>, JHEP 0704:022 (2007)</td>
+<td>LR type I+II, same f, y = y_u (symmetric, with CKM), scan of v_R/v_L</td>
+<td>Leptogenesis viable for the four ‘± ± +’ solutions when v_R/v_L is above about 10^18. The four ‘± ± -’ fail because “the mass of the lightest right-handed neutrino never exceeds 10^6 GeV” (thermal floor quoted as about 5 x 10^8 GeV). Stability (fine-tuning at most percent level) disfavours ‘± ± -’, restricts ‘± - +’ to v_R/v_L near 10^20, and keeps ‘± + +’ for v_R/v_L above about 10^18</td>
+<td><strong>Checked</strong>: paper text read (section 4, section 5, table 1)</td>
+</tr>
+<tr>
+<td>Abada, Hosteins, Josse-Michaux, Lavignac, <a href="https://arxiv.org/abs/0710.5802">arXiv:0710.5802</a></td>
+<td>Supersymmetric SO(10), LR type I+II, M_D = M_u, hierarchical light masses, flavour effects and N2 included</td>
+<td>Successful leptogenesis for 4 of the 8 spectra</td>
+<td><strong>Checked</strong>: abstract (arXiv API). Which four not checked</td>
+</tr>
+<tr>
+<td>Hosteins, Lavignac, Savoy, <a href="https://arxiv.org/abs/hep-ph/0606078">hep-ph/0606078</a>, Nucl. Phys. B755 (2006) 137</td>
+<td>Method for the 2^n solutions, SO(10) example</td>
+<td>Mixed type I and type II solutions “provide new opportunities for successful leptogenesis”</td>
+<td><strong>Checked</strong>: abstract</td>
+</tr>
+<tr>
+<td>Di Bari and collaborators, <a href="https://arxiv.org/abs/2005.03057">arXiv:2005.03057</a>, <a href="https://arxiv.org/abs/2611.16604">arXiv:2611.16604</a> (Nov 2026)</td>
+<td>Pure type I, Dirac masses near up-quark masses</td>
+<td>N2-leptogenesis works generically. Strict version: normal ordering, and for some parameter regions m_ee above about 31 meV and the sum of masses above about 125 meV. Extended version (Nov 2026): inverted ordering also viable, lightest mass above about 10^-5 eV</td>
+<td><strong>Checked</strong>: abstracts</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Label convention</strong> (Akhmedov et al.): one sign per heavy state, starting from the largest. ‘+’ = type-II dominated (our <strong>direct image</strong>), ‘-’ = type-I dominated (our <strong>fold image</strong>). ‘+++’ is the purely direct solution, ‘—’ the pure fold.</p>
+<h2 id="2-check-in-our-own-inputs">2. Check in our own inputs</h2>
+<p>Same inputs as <a href="two-term-fold.html">two-term-fold.md</a>: M_D = high-scale up masses (0.0005, 0.25, 80 GeV, <strong>unverified</strong>), CP-conserving light masses, normal ordering, lightest 0.001 eV, beta = 1 (v_L = k^2 / v_R). Labels ordered from the heaviest pure-fold direction to the lightest. Floor: M_N1 at least 5 x 10^8 GeV. Perturbative: all f eigenvalues at most 1.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Image</th>
+<th>v_R = 10^13: M_N (GeV)</th>
+<th>v_R = 10^14: M_N (GeV)</th>
+<th>Floor</th>
+<th>v_R = 10^15: perturbative?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+++</td>
+<td>8.0e9, 1.1e11, 4.7e12</td>
+<td>7.4e11, 9.6e12, 5.4e13</td>
+<td><strong>pass</strong></td>
+<td>no</td>
+</tr>
+<tr>
+<td>-++</td>
+<td>8.0e9, 1.1e11, 4.5e12</td>
+<td>8.1e11, 1.2e13, 3.9e13</td>
+<td><strong>pass</strong></td>
+<td>no</td>
+</tr>
+<tr>
+<td>+-+</td>
+<td>9.1e8, 5.5e10, 4.6e12</td>
+<td>9.2e8, 5.7e12, 4.7e13</td>
+<td>pass (marginal)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>–+</td>
+<td>9.0e8, 5.5e10, 4.6e12</td>
+<td>9.2e8, 5.8e12, 4.5e13</td>
+<td>pass (marginal)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>++-</td>
+<td>5.7e4, …</td>
+<td>5.7e4, …</td>
+<td>fail</td>
+<td></td>
+</tr>
+<tr>
+<td>+–</td>
+<td>5.7e4, …</td>
+<td>5.7e4, …</td>
+<td>fail</td>
+<td></td>
+</tr>
+<tr>
+<td>-+-</td>
+<td>5.7e4, …</td>
+<td>5.7e4, …</td>
+<td>fail</td>
+<td></td>
+</tr>
+<tr>
+<td>— (pure fold)</td>
+<td>5.7e4, 3.4e9, 4.6e12</td>
+<td>5.7e4, 3.6e9, 4.5e13</td>
+<td>fail (N1)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>Result: <strong>exactly the four ‘± ± +’ images pass the floor</strong>, matching the paper. All four fails share M_N1 = 5.7 x 10^4 GeV, the fold image of the lightest direction. The ‘± - +’ pair sits just above the floor (9 x 10^8 GeV), while ‘± + +’ clears it by a factor of 10 or more.</p>
+<p><strong>Fold-branch numbers.</strong> v_R/v_L = v_R^2 / (beta k^2) is 3 x 10^21 to 3 x 10^25 for v_R = 10^13 to 10^15 GeV, so the paper’s condition v_R/v_L above about 10^18 holds throughout. The stability window for ‘± - +’ (near 10^20) lies <strong>below</strong> the fold branch, so in the fold branch stability leaves only <strong>‘+++’ and ‘-++’</strong>. Those two become non-perturbative (f above 1) near v_R = 10^15 GeV with beta = 1. Rough window: <strong>v_R of about 10^13 to a few x 10^14 GeV</strong> (arithmetic, beta = 1. Smaller beta moves it).</p>
+<h2 id="3-what-it-means-for-fractus">3. What it means for Fractus</h2>
+<p>[Claude, for review]</p>
+<ul>
+<li><strong>Eight images become two.</strong> Leptogenesis (measured: the matter excess) removes four. Stability (no fine-tuning) removes two more in the fold branch. This is the selection rule asked for, from physics Fractus did not add.</li>
+<li><strong>Structure of the survivors.</strong> In both, the <strong>two lighter heavy neutrinos are direct images</strong>: they are reflections by the left seam, not folds through the top. Only the <strong>heaviest</strong> heavy neutrino can be a fold image (‘-++’). In ‘+++’ the top hinge does not set any heavy mass at leading order.</li>
+<li><strong>The remaining question is the top fold itself.</strong> ‘-++’ keeps one fold through the top hinge, for the heaviest heavy state, which pairs with the lightest light neutrino (two-term-fold.md, section 3). ‘+++’ says the hidden realm is entirely a direct mirror of the light neutrinos. Leptogenesis and stability do not separate them.</li>
+<li><strong>W_R height.</strong> With beta = 1 the survivors need v_R of about 10^13 to a few x 10^14 GeV, so W_R sits there too (M_WR = g v_R). The Z-prime is about 2.4 to 2.5 times higher.</li>
+</ul>
+<p><strong>Condition and open risk.</strong> Akhmedov et al. need additional Majorana-type phases, “absent in the pure type I seesaw”, in an appropriate range (an extra phase on the electron neutrino in their figures). The neutrino notes make the seam sign discrete (phi_2 = 0 or pi, equal or opposite CP parities). <strong>Open:</strong> whether a discrete seam sign leaves room for the high-energy phase leptogenesis needs. If the seam fixes all relevant phases to 0 or pi, leptogenesis in these images could fail, and the seam would conflict with the matter excess. This is the most important thing to check next. It needs the paper’s phase parametrization (their P matrices, section 2 and 4), not new physics.</p>
+<h2 id="4-caveats">4. Caveats</h2>
+<ul>
+<li>The literature results use specific inputs (y = y_u with CKM, a percent-level fine-tuning limit Q at most 10^3, thermal initial abundance). The stability criterion is a judgment call, not data.</li>
+<li>Our check is CP-conserving and checks only the mass floor, not the CP asymmetry or washout. It confirms which images can work, not that they do.</li>
+<li>The gravitino constraint in the paper applies only to supersymmetric theories. Fractus has no supersymmetry, so it is ignored here.</li>
+<li>Abada et al. include N2 and flavour effects and still find 4 of 8. So the N2 rescue of the pure fold (Di Bari) does not carry over to the ‘± ± -’ images in the type I+II setting, as far as these abstracts say (<strong>not checked</strong> in the paper text).</li>
+</ul>
+<h2 id="open-questions-for-ridley">Open questions for Ridley</h2>
+<ol type="1">
+<li><strong>‘+++’ or ‘-++’?</strong> Is the hidden realm entirely a direct mirror of the light neutrinos, or does the top hinge still fold the heaviest heavy neutrino onto the lightest light one? Suggestion: keep ‘-++’ as the Fractus reading, since it keeps the fold image that started the idea, now in its precise place, with ‘+++’ as the alternative. No current data separates them. <strong>[Ridley, 4 December 2026] Go with ‘-++’ as the working reading, but not settled:</strong> Ridley is not completely sold on either, and wants ‘+++’ kept under active investigation as a live alternative, not a footnote. Carry both through later steps (phase check, picture) and record anything that would separate them.</li>
+<li>Does the seam sign (discrete CP parity) have to cover the high-energy phases too, or only the light-sector phase phi_2? This decides whether the seam and leptogenesis are compatible. Suggestion: treat the seam sign as a light-sector statement only, until the phase check is done. <strong>[Ridley, 4 December 2026] Light-sector only, aiming at the middle path.</strong> The seam sign fixes phi_2 = 0 or pi for the light neutrinos only. The heavy sector may carry its own phases. Target: CP exact at first (P mirror) and broken spontaneously when the right side breaks away, so one event sets the discrete low-energy seam sign and produces the high-energy phase leptogenesis needs ([Ridley] “scars of one unfolding”, synopsis section 5).</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/hep-ph/0612194">hep-ph/0612194</a> (paper text read), <a href="https://arxiv.org/abs/0710.5802">arXiv:0710.5802</a>, <a href="https://arxiv.org/abs/hep-ph/0606078">hep-ph/0606078</a>, <a href="https://arxiv.org/abs/2005.03057">arXiv:2005.03057</a>, <a href="https://arxiv.org/abs/2611.16604">arXiv:2611.16604</a> (abstracts via the arXiv API).</li>
+</ul>
+
+</main>
+</html>

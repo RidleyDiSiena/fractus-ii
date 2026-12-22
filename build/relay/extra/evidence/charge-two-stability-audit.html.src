@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charge-two stability handoff after experiment 109 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="charge-two-stability-handoff-after-experiment-109">Charge-two stability handoff after experiment 109</h1>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>Reproducible result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>103</td>
+<td>A compact target-x perturbation of amplitude 0.005 raises the A(1,2) residual to 1.837. At step 30 the solve returns below the gate with E=2.268877969745 and independent geometric Q=−2.001704022. The returned field differs by 0.00772° RMS on φ₃&lt;0.9 and 0.02255° at most.</td>
+</tr>
+<tr>
+<td>104</td>
+<td>Eight tangent probes of the returned 101³ field, including relative translations, radial deformation, ellipticity and target-phase differences, have positive integral-normalized curvatures from 0.00486049 to 0.02349967. The sign agrees at amplitudes 0.004 and 0.008.</td>
+</tr>
+<tr>
+<td>105</td>
+<td>A(1,2) independently relaxed at side 12 and 81³ gives E=2.257525537262, residual 0.00091726, geometric Q=−2.00267544 and maximum link 27.64°.</td>
+</tr>
+<tr>
+<td>106</td>
+<td>At the 81³ A(1,2) endpoint, the constrained Hessian gives a mixed-direction curvature of 0.013883795934 versus 0.013883795336 by direct energy differences. Bilinear symmetry error is 2.24e−19.</td>
+</tr>
+<tr>
+<td>107</td>
+<td>Unpreconditioned ARPACK at 81³, started from a seeded random vector, reaches its restart limit after 89 operator applications including verification, with no converged Ritz pair. The run supplies no sign for the bottom of the spectrum.</td>
+</tr>
+<tr>
+<td>108</td>
+<td>A(2,1) independently relaxed on that same 81³ box gives E=1.986367743152, residual 0.00106671 and geometric Q=−2.00207225. The relative gap is 13.651%, versus 13.785% on 101³.</td>
+</tr>
+<tr>
+<td>109</td>
+<td>The 101³ A(1,2) Hessian gives a mixed-direction curvature of 0.013533977743 versus 0.013533976884 by direct energy differences. Bilinear symmetry error is 7.25e−19.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../availability.html#research-archive">Endpoint data</a> · <a href="../availability.html#research-archive">Perturbation history</a> · <a href="../availability.html#research-archive">Directional probes</a> · <a href="../availability.html#research-archive">81³ verification and eigensolver result</a> · <a href="../availability.html#research-archive">101³ verification</a>.</p>
+<p>The Hessian is the normalized tangent-chart second variation, scaled by h⁻³ to use the integral L² metric. For a tangent direction at site j, the radial subtraction is (φⱼ·∇ⱼE) times the direction, from the second derivative of normalization. Its matrix-free implementation uses the same discrete energy as the relaxation. The eigensolver explicitly projects out the exact target rotation about the vacuum axis, assigning eigenvalue +1 to that projected coordinate. The norm of the unprojected Hessian acting on the normalized generator is approximately 7e−8 at each endpoint. Spatial translations and tilts can acquire finite-domain or lattice restoring forces.</p>
+<h2 id="next-calculation">Next calculation</h2>
+<p>Audit the tangent projection, radial term, and phase deflation. Then use a screened or symmetry-resolved eigensolver with smooth starts and retain unconverged Ritz quotients and residuals. Test a candidate negative direction with direct centered energy differences and transport it between 81³ and 101³. A positive sampled spectrum would require convergence and a quantitative lower-bound argument to exclude missed directions. The perturbation return and eight positive directional curvatures test only the stated motions. Ward likewise identified the question of non-axisymmetric stability for the stacked state. <a href="https://arxiv.org/pdf/hep-th/0001017#page=6">Ward 2000, §4</a>.</p>
+<h2 id="110113--negative-curvature-on-both-grids">110–113 · Negative curvature on both grids</h2>
+<p>The smooth trial basis alone gives a positive minimum quotient of 1.966e−5 and a residual of 0.004834. Expanding the basis with screened Dirichlet residuals gives three negative quotients after 74 operator calls. The lowest is −1.9331e−4 with residual 0.002261, and the exact target phase is projected out of each trial direction. Direct symmetric energy differences for the lowest direction at amplitudes 0.01 and 0.02 give −1.9326e−4 and −1.9312e−4, respectively. The energy decreases for both displacement signs. A converged eigenpair remains unresolved. The direct test establishes negative curvature along the trial direction. <a href="../availability.html#research-archive">Checkpoint 110</a> · <a href="../availability.html#research-archive">Screened Ritz iteration</a>.</p>
+<p>An independent sign and normalization control gives 0.032721857875 for the analytic Dirichlet vacuum sine mode with residual 2.74e−17. Perturbing the center of the exactly stationary flipped-site control gives analytic curvature −0.429869376188, equal to the Hessian contraction to roundoff. Direct energy differences agree in sign and converge toward that value. The controls exercise both signs and the radial term. <a href="../availability.html#research-archive">Operator controls</a>.</p>
+<p>The lowest direction, interpolated to 101³ and projected again onto the tangent plane and away from the exact target phase, gives direct curvatures −5.3575e−5 and −5.3430e−5 at amplitudes 0.01 and 0.02. At amplitude ±0.02 each energy falls by 1.0686e−8 and the centered slope is below 2e−14. At +0.16 the energy falls by 5.2794e−7, signed derivative charge is −1.997062 and the maximum link is 21.77°. This gives a downhill direction on both tested discrete grids. Its magnitude changes with spacing and the box is held fixed. The continuum stability question remains open. Experiment 114 starts a free relaxation at the admissible 101³ displacement of +0.16. <a href="../availability.html#research-archive">Transport and energy checks</a>.</p>
+<h2 id="114--relax-the-displaced-field">114 · Relax the displaced field</h2>
+<p>Experiment 114 completed 200 iterations on the displaced 101³ field. Energy fell to 2.190194586. The geometric charge remained −2.002098. At φ₃&lt;−0.8 and −0.9, the two initially distinct core components have merged into one. The maximum tangent residual is 38.156, compared with the stationarity threshold of 0.002. This establishes a change in core geometry during descent. The endpoint still requires relaxation. Experiment 116 starts the stacked state at 121³, side 12, for a fixed-box refinement check. Experiment 117 restarts the 101³ descent with a fresh L-BFGS history and local scaling recomputed from the step-200 field. <a href="../availability.html#research-archive">Terminal history</a> · <a href="../availability.html#research-archive">Independent geometry and charge</a>.</p>
+<h2 id="115--decompose-the-downhill-direction">115 · Decompose the downhill direction</h2>
+<p>Fit the transported direction to six windowed rigid motions in the interior L² norm. The rigid motions account for 48.29% of its squared norm, mostly a tilt about a transverse axis. At amplitude 0.01 the rigid projection alone has curvature +2.3495e−5 in the original amplitude units and the orthogonal remainder has +7.3096e−5. Their sum as a displacement has −5.3575e−5. The negative curvature in this decomposition comes from coupling the tilt to field deformation. The split depends on the window used for rigid motions. <a href="../availability.html#research-archive">Mode decomposition</a>.</p>
+<h2 id="116-118119--refine-the-grid-with-the-box-held-fixed">116, 118–119 · Refine the grid with the box held fixed</h2>
+<p>The 121³ side-12 stacked field reaches E=2.274797184601 and residual 0.001219. All three directions transferred directly from 81³ have positive curvature there. Starting from the softest transferred direction and optimizing its shape on 121³ changes the quotient from +2.606e−5 to −4.016e−5. Direct energy evaluations at both signs of amplitude 0.01 give ΔE=−2.0075e−9, and doubling the amplitude gives ΔE=−8.0259e−9. This establishes another finite-grid downhill direction. Its eigenpair residual is 0.000472. The three-grid comparison leaves the continuum limit open because the tested directions change with resolution. <a href="../availability.html#research-archive">Relaxation</a> · <a href="../availability.html#research-archive">Transported directions</a> · <a href="../availability.html#research-archive">Refined direction</a>.</p>
+<h2 id="descent-and-box-size-follow-up">Descent and box-size follow-up</h2>
+<p>Experiments 124–126 compare the step-300 field of experiment 117 with the axial A(2,1) reference. The normal to the merged core is tilted 42.06°–42.16° from the z-axis across three thresholds. At φ₃&lt;−0.8 its in-plane variances are 1.509 and 1.524 versus 1.522 and 1.522 for the reference. After centering and aligning the planes, fit a single target phase on alternating core grid sites (φ₃&lt;0.9). On the other sites the fields differ by <strong>0.7295° RMS</strong>, with 95% of angular differences below <strong>1.386°</strong>. The fit selected the positive normal and preserved target handedness. The parity split checks interpolation and phase agreement on interleaved sites of one spatial field. This supports conversion into the single-ring family at the measured stage of descent. The final stationary orientation remains to be determined. An independent relaxation begins from the axial reference after rotating it into the measured plane, translating its center, and restoring fixed vacuum faces. <a href="../availability.html#research-archive">Orientation</a> · <a href="../availability.html#research-archive">Field comparison</a>.</p>
+<p>Experiment 117 reached E=1.992606983 after 300 restart steps, below the axial reference energy 1.994006685. The tangent residual was still 8.92635. Experiment 123 continues from that field with refreshed local scaling. Experiments 120–122 hold spacing at 0.1 and reduce the box side to 10. Cropping the side-12 perturbation and fixing the faces initially gives curvature +0.000931. After 18 screened corrections the quotient is +0.00002316 with residual 0.0003905. This restricted search leaves the smaller box’s lowest curvature unresolved. <a href="../availability.html#research-archive">Descent history</a> · <a href="../availability.html#research-archive">Smaller-box search</a>.</p>
+<h2 id="stationary-diagonal-reference-and-unrestricted-descent">Stationary diagonal reference and unrestricted descent</h2>
+<p>Experiments 128–130 establish the centered diagonal single ring at E=1.991467734744 on 101³, side 12. The converged tangent residual is 0.00024887, geometric Q is −2.001836, and the measured core normal is (1,1,1)/√3. The diagonal reference lies 0.002539 below the stationary axial ring. Its seed enforced cyclic symmetry. Stability against arbitrary perturbations remains open. <a href="../availability.html#research-archive">Checkpoint 130</a> · <a href="../availability.html#research-archive">Independent verification</a>.</p>
+<p>The unrestricted descent in experiment 123 reached E=1.991610875 with residual 2.99324 at its 300-step cap. The independently tilted reference reached E=1.991594304 with residual 3.28423. Their core tilts were 59.05° and 57.98°. Comparing the descending field with the diagonal reference after fitting center, plane and target phase yields <strong>0.438° RMS</strong> on the sites outside the calibration core with −0.8≤φ₃&lt;0.999. If only the exact proper cube rotations and global target transformations are allowed, the held-out RMS discrepancy on φ₃&lt;0.9 is 15.85°. These two diagnostics use different site masks. The finite-grid pose and the field profile therefore require distinct checks. <a href="../availability.html#research-archive">Registered shell comparison</a> · <a href="../availability.html#research-archive">Fixed-cube comparison</a>.</p>
+<h2 id="reproduce">Reproduce</h2>
+<p>Run from this directory in the environment described in the <a href="../availability.html#research-archive">grid controls</a>. The two 81³ runs use side 12, the same screen and local weights as the 101³ runs, and the expected absolute charge two. Resample the returned A(1,2) or original A(2,1) endpoint with <code>resample-checkpoint.py --n 81 --length 12</code>, then relax with <code>scaled-lbfgs.py --length 12 --expected-charge 2 --scales .3 --local-weight .25 --steps 150</code> and fresh output paths.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> charge-two-curvature.py q2-A12-perturbed</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> constrained-spectrum.py q2-A12-81 <span class="at">--iterations</span> 4 <span class="at">--subspace</span> 28</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> constrained-spectrum.py q2-A12-perturbed</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> screened-spectrum.py q2-A12-81</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> screened-spectrum.py q2-A12-81 <span class="at">--steps</span> 20 <span class="at">--screen</span> 3</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> constrained-hessian-controls.py</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> transport-curvature.py q2-A12-81-screened-ritz-20 q2-A12-perturbed</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> curvature-mode-overlap.py</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> matched-ring-orientation.py q2-A12-downhill-restart <span class="at">--seed</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> compare-ring-fields.py q2-A12-downhill-restart</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> transport-curvature.py q2-A12-81-screened-ritz-20 q2-A12-121</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> screened-spectrum.py q2-A12-121 <span class="at">--seed-direction</span> q2-A12-121-transported-curvature <span class="at">--block</span> 1 <span class="at">--steps</span> 12</span></code></pre></div>
+
+</main>
+</html>

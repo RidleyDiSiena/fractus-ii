@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part B · Local vortex topology and spatial winding · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="part-b--local-vortex-topology-and-spatial-winding">Part B · Local vortex topology and spatial winding</h1>
+<h2 id="observations">Observations</h2>
+<p>The scan used all 4,224 audited center projections. The primary comparison uses 2,688 fields from the original archive and the fresh chains, with 1,088 on each of 12³ and 16³ and 512 on 20³. The 1,536 stopped-run fields form a separate control. Each winding measurement and each projected topology measurement comes from the same field. All four reconstructions yielded half-integer charge with zero unresolved links or vertex orientations. No gauge fields were generated for this study. <a href="../availability.html#research-archive">Reconstruction and data provenance</a></p>
+<p>Between β = 5.830 and 5.871, winding and unsigned intersection density decline on 16³ and 20³. The corresponding changes in writhe density and projected susceptibility have intervals spanning zero. The pattern for these two volumes survives stronger smoothing, either monopole bias and block lengths of four, eight and sixteen. At 12³ all four eight-sample intervals span zero. The table gives warm minus cold changes. Local observables are in units of Tc(L)⁴.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr>
+<th>Volume</th>
+<th>T / Tc(L)</th>
+<th style="text-align: right;">Winding fraction</th>
+<th style="text-align: right;">Intersection density</th>
+<th style="text-align: right;">Writhe density</th>
+<th style="text-align: right;">Projected susceptibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12³</td>
+<td>0.875 to 0.950</td>
+<td style="text-align: right;">−0.084 [−0.242, 0.110]</td>
+<td style="text-align: right;">−0.098 [−0.269, 0.102]</td>
+<td style="text-align: right;">+2.99 [−7.46, 16.37]</td>
+<td style="text-align: right;">−0.009 [−0.082, 0.063]</td>
+</tr>
+<tr>
+<td>16³</td>
+<td>0.878 to 0.953</td>
+<td style="text-align: right;">−0.269 [−0.496, −0.058]</td>
+<td style="text-align: right;">−0.167 [−0.317, −0.021]</td>
+<td style="text-align: right;">−3.42 [−16.76, 7.87]</td>
+<td style="text-align: right;">−0.018 [−0.093, 0.073]</td>
+</tr>
+<tr>
+<td>20³</td>
+<td>0.882 to 0.957</td>
+<td style="text-align: right;">−0.260 [−0.357, −0.171]</td>
+<td style="text-align: right;">−0.120 [−0.198, −0.052]</td>
+<td style="text-align: right;">+1.27 [−3.12, 5.21]</td>
+<td style="text-align: right;">−0.019 [−0.092, 0.071]</td>
+</tr>
+</tbody>
+</table>
+<p>From β = 5.871 to 5.918, spanning about 0.95 to 1.04 Tc(L), all four observables decline on 12³ and 16³ in the primary reconstruction. With stronger smoothing the susceptibility change on 12³ has an interval spanning zero. The 20³ range ends at β = 5.894, or approximately 1.00 Tc(20), and provides no corresponding warm-side comparison.</p>
+<p>At β = 5.945, around 1.09 Tc(L), the audit detected no winding on either 12³ or 16³ among the 64 sampled fields per volume. Projected susceptibility remains measurable at 0.025 [0.007, 0.045] and 0.017 [0.010, 0.031] in volume order. Unsigned intersection density is 0.106 [0.067, 0.173] and 0.095 [0.067, 0.124]. Writhe density is 26.11 [23.14, 28.80] and 25.63 [22.69, 30.88]. These three local signals also persist at that coupling with stronger smoothing.</p>
+<p>The half-drop diagnostic interpolates between measured couplings anchored at β = 5.830 and 5.918. With the primary reconstruction, the central writhe half-drop is 0.027 in β above the winding half-drop on 12³ and 0.019 above it on 16³. Only 21% and 31% of bootstrap draws, respectively, have unique half-drop locations for both observables. The other local observables likewise give ambiguous paired half-drops in most draws. This diagnostic supplies no resolved timing comparison. The 20³ archive lacks the warm anchor.</p>
+<p>The primary summary uses stages a through c and the lower monopole bias. The review also shows stronger smoothing and the stopped-run controls. Vertical intervals use 1,000 resamples of starts and circular blocks of eight saved fields and are conditional on the central temperature scale. Horizontal intervals use Part A’s finite-volume thermometry. Pointwise intervals and the window differences do not provide simultaneous coverage. <a href="../availability.html#research-archive">Finite-volume temperature estimates</a></p>
+<h2 id="interpretation">Interpretation</h2>
+<p>In the reconstructed surfaces, disappearance of detected winding and disappearance of local signals are distinct. Some unsigned local features and projected charge fluctuations persist on both volumes that extend above Tc(L). Within the transition region the smaller volumes show concurrent declines across a broad window, and the data do not resolve separate characteristic temperatures for those declines. The early result distinguishes what was resolved for intersections from what was resolved for writhe and susceptibility. A difference in statistical significance alone gives no estimate of a timing gap.</p>
+<p>The paired validation found weak configuration-level correlation with flowed gluonic charge and substantial sensitivity to the fourth smoothing stage, despite a similar pooled susceptibility at the primary flow time. The projected trends therefore leave open whether physical topological charge and spatial winding switch off at the same temperature in pure glue. The 20³ warm-side coverage also limits that comparison. <a href="../availability.html#research-archive">Paired validation</a></p>
+<p>The figures and all block and reconstruction variants are in <code>[local workspace path]</code>.</p>
+
+</main>
+</html>

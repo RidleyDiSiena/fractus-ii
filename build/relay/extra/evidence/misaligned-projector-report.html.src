@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Majorana cancellation with a tilted third vector · Experiments 23–25 · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="majorana-cancellation-with-a-tilted-third-vector--experiments-2325">Majorana cancellation with a tilted third vector · Experiments 23–25</h1>
+<p><a href="null-projector-report.html">Experiments 21–22</a> found a sampled 1.49 meV minimum under three marginal angle cuts if the third vector lies exactly on the prior null direction. The new tests relax that geometric assumption. They use the same positive atmospheric and solar coefficients, fixed relative phase +2π/3, diagonal charged leptons, and frozen normal-ordering data.</p>
+<p>Write the additional real unit vector as v = n cos(t) + w sin(t), where n is the old null axis. Compare w along the atmospheric vector and w along its orthogonal complement in the plane perpendicular to n. For each direction, choose the third coefficient so that the electron–electron matrix element vanishes exactly. If b is the solar coefficient, the new complex coefficient is −b exp(iη)/v_e². With that fixed, solve the ratio of the two measured splittings for the remaining coefficient ratio, then set the overall mass scale with the atmospheric splitting. Exact cancellation is a condition imposed on this construction.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>Procedure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>23</td>
+<td>Freeze tilts at 0°, ±5°, ±15°, ±30° in both planes. Search positive ratios from 0.0001 to 10 on 501- and 2,001-point log grids and refine sign-changing roots.</td>
+<td>The grids recover the same roots. None passes all three marginal cuts. The closest is the atmospheric-plane +15° case at 3.56 maximum pull. The zero tilt reproduces the earlier small-root cancellation. A sign-change search can miss a tangent or unresolved root.</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Calibrate the tilt to the central reactor angle on the smaller-ratio atmospheric-plane branch. Hold out the solar and atmospheric angles.</td>
+<td>The fitted tilt is 18.951°. The solar prediction is 32.524° (−3.015 marginal errors), and the atmospheric prediction is 42.964° (−0.374).</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Test feasibility with the same three marginal cuts used in experiment 22, rather than requiring a central reactor match.</td>
+<td>The reactor-upper and solar-lower boundaries in the chosen bracket occur at 15.643° and 18.847°. At their midpoint, 17.245°, the angles are 32.625°, 42.870° and 8.793°. Their signed pulls are −2.768, −0.488 and +1.568. The lightest mass is 4.629 meV, both splittings match and the effective Majorana mass vanishes.</td>
+</tr>
+</tbody>
+</table>
+<p>Experiment 25 is a counterexample to extending the 1.49 meV bound to this larger class, under the same individual marginal cuts. The angle window was used to select the tilt, and the phase and relative magnitude of the third term were chosen for cancellation. The construction supplies neither a prediction of zero decay amplitude nor a fit to a joint oscillation likelihood. Protecting a positive floor would require a symmetry or independently constrained operator fixing the direction and coefficient of the extra mass term. Other decay mechanisms are outside this light-exchange calculation.</p>
+<p>Reproduce with NumPy and SciPy. Run <code>python3 misaligned-projector.py</code>, <code>python3 reactor-calibrated-tilt.py</code>, and <code>python3 angle-compatible-cancellation.py</code>. The scripts verify the matrix element and solar mass gap directly. The atmospheric gap fixes the common scale. <a href="../availability.html#research-archive">Fixed-tilt data</a> · <a href="../availability.html#research-archive">Reactor calibration</a> · <a href="angle-compatible-cancellation-results.json">Counterexample</a>.</p>
+<p>Next move to an explicit modular comparator or another independently constrained neutrino action. The tilted branch has established nonuniqueness, and fitting further directions would leave fewer independent angle tests.</p>
+
+</main>
+</html>

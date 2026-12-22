@@ -63,7 +63,7 @@ def convert():
         return f'<h3 id="terms-{slug}">{label}</h3>'
     s=s[:a]+re.sub(r'<p><strong>(On [^<]+)</strong></p>',topic,s[a:b])+s[b:]
     # Additional section titles in the long evidence entries.
-    s=s.replace('<p><strong>How much of this am I making up?</strong>', '<p id="how-written"><strong>How much of this am I making up?</strong>')
+    s=s.replace('<p><strong>How this took shape.</strong>', '<p id="how-written"><strong>How this took shape.</strong>')
     s=s.replace('<h1 id="part-i-the-essay">Part I: The essay</h1>\n','').replace(
         '<h2 id="a-shape-instead-of-a-stage">','<h2 id="a-shape-instead-of-a-stage"><span id="part-i-the-essay"></span>')
     s=s.replace('<h1 id="part-ii-technical-appendices">Part II: Technical appendices</h1>', '<h2 id="part-ii-technical-appendices">Technical appendices</h2>')
@@ -80,7 +80,7 @@ def convert():
 def plate(m):
     url,title=m.groups()
     label=esc(plain(title))
-    return (f'<figure class="experiment"><figcaption><span class="byline">{title}</span><a href="{url}" target="_blank" rel="noopener">Open separately ↗</a></figcaption>'
+    return (f'<figure class="experiment"><figcaption><span class="byline">{title}</span><a href="{url}">Open experiment →</a></figcaption>'
             f'<iframe title="{label}" src="{url}" loading="lazy" allowfullscreen></iframe></figure>')
 
 def paginate(s):
@@ -88,7 +88,7 @@ def paginate(s):
     title,s=s.split('<hr />',1)
     title=title.replace('<blockquote>', '''<p class="title-by"><a href="whats-new.html">What’s new in Version 9</a> · <a href="tour.html">Start the Guided Tour</a> · <a href="changes.html">Changes in Version 8</a></p>
 <blockquote>''')
-    title+='''<p class="title-by">Licensed <a href="https://github.com/RidleyDiSiena/fractus-ii/blob/main/LICENSE">CC BY-NC 4.0</a>. See the <a href="NOTICE.html">Notice of Authorship</a>. <a href="fractus-ii.pdf">Download the Version 8 PDF</a>.</p>
+    title+='''<p class="title-by">Licensed <a href="https://github.com/RidleyDiSiena/fractus-ii/blob/main/LICENSE">CC BY-NC 4.0</a>. See the <a href="NOTICE.html">Notice of Authorship</a>. <a href="fractus-ii-v9.pdf">Version 9 PDF</a> · <a href="fractus-ii.pdf">Version 8 PDF</a>.</p>
 <hr />
 '''
     # Separate the substantive inserts from surrounding text. K is one section.
@@ -108,8 +108,6 @@ def paginate(s):
         page='index' if slug=='preface' else (slug if slug=='light' or slug.startswith('light-') or slug=='open-questions' else 'read-'+slug)
         if slug=='preface':
             body=title+body
-            body=body.replace('<p id="how-written">','<details class="evidence" id="how-written"><summary>How much of this am I making up?</summary><p>').replace('<p><strong>How much of this am I making up?</strong> ','<p>')
-            body=body.replace('<p>One habit of this document','</details><p>One habit of this document')
             name='One Shape, Folded at Every Depth'
         else:
             body=body[:heading.start()]+f'<h1{heading[2]}>{heading[3]}</h1>'+body[heading.end():]
@@ -224,4 +222,5 @@ addEventListener('hashchange',followLegacyLink);
     return story
 
 if __name__=='__main__':
-    render(paginate(convert()))
+    from relay.build import decorate
+    decorate(render(paginate(convert())), root)

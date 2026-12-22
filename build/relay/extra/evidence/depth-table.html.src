@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five meanings of depth in Fractus · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="five-meanings-of-depth-in-fractus">Five meanings of depth in Fractus</h1>
+<p>The scale reading is the baseline for the other four. Each proposed test below fixes the usual physical scales and requires the model to specify in advance what changes with depth. The table follows the five senses recorded after Ridley’s discussion. <a href="../availability.html#research-archive">Research reattachment note</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Meaning</th>
+<th>What is measured or calculated</th>
+<th>Fractus assumption</th>
+<th>Observable that could distinguish it from ordinary scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Energy scale</strong> · What changes with the energy or momentum of a probe.</td>
+<td>Measurements at different momentum transfers constrain running couplings, with particle thresholds included in the comparison.</td>
+<td>The framework reads this scale dependence as depth. This is the baseline reading.</td>
+<td><strong>Running strong coupling</strong> <code>αₛ(Q)</code>. The measured curve provides the ordinary-scale comparison once the scheme and thresholds are fixed.</td>
+</tr>
+<tr>
+<td><strong>Generation</strong> · A discrete position on the three-family ladder.</td>
+<td>Charged-lepton masses are measured. The shared-wall calculation fitted the electron and tau and gave a muon mass of <strong>108.70 MeV</strong>, versus <strong>105.66 MeV</strong>.</td>
+<td>One family-selection rule fixes the three positions and relates their masses through a shared interaction.</td>
+<td><strong>Held-out muon pole mass</strong>, or equivalently its ratio to the calibrated tau mass. Fix the rule and its inputs with the electron and tau, then compare at a common mass convention. <a href="higgs-yukawa-results.html">Charged-wall result</a></td>
+</tr>
+<tr>
+<td><strong>Extra coordinate</strong> · A spatial direction over which fields have profiles.</td>
+<td>Neutrino oscillations constrain light mass splittings and mixings. The loop calculation gives a fourth frequency and contact-dependent overlaps. The wall-to-loop weak vertex is still free.</td>
+<td>A common geometry and weak current determine which internal modes are produced and detected.</td>
+<td><strong>Amplitude of an additional frequency in reactor antineutrino disappearance</strong> at the splitting predicted by the geometry. The same vertex must fix its amplitude before comparison. <a href="seam-displaced-node-results.html">Weak-vertex audit</a> · <a href="seam-contact-results.html#what-the-fourth-mode-does-during-flight">Propagation check</a></td>
+</tr>
+<tr>
+<td><strong>Recursion level</strong> · Repeated application of a rule to the same structure.</td>
+<td>The W manifold’s recursive winding is a display choice. Fixed-charge models can produce multiple levels within one protected sector.</td>
+<td>A physical recurrence with a common return condition selects successive levels within the same spin and charge sector.</td>
+<td><strong>Ratio of successive level spacings</strong> in that sector. Derive the ratio from the recurrence before reading the spectrum. A change of energy units leaves the ratio fixed. <a href="../availability.html#research-archive">W manifold mapping</a> · <a href="../availability.html#research-archive">Fixed-identity level review</a></td>
+</tr>
+<tr>
+<td><strong>Nesting of grips</strong> · A proposed relation between the Higgs and strong-condensate mechanisms.</td>
+<td>After rescaling momentum and amplitude, the QCD model curves retain peak dressing-shape residuals of <strong>0.18–0.30 percentage points</strong> for up/down and <strong>8.57–10.73</strong> for charm. These are Landau-gauge model outputs.</td>
+<td>The arrangement of the grips affects the response beyond the dependence on quark mass and momentum scale.</td>
+<td><strong>A shape residual in a gauge-invariant correlator</strong> at matched renormalized quark mass and momentum scale, under a change the model identifies in advance as altering the grip. The dressing calculation supplies a candidate comparison. The link to a physical correlator remains open. <a href="scaling-and-channels-report.html#quark-dressing">QCD dressing calculation</a></td>
+</tr>
+</tbody>
+</table>
+<p>For the regroup, use <strong>public V7 Appendix C.15</strong> for the depth-versus-scale question and <strong>C.14 in both copies</strong> for the one-grip composite-Higgs test. The dated private Draft 2.5 ends Appendix C at item 14. <a href="../availability.html#research-archive">Public V7 Appendix C</a> · <a href="../availability.html#research-archive">Private Draft 2.5 Appendix C</a></p>
+
+</main>
+</html>

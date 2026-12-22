@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QCD Atlas — Where Scaling Breaks and Channels Open · Fractus-II Version 8</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/evidence.css">
+<main class="page evidence" id="content">
+<nav aria-label="Fractus-II"><a href="../index.html">Manuscript</a> ·
+<a href="../tour.html">Guided Tour</a> · <a href="../atlas.html">Atlas</a> ·
+<a href="../availability.html">Availability</a></nav>
+<h1 id="qcd-atlas--where-scaling-breaks-and-channels-open">QCD Atlas — Where Scaling Breaks and Channels Open</h1>
+<p><a href="../availability.html#research-archive">Goal</a> · <a href="../availability.html#research-archive">Atlas</a> · <a href="../availability.html#research-archive">Fractus-II V7</a></p>
+<h2 id="quark-dressing">Quark dressing</h2>
+<p>Run <code>python3 visuals-comp/qcd/build_scaling.py</code> from the repository root. It reads the ten preserved MT and QC Run 2 CSVs, records their SHA-256 digests in the generated data, and interpolates onto fixed logarithmic momentum grids. Each convention uses the same saved dressed mass with a different reference column. The curve is <code>Δ(p) = M(p) − m_ref(p)</code>. Divide by Δ(0) and use x = p/p₅₀, where p₅₀ is the first descending crossing of Δ(0)/2. A nonpositive starting value or absent crossing leaves alignment unavailable. The heatmap displays the signed difference from the chiral curve of the same kernel and convention. The peak statistic samples 0.3 ≤ x ≤ 3 with the common anchor x = 1 excluded.</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr>
+<th>Flavour</th>
+<th style="text-align: right;">Peak absolute residual across usable settings</th>
+<th style="text-align: right;">Signed residual at x = 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>u/d</td>
+<td style="text-align: right;">0.18–0.30 percentage points</td>
+<td style="text-align: right;">+0.12 to +0.26 points</td>
+</tr>
+<tr>
+<td>Strange</td>
+<td style="text-align: right;">2.32–3.94 points</td>
+<td style="text-align: right;">+1.91 to +3.65 points</td>
+</tr>
+<tr>
+<td>Charm</td>
+<td style="text-align: right;">8.57–10.73 points</td>
+<td style="text-align: right;">+8.52 to +10.58 points</td>
+</tr>
+<tr>
+<td>Bottom</td>
+<td style="text-align: right;">9.70–9.81 points</td>
+<td style="text-align: right;">+9.30 to +9.46 points</td>
+</tr>
+</tbody>
+</table>
+<p>Charm also gives a negative residual at x = 0.5 in all six settings, from −1.92 to −1.10 points. Both kernels give a negative bottom Δ(0) with the old smooth reference. The two remaining reference conventions give usable bottom shapes. Within these model outputs, the light-quark shape nearly collapses onto the chiral curve and the heavier shapes retain differences after alignment. These are differences between conditional Euclidean Landau-gauge model curves. The preserved Run 2 numerical-resolution and reference qualifications still apply. A candidate depth observable would need a predictive link to a gauge-invariant measurement. <a href="../availability.html#research-archive">Run 2 report</a></p>
+<h2 id="finite-volume-crossover">Finite-volume crossover</h2>
+<p>V7 Appendix I.6 uses a four-dimensional box and natural units. With L converted from fm by ℏc, compute Eₜₕ = Fπ²/(ΣL²) and Δ ≈ π/(ΣL⁴). Increasing L from 4 to 8 fm changes Eₜₕ from about 1.05 to 0.26 MeV and Eₜₕ/Δ from 1.11 to 4.43. The first quantity falls by four, while the second rises by four. The few-level regime is labelled in the viewer. These values use the V7 illustrative inputs. <a href="https://arxiv.org/abs/hep-lat/9908002">Finite-volume theory</a></p>
+<p>The worktree contains no matched eigenvalue and hadron-correlator ensembles. The inspected publications provide comparisons with lattice spectra and an instanton-liquid benchmark. Per-configuration eigenvalues, matched correlators and their metadata were unavailable from those sources. An empirical comparison needs several matched physical volumes, common lattice action and spacing, matched quark masses, topological sectors and sample-level uncertainties. At each volume, remove exact topological zeros, apply the same topology-matched chiral random-matrix reference and unfolding window, and bootstrap by configuration. One predeclared estimator is the first sustained excess of spectral number variance over the chiral reference across two adjacent unfolding bins beyond the combined 95% intervals. Plot the estimated crossover divided by the volume prediction. Test any residual against a gauge-invariant connected pseudoscalar correlator measured on those configurations. <a href="https://arxiv.org/abs/hep-ph/9804439">Lattice crossover study</a> · <a href="https://arxiv.org/abs/hep-lat/9811018">Multiple-volume lattice study</a> · <a href="https://arxiv.org/abs/hep-ph/9803419">Instanton-liquid study</a></p>
+<h2 id="virtual-exchange-transfer-and-channel-opening">Virtual exchange, transfer and channel opening</h2>
+<p>The pion view holds the leading spin and isospin factors fixed and plots the static one-pion-exchange factor Q²/(Q²+mπ²). In elastic two-body centre-of-mass kinematics the external nucleons exchange three-momentum, with q⁰ = 0 and q² = −Q² for the invariant four-transfer. The spacelike W view plots the normalised squared denominator <code>[1+Q²/M_W²]⁻²</code>. For free-neutron beta decay the timelike invariant is at most (mₙ−mₚ)². Its denominator correction is approximately 5.18 × 10⁻¹⁰ with the atlas masses. The examples use different kinematics. The curves isolate amplitude or propagator factors, and full rates require currents, phase space and other relevant interactions. <a href="https://juser.fz-juelich.de/record/43537/files/0304037v2.pdf">Nuclear EFT</a> · <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf">Electroweak review</a></p>
+<p>An operational field-energy flux is P = ∫dA nᵢTⁱ⁰ in a stated frame and through a stated surface, using the total stress tensor including the matter and fields. Its time integral plus energy accumulation accounts for the external power supplied. A boundary around an isolated stationary system has zero net time-averaged power. A driven system can instead be tested through energy deposited in specified final states. For a periodic source of amplitude f coupled linearly to an operator, its dissipated power has the form ω|f|²χ″(ω)/2 in linear response, taking χ″ positive at positive frequency for absorption. A constant transfer between named subsystems would require a maintained source, a sink and an observable power balance. The finite elastic OPE factor at q⁰ = 0 gives no energy transfer between the two external nucleons.</p>
+<p>The fixed-target reaction pp → ppπ⁰ opens at T = 2mπ + mπ²/(2mₚ) = 279.66 MeV from four-momentum conservation. The threshold graphic compares seven published cross sections with the leading nonrelativistic three-body phase-space factor ε² times a constant amplitude, scaled to 2.99 μb at 300 MeV. At 285 and 325.6 MeV this control gives 0.207 and 15.17 μb. The measured points are 0.56 ± 0.03 and 7.71 ± 0.26 μb. The paper also gives a common 6.6% normalisation uncertainty. Its analysis includes strong final-state interactions that affect the shape near threshold. At a fixed luminosity, mπσ is the minimum energy carried by pions per luminosity from this channel. <a href="https://meyer1.pages.iu.edu/TAB_3/1992_Meyer_NPA_539_633.pdf">Meyer et al., Table 1</a></p>
+<p>The optional leakage benchmark gives the additional field a physical final state X with illustrative mass 100 MeV. It permits pp → ppX above 205.33 MeV, where outgoing protons and X jointly balance energy and momentum. It uses the same leading phase-space rule with a stated normalisation of 0.05 μb at the π⁰ threshold. It therefore allows transfer to X below the π⁰ threshold and gives zero transfer below its own threshold. A direct test would measure the missing-mass distribution reconstructed from both outgoing protons below the pion threshold, with photon emission, detector losses, and the ordinary elastic response controlled. A peak near 100 MeV with the predicted energy dependence would constrain this particular benchmark. Smooth reshaping of the elastic exchange factor alone leaves that signature undetermined.</p>
+<h2 id="curled-dimension-follow-on">Curled-dimension follow-on</h2>
+<p>Choose a compact circle of radius R with periodic boundary conditions. Modes have momentum nℏ/R around the circle. Sources with overlap onto the zero mode and the even combination of n = ±1 can exchange both. Use the illustrative mass M₁² = mπ² + (ℏc/R)² and mix the normalised propagators with weights 0.9 and 0.1. Retain the pion derivative and spin-isospin factors. At R = 0.50 fm the added mode is 417.1 MeV. Matching the soft limit of the normalised propagator gives an 8.10% enhancement in the static factor at Q = mπ for the stated example. This construction supplies a reactive exchange correction at spacelike momentum. Its residues are model inputs.</p>
+<p>To discriminate this geometry, determine the extra residue from one low-Q elastic datum with R specified independently. Refit ordinary short-range EFT terms to the same calibration data. Then compare a held-out spin-dependent pp elastic angular distribution around Q = mπ and across a second momentum bin. The new mode may be approximated by contact terms over a restricted momentum range. Repeating the comparison at several momenta with a controlled EFT error tests whether an independent curvature remains. The illustrative extra missing-mass channel above is a different mechanism and requires its own final-state coupling.</p>
+
+</main>
+</html>
