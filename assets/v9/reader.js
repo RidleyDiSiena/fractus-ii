@@ -16,14 +16,9 @@
     const frame = plates.find(element => element.contentWindow === event.source);
     if (frame) frame.style.height = Math.ceil(height + 3) + 'px';
   });
-  // A static parametric illustration. No sampling of a physical electron.
-  const cover=null;
-  const canvas=cover ? document.createElement('canvas') : document.querySelector('.wave');
+  // Only the light chapter supplies this illustration.
+  const canvas=document.querySelector('canvas.wave');
   if (!canvas) return;
-  if (cover) {
-    canvas.width=1040; canvas.height=820; canvas.setAttribute('aria-hidden','true');
-    cover.after(canvas);
-  }
   const w=canvas.width,h=canvas.height,ctx=canvas.getContext('2d');
   ctx.globalCompositeOperation='lighter';
   ctx.translate(w*.5,h*.5);
@@ -34,23 +29,16 @@
   for (let layer=0;layer<2;layer++) {
     ctx.globalAlpha=layer?.26:.05;
     ctx.lineWidth=layer?1.15:7;
-    const count=cover?120:65;
+    const count=65;
     for (let i=0;i<count;i++) {
       const phase=tau*i/count;
       ctx.beginPath();
       for(let k=0;k<=650;k++){
         const t=tau*k/650;
-        let x,y;
-        if (cover){
-          const r=1+.23*Math.cos(3*t+phase);
-          x=w*.36*r*Math.cos(t+.45*Math.sin(2*t+phase));
-          y=h*.35*(r*Math.sin(2*t)*.8+.26*Math.sin(3*t+phase))-.21*x;
-        } else {
-          const u=k/650-.5, f=6*t+phase*.88;
-          const size=Math.pow(Math.sin(t),2)*.8+.08;
-          x=w*(u*.96+size*Math.sin(f+.6)*.036);
-          y=h*.46*size*Math.cos(f)*(.75+.24*Math.sin(phase));
-        }
+        const u=k/650-.5, f=6*t+phase*.88;
+        const size=Math.pow(Math.sin(t),2)*.8+.08;
+        const x=w*(u*.96+size*Math.sin(f+.6)*.036);
+        const y=h*.46*size*Math.cos(f)*(.75+.24*Math.sin(phase));
         ctx.lineTo(x,y);
       }
       ctx.stroke();

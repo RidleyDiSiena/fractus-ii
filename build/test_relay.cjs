@@ -9,7 +9,13 @@ function sample(f,frag='',offline=false){
  w.requestAnimationFrame=cb=>{cb();return 0};w.ResizeObserver=class{observe(){}};w.Element.prototype.scrollIntoView=function(){};
  w.HTMLDialogElement.prototype.show=w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
  w.HTMLCanvasElement.prototype.getContext=()=>({putImageData(){}});w.ImageData=class{};
- w.eval(data);w.eval(read('assets/relay/figures.js'));w.eval(code);
+ if(f==='index.html'){
+   const scripts=Array.from(d.querySelectorAll('script[src]'),el=>el.getAttribute('src'));
+   assert.ok(!scripts.includes('assets/v9/reader.js'),'Legacy reader could insert a cached cover');
+   for(const src of scripts)w.eval(read(src));
+   assert.deepEqual(Array.from(d.querySelectorAll('#paper img, #paper canvas'),el=>el.getAttribute('src')),['assets/figures/v7/fig-003.jpg']);
+   assert.ok($('#paper .title-row + p > em'));
+ }else{w.eval(data);w.eval(read('assets/relay/figures.js'));w.eval(code)}
  assert.equal(w.relayFigures.length,51);
  assert.equal($('.brand a').pathname,'/index.html');
  assert.equal($('.brand a').hash,'');

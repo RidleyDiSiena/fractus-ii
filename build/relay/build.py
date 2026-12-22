@@ -135,6 +135,9 @@ def decorate(story,root):
         styles += [up+'assets/relay/'+f for f in ['relay.css','book.css']]
         assets='\n'.join(f'<link rel="stylesheet" href="{p}">' for p in styles)
         scripts=re.findall(r'<script\b[^>]*\bsrc="[^"]+"[^>]*></script>',doc)
+        # A cached pre-Relay reader draws a second cover after the subtitle.
+        if home:
+            scripts=[tag for tag in scripts if 'src="assets/v9/reader.js"' not in tag]
         scripts+=['<script defer src="'+up+'assets/relay/'+key+'.js"></script>' for key in ['catalog','figures','reader']]
         if not home and 'routes.js' in ''.join(scripts):raise ValueError(f)
         html=f'''<!doctype html>
